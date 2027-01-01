@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XFormula · 桌面端（Tauri 2）</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="design">
+    <div class="design-bar">
+      <a class="back" href="index.html">← 设计总览</a>
+      <span class="bar-title">桌面端客户端 · Tauri 2</span>
+      <span class="bar-note">内嵌静态站（离线可用）· 窗口记忆 · 关于与更新 · M3 全局快捷键示意</span>
+      <span class="bar-spacer"></span>
+      <span class="bar-tag">M2 · P1</span>
+    </div>
+
+    <div class="stage">
+      <div class="desktop-frame">
+        <div class="desktop-window">
+          <div class="titlebar">
+            <div class="traffic"><i></i><i></i><i></i></div>
+            <div class="title">XFormula</div>
+            <div class="tb-right">
+              <span class="pill-offline"><i></i>离线可用</span>
+              <span class="pill-version">v2026.12.1 内容</span>
+            </div>
+          </div>
+
+          <div class="d-app">
+            <aside class="d-sidebar">
+              <div class="d-brand">
+                <span class="brand-mark" style="width: 28px; height: 28px; border-radius: 8px; font-size: 18px">XF</span>
+                <span class="brand-name" style="font-size: 18px">XFormula</span>
+              </div>
+
+              <div class="side-card">
+                <div class="side-title">学科</div>
+                <a class="side-link active" href="#">
+                  <span class="dot" style="--c: var(--ink-3)"></span>全部公式
+                  <span class="count">512</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--math)"></span>数学
+                  <span class="count">186</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--physics)"></span>物理
+                  <span class="count">124</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--chem)"></span>化学
+                  <span class="count">118</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--bio)"></span>生物
+                  <span class="count">84</span>
+                </a>
+              </div>
+
+              <div class="side-card">
+                <div class="side-title">学段</div>
+                <a class="side-link active" href="#">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 4 8 4-8 4-8-4 8-4Z" /><path d="m4 12 8 4 8-4" /><path d="m4 16 8 4 8-4" /></svg>全部学段
+                  <span class="count">512</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--ink-4)"></span>小学
+                  <span class="count">96</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--ink-3)"></span>中学
+                  <span class="count">246</span>
+                </a>
+                <a class="side-link" href="#">
+                  <span class="dot" style="--c: var(--ink-2)"></span>大学
+                  <span class="count">170</span>
+                </a>
+              </div>
+
+              <div class="side-card">
+                <div class="side-title">我的</div>
+                <a class="side-inline" href="#">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z" /></svg>
+                  收藏<span class="count">12</span>
+                </a>
+                <a class="side-inline" href="#">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M12 7v5l3 2" /></svg>
+                  最近使用<span class="count">20</span>
+                </a>
+              </div>
+
+              <div class="side-card">
+                <div class="side-title">复制设置</div>
+                <div class="side-setting">
+                  <div class="select-like">
+                    <span>自适应（推荐）</span>
+                    <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                  </div>
+                  <div class="side-hint">手动切换格式后会记住你的选择，卡片与详情页共用。</div>
+                </div>
+              </div>
+
+              <div class="d-side-foot">
+                <strong>本地数据</strong><br />
+                收藏、最近使用与格式偏好仅保存在本机，无需登录；公式内容随安装包内置。
+              </div>
+            </aside>
+
+            <main class="d-main">
+              <div class="d-searchrow">
+                <div class="search">
+                  <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                  <span class="placeholder">搜索公式、别名或 LaTeX 命令</span>
+                  <kbd>⌘ K</kbd>
+                </div>
+              </div>
+
+              <div class="section-head">
+                <span class="sort-hint">
+                  按推荐排序
+                  <svg class="icon" style="width: 13px; height: 13px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                </span>
+              </div>
+
+              <div class="formula-grid">
+                <div class="formula-card">
+                  <div class="card-top">
+                    <span class="badge math">数学</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">几何</span>
+                    <span class="card-id">MATH-GEO-0012</span>
+                    <button class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </button>
+                  </div>
+                  <div class="formula-body">
+                    <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>
+                  </div>
+                  <h3>勾股定理</h3>
+                  <div class="card-meta">
+                    <span>直角三角形两直角边平方和等于斜边平方</span>
+                  </div>
+                </div>
+
+                <div class="formula-card">
+                  <div class="card-top">
+                    <span class="badge physics">物理</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">力学</span>
+                    <span class="card-id">PHYS-MECH-0001</span>
+                    <button class="copy-btn copied">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      已复制
+                    </button>
+                  </div>
+                  <div class="formula-body">
+                    <math><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></math>
+                  </div>
+                  <h3>牛顿第二定律</h3>
+                  <div class="card-meta">
+                    <span>物体加速度与合外力成正比，与质量成反比</span>
+                  </div>
+                </div>
+
+                <div class="formula-card">
+                  <div class="card-top">
+                    <span class="badge physics">物理</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">热学</span>
+                    <span class="card-id">PHYS-THERMO-0004</span>
+                    <button class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </button>
+                  </div>
+                  <div class="formula-body">
+                    <math><mi>p</mi><mi>V</mi><mo>=</mo><mi>n</mi><mi>R</mi><mi>T</mi></math>
+                  </div>
+                  <h3>理想气体状态方程</h3>
+                  <div class="card-meta">
+                    <span>描述一定质量理想气体在平衡态下各状态量关系</span>
+                  </div>
+                </div>
+
+                <div class="formula-card">
+                  <div class="card-top">
+                    <span class="badge chem">化学</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">反应</span>
+                    <span class="card-id">CHEM-RXN-0002</span>
+                    <button class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </button>
+                  </div>
+                  <div class="formula-body">
+                    <math><mn>2</mn><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mo>+</mo><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>→</mo><mn>2</mn><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mi mathvariant="normal">O</mi></math>
+                  </div>
+                  <h3>水的合成反应</h3>
+                  <div class="card-meta">
+                    <span>氢气在氧气中燃烧生成水</span>
+                  </div>
+                </div>
+              </div>
+            </main>
+          </div>
+        </div>
+      </div>
+
+      <div class="desktop-extras">
+        <div class="about-card">
+          <div class="about-head">
+            <span class="brand-mark" style="width: 42px; height: 42px; border-radius: 12px; font-size: 26px">XF</span>
+            <div>
+              <h3>关于 XFormula</h3>
+              <p>桌面端 · Tauri 2 壳内嵌静态站点</p>
+            </div>
+          </div>
+          <div class="about-rows">
+            <div class="about-row">
+              <span>应用版本</span>
+              <span class="val">0.1.0 (Tauri 2)</span>
+            </div>
+            <div class="about-row">
+              <span>内容版本</span>
+              <span class="val">v2026.12.1 · 512 条公式</span>
+            </div>
+            <div class="about-row">
+              <span>运行环境</span>
+              <span class="val">macOS 13+ / Windows 10 11 (WebView2)</span>
+            </div>
+            <div class="about-row">
+              <span>数据存储</span>
+              <span class="val">本地应用数据目录</span>
+            </div>
+          </div>
+          <div class="update-row">
+            <span style="width: 7px; height: 7px; border-radius: 50%; background: var(--ok); flex: none"></span>
+            <span>已是最新版本 · 启动 12s 后自动检查，24h 内不重复</span>
+          </div>
+          <div class="about-actions">
+            <button class="btn-secondary">打开日志目录</button>
+            <button class="btn-secondary">检查更新</button>
+          </div>
+          <p class="copy-note" style="margin-top: 12px; margin-bottom: 0">
+            设置项与更新偏好保存在 update.json；打开关于面板时显示壳版本与内容版本，便于反馈问题时定位。
+          </p>
+        </div>
+
+        <div>
+          <div class="section-label" style="margin-bottom: 10px">M3 可选 · 全局快捷键 Cmd/Ctrl+Shift+K 迷你搜索窗</div>
+          <div class="quick-card">
+            <div class="quick-input">
+              <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              <span class="qi-text">牛顿<span class="caret" style="margin-left: 1px; vertical-align: -3px"></span></span>
+              <kbd>Esc</kbd>
+            </div>
+            <div class="quick-item active">
+              <math><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></math>
+              <span class="qname">牛顿第二定律 <span class="qsub">物理 · 力学</span></span>
+              <span class="qsub">Enter 复制</span>
+            </div>
+            <div class="quick-item">
+              <math><msub><mi>F</mi><mn>12</mn></msub><mo>=</mo><mo>−</mo><msub><mi>F</mi><mn>21</mn></msub></math>
+              <span class="qname">牛顿第三定律 <span class="qsub">物理 · 力学</span></span>
+              <span class="qsub">#3</span>
+            </div>
+            <div class="quick-item">
+              <math><mi>F</mi><mo>=</mo><mi>G</mi><mfrac><mrow><msub><mi>m</mi><mn>1</mn></msub><msub><mi>m</mi><mn>2</mn></msub></mrow><msup><mi>r</mi><mn>2</mn></msup></mfrac></math>
+              <span class="qname">万有引力定律 <span class="qsub">物理 · 力学</span></span>
+              <span class="qsub">#4</span>
+            </div>
+            <div class="quick-foot">
+              <span><kbd>↑</kbd><kbd>↓</kbd> 选择</span>
+              <span><kbd>Enter</kbd> 复制</span>
+              <span><kbd>Esc</kbd> 关闭</span>
+              <span style="margin-left: auto"><kbd>⌘⇧K</kbd></span>
+            </div>
+          </div>
+          <p class="copy-note" style="max-width: 560px">
+            迷你搜索窗为 P1 / M3 增强项：失焦自动隐藏，复制后仅弹轻提示不打断当前应用；不强制占用系统级快捷键，首次使用需在设置中确认。
+          </p>
+        </div>
+      </div>
+
+      <section class="notes">
+        <div class="note-card">
+          <h4>窗口与壳</h4>
+          <ul>
+            <li>自定义标题栏（macOS 保留红黄绿交通灯），窗口尺寸与位置由 window-state 记忆。</li>
+            <li>single-instance 插件：再次启动激活已有窗口；opener 仅用于打开外部链接与日志目录。</li>
+            <li>macOS 保留 Edit 菜单（撤销/剪切/复制/粘贴/全选），保证输入框与公式源码复制可用。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>离线与更新</h4>
+          <ul>
+            <li>采用方案 A：前端构建产物内嵌（frontendDist），断网可用；页面通过 data-shell="desktop" 与 window.__XFORMULA_DESKTOP__ 识别壳环境。</li>
+            <li>复制走原生剪贴板命令 copy_text；更新使用 Tauri updater，读取官网 /desktop/latest.json 并验签。</li>
+            <li>关于面板同时显示壳版本与内容版本；内容升级随新安装包发布，不单独远程拉取。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>发布与安全</h4>
+          <ul>
+            <li>macOS Universal（.app.tar.gz + .dmg）与 Windows x64 NSIS 安装包由 GitHub Actions 标签触发构建，草稿 Release 人工确认后发布。</li>
+            <li>首期不做系统代码签名/公证，下载页提示右键打开与 SmartScreen 处理方式。</li>
+            <li>更新签名私钥仅存 GitHub Secrets 与离线备份，绝不入库；capabilities 仅授予本地资源与最小权限。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

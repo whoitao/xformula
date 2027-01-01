@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XFormula · Chrome 扩展</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="design">
+    <div class="design-bar">
+      <a class="back" href="index.html">← 设计总览</a>
+      <span class="bar-title">Chrome 扩展 · Popup</span>
+      <span class="bar-note">Manifest V3 · 离线内置公式库 · 搜索即复制</span>
+      <span class="bar-spacer"></span>
+      <span class="bar-tag">M2 · P1</span>
+    </div>
+
+    <div class="stage">
+      <div class="ext-stage">
+        <div class="chrome-mock">
+          <div class="chrome-tabs">
+            <div class="chrome-tab">
+              <span class="tab-dot"></span>
+              <span>毕业论文 · 在线文档</span>
+            </div>
+            <div class="chrome-tab idle">
+              <span>新标签页</span>
+            </div>
+          </div>
+          <div class="chrome-toolbar">
+            <div class="chrome-nav">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6" /></svg>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.9-3M4 4v4h4" /><path d="M4 13a8 8 0 0 0 14.9 3M20 20v-4h-4" /></svg>
+            </div>
+            <div class="chrome-url">
+              <svg class="icon" style="width: 12px; height: 12px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+              docs.example.com/document/d/3f9a2c
+            </div>
+            <div class="chrome-ext" title="XFormula">XF</div>
+            <div class="chrome-ext-avatar"></div>
+          </div>
+
+          <div class="chrome-page">
+            <div class="doc-title">第三章 热力学基础</div>
+            <div class="doc-line w88"></div>
+            <div class="doc-line w76"></div>
+            <div class="doc-line w88"></div>
+            <div class="doc-line w60"></div>
+            <div class="doc-line w42"></div>
+            <div class="doc-line w88"></div>
+            <div class="doc-line w76"></div>
+            <div class="doc-line w60"><span class="doc-cursor"></span></div>
+          </div>
+
+          <div class="ext-popup">
+            <div class="ext-head">
+              <span class="brand-mark" style="width: 24px; height: 24px; border-radius: 7px; font-size: 15px">XF</span>
+              <span class="brand-name" style="font-size: 16px">XFormula</span>
+              <span class="ext-offline"><i></i>离线可用</span>
+            </div>
+
+            <div class="ext-search-wrap">
+              <div class="ext-search">
+                <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                <span class="caret"></span>
+                <span class="placeholder">搜索公式或 LaTeX 命令 · 输入 PV</span>
+              </div>
+            </div>
+
+            <div class="ext-select-row">
+              <button class="ext-select" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <span class="ext-select-label">科目</span>
+                <span class="ext-select-value">全部</span>
+                <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+              </button>
+              <button class="ext-select" type="button" aria-haspopup="listbox" aria-expanded="false">
+                <span class="ext-select-label">学段</span>
+                <span class="ext-select-value">全部</span>
+                <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+              </button>
+            </div>
+
+            <div class="ext-list">
+              <div class="ext-item active">
+                <div class="ei-main">
+                  <div class="ei-formula">
+                    <math><mi>p</mi><mi>V</mi><mo>=</mo><mi>n</mi><mi>R</mi><mi>T</mi></math>
+                  </div>
+                  <div class="ei-name">
+                    理想气体状态方程
+                    <span class="ei-subject">物理 · 中学 · 热学</span>
+                  </div>
+                </div>
+                <button class="ei-copy" aria-label="已复制理想气体状态方程">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                </button>
+              </div>
+
+              <div class="ext-item">
+                <div class="ei-main">
+                  <div class="ei-formula">
+                    <math><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></math>
+                  </div>
+                  <div class="ei-name">
+                    牛顿第二定律
+                    <span class="ei-subject">物理 · 中学 · 力学</span>
+                  </div>
+                </div>
+                <button class="ei-copy" aria-label="复制牛顿第二定律">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                </button>
+              </div>
+
+              <div class="ext-item">
+                <div class="ei-main">
+                  <div class="ei-formula">
+                    <math><mfrac><mrow><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub></mrow><msub><mi>T</mi><mn>1</mn></msub></mfrac><mo>=</mo><mfrac><mrow><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></mrow><msub><mi>T</mi><mn>2</mn></msub></mfrac></math>
+                  </div>
+                  <div class="ei-name">
+                    理想气体状态方程（变形式）
+                    <span class="ei-subject">物理 · 中学 · 热学</span>
+                  </div>
+                </div>
+                <button class="ei-copy" aria-label="复制理想气体状态方程变形式">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                </button>
+              </div>
+
+              <div class="ext-item">
+                <div class="ei-main">
+                  <div class="ei-formula">
+                    <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>
+                  </div>
+                  <div class="ei-name">
+                    勾股定理
+                    <span class="ei-subject">数学 · 中学 · 几何</span>
+                  </div>
+                </div>
+                <button class="ei-copy" aria-label="复制勾股定理">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                </button>
+              </div>
+
+              <div class="ext-item">
+                <div class="ei-main">
+                  <div class="ei-formula">
+                    <math><mi>V</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>R</mi><mi>T</mi></mrow><mi>p</mi></mfrac></math>
+                  </div>
+                  <div class="ei-name">
+                    理想气体体积公式
+                    <span class="ei-subject">物理 · 中学 · 热学</span>
+                  </div>
+                </div>
+                <button class="ei-copy" aria-label="复制理想气体体积公式">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                </button>
+              </div>
+            </div>
+
+            <div class="ext-foot">
+              <span class="ext-format">
+                块级 <code>$$…$$</code>
+                <svg class="icon" style="width: 12px; height: 12px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+              </span>
+              <a class="ext-open" href="web-home.html">打开完整网站 ↗</a>
+            </div>
+
+            <div class="ext-toast">
+              <span class="tick">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+              </span>
+              已复制 <code style="font-family: var(--font-mono); font-size: 10.5px; color: #e8dcc8">$$ pV = nRT $$</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <section class="notes">
+        <div class="note-card">
+          <h4>形态与权限</h4>
+          <ul>
+            <li>MV3，无后台 service worker 常驻；点击工具栏图标打开 popup，失焦即关闭。</li>
+            <li>公式 JSON 与检索索引随扩展包内置，不请求任何主机权限，完全离线可用。</li>
+            <li>仅使用 storage 权限保存收藏与复制格式偏好；剪贴板写入在 popup 用户手势内完成。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>交互与键盘</h4>
+          <ul>
+            <li>打开即聚焦搜索框，支持中文名、别名、LaTeX 命令与 id 检索；输入即时过滤。</li>
+            <li>搜索框下方为「科目」「学段」两个自绘下拉框（等宽并排，不用原生 select）：科目选项 全部 / 数学 / 物理 / 化学 / 生物，学段选项 全部 / 小学 / 中学 / 大学；与搜索词组合过滤（AND），下拉面板贴控件下沿。</li>
+            <li>↑ ↓ 切换选中项，Enter 复制选中公式，Esc 关闭 popup；复制后当前行按钮变为朱砂勾选态。</li>
+            <li>底部格式选择与网站、桌面端共用同一份格式偏好（自适应 / 原样 / 行内 / 块级）。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>离线与演进</h4>
+          <ul>
+            <li>扩展包体积优先控制在几 MB 内：仅打包公式 JSON 与精简索引，不内置 KaTeX 全量字体。</li>
+            <li>版本随 Chrome 应用商店审核发布；关于入口展示扩展版本与内容版本号。</li>
+            <li>M3 可选：富文本编辑器 content script 浮动入口，首期不做，避免额外 host 权限。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XFormula · 公式详情</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="header.js" defer></script>
+  </head>
+  <body class="design">
+    <div class="design-bar">
+      <a class="back" href="index.html">← 设计总览</a>
+      <span class="bar-title">Web 公式详情页</span>
+      <span class="bar-note">内容为主 + 右侧固定复制面板 · 示例：理想气体状态方程</span>
+      <span class="bar-spacer"></span>
+      <span class="bar-tag">M1 · P0</span>
+    </div>
+
+    <div class="stage">
+      <div class="browser">
+        <div class="browser-bar">
+          <div class="traffic"><i></i><i></i><i></i></div>
+          <div class="url-pill"><span class="lock"></span>xformula.app/f/physics-thermo-ideal-gas-law</div>
+        </div>
+
+        <div class="site">
+          <header class="site-header">
+            <a class="brand" href="web-home.html">
+              <span class="brand-mark">XF</span>
+              <span>
+                <span class="brand-name">XFormula</span>
+                <div class="brand-sub" style="text-align: left">公式速查</div>
+              </span>
+            </a>
+            <div class="search">
+              <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+              <span class="placeholder">搜索公式、别名或 LaTeX 命令</span>
+              <kbd>⌘ K</kbd>
+            </div>
+            <nav class="site-nav">
+              <a class="active" href="web-home.html">公式库</a>
+              <a href="#">收藏</a>
+              <a href="#">下载桌面端</a>
+              <a href="#">纠错反馈</a>
+              <div class="lang-menu" data-lang-menu>
+                <button class="lang-btn" type="button" aria-haspopup="listbox" aria-expanded="false" aria-label="切换语言">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18" /><path d="M12 3a15 15 0 0 1 0 18a15 15 0 0 1 0-18Z" /></svg>
+                  <span class="lang-btn-label">中</span>
+                  <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                </button>
+                <div class="lang-pop" role="listbox" aria-label="语言">
+                  <button class="lang-opt active" type="button" role="option" data-lang-choice="zh" aria-selected="true">
+                    <span class="lang-opt-name">中文</span>
+                    <svg class="icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                  </button>
+                  <button class="lang-opt" type="button" role="option" data-lang-choice="en" aria-selected="false">
+                    <span class="lang-opt-name">English</span>
+                    <svg class="icon check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                  </button>
+                </div>
+              </div>
+              <button class="theme-toggle" type="button" data-theme-toggle aria-label="切换到深色模式" title="切换到深色模式">
+                <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" /></svg>
+                <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z" /></svg>
+              </button>
+              <a class="nav-cta" href="extension.html">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12" /><path d="m7 11 5 5 5-5" /><path d="M4 20h16" /></svg>
+                Chrome 扩展
+              </a>
+            </nav>
+          </header>
+
+          <div class="container">
+            <div class="breadcrumb">
+              <a href="web-home.html">公式库</a>
+              <span class="sep">/</span>
+              <a href="#">物理</a>
+              <span class="sep">/</span>
+              <a href="#">热学</a>
+              <span class="sep">/</span>
+              <span class="current">理想气体状态方程</span>
+            </div>
+
+            <div class="detail-layout">
+              <main>
+                <section class="detail-hero" style="--subject-color: var(--physics)">
+                  <div class="subject-line">
+                    <span class="badge physics">物理</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">热学</span>
+                    <span class="card-id">PHYS-THERMO-0004</span>
+                  </div>
+                  <div class="detail-formula">
+                    <div class="plate-cap"><span>Standard form · 标准式</span><span>PHYS-THERMO-0004</span></div>
+                    <math>
+                      <mi>p</mi><mi>V</mi><mo>=</mo><mi>n</mi><mi>R</mi><mi>T</mi>
+                    </math>
+                  </div>
+                  <h1>理想气体状态方程</h1>
+                  <div class="detail-en">Ideal Gas Law · 又称克拉珀龙方程</div>
+                  <div class="detail-tags">
+                    <span class="tag">状态方程</span>
+                    <span class="tag">气体</span>
+                    <span class="tag">平衡态</span>
+                    <span class="tag">热力学温度</span>
+                  </div>
+                  <div class="seal seal-light seal-sm" aria-hidden="true"><span>校订</span></div>
+                </section>
+
+                <section class="detail-card">
+                  <h2>说明</h2>
+                  <p>
+                    描述一定质量的理想气体在平衡态下，压强 <em>p</em>、体积 <em>V</em>、热力学温度 <em>T</em>
+                    与物质的量 <em>n</em> 之间的关系。常用于气体状态变化、摩尔体积与密度估算等问题。
+                  </p>
+                </section>
+
+                <section class="detail-card">
+                  <h2>变量说明</h2>
+                  <table class="var-table">
+                    <thead>
+                      <tr>
+                        <th style="width: 70px">符号</th>
+                        <th>含义</th>
+                        <th style="width: 96px">单位</th>
+                        <th>备注</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td><span class="var-sym">p</span></td>
+                        <td>气体的压强</td>
+                        <td>Pa</td>
+                        <td>若用 kPa，需确认 R 的单位同步</td>
+                      </tr>
+                      <tr>
+                        <td><span class="var-sym">V</span></td>
+                        <td>气体的体积</td>
+                        <td>m³</td>
+                        <td>1 m³ = 1000 L</td>
+                      </tr>
+                      <tr>
+                        <td><span class="var-sym">n</span></td>
+                        <td>气体的物质的量</td>
+                        <td>mol</td>
+                        <td>由质量与摩尔质量求得</td>
+                      </tr>
+                      <tr>
+                        <td><span class="var-sym">R</span></td>
+                        <td>摩尔气体常量</td>
+                        <td>J·mol⁻¹·K⁻¹</td>
+                        <td>约为 8.314</td>
+                      </tr>
+                      <tr>
+                        <td><span class="var-sym">T</span></td>
+                        <td>热力学温度</td>
+                        <td>K</td>
+                        <td>T = t + 273.15（t 为摄氏温度）</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </section>
+
+                <section class="detail-card">
+                  <h2>适用条件</h2>
+                  <ul class="list-clean">
+                    <li>所研究的气体为理想气体（分子大小与分子间作用力可忽略，或压强不太大、温度不太低）。</li>
+                    <li>气体处于平衡态，且研究过程中气体质量保持不变。</li>
+                    <li>温度必须使用热力学温标（单位 K），不能直接代入摄氏温度。</li>
+                  </ul>
+                </section>
+
+                <section class="detail-card">
+                  <h2>易错点</h2>
+                  <ul class="list-clean list-warn">
+                    <li>把摄氏温度 t 直接代入公式；应先换算为 T = t + 273.15。</li>
+                    <li>p、V 的单位与 R 的单位不匹配（例如压强用 kPa、体积用 L 时仍取 R = 8.314 J·mol⁻¹·K⁻¹）。</li>
+                    <li>变形式 pV/T = 常量 只适用于一定质量的理想气体，不能用于变质量问题。</li>
+                  </ul>
+                </section>
+
+                <section class="detail-card">
+                  <h2>示例</h2>
+                  <div class="example-box">
+                    标准状况（T = 273.15 K，p = 101.325 kPa）下，1 mol 理想气体的体积约为 22.4 L：<br />
+                    <math display="block">
+                      <mi>V</mi><mo>=</mo><mfrac><mrow><mi>n</mi><mi>R</mi><mi>T</mi></mrow><mi>p</mi></mfrac><mo>≈</mo><mn>22.4</mn><mi mathvariant="normal">L</mi>
+                    </math>
+                  </div>
+                </section>
+
+                <section class="detail-card">
+                  <h2>参考来源</h2>
+                  <p style="font-size: 13px; color: var(--ink-3)">
+                    普通高中教科书《物理》选择性必修第三册（热学部分）；大学物理热学章节。表述与示例为本站整理。
+                  </p>
+                </section>
+              </main>
+
+              <aside class="copy-panel">
+                <div class="copy-card">
+                  <div class="cc-title">
+                    <span>复制到剪贴板</span>
+                    <span class="auto">自适应 · 块级</span>
+                  </div>
+                  <div class="select-like">
+                    <span>块级 <code style="font-family: var(--font-mono)">$$…$$</code></span>
+                    <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                  </div>
+                  <div class="code-block"><span class="dlm">$$</span>
+pV = nRT
+<span class="dlm">$$</span></div>
+                  <button class="btn-primary">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                    复制公式
+                  </button>
+                  <button class="btn-secondary">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z" /></svg>
+                    收藏公式
+                  </button>
+                  <p class="copy-note">
+                    当前公式为块级显示，自适应格式为 $$…$$。手动切换其他格式后会记住你的选择，可在卡片快捷复制中生效。
+                  </p>
+                </div>
+
+                <div class="related-card">
+                  <h3>相关公式</h3>
+                  <div class="related-row">
+                    <math><msub><mi>p</mi><mn>1</mn></msub><msub><mi>V</mi><mn>1</mn></msub><mo>=</mo><msub><mi>p</mi><mn>2</mn></msub><msub><mi>V</mi><mn>2</mn></msub></math>
+                    <span class="rname">玻意耳定律</span>
+                    <button class="mini-copy" aria-label="复制玻意耳定律">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                    </button>
+                  </div>
+                  <div class="related-row">
+                    <math><mfrac><mi>p</mi><mi>T</mi></mfrac><mo>=</mo><mi>C</mi></math>
+                    <span class="rname">查理定律</span>
+                    <button class="mini-copy" aria-label="复制查理定律">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                    </button>
+                  </div>
+                  <div class="related-row">
+                    <math><mfrac><mi>V</mi><mi>T</mi></mfrac><mo>=</mo><mi>C</mi></math>
+                    <span class="rname">盖-吕萨克定律</span>
+                    <button class="mini-copy" aria-label="复制盖-吕萨克定律">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                    </button>
+                  </div>
+                </div>
+              </aside>
+            </div>
+          </div>
+
+          <footer class="site-footer">
+            <span class="foot-brand"><span class="brand-mark">XF</span>XFormula</span>
+            <span>发现错误？<a href="#" style="color: var(--accent-strong); font-weight: 600">反馈本条公式</a></span>
+            <div class="foot-links">
+              <a href="#">关于与反馈</a>
+              <a href="desktop.html">下载桌面端</a>
+              <a href="extension.html">Chrome 扩展</a>
+              <a href="#">GitHub</a>
+            </div>
+          </footer>
+        </div>
+      </div>
+
+      <section class="notes">
+        <div class="note-card">
+          <h4>内容结构</h4>
+          <ul>
+            <li>公式主体置顶，以样张底板呈现，块级公式 2.7rem 渲染；左侧 6px 学科色条标识学科，学科徽标旁显示学段标签（小学 / 中学 / 大学）。</li>
+            <li>依次为：说明、变量说明表、适用条件、易错点、示例、参考来源。</li>
+            <li>变量符号与表格一一对应；无变量的公式可隐藏变量表。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>复制面板</h4>
+          <ul>
+            <li>右侧 sticky（桌面端），含格式选择、当前将复制内容预览、主复制按钮。</li>
+            <li>格式选择与卡片浮层共用同一份本地偏好。</li>
+            <li>相关公式行内也提供快捷复制按钮，复制后 Toast 反馈。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>长内容与无障碍</h4>
+          <ul>
+            <li>超长公式横向滚动不撑破卡片；详情页 URL 以稳定 id 生成，可分享可收录。</li>
+            <li>返回列表保留筛选条件与滚动位置。</li>
+            <li>页脚「反馈本条公式」自动预填公式 id，方便内容纠错。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" role="status">
+      <span class="tick">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+      </span>
+      已复制
+      <code>$$ pV = nRT $$</code>
+      <span class="toast-fmt">块级 $$…$$</span>
+    </div>
+  </body>
+</html>

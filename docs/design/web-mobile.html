@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XFormula · 移动端响应式</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="design">
+    <div class="design-bar">
+      <a class="back" href="index.html">← 设计总览</a>
+      <span class="bar-title">Web 移动端响应式</span>
+      <span class="bar-note">390 × 820 · 单列卡片 + 底部吸附复制栏</span>
+      <span class="bar-spacer"></span>
+      <span class="bar-tag">M1 · P0</span>
+    </div>
+
+    <div class="stage">
+      <div class="phones">
+        <!-- 首页 -->
+        <div class="phone-wrap">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="statusbar">
+                <span>9:41</span>
+                <span class="sb-right">
+                  <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="3" y="15" width="3" height="6" rx="1" /><rect x="8" y="11" width="3" height="10" rx="1" /><rect x="13" y="7" width="3" height="14" rx="1" /><rect x="18" y="4" width="3" height="17" rx="1" /></svg>
+                  <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9a13 13 0 0 1 16 0" /><path d="M7 12.5a8.5 8.5 0 0 1 10 0" /><circle cx="12" cy="17" r="1.4" fill="currentColor" stroke="none" /></svg>
+                  <span class="sb-pill"></span>
+                </span>
+              </div>
+
+              <div class="m-appbar">
+                <span class="brand-mark" style="width: 27px; height: 27px; border-radius: 8px; font-size: 17px">XF</span>
+                <span class="brand-name" style="font-size: 18px">XFormula</span>
+                <div class="m-icons">
+                  <span class="m-iconbtn">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z" /></svg>
+                  </span>
+                  <span class="m-iconbtn">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h10" /></svg>
+                  </span>
+                </div>
+              </div>
+
+              <div class="m-content">
+                <div class="m-search">
+                  <svg class="icon search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+                  <span class="caret"></span>
+                  <span class="placeholder">搜索公式、别名或 LaTeX 命令</span>
+                </div>
+
+                <div class="m-select-row">
+                  <button class="m-select" type="button" aria-haspopup="listbox" aria-expanded="false">
+                    <span class="m-select-label">科目</span>
+                    <span class="m-select-value">全部</span>
+                    <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                  </button>
+                  <button class="m-select" type="button" aria-haspopup="listbox" aria-expanded="false">
+                    <span class="m-select-label">学段</span>
+                    <span class="m-select-value">全部</span>
+                    <svg class="icon chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                  </button>
+                </div>
+
+                <div class="m-section-title">
+                  <h2>热门公式</h2>
+                  <span>512 条 · 按推荐排序</span>
+                </div>
+
+                <div class="m-card">
+                  <div class="card-top">
+                    <span class="badge math">数学</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="card-id">MATH-GEO-0012</span>
+                    <span class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </span>
+                  </div>
+                  <div class="formula-body">
+                    <math><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></math>
+                  </div>
+                  <h3>勾股定理</h3>
+                  <div class="card-meta">
+                    <span class="tag">几何</span>
+                    <span class="alias">别名：毕达哥拉斯定理</span>
+                  </div>
+                </div>
+
+                <div class="m-card">
+                  <div class="card-top">
+                    <span class="badge physics">物理</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="card-id">PHYS-MECH-0001</span>
+                    <span class="copy-btn copied">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                      已复制
+                    </span>
+                  </div>
+                  <div class="formula-body">
+                    <math><mi>F</mi><mo>=</mo><mi>m</mi><mi>a</mi></math>
+                  </div>
+                  <h3>牛顿第二定律</h3>
+                  <div class="card-meta">
+                    <span class="tag">力学</span>
+                    <span class="alias">别名：运动定律</span>
+                  </div>
+                </div>
+
+                <div class="m-card">
+                  <div class="card-top">
+                    <span class="badge chem">化学</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="card-id">CHEM-RXN-0002</span>
+                    <span class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </span>
+                  </div>
+                  <div class="formula-body">
+                    <math><mn>2</mn><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mo>+</mo><msub><mi mathvariant="normal">O</mi><mn>2</mn></msub><mo>→</mo><mn>2</mn><msub><mi mathvariant="normal">H</mi><mn>2</mn></msub><mi mathvariant="normal">O</mi></math>
+                  </div>
+                  <h3>水的合成反应</h3>
+                  <div class="card-meta">
+                    <span class="tag">反应</span>
+                  </div>
+                </div>
+
+                <div class="m-card">
+                  <div class="card-top">
+                    <span class="badge bio">生物</span>
+                    <span class="stage-tag">大学</span>
+                    <span class="card-id">BIO-ECO-0006</span>
+                    <span class="copy-btn">
+                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                      复制
+                    </span>
+                  </div>
+                  <div class="formula-body">
+                    <math><mi>N</mi><mo>=</mo><mfrac><mrow><mi>K</mi></mrow><mrow><mn>1</mn><mo>+</mo><msup><mi>e</mi><mrow><mo>−</mo><mi>r</mi><mo>(</mo><mi>t</mi><mo>−</mo><msub><mi>t</mi><mn>0</mn></msub><mo>)</mo></mrow></msup></mrow></mfrac></math>
+                  </div>
+                  <h3>Logistic 种群增长模型</h3>
+                </div>
+              </div>
+
+              <div class="m-toast">
+                <span class="tick" style="display: grid; place-items: center; color: #86d39e">
+                  <svg class="icon" style="width: 13px; height: 13px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+                </span>
+                已复制
+                <code>$F = ma$</code>
+              </div>
+            </div>
+          </div>
+          <div class="phone-caption">移动端首页 · 搜索聚焦态 · 卡片快捷复制 + 底部 Toast</div>
+        </div>
+
+        <!-- 详情 -->
+        <div class="phone-wrap">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="statusbar">
+                <span>9:41</span>
+                <span class="sb-right">
+                  <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" stroke="none"><rect x="3" y="15" width="3" height="6" rx="1" /><rect x="8" y="11" width="3" height="10" rx="1" /><rect x="13" y="7" width="3" height="14" rx="1" /><rect x="18" y="4" width="3" height="17" rx="1" /></svg>
+                  <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 9a13 13 0 0 1 16 0" /><path d="M7 12.5a8.5 8.5 0 0 1 10 0" /><circle cx="12" cy="17" r="1.4" fill="currentColor" stroke="none" /></svg>
+                  <span class="sb-pill"></span>
+                </span>
+              </div>
+
+              <div class="m-appbar">
+                <span class="m-iconbtn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6" /></svg>
+                </span>
+                <span class="brand-name" style="font-size: 16px">公式详情</span>
+                <div class="m-icons">
+                  <span class="m-iconbtn">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z" /></svg>
+                  </span>
+                  <span class="m-iconbtn">
+                    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="1.4" fill="currentColor" stroke="none" /><circle cx="12" cy="12" r="1.4" fill="currentColor" stroke="none" /><circle cx="12" cy="19" r="1.4" fill="currentColor" stroke="none" /></svg>
+                  </span>
+                </div>
+              </div>
+
+              <div class="m-content m-detail-body">
+                <div class="m-hero">
+                  <div class="subject-line">
+                    <span class="badge physics">物理</span>
+                    <span class="stage-tag">中学</span>
+                    <span class="tag">热学</span>
+                    <span class="card-id">PHYS-THERMO-0004</span>
+                  </div>
+                  <div class="m-formula">
+                    <math><mi>p</mi><mi>V</mi><mo>=</mo><mi>n</mi><mi>R</mi><mi>T</mi></math>
+                  </div>
+                  <h1>理想气体状态方程</h1>
+                  <div class="m-meta-line">Ideal Gas Law · 又称克拉珀龙方程</div>
+                </div>
+
+                <div class="m-detail-card">
+                  <h2>说明</h2>
+                  <p>描述一定质量的理想气体在平衡态下，压强、体积、热力学温度与物质的量之间的关系。</p>
+                </div>
+
+                <div class="m-detail-card">
+                  <h2>变量说明</h2>
+                  <div class="m-kv">
+                    <span class="k">p</span><span>压强，单位 Pa</span>
+                    <span class="k">V</span><span>体积，单位 m³</span>
+                    <span class="k">n</span><span>物质的量，单位 mol</span>
+                    <span class="k">R</span><span>摩尔气体常量，≈ 8.314 J·mol⁻¹·K⁻¹</span>
+                    <span class="k">T</span><span>热力学温度，T = t + 273.15，单位 K</span>
+                  </div>
+                </div>
+
+                <div class="m-detail-card">
+                  <h2>易错点</h2>
+                  <p>摄氏温度 t 不能直接代入，须换算为 T；压强用 kPa、体积用 L 时，要与 R 的单位保持一致。</p>
+                </div>
+
+                <div class="m-detail-card">
+                  <h2>适用条件</h2>
+                  <p>一定质量的理想气体，处于平衡态；温度使用热力学温标。</p>
+                </div>
+              </div>
+
+              <div class="m-sticky-copy">
+                <span class="m-format-btn">
+                  块级 <code style="font-family: var(--font-mono); font-size: 11px">$$…$$</code>
+                  <svg class="icon" style="width: 13px; height: 13px" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></svg>
+                </span>
+                <span class="m-copy-btn">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+                  复制公式
+                </span>
+              </div>
+            </div>
+          </div>
+          <div class="phone-caption">移动端公式详情 · 底部吸附格式切换 + 复制按钮</div>
+        </div>
+      </div>
+
+      <section class="notes">
+        <div class="note-card">
+          <h4>断点策略</h4>
+          <ul>
+            <li>≥ 1024px：左侧分类栏 228px + 两列卡片；768–1023px：双列卡片、科目与学段折叠为两个下拉框（同移动端）。</li>
+            <li>&lt; 768px：单列卡片，隐藏桌面端顶栏导航，保留品牌与搜索。</li>
+            <li>搜索框下方为「科目」「学段」两个自绘下拉框（等宽并排，不用原生 select）：科目选项 全部 / 数学 / 物理 / 化学 / 生物，学段选项 全部 / 小学 / 中学 / 大学；两者与搜索词组合过滤（AND），下拉面板贴控件下沿、无滚动条；卡片带学段标签。</li>
+            <li>移动端搜索框默认聚焦时页面不缩放（输入框字号 ≥ 16px 防止 iOS 自动放大）。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>移动端复制</h4>
+          <ul>
+            <li>列表卡片保留快捷复制按钮，点击复制后按钮变「已复制」并弹出底部 Toast。</li>
+            <li>详情页把格式切换与复制按钮吸附在底部，拇指可达；格式偏好与桌面端一致。</li>
+            <li>复制内容与反馈使用与桌面端相同的 5 种格式和 toast 文案。</li>
+          </ul>
+        </div>
+        <div class="note-card">
+          <h4>触控与安全区</h4>
+          <ul>
+            <li>所有可点区域高度 ≥ 44px（卡片复制按钮视觉 28px，热区外扩到 40px 以上）。</li>
+            <li>底部吸附栏预留 safe-area-inset-bottom；Toast 出现在吸附栏上方。</li>
+            <li>下拉框触发器高 36px（热区外扩 ≥ 44px），下拉选项行高 ≥ 40px；滚动时顶栏吸顶。</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>

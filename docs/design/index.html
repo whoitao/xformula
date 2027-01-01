@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>XFormula · 界面设计总览 v0.3</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="design">
+    <div class="design-bar">
+      <span class="bar-title">XFormula 设计稿 v0.3</span>
+      <span class="bar-note">纸感学术编辑风 · 搜到即复制，复制即正确</span>
+      <span class="bar-spacer"></span>
+      <a class="bar-tag" href="../PRD.md">对应 PRD v0.2</a>
+    </div>
+
+    <main class="hub">
+      <section class="hub-hero">
+        <div class="seal" aria-hidden="true"><span>速查</span></div>
+        <div>
+          <div class="brand-mark">XF</div>
+          <h1>XFormula 界面设计</h1>
+          <p>
+            面向教师、学生与科研人员的公式速查工具。视觉采用「纸感学术编辑风」：暖纸底色、墨色正文、朱砂色强调，
+            衬线标题配合高可读的公式排版；一切交互围绕「3 秒内搜到并复制」收敛。
+          </p>
+        </div>
+        <div class="hub-meta">
+          v0.3 · 2027-01-01<br />
+          Web · Desktop (Tauri 2) · Chrome Extension<br />
+          公式以 MathML 示意，实现期使用 KaTeX
+        </div>
+      </section>
+
+      <h2>设计页面</h2>
+      <p class="hub-desc">点击进入各页面设计稿；页面顶部为设计说明条，底部附设计要点。</p>
+      <div class="hub-links">
+        <a class="hub-link" href="web-home.html">
+          <div class="hl-top">
+            <span class="hl-tag">Web</span>
+            <span class="hl-tag">1280+</span>
+            <span class="hl-arrow">→</span>
+          </div>
+          <h3>首页 · 搜索与公式列表</h3>
+          <p>大搜索框、学科与学段（小学 / 中学 / 大学）筛选、公式卡片网格、复制格式浮层与复制成功反馈。</p>
+        </a>
+        <a class="hub-link" href="web-detail.html">
+          <div class="hl-top">
+            <span class="hl-tag">Web</span>
+            <span class="hl-tag">详情页</span>
+            <span class="hl-arrow">→</span>
+          </div>
+          <h3>公式详情</h3>
+          <p>公式主体、变量表、适用条件与易错点；右侧固定复制面板与相关公式。</p>
+        </a>
+        <a class="hub-link" href="web-mobile.html">
+          <div class="hl-top">
+            <span class="hl-tag">Web</span>
+            <span class="hl-tag">390 × 820</span>
+            <span class="hl-arrow">→</span>
+          </div>
+          <h3>移动端响应式</h3>
+          <p>手机首页与公式详情；底部吸附复制栏，适合课堂与通勤随手查。</p>
+        </a>
+        <a class="hub-link" href="desktop.html">
+          <div class="hl-top">
+            <span class="hl-tag">Desktop</span>
+            <span class="hl-tag">Tauri 2</span>
+            <span class="hl-arrow">→</span>
+          </div>
+          <h3>桌面端客户端</h3>
+          <p>内嵌静态站、离线可用；关于与更新面板、M3 全局快捷键迷你搜索窗示意。</p>
+        </a>
+        <a class="hub-link" href="extension.html">
+          <div class="hl-top">
+            <span class="hl-tag">Extension</span>
+            <span class="hl-tag">Manifest V3</span>
+            <span class="hl-arrow">→</span>
+          </div>
+          <h3>Chrome 扩展</h3>
+          <p>浏览器工具栏 popup：紧凑搜索、学科与学段切换、一键复制与离线标识。</p>
+        </a>
+        <div class="hub-link static" style="cursor: default">
+          <div class="hl-top">
+            <span class="hl-tag">原则</span>
+          </div>
+          <h3>设计三原则</h3>
+          <p>
+            ① 复制是唯一主行动，按钮永远清晰可见；② 公式是主角，界面退后；
+            ③ 状态明确：已复制、离线、更新、空结果都有即时反馈。
+          </p>
+        </div>
+      </div>
+
+      <h2>色彩</h2>
+      <p class="hub-desc">暖纸 + 墨色 + 单一朱砂强调色；学科色仅用于轻量标识，不参与大面积铺色。</p>
+      <div class="swatches">
+        <div class="swatch">
+          <div class="sw-color" style="background: #f5f1e8"></div>
+          <div class="sw-info">
+            <div class="sw-name">暖纸</div>
+            <div class="sw-hex">#F5F1E8</div>
+            <div class="sw-use">页面底色</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #fffdf8"></div>
+          <div class="sw-info">
+            <div class="sw-name">卡面</div>
+            <div class="sw-hex">#FFFDF8</div>
+            <div class="sw-use">卡片 / 输入框 / 面板</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #1f1d1a"></div>
+          <div class="sw-info">
+            <div class="sw-name">墨</div>
+            <div class="sw-hex">#1F1D1A</div>
+            <div class="sw-use">正文 / 公式 / 深色浮层</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #c1462b"></div>
+          <div class="sw-info">
+            <div class="sw-name">朱砂（强调）</div>
+            <div class="sw-hex">#C1462B</div>
+            <div class="sw-use">主按钮 / 激活态 / 品牌</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #3456a8"></div>
+          <div class="sw-info">
+            <div class="sw-name">数学 · 靛蓝</div>
+            <div class="sw-hex">#3456A8</div>
+            <div class="sw-use">学科徽标与左侧色条</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #0e7c7b"></div>
+          <div class="sw-info">
+            <div class="sw-name">物理 · 青</div>
+            <div class="sw-hex">#0E7C7B</div>
+            <div class="sw-use">学科徽标与左侧色条</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #8c4a9e"></div>
+          <div class="sw-info">
+            <div class="sw-name">化学 · 紫</div>
+            <div class="sw-hex">#8C4A9E</div>
+            <div class="sw-use">学科徽标与左侧色条</div>
+          </div>
+        </div>
+        <div class="swatch">
+          <div class="sw-color" style="background: #4c7c3f"></div>
+          <div class="sw-info">
+            <div class="sw-name">生物 · 苔绿</div>
+            <div class="sw-hex">#4C7C3F</div>
+            <div class="sw-use">学科徽标与左侧色条</div>
+          </div>
+        </div>
+      </div>
+
+      <h2>字体与层级</h2>
+      <p class="hub-desc">标题用宋体/衬线建立书卷气，界面与正文用系统无衬线保证清晰，代码与 LaTeX 用等宽。</p>
+      <div class="type-grid">
+        <div class="type-card">
+          <div class="type-row">
+            <span class="spec">Display<br />Songti 44 / 700</span>
+            <span class="sample-serif">搜到即复制，复制即正确。</span>
+          </div>
+          <div class="type-row">
+            <span class="spec">Card title<br />Songti 18 / 700</span>
+            <span class="sample-serif" style="font-size: 18px">勾股定理</span>
+          </div>
+          <div class="type-row">
+            <span class="spec">Body<br />PingFang 14 / 400</span>
+            <span class="sample-body">描述一定质量理想气体在平衡态下压强、体积与温度之间的关系。</span>
+          </div>
+          <div class="type-row">
+            <span class="spec">Meta / Label<br />11–12.5 / 600</span>
+            <span class="sample-body" style="font-size: 12px; color: var(--ink-3); letter-spacing: 0.12em"
+              >变量说明 · 按推荐排序</span
+            >
+          </div>
+        </div>
+        <div class="type-card">
+          <div class="type-row">
+            <span class="spec">Formula<br />MathML / KaTeX</span>
+            <span class="sample-math">
+              <math>
+                <mi>E</mi><mo>=</mo><mi>m</mi><msup><mi>c</mi><mn>2</mn></msup>
+              </math>
+            </span>
+          </div>
+          <div class="type-row">
+            <span class="spec">Mono<br />12.5 / 400</span>
+            <span class="sample-mono">\frac{-b \pm \sqrt{b^2-4ac}}{2a}</span>
+          </div>
+          <div class="type-row">
+            <span class="spec">Keyboard<br />11 / 500</span>
+            <span><kbd>⌘ K</kbd> <kbd>Ctrl K</kbd> <kbd>↑</kbd> <kbd>↓</kbd> <kbd>Enter</kbd></span>
+          </div>
+        </div>
+      </div>
+
+      <h2>核心组件</h2>
+      <p class="hub-desc">复制按钮、格式浮层、反馈 Toast 与学科徽标；实现时 Web / Desktop / Extension 共用同一套 token。</p>
+      <div class="comp-grid">
+        <div class="comp-card">
+          <h4>学科徽标 / 标签</h4>
+          <div class="comp-row">
+            <span class="badge math">数学</span>
+            <span class="badge physics">物理</span>
+            <span class="badge chem">化学</span>
+            <span class="badge bio">生物</span>
+            <span class="tag">几何</span>
+            <span class="tag">热学</span>
+            <span class="card-id">MATH-GEO-0012</span>
+          </div>
+          <div class="comp-row">
+            <span class="chip">热门：勾股定理</span>
+            <span class="chip code">\frac</span>
+            <span class="chip">gsdl</span>
+          </div>
+          <p class="comp-note">学科色只出现在徽标、左侧色条和极少量提示中，避免界面花哨。</p>
+        </div>
+
+        <div class="comp-card">
+          <h4>复制按钮状态</h4>
+          <div class="comp-row">
+            <button class="copy-btn">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+              复制
+            </button>
+            <button class="copy-btn copied">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg>
+              已复制
+            </button>
+            <button class="btn-primary" style="width: auto; padding: 0 18px; margin-top: 0; height: 38px">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2" /><path d="M5 15V6a2 2 0 0 1 2-2h9" /></svg>
+              复制公式
+            </button>
+            <button class="btn-secondary" style="width: auto; padding: 0 14px; margin-top: 0; height: 38px">收藏</button>
+          </div>
+          <p class="comp-note">默认态为描边按钮；悬停与复制成功切换朱砂色；主按钮用于详情页与移动端底部复制栏。</p>
+        </div>
+
+        <div class="comp-card">
+          <h4>复制格式（5 种 + 自适应）</h4>
+          <div class="code-block" style="padding: 12px 13px; font-size: 12px; line-height: 1.9">
+            <span class="dlm">自适应</span> 行内 <span class="dlm">$</span>a^2+b^2=c^2<span class="dlm">$</span> · 块级 <span class="dlm">$$</span>…<span class="dlm">$$</span>
+            原样&nbsp;&nbsp;&nbsp;&nbsp;a^2+b^2=c^2
+            行内 $…$&nbsp;/&nbsp;\\(…\\)
+            块级 $$…$$&nbsp;/&nbsp;\\[…\\]
+          </div>
+          <p class="comp-note">默认「自适应」：行内公式用 $…$，块级公式用 $$…$$；用户手动选择后本地记住上次格式。</p>
+        </div>
+
+        <div class="comp-card">
+          <h4>复制成功 Toast / 提示</h4>
+          <div class="comp-row">
+            <div class="toast" style="position: static; transform: none">
+              <span class="tick"
+                ><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7" /></svg
+              ></span>
+              已复制
+              <code>$a^2+b^2=c^2$</code>
+              <span class="toast-fmt">行内 $…$</span>
+            </div>
+          </div>
+          <p class="comp-note">
+            复制成功 1.6s 自动消失；失败时降级 execCommand 并弹出手动复制文本框；桌面端走原生剪贴板命令。
+          </p>
+        </div>
+      </div>
+
+      <h2>状态与边界</h2>
+      <p class="hub-desc">各页面设计稿已覆盖以下关键状态；未覆盖的状态在实现前补充确认。</p>
+      <div class="comp-grid">
+        <div class="comp-card">
+          <h4>已覆盖</h4>
+          <ul class="state-list">
+            <li>搜索框聚焦态（朱砂描边 + 外环 + 光标闪烁）与热门检索词</li>
+            <li>复制格式浮层打开（首页第一张卡片）与 Toast 反馈</li>
+            <li>公式详情：变量表、适用条件、易错点、示例、相关公式</li>
+            <li>移动端：底部吸附复制栏、单列卡片、科目与学段两个下拉框</li>
+            <li>学段筛选（小学 / 中学 / 大学）：桌面端由左侧导航过滤，移动端与扩展用「科目」「学段」两个下拉框；卡片与详情带学段标签</li>
+            <li>桌面端：离线可用标识、关于与更新面板、版本信息、M3 迷你搜索窗</li>
+            <li>扩展：离线标识、紧凑列表、键盘选中态、底部格式切换</li>
+          </ul>
+        </div>
+        <div class="comp-card">
+          <h4>待实现时补充</h4>
+          <ul class="state-list">
+            <li>搜索无结果空态（相近推荐 + 反馈缺失公式入口）</li>
+            <li>收藏空态与最近使用清空确认</li>
+            <li>复制失败兜底弹层（手动复制文本框）</li>
+            <li>桌面端首次启动被系统拦截的下载页说明（属于官网页面）</li>
+            <li>深色模式、MathML / 图片复制（M3）</li>
+            <li>窄屏 768px 平板断点（沿用手机/桌面之间的双列规则）</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
