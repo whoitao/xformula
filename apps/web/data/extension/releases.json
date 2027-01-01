@@ -1,9 +1,9 @@
 {
-  "version": "0.0.0",
-  "pubDate": "",
-  "notes": "",
-  "url": "",
-  "size": 0,
-  "sha256": "",
+  "version": "0.1.0",
+  "pubDate": "2027-01-01T14:19:37.224Z",
+  "notes": "首个 Chrome / Edge 扩展版本，从 GitHub Release 下载 zip 后手动加载。\n\n变化\n\n- 工具栏 popup：搜索公式、按学科与学段筛选、一键复制 LaTeX。\n- 离线内置完整公式库，支持主题与语言切换。\n- 新增站点注入脚本：在 xformula.whoitao.top 的下载页显示「已安装 vX.Y.Z」。\n\n安装说明（未上架扩展商店）\n\n1. 下载并解压 `xformula-extension-0.1.0.zip`。\n2. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」。\n3. 点击「加载已解压的扩展程序」，选择解压后的目录。\n\n已知限制\n\n- 未上架商店：无法一键安装，也不会自动升级，需重新下载新版本替换目录。\n- 仅支持桌面版 Chrome / Edge 等 Chromium 内核浏览器（不含移动端）。\n- 「已安装」标记依赖扩展的站点注入脚本，刷新下载页后生效。",
+  "url": "https://github.com/whoitao/xformula/releases/download/extension-v0.1.0/xformula-extension-0.1.0.zip",
+  "size": 1650869,
+  "sha256": "05f28ade836a5d6ea62bb3376c784f2b6e9209fc66bf60efdee40fc819c41db9",
   "releasesUrl": "https://github.com/whoitao/xformula/releases"
 }
