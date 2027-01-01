@@ -1,0 +1,1313 @@
+[
+  {
+    "id": "biology-0042",
+    "name": "心输出量公式",
+    "nameEn": "Cardiac Output",
+    "aliases": ["心输出量公式", "cardiac output", "每搏输出量"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["循环系统", "心脏", "生理学"],
+    "latex": "CO = SV \\times HR",
+    "displayMode": "inline",
+    "description": "心输出量等于每搏输出量与心率的乘积，即每分钟由一侧心室射出的血液总量。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "SV",
+        "meaning": "每搏输出量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "HR",
+        "meaning": "心率",
+        "unit": "次/min"
+      }
+    ],
+    "conditions": ["适用于安静或运动状态下的心输出量估算；左右心室心输出量基本相等。"],
+    "pitfalls": ["注意 SV 常用 mL、CO 常用 L，换算时需除以 1000。"],
+    "examples": ["健康成年人安静时每搏输出量约 70 mL、心率 75 次/min，心输出量约 5.25 L/min。"],
+    "references": ["姚泰等《生理学》血液循环章节；人教版高中生物学选择性必修1。"]
+  },
+  {
+    "id": "biology-0043",
+    "name": "呼吸商",
+    "nameEn": "Respiratory Quotient",
+    "aliases": ["呼吸商", "respiratory quotient", "RQ"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["细胞呼吸", "代谢", "生理学"],
+    "latex": "RQ = \\frac{V_{\\mathrm{CO}_2}}{V_{\\mathrm{O}_2}}",
+    "displayMode": "inline",
+    "description": "呼吸商是生物体在同一时间内释放的 CO₂ 量与吸收的 O₂ 量的比值，可用于判断细胞呼吸的底物类型。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "RQ",
+        "meaning": "呼吸商"
+      },
+      {
+        "symbol": "V_{\\mathrm{CO}_2}",
+        "meaning": "单位时间内释放的 CO₂ 量"
+      },
+      {
+        "symbol": "V_{\\mathrm{O}_2}",
+        "meaning": "单位时间内吸收的 O₂ 量"
+      }
+    ],
+    "conditions": [
+      "以葡萄糖为底物进行有氧呼吸时 RQ = 1；脂肪氧化时 RQ 约为 0.7；无氧呼吸不消耗 O₂，不直接用此式计算。"
+    ],
+    "pitfalls": ["RQ 反映的是气体体积（或物质的量）比，不是质量比；存在无氧呼吸时需另外校正。"],
+    "examples": ["酵母菌以葡萄糖为底物进行有氧呼吸时，RQ = 6 / 6 = 1。"],
+    "references": ["普通高中生物学必修1《分子与细胞》第5章；《生理学》能量代谢章节。"]
+  },
+  {
+    "id": "biology-0044",
+    "name": "心脏指数公式",
+    "nameEn": "Cardiac Index",
+    "aliases": ["心脏指数公式", "Cardiac Index"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "CI = \\frac{CO}{BSA}",
+    "displayMode": "block",
+    "description": "心脏指数公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "CI",
+        "meaning": "心脏指数",
+        "unit": "L·min⁻¹·m⁻²"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "BSA",
+        "meaning": "体表面积",
+        "unit": "m²"
+      }
+    ],
+    "conditions": ["CI 为心脏指数；CO 为心输出量，BSA 为体表面积。"],
+    "examples": ["取 CO = 5 L/min、BSA = 1.75 m²，由「心脏指数公式」得 CI = 2.857 L·min⁻¹·m⁻²。"],
+    "pitfalls": ["心脏指数 CI=CO/BSA，BSA 用体表面积而不是体重；单位 L·min⁻¹·m⁻² 要一致。"]
+  },
+  {
+    "id": "biology-0045",
+    "name": "平均动脉压公式",
+    "nameEn": "Mean Arterial Pressure",
+    "aliases": ["平均动脉压公式", "Mean Arterial Pressure"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "MAP = DBP + \\frac{1}{3}(SBP - DBP)",
+    "displayMode": "block",
+    "description": "平均动脉压公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "MAP",
+        "meaning": "平均动脉压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "DBP",
+        "meaning": "舒张压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "SBP",
+        "meaning": "收缩压",
+        "unit": "mmHg"
+      }
+    ],
+    "conditions": ["适用于成人静息状态下估算；SBP 为收缩压，DBP 为舒张压。"],
+    "examples": ["取 DBP = 80 mmHg、SBP = 120 mmHg，由「平均动脉压公式」得 MAP = 93.33 mmHg。"],
+    "pitfalls": ["平均动脉压 MAP≈DBP+(SBP−DBP)/3，不要误用 (SBP+DBP)/2；心率和外周阻力会影响。"]
+  },
+  {
+    "id": "biology-0046",
+    "name": "肺泡通气量公式",
+    "nameEn": "Alveolar Ventilation",
+    "aliases": ["肺泡通气量公式", "Alveolar Ventilation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "V_A = (V_T - V_D) \\times RR",
+    "displayMode": "inline",
+    "description": "肺泡通气量公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V_A",
+        "meaning": "肺泡通气量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "V_T",
+        "meaning": "潮气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "V_D",
+        "meaning": "生理死腔量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "RR",
+        "meaning": "呼吸频率",
+        "unit": "次/min"
+      }
+    ],
+    "conditions": ["V_T 为潮气量，V_D 为解剖无效腔气量，RR 为呼吸频率；适用于平静呼吸估算。"],
+    "examples": ["取 VT = 500 mL、VD = 150 mL、RR = 12 次/min，由「肺泡通气量公式」得 VA = 4200 mL/min。"],
+    "pitfalls": ["肺泡通气量 VA=(VT−VD)×RR，必须减去解剖无效腔，别把每分通气量当肺泡通气量。"]
+  },
+  {
+    "id": "biology-0047",
+    "name": "每分通气量公式",
+    "nameEn": "Minute Ventilation",
+    "aliases": ["每分通气量公式", "Minute Ventilation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "V_E = V_T \\times RR",
+    "displayMode": "inline",
+    "description": "每分通气量公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V_E",
+        "meaning": "每分通气量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "V_T",
+        "meaning": "潮气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "RR",
+        "meaning": "呼吸频率",
+        "unit": "次/min"
+      }
+    ],
+    "conditions": ["V_T 为潮气量，RR 为呼吸频率；适用于每分通气量估算。"],
+    "examples": ["取 VT = 500 mL、RR = 12 次/min，由「每分通气量公式」得 VE = 6000 mL/min。"],
+    "pitfalls": ["每分通气量 VE=VT×RR，VT 是潮气量不是肺活量；呼吸频率单位次/min。"]
+  },
+  {
+    "id": "biology-0048",
+    "name": "肺活量组成公式",
+    "nameEn": "Vital Capacity Components",
+    "aliases": ["肺活量组成公式", "Vital Capacity Components"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "VC = IRV + ERV + V_T",
+    "displayMode": "inline",
+    "description": "肺活量组成公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "VC",
+        "meaning": "肺活量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "IRV",
+        "meaning": "补吸气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "ERV",
+        "meaning": "补呼气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "V_T",
+        "meaning": "潮气量",
+        "unit": "mL"
+      }
+    ],
+    "conditions": ["VC 为肺活量；IRV、ERV、V_T 分别为补吸气量、补呼气量和潮气量。"],
+    "examples": ["取 IRV = 2500 mL、ERV = 1100 mL、VT = 500 mL，由「肺活量组成公式」得 VC = 4100 mL。"],
+    "pitfalls": ["肺活量 VC=IRV+ERV+VT，不包括残气量 RV；注意与肺总量 TLC 区分。"]
+  },
+  {
+    "id": "biology-0049",
+    "name": "动脉血氧含量公式",
+    "nameEn": "Arterial Oxygen Content",
+    "aliases": ["动脉血氧含量公式", "Arterial Oxygen Content"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "CaO_2 = 1.34 \\times Hb \\times SaO_2 + 0.003 \\times PaO_2",
+    "displayMode": "inline",
+    "description": "动脉血氧含量公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "CaO_2",
+        "meaning": "动脉血氧含量",
+        "unit": "mL/dL"
+      },
+      {
+        "symbol": "Hb",
+        "meaning": "血红蛋白浓度",
+        "unit": "g/dL"
+      },
+      {
+        "symbol": "SaO_2",
+        "meaning": "动脉血氧饱和度"
+      },
+      {
+        "symbol": "PaO_2",
+        "meaning": "动脉血氧分压",
+        "unit": "mmHg"
+      }
+    ],
+    "conditions": ["适用于动脉血氧含量估算；Hb 为血红蛋白浓度，SaO₂ 为动脉血氧饱和度，PaO₂ 为动脉血氧分压。"],
+    "examples": [
+      "取血红蛋白 Hb = 15 g/dL、SaO₂ = 0.98、PaO₂ = 100 mmHg，动脉血氧含量 CaO₂ = 1.34×15×0.98 + 0.003×100 ≈ 20 mL/dL。"
+    ],
+    "pitfalls": ["动脉血氧含量 CaO₂ 包含血红蛋白结合氧与溶解氧，Hb 单位 g/dL、PaO₂ 单位 mmHg，别漏系数。"]
+  },
+  {
+    "id": "biology-0050",
+    "name": "肾小球滤过率公式",
+    "nameEn": "Glomerular Filtration Rate",
+    "aliases": ["肾小球滤过率公式", "Glomerular Filtration Rate"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "GFR = K_f \\times NFP",
+    "displayMode": "inline",
+    "description": "肾小球滤过率公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "GFR",
+        "meaning": "肾小球滤过率",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "K_f",
+        "meaning": "滤过系数"
+      },
+      {
+        "symbol": "NFP",
+        "meaning": "有效滤过压",
+        "unit": "mmHg"
+      }
+    ],
+    "conditions": ["GFR = Kf × 有效滤过压；适用于肾小球滤过功能估算，需考虑肾血浆流量和滤过面积。"],
+    "examples": [
+      "取滤过系数 Kf = 12.5 mL/(min·mmHg)、有效滤过压 NFP = 10 mmHg，则肾小球滤过率 GFR = 12.5×10 = 125 mL/min。"
+    ],
+    "pitfalls": ["肾小球滤过率 GFR=Kf×NFP，NFP 是有效滤过压，不是平均动脉压；单位匹配。"]
+  },
+  {
+    "id": "biology-0051",
+    "name": "肾清除率公式",
+    "nameEn": "Renal Clearance",
+    "aliases": ["肾清除率公式", "Renal Clearance"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "C = \\frac{U \\times V}{P}",
+    "displayMode": "block",
+    "description": "肾清除率公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "肾清除率",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "U",
+        "meaning": "尿中该物质的浓度"
+      },
+      {
+        "symbol": "V",
+        "meaning": "每分钟尿量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "P",
+        "meaning": "血浆中该物质的浓度"
+      }
+    ],
+    "conditions": ["C 为肾清除率；U 为尿中物质浓度，V 为尿量/时间，P 为血浆浓度。"],
+    "examples": ["取 U = 6、V = 1.5 mL/min、P = 10，由「肾清除率公式」得 C = 0.9 mL/min。"],
+    "pitfalls": ["肾清除率 C=U×V/P 中 U、P 浓度单位一致，V 是每分钟尿量，别与24小时尿量直接混用。"]
+  },
+  {
+    "id": "biology-0052",
+    "name": "滤过分数公式",
+    "nameEn": "Filtration Fraction",
+    "aliases": ["滤过分数公式", "Filtration Fraction"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "FF = \\frac{GFR}{RPF}",
+    "displayMode": "block",
+    "description": "滤过分数公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "FF",
+        "meaning": "滤过分数"
+      },
+      {
+        "symbol": "GFR",
+        "meaning": "肾小球滤过率",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "RPF",
+        "meaning": "肾血浆流量",
+        "unit": "mL/min"
+      }
+    ],
+    "conditions": ["FF = GFR / RPF；RPF 为肾血浆流量，适用于评估肾小球滤过比例。"],
+    "examples": [
+      "取肾小球滤过率 GFR = 125 mL/min、肾血浆流量 RPF = 600 mL/min，则滤过分数 FF = 125/600 ≈ 0.208。"
+    ],
+    "pitfalls": ["滤过分数 FF=GFR/RPF 应小于 1（约 20%），分母是肾血浆流量不是肾血流量。"]
+  },
+  {
+    "id": "biology-0053",
+    "name": "体表面积公式",
+    "nameEn": "Body Surface Area",
+    "aliases": ["体表面积公式", "Body Surface Area"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "BSA = \\sqrt{\\frac{H \\times W}{3600}}",
+    "displayMode": "block",
+    "description": "体表面积公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "BSA",
+        "meaning": "体表面积",
+        "unit": "m²"
+      },
+      {
+        "symbol": "H",
+        "meaning": "身高",
+        "unit": "cm"
+      },
+      {
+        "symbol": "W",
+        "meaning": "体重",
+        "unit": "kg"
+      }
+    ],
+    "conditions": ["BSA 为体表面积；H 为身高（cm），W 为体重（kg）；为常用经验估算式。"],
+    "examples": ["取 H = 170 cm、W = 65 kg，由「体表面积公式」得 BSA = 1.752 m²。"],
+    "pitfalls": ["体表面积公式中身高通常用 cm、体重用 kg，注意公式对单位的要求，别混用 m。"]
+  },
+  {
+    "id": "biology-0054",
+    "name": "体质指数公式",
+    "nameEn": "Body Mass Index",
+    "aliases": ["体质指数公式", "Body Mass Index"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "BMI = \\frac{m}{h^2}",
+    "displayMode": "block",
+    "description": "体质指数公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "BMI",
+        "meaning": "体质指数",
+        "unit": "kg/m²"
+      },
+      {
+        "symbol": "m",
+        "meaning": "体重",
+        "unit": "kg"
+      },
+      {
+        "symbol": "h",
+        "meaning": "身高",
+        "unit": "m"
+      }
+    ],
+    "conditions": ["m 为体重（kg），h 为身高（m）；适用于成人超重与肥胖的筛查。"],
+    "examples": ["取 m = 65 kg、h = 1.75 m，由「体质指数公式」得 BMI = 21.22 kg/m²。"],
+    "pitfalls": ["BMI=体重(kg)/身高(m)²，身高必须用米且要平方；不要用 cm 直接代入。"]
+  },
+  {
+    "id": "biology-0055",
+    "name": "最大心率估算",
+    "nameEn": "Estimated Maximum Heart Rate",
+    "aliases": ["最大心率估算", "Estimated Maximum Heart Rate"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "HR_{\\max} = 220 - \\text{age}",
+    "displayMode": "inline",
+    "description": "最大心率估算是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "HR_max",
+        "meaning": "最大心率",
+        "unit": "次/min"
+      },
+      {
+        "symbol": "年龄",
+        "meaning": "年龄",
+        "unit": "岁"
+      }
+    ],
+    "conditions": ["最大心率估算适用于健康成人；age 为年龄（岁）。"],
+    "examples": ["年龄 30 岁者最大心率约 220 − 30 = 190 次/min。"],
+    "pitfalls": ["最大心率估算 220−年龄是群体经验公式，个体差异较大；年龄单位是岁。"]
+  },
+  {
+    "id": "biology-0056",
+    "name": "心率储备公式",
+    "nameEn": "Heart Rate Reserve",
+    "aliases": ["心率储备公式", "Heart Rate Reserve"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "HRR = HR_{\\max} - HR_{\\mathrm{rest}}",
+    "displayMode": "inline",
+    "description": "心率储备公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "HRR",
+        "meaning": "心率储备",
+        "unit": "次/min"
+      },
+      {
+        "symbol": "HR_max",
+        "meaning": "最大心率",
+        "unit": "次/min"
+      },
+      {
+        "symbol": "HR_rest",
+        "meaning": "静息心率",
+        "unit": "次/min"
+      }
+    ],
+    "conditions": ["HRR = HRmax − HRrest；HRrest 为安静心率。"],
+    "examples": ["最大心率 190 次/min、静息心率 70 次/min，心率储备 = 190 − 70 = 120 次/min。"],
+    "pitfalls": ["心率储备=最大心率−静息心率，不是两者相加，也不是运动中实际心率。"]
+  },
+  {
+    "id": "biology-0057",
+    "name": "肺泡氧分压公式",
+    "nameEn": "Alveolar Oxygen Partial Pressure",
+    "aliases": ["肺泡氧分压公式", "Alveolar Oxygen Partial Pressure"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "P_AO_2 = P_iO_2 - \\frac{P_aCO_2}{R}",
+    "displayMode": "block",
+    "description": "肺泡氧分压公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P_AO_2",
+        "meaning": "肺泡氧分压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "P_iO_2",
+        "meaning": "吸入气氧分压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "P_aCO_2",
+        "meaning": "动脉血二氧化碳分压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "R",
+        "meaning": "呼吸商"
+      }
+    ],
+    "conditions": ["PAO₂ 为肺泡氧分压；PiO₂ 为吸入气氧分压，PaCO₂ 为动脉血二氧化碳分压，R 为呼吸商。"],
+    "examples": ["取 PᵢO₂ = 150 mmHg、PₐCO₂ = 40 mmHg、R = 0.8，由「肺泡氧分压公式」得 PAO₂ = 100 mmHg。"],
+    "pitfalls": ["肺泡氧分压公式 PAO₂=PiO₂−PaCO₂/R，R 是呼吸商，注意 PiO₂ 已扣除水蒸气压及 CO₂ 影响。"]
+  },
+  {
+    "id": "biology-0058",
+    "name": "通气血流比公式",
+    "nameEn": "Ventilation-Perfusion Ratio",
+    "aliases": ["通气血流比公式", "Ventilation-Perfusion Ratio"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "\\frac{V}{Q} = \\frac{V_A}{Q}",
+    "displayMode": "block",
+    "description": "通气血流比公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "肺通气量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "肺血流量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "V_A",
+        "meaning": "肺泡通气量",
+        "unit": "L/min"
+      }
+    ],
+    "conditions": ["V/Q 为通气/血流比值；VA 为肺泡通气量，Q 为肺血流量。"],
+    "examples": ["取肺泡通气量 VA = 4.2 L/min、肺血流量 Q = 5 L/min，则通气血流比 VA/Q = 4.2/5 = 0.84。"],
+    "pitfalls": ["通气血流比 VA/Q 用肺泡通气量与肺血流量，正常约 0.8；注意不是每分通气量/心输出量。"]
+  },
+  {
+    "id": "biology-0059",
+    "name": "心动周期时长公式",
+    "nameEn": "Cardiac Cycle Duration",
+    "aliases": ["心动周期时长公式", "Cardiac Cycle Duration"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "T = \\frac{60}{HR}",
+    "displayMode": "block",
+    "description": "心动周期时长公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "心动周期时长",
+        "unit": "s"
+      },
+      {
+        "symbol": "HR",
+        "meaning": "心率",
+        "unit": "次/min"
+      }
+    ],
+    "conditions": ["T 为心动周期（s），HR 为心率（次/分）；静息成人约 0.8 s。"],
+    "examples": ["取 HR = 75 次/min，由「心动周期时长公式」得 T = 0.8 s。"],
+    "pitfalls": ["心动周期 T=60/HR，HR 单位次/min 时 T 为秒；心率越快周期越短。"]
+  },
+  {
+    "id": "biology-0060",
+    "name": "射血分数公式",
+    "nameEn": "Ejection Fraction",
+    "aliases": ["射血分数公式", "Ejection Fraction"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "EF = \\frac{SV}{EDV} \\times 100\\%",
+    "displayMode": "block",
+    "description": "射血分数公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "EF",
+        "meaning": "射血分数",
+        "unit": "%"
+      },
+      {
+        "symbol": "SV",
+        "meaning": "每搏输出量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "EDV",
+        "meaning": "舒张末期容积",
+        "unit": "mL"
+      }
+    ],
+    "conditions": ["EF = SV / EDV × 100%；SV 为每搏输出量，EDV 为舒张末期容积。"],
+    "examples": ["取 SV = 70 mL、EDV = 120 mL，由「射血分数公式」得 EF = 58.33 %。"],
+    "pitfalls": ["射血分数 EF=SV/EDV×100%，分母是舒张末期容积不是收缩末期容积；结果常用百分数。"]
+  },
+  {
+    "id": "biology-0061",
+    "name": "外周阻力公式",
+    "nameEn": "Total Peripheral Resistance",
+    "aliases": ["外周阻力公式", "Total Peripheral Resistance"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "TPR = \\frac{MAP}{CO}",
+    "displayMode": "block",
+    "description": "外周阻力公式是生理学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "TPR",
+        "meaning": "总外周阻力",
+        "unit": "mmHg·min/L"
+      },
+      {
+        "symbol": "MAP",
+        "meaning": "平均动脉压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      }
+    ],
+    "conditions": ["TPR = MAP / CO；适用于体循环总外周阻力估算。"],
+    "examples": ["取 MAP = 93 mmHg、CO = 5 L/min，由「外周阻力公式」得 TPR = 18.6 mmHg·min/L。"],
+    "pitfalls": ["外周阻力 TPR≈MAP/CO，单位 mmHg·min/L；若换算成 dyn·s·cm⁻⁵ 还要乘常数，别混单位。"]
+  },
+  {
+    "id": "biology-0143",
+    "name": "肺总量",
+    "nameEn": "Total Lung Capacity",
+    "aliases": ["肺总量", "Total Lung Capacity", "TLC"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "TLC=VC+RV",
+    "displayMode": "block",
+    "description": "肺总量等于肺活量与余气量之和，即肺所能容纳的最大气体量。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平静吸气末再尽力吸气后肺内气体总量。"],
+    "variables": [
+      {
+        "symbol": "TLC",
+        "meaning": "肺总量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "VC",
+        "meaning": "肺活量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "RV",
+        "meaning": "余气量",
+        "unit": "mL"
+      }
+    ],
+    "examples": ["取 VC = 4500 mL、RV = 1200 mL，由「肺总量」得 TLC = 5700 mL。"],
+    "pitfalls": ["肺总量 TLC=VC+RV，包含残气量；不要与肺活量混淆。"]
+  },
+  {
+    "id": "biology-0144",
+    "name": "功能余气量",
+    "nameEn": "Functional Residual Capacity",
+    "aliases": ["功能余气量", "Functional Residual Capacity", "FRC"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "FRC=ERV+RV",
+    "displayMode": "block",
+    "description": "功能余气量等于补呼气量与余气量之和，即平静呼气末肺内残留的气体量。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平静呼气末测得。"],
+    "variables": [
+      {
+        "symbol": "FRC",
+        "meaning": "功能余气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "ERV",
+        "meaning": "补呼气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "RV",
+        "meaning": "余气量",
+        "unit": "mL"
+      }
+    ],
+    "examples": ["取 ERV = 1100 mL、RV = 1200 mL，由「功能余气量」得 FRC = 2300 mL。"],
+    "pitfalls": ["功能余气量 FRC=ERV+RV，是平静呼气末肺内余气量；不包括潮气量。"]
+  },
+  {
+    "id": "biology-0145",
+    "name": "深吸气量",
+    "nameEn": "Inspiratory Capacity",
+    "aliases": ["深吸气量", "Inspiratory Capacity", "IC"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "IC=VT+IRV",
+    "displayMode": "block",
+    "description": "深吸气量等于潮气量与补吸气量之和，反映从平静呼气末开始的最大吸气能力。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平静呼气末尽力吸气所能吸入的气体量。"],
+    "variables": [
+      {
+        "symbol": "IC",
+        "meaning": "深吸气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "VT",
+        "meaning": "潮气量",
+        "unit": "mL"
+      },
+      {
+        "symbol": "IRV",
+        "meaning": "补吸气量",
+        "unit": "mL"
+      }
+    ],
+    "examples": ["取 VT = 500 mL、IRV = 2500 mL，由「深吸气量」得 IC = 3000 mL。"],
+    "pitfalls": ["深吸气量 IC=VT+IRV，是平静吸气末能再吸入的最大气量；不要加 ERV。"]
+  },
+  {
+    "id": "biology-0146",
+    "name": "氧输送量",
+    "nameEn": "Oxygen Delivery",
+    "aliases": ["氧输送量", "Oxygen Delivery", "氧输送公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "DO_2=CO\\times CaO_2\\times 10",
+    "displayMode": "block",
+    "description": "单位时间内血液输送到组织的氧总量等于心输出量与动脉血氧含量的乘积（含单位换算）。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["CO 单位 L/min，CaO₂ 单位 mL/dL；乘 10 换算为 mL/min。"],
+    "variables": [
+      {
+        "symbol": "DO_2",
+        "meaning": "氧输送量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "CaO_2",
+        "meaning": "动脉血氧含量",
+        "unit": "mL/dL"
+      }
+    ],
+    "examples": ["取 CO = 5 L/min、CaO₂ = 20 mL/dL，由「氧输送量」得 DO₂ = 1000 mL/min。"],
+    "pitfalls": ["氧输送量 DO₂=CO×CaO₂，注意 CO 用 L/min、CaO₂ 用 mL/dL 时的单位换算（×10）。"]
+  },
+  {
+    "id": "biology-0147",
+    "name": "氧耗量（Fick 原理）",
+    "nameEn": "Oxygen Consumption by the Fick Principle",
+    "aliases": ["氧耗量（Fick 原理）", "Oxygen Consumption by the Fick Principle", "Fick原理"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "VO_2=CO\\times(CaO_2-CvO_2)",
+    "displayMode": "block",
+    "description": "机体氧耗量等于心输出量与动脉-静脉血氧含量差的乘积。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["CaO₂ 与 CvO₂ 单位需一致；用 Fick 法也可反推心输出量。"],
+    "variables": [
+      {
+        "symbol": "VO_2",
+        "meaning": "氧耗量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "CaO_2",
+        "meaning": "动脉血氧含量",
+        "unit": "mL/dL"
+      },
+      {
+        "symbol": "CvO_2",
+        "meaning": "混合静脉血氧含量",
+        "unit": "mL/dL"
+      }
+    ],
+    "examples": [
+      "取心输出量 CO = 5 L/min、CaO₂ = 20 mL/dL、CvO₂ = 15 mL/dL，动静脉血氧含量差为 5 mL/dL = 50 mL/L，则 VO₂ = 5×50 = 250 mL/min。"
+    ],
+    "pitfalls": ["氧耗量 VO₂=CO×(CaO₂−CvO₂)，注意 CaO₂ 与 CvO₂ 单位 mL/dL 与 CO 单位 L/min 的换算（×10）。"]
+  },
+  {
+    "id": "biology-0148",
+    "name": "肺顺应性",
+    "nameEn": "Lung Compliance",
+    "aliases": ["肺顺应性", "Lung Compliance", "顺应性公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "C=\\frac{\\Delta V}{\\Delta P}",
+    "displayMode": "block",
+    "description": "肺顺应性等于肺容积变化量与跨肺压变化量之比，反映肺扩张的难易程度。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ΔV 为容积变化，ΔP 为跨肺压变化；静态与动态顺应性测量条件不同。"],
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "肺顺应性",
+        "unit": "L/cmH₂O"
+      },
+      {
+        "symbol": "\\Delta V",
+        "meaning": "肺容积变化量",
+        "unit": "L"
+      },
+      {
+        "symbol": "\\Delta P",
+        "meaning": "跨肺压变化量",
+        "unit": "cmH₂O"
+      }
+    ],
+    "examples": ["取肺容积变化 ΔV = 0.4 L、跨肺压变化 ΔP = 2 cmH₂O，肺顺应性 C = ΔV/ΔP = 0.2 L/cmH₂O。"],
+    "pitfalls": ["肺顺应性 C=ΔV/ΔP，ΔV 与 ΔP 必须是同一呼吸过程中的变化量，单位 L/cmH₂O。"]
+  },
+  {
+    "id": "biology-0149",
+    "name": "气道阻力",
+    "nameEn": "Airway Resistance",
+    "aliases": ["气道阻力", "Airway Resistance", "气道阻力公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "R=\\frac{\\Delta P}{\\dot V}",
+    "displayMode": "block",
+    "description": "气道阻力等于气道两端压力差除以气流流量，反映气道对气流的阻碍程度。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ΔP 为压力差，V̇ 为体积流量；层流条件下与半径四次方成反比。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "气道阻力",
+        "unit": "cmH₂O·s/L"
+      },
+      {
+        "symbol": "\\Delta P",
+        "meaning": "气道两端压力差",
+        "unit": "cmH₂O"
+      },
+      {
+        "symbol": "V̇",
+        "meaning": "气流流量",
+        "unit": "L/s"
+      }
+    ],
+    "examples": ["气道两端压差 ΔP = 2 cmH₂O、气流速度 V̇ = 0.5 L/s，气道阻力 R = ΔP/V̇ = 4 cmH₂O·s/L。"],
+    "pitfalls": ["气道阻力 R=ΔP/V̇，气流速度用 L/s 时结果单位 cmH₂O·s/L；不要用肺容积代替流量。"]
+  },
+  {
+    "id": "biology-0150",
+    "name": "渗透清除率",
+    "nameEn": "Osmolar Clearance",
+    "aliases": ["渗透清除率", "Osmolar Clearance", "渗透清除率公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "C_{\\mathrm{osm}}=\\frac{U_{\\mathrm{osm}}\\times V}{P_{\\mathrm{osm}}}",
+    "displayMode": "block",
+    "description": "单位时间内肾脏排出溶质所需血浆量等于尿渗透压与尿量之积除以血浆渗透压。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["C_osm 表示肾脏浓缩稀释功能；U_osm、P_osm 单位需一致。"],
+    "variables": [
+      {
+        "symbol": "C_osm",
+        "meaning": "渗透清除率",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "U_osm",
+        "meaning": "尿渗透压",
+        "unit": "mOsm/kg"
+      },
+      {
+        "symbol": "V",
+        "meaning": "每分钟尿量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "P_osm",
+        "meaning": "血浆渗透压",
+        "unit": "mOsm/kg"
+      }
+    ],
+    "examples": [
+      "尿渗透压 600 mOsm/L、尿量 1.5 L/d、血浆渗透压 300 mOsm/L，渗透清除率 C_osm = 600×1.5/300 = 3 L/d。"
+    ],
+    "pitfalls": ["渗透清除率 Cosm=Uosm×V/Posm，Uosm 与 Posm 单位一致；V 是每分钟或每天尿量且时间单位统一。"]
+  },
+  {
+    "id": "biology-0151",
+    "name": "自由水清除率",
+    "nameEn": "Free Water Clearance",
+    "aliases": ["自由水清除率", "Free Water Clearance", "自由水清除率公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "C_{\\mathrm{H_2O}}=V-C_{\\mathrm{osm}}",
+    "displayMode": "block",
+    "description": "自由水清除率等于尿量减去渗透清除率，正值表示排出自由水（尿液稀释），负值表示保留自由水（尿液浓缩）。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["C_H2O 为正值时尿液低渗，负值时尿液高渗。"],
+    "variables": [
+      {
+        "symbol": "C_H2O",
+        "meaning": "自由水清除率",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "V",
+        "meaning": "每分钟尿量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "C_osm",
+        "meaning": "渗透清除率",
+        "unit": "mL/min"
+      }
+    ],
+    "examples": [
+      "尿量 1.5 L/d、渗透清除率 3 L/d，自由水清除率 C_H2O = 1.5 − 3 = −1.5 L/d（负值表示水被重吸收）。"
+    ],
+    "pitfalls": ["自由水清除率 CH₂O=V−Cosm，负值表示水被重吸收；注意 V 与 Cosm 时间单位一致。"]
+  },
+  {
+    "id": "biology-0152",
+    "name": "血红蛋白氧饱和度（Hill 方程）",
+    "nameEn": "Hemoglobin Oxygen Saturation (Hill Equation)",
+    "aliases": ["血红蛋白氧饱和度（Hill 方程）", "Hemoglobin Oxygen Saturation (Hill Equation)", "Hill方程"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "SO_2=\\frac{P^n}{P_{50}^n+P^n}",
+    "displayMode": "block",
+    "description": "血红蛋白氧饱和度随氧分压升高呈 S 形曲线，可用 Hill 方程近似描述。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为 Hill 系数（人血红蛋白约 2.7），P₅₀ 为饱和度 50% 时的氧分压。"],
+    "variables": [
+      {
+        "symbol": "SO_2",
+        "meaning": "血红蛋白氧饱和度"
+      },
+      {
+        "symbol": "P",
+        "meaning": "氧分压",
+        "unit": "mmHg"
+      },
+      {
+        "symbol": "n",
+        "meaning": "Hill 系数",
+        "note": "人血红蛋白约 2.7"
+      },
+      {
+        "symbol": "P_50",
+        "meaning": "血红蛋白氧饱和度为 50% 时的氧分压",
+        "unit": "mmHg"
+      }
+    ],
+    "examples": ["P₅₀ = 27 mmHg、n = 2.7，当 P = 40 mmHg 时，SO₂ ≈ 40^{2.7}/(27^{2.7}+40^{2.7}) ≈ 0.75。"],
+    "pitfalls": [
+      "Hill 方程中 P₅₀ 是血红蛋白氧饱和度 50% 时的氧分压，n 是 Hill 系数；别把 P 与 P₅₀ 位置写反。"
+    ]
+  },
+  {
+    "id": "biology-0153",
+    "name": "平均红细胞血红蛋白浓度",
+    "nameEn": "Mean Corpuscular Hemoglobin Concentration",
+    "aliases": ["平均红细胞血红蛋白浓度", "Mean Corpuscular Hemoglobin Concentration", "MCHC"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "MCHC=\\frac{Hb}{HCT}",
+    "displayMode": "block",
+    "description": "平均红细胞血红蛋白浓度等于血红蛋白浓度除以红细胞压积，反映红细胞内血红蛋白的充盈程度。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Hb 与 HCT 单位需匹配，常用 g/dL 与 L/L。"],
+    "variables": [
+      {
+        "symbol": "MCHC",
+        "meaning": "平均红细胞血红蛋白浓度",
+        "unit": "g/dL"
+      },
+      {
+        "symbol": "Hb",
+        "meaning": "血红蛋白浓度",
+        "unit": "g/dL"
+      },
+      {
+        "symbol": "HCT",
+        "meaning": "红细胞压积",
+        "unit": "L/L"
+      }
+    ],
+    "examples": ["取 Hb = 15 g/dL、HCT = 0.45 L/L，由「平均红细胞血红蛋白浓度」得 MCHC = 33.33 g/dL。"],
+    "pitfalls": ["MCHC=Hb/HCT，Hb 单位 g/dL、HCT 用小数（如 0.45）而不是百分数 45。"]
+  },
+  {
+    "id": "biology-0154",
+    "name": "滤过钠排泄分数",
+    "nameEn": "Fractional Excretion of Sodium",
+    "aliases": ["滤过钠排泄分数", "Fractional Excretion of Sodium", "FEna"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "FE_{Na}=\\frac{U_{Na}\\times P_{Cr}}{P_{Na}\\times U_{Cr}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "尿钠排泄分数等于尿钠与血钠之比除以尿肌酐与血肌酐之比，用于鉴别肾前性与肾性氮质血症。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["U、P 分别表示尿与血浆浓度；需同时留取血、尿标本。"],
+    "variables": [
+      {
+        "symbol": "FE_Na",
+        "meaning": "滤过钠排泄分数",
+        "unit": "%"
+      },
+      {
+        "symbol": "U_Na",
+        "meaning": "尿钠浓度"
+      },
+      {
+        "symbol": "P_Cr",
+        "meaning": "血肌酐浓度"
+      },
+      {
+        "symbol": "P_Na",
+        "meaning": "血钠浓度"
+      },
+      {
+        "symbol": "U_Cr",
+        "meaning": "尿肌酐浓度"
+      }
+    ],
+    "examples": [
+      "血钠 140 mmol/L、尿钠 10 mmol/L、血肌酐 90 μmol/L、尿肌酐 100 μmol/L，FENa = (10×90)/(140×100)×100% ≈ 6.4%。"
+    ],
+    "pitfalls": ["滤过钠排泄分数 FENa=(尿钠×血肌酐)/(血钠×尿肌酐)×100%，注意分子分母对应与单位统一。"]
+  },
+  {
+    "id": "biology-0155",
+    "name": "神经传导速度",
+    "nameEn": "Nerve Conduction Velocity",
+    "aliases": ["神经传导速度", "Nerve Conduction Velocity", "传导速度公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "physiology",
+    "tags": ["生理学", "中学", "生物"],
+    "latex": "v=\\frac{d}{t}",
+    "displayMode": "block",
+    "description": "神经冲动传导速度等于传导距离除以传导时间。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["d 为两刺激点间距离，t 为潜伏期差。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "神经传导速度",
+        "unit": "m/s"
+      },
+      {
+        "symbol": "d",
+        "meaning": "传导距离",
+        "unit": "m"
+      },
+      {
+        "symbol": "t",
+        "meaning": "传导时间",
+        "unit": "s"
+      }
+    ],
+    "examples": ["取传导距离 d = 0.6 m、传导时间 t = 0.01 s，神经传导速度 v = d/t = 60 m/s。"],
+    "pitfalls": ["神经传导速度 v=d/t 中距离与时间单位要统一，结果常用 m/s；注意不是反射弧总长度。"]
+  },
+  {
+    "id": "biology-0156",
+    "name": "心输出量（Fick 法）",
+    "nameEn": "Cardiac Output by the Fick Principle",
+    "aliases": ["心输出量（Fick 法）", "Cardiac Output by the Fick Principle", "Fick法心输出量"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "physiology",
+    "tags": ["生理学", "大学", "生物"],
+    "latex": "CO=\\frac{VO_2}{CaO_2-CvO_2}",
+    "displayMode": "block",
+    "description": "由 Fick 原理，心输出量等于机体氧耗量除以动脉与混合静脉血氧含量之差。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["VO₂ 与血氧含量需统一单位；混合静脉血需经肺动脉导管取样。"],
+    "variables": [
+      {
+        "symbol": "CO",
+        "meaning": "心输出量",
+        "unit": "L/min"
+      },
+      {
+        "symbol": "VO_2",
+        "meaning": "氧耗量",
+        "unit": "mL/min"
+      },
+      {
+        "symbol": "CaO_2",
+        "meaning": "动脉血氧含量",
+        "unit": "mL/dL"
+      },
+      {
+        "symbol": "CvO_2",
+        "meaning": "混合静脉血氧含量",
+        "unit": "mL/dL"
+      }
+    ],
+    "examples": [
+      "取氧耗量 VO₂ = 250 mL/min、CaO₂ = 20 mL/dL、CvO₂ = 15 mL/dL，动静脉血氧含量差为 5 mL/dL = 50 mL/L，则心输出量 CO = 250/50 = 5 L/min。"
+    ],
+    "pitfalls": ["Fick 法 CO=VO₂/(CaO₂−CvO₂)，注意 CaO₂、CvO₂ 用 mL/dL 与 VO₂ 用 mL/min 的单位换算（×10）。"]
+  }
+]

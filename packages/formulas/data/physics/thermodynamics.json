@@ -1,0 +1,1804 @@
+[
+  {
+    "id": "physics-0047",
+    "name": "理想气体状态方程",
+    "nameEn": "Ideal Gas Law",
+    "aliases": ["理想气体状态方程", "ideal gas law", "克拉珀龙方程", "pV=nRT"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["状态方程", "气体", "热学"],
+    "latex": "pV = nRT",
+    "displayMode": "block",
+    "description": "描述一定质量的理想气体在平衡态下，压强 p、体积 V、热力学温度 T 与物质的量 n 之间的关系。常用于气体状态变化、摩尔体积与密度估算等问题。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "气体的压强",
+        "unit": "Pa",
+        "note": "若用 kPa，需确认 R 的单位同步"
+      },
+      {
+        "symbol": "V",
+        "meaning": "气体的体积",
+        "unit": "m³",
+        "note": "1 m³ = 1000 L"
+      },
+      {
+        "symbol": "n",
+        "meaning": "气体的物质的量",
+        "unit": "mol",
+        "note": "由质量与摩尔质量求得"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J·mol⁻¹·K⁻¹",
+        "note": "约为 8.314"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K",
+        "note": "T = t + 273.15（t 为摄氏温度）"
+      }
+    ],
+    "conditions": [
+      "所研究的气体为理想气体（分子大小与分子间作用力可忽略，或压强不太大、温度不太低）。",
+      "气体处于平衡态，且研究过程中气体质量保持不变。",
+      "温度必须使用热力学温标（单位 K），不能直接代入摄氏温度。"
+    ],
+    "pitfalls": [
+      "把摄氏温度 t 直接代入公式；应先换算为 T = t + 273.15。",
+      "p、V 的单位与 R 的单位不匹配（例如压强用 kPa、体积用 L 时仍取 R = 8.314 J·mol⁻¹·K⁻¹）。",
+      "变形式 pV/T = 常量只适用于一定质量的理想气体，不能用于变质量问题。"
+    ],
+    "examples": ["标准状况（T = 273.15 K，p = 101.325 kPa）下，1 mol 理想气体的体积约为 22.4 L。"],
+    "references": [
+      "普通高中教科书《物理》选择性必修第三册（热学部分）；大学物理热学章节。表述与示例为本站整理。"
+    ],
+    "translations": {
+      "en": {
+        "description": "Describes the relation between pressure p, volume V, thermodynamic temperature T, and amount of substance n for a fixed mass of ideal gas in equilibrium. Commonly used for state changes, molar volume, and density estimates.",
+        "variables": [
+          {
+            "symbol": "p",
+            "meaning": "Gas pressure",
+            "unit": "Pa",
+            "note": "If using kPa, make sure the unit of R matches"
+          },
+          {
+            "symbol": "V",
+            "meaning": "Gas volume",
+            "unit": "m³",
+            "note": "1 m³ = 1000 L"
+          },
+          {
+            "symbol": "n",
+            "meaning": "Amount of gas",
+            "unit": "mol",
+            "note": "From mass and molar mass"
+          },
+          {
+            "symbol": "R",
+            "meaning": "Molar gas constant",
+            "unit": "J·mol⁻¹·K⁻¹",
+            "note": "≈ 8.314"
+          },
+          {
+            "symbol": "T",
+            "meaning": "Thermodynamic temperature",
+            "unit": "K",
+            "note": "T = t + 273.15 (t in °C)"
+          }
+        ],
+        "conditions": [
+          "The gas behaves as an ideal gas (molecular size and intermolecular forces negligible, or pressure not too high and temperature not too low).",
+          "The gas is in equilibrium, and the mass of gas remains constant during the process.",
+          "Temperature must be in the thermodynamic scale (K); Celsius temperature cannot be substituted directly."
+        ],
+        "pitfalls": [
+          "Substituting Celsius temperature t directly; convert to T = t + 273.15 first.",
+          "The units of p and V do not match R (e.g. using kPa and L while keeping R = 8.314 J·mol⁻¹·K⁻¹).",
+          "The form pV/T = constant applies only to a fixed mass of ideal gas, not to processes where mass changes."
+        ],
+        "examples": [
+          "At standard conditions (T = 273.15 K, p = 101.325 kPa), 1 mol of ideal gas occupies about 22.4 L."
+        ],
+        "references": [
+          "PEP High School Physics Selective Compulsory Volume 3 (thermal physics); university physics thermal chapters. Wording and examples compiled by this site."
+        ]
+      }
+    }
+  },
+  {
+    "id": "physics-0048",
+    "name": "热力学第一定律",
+    "nameEn": "First Law of Thermodynamics",
+    "aliases": ["热力学第一定律", "first law of thermodynamics", "能量守恒"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热力学", "内能", "能量守恒"],
+    "latex": "\\Delta U = Q + W",
+    "displayMode": "block",
+    "description": "系统内能的增量等于系统吸收的热量与外界对系统做功之和，是包含热现象的能量守恒定律。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta U",
+        "meaning": "系统内能的变化量",
+        "unit": "J"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "系统吸收的热量",
+        "unit": "J",
+        "note": "放热时 Q < 0"
+      },
+      {
+        "symbol": "W",
+        "meaning": "外界对系统做的功",
+        "unit": "J",
+        "note": "系统对外做功时 W < 0"
+      }
+    ],
+    "conditions": ["采用 Q 为系统吸热、W 为外界对系统做功的符号约定；不同教材对 W 的正负规定可能不同。"],
+    "pitfalls": ["注意 Q 与 W 的正负号约定，代入前先明确是吸热/放热、外界做功/对外做功。"],
+    "examples": [
+      "气体吸收 500 J 热量并对外做功 200 J，则外界对气体做功 W = -200 J，ΔU = 500 - 200 = 300 J。"
+    ],
+    "references": ["普通高中物理选择性必修第三册；大学物理热学章节。"]
+  },
+  {
+    "id": "physics-0049",
+    "name": "摄氏温标与热力学温标换算",
+    "nameEn": "Celsius to Kelvin Conversion",
+    "aliases": ["摄氏温标与热力学温标换算", "Celsius to Kelvin Conversion"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "T = t + 273.15",
+    "displayMode": "inline",
+    "description": "摄氏温标与热力学温标换算是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "t",
+        "meaning": "摄氏温度",
+        "unit": "℃"
+      }
+    ],
+    "conditions": ["T = t + 273.15，T 为热力学温度（K），t 为摄氏温度（℃）；温差 1 ℃ 等于 1 K。"],
+    "examples": ["取 t = 20 ℃，由「摄氏温标与热力学温标换算」得 T = 293.1 K。"],
+    "pitfalls": ["T=t+273.15 K（常取 273），温差 ΔT=Δt 数值相同；公式中 T 必须用热力学温度。"]
+  },
+  {
+    "id": "physics-0050",
+    "name": "热量计算公式",
+    "nameEn": "Heat Formula",
+    "aliases": ["热量计算公式", "Heat Formula"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "Q = cm\\Delta t",
+    "displayMode": "inline",
+    "description": "热量计算公式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "吸收或放出的热量"
+      },
+      {
+        "symbol": "c",
+        "meaning": "比热容"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "温度的变化量"
+      }
+    ],
+    "conditions": ["适用于物体温度变化且不发生物态变化；c 为比热容，m 为质量，Δt 为温度变化量。"],
+    "examples": ["取 c = 4、m = 10、Δ t = 2，由「热量计算公式」得 Q = 80。"],
+    "pitfalls": ["Q=cmΔt 中 Δt 是温度变化量，不是末温；m 用 kg，c 的单位要与 Q 匹配。"]
+  },
+  {
+    "id": "physics-0051",
+    "name": "热平衡方程",
+    "nameEn": "Heat Balance Equation",
+    "aliases": ["热平衡方程", "Heat Balance Equation"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "Q_{\\text{吸}} = Q_{\\text{放}}",
+    "displayMode": "inline",
+    "description": "热平衡方程是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "热量"
+      }
+    ],
+    "conditions": ["适用于绝热或忽略热损失的封闭系统；高温物体放出的热量等于低温物体吸收的热量。"],
+    "examples": [
+      "质量 0.1 kg、80 ℃ 的热水与质量 0.2 kg、20 ℃ 的冷水混合，不计热量损失，由 Q放 = Q吸 得末温约 40 ℃。"
+    ],
+    "pitfalls": ["Q放=Q吸（绝热无热损失），末温必在初温之间；各物体质量、比热容对应，别漏符号。"]
+  },
+  {
+    "id": "physics-0052",
+    "name": "燃料热值公式",
+    "nameEn": "Fuel Calorific Value",
+    "aliases": ["燃料热值公式", "Fuel Calorific Value"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "Q = mq",
+    "displayMode": "inline",
+    "description": "燃料热值公式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "热量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "q",
+        "meaning": "燃料热值"
+      }
+    ],
+    "conditions": ["适用于固体或液体燃料完全燃烧；Q 为放出的热量，m 为燃料质量，q 为燃料热值。"],
+    "examples": ["完全燃烧 2 kg 木炭（热值约 3.4×10⁷ J/kg），放出热量 Q = mq = 2×3.4×10⁷ = 6.8×10⁷ J。"],
+    "pitfalls": ["Q=mq 或 Q=Vq，q 分别对应质量热值或体积热值，单位与燃料状态要匹配。"]
+  },
+  {
+    "id": "physics-0053",
+    "name": "热机效率公式",
+    "nameEn": "Heat Engine Efficiency",
+    "aliases": ["热机效率公式", "Heat Engine Efficiency"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\eta = \\frac{W_{\\text{有}}}{Q_{\\text{放}}} \\times 100\\%",
+    "displayMode": "block",
+    "description": "热机效率公式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "效率"
+      },
+      {
+        "symbol": "W",
+        "meaning": "功"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "热量"
+      }
+    ],
+    "conditions": ["适用于热机；W_有 为有用功，Q_放 为燃料完全燃烧放出的热量，效率总小于 1。"],
+    "examples": ["卡诺热机高温热源 600 K、低温热源 300 K，效率 η = 1 − 300/600 = 50%。"],
+    "pitfalls": ["η=W有/Q放×100%，Q放 是燃料完全燃烧放出的热量，η 必小于 1；分子分母别写反。"]
+  },
+  {
+    "id": "physics-0054",
+    "name": "比热容定义式",
+    "nameEn": "Definition of Specific Heat Capacity",
+    "aliases": ["比热容定义式", "Definition of Specific Heat Capacity"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "c = \\frac{Q}{m\\Delta t}",
+    "displayMode": "block",
+    "description": "比热容定义式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "比热容"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "吸收或放出的热量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "温度的变化量"
+      }
+    ],
+    "conditions": ["适用于物质温度变化且不发生物态变化；Q 为吸收或放出的热量，m 为质量，Δt 为温度变化量。"],
+    "examples": ["取 Q = 5、m = 10、Δ t = 2，由「比热容定义式」得 c = 0.25。"],
+    "pitfalls": ["c=Q/(mΔt)，Δt 是温度变化量不是末温；Q、m、Δt 要对应同一物质和过程。"]
+  },
+  {
+    "id": "physics-0055",
+    "name": "理想气体等温过程",
+    "nameEn": "Isothermal Process of Ideal Gas",
+    "aliases": ["理想气体等温过程", "Isothermal Process of Ideal Gas"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "p_1 V_1 = p_2 V_2",
+    "displayMode": "inline",
+    "description": "理想气体等温过程是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p_1, V_1",
+        "meaning": "初态的压强和体积"
+      },
+      {
+        "symbol": "p_2, V_2",
+        "meaning": "末态的压强和体积"
+      }
+    ],
+    "conditions": ["适用于一定质量的理想气体等温过程；p 为压强，V 为体积，温度保持不变。"],
+    "examples": [
+      "1 mol 理想气体在 300 K 下等温膨胀，体积由 10 L 变为 20 L，做功 W = nRT ln(V₂/V₁) ≈ 1.73×10³ J。"
+    ],
+    "pitfalls": ["等温过程 pV=常量且 ΔU=0；Q=−W（按 W 对气体做功约定需核对），温度不变但可吸放热。"]
+  },
+  {
+    "id": "physics-0056",
+    "name": "理想气体等压过程",
+    "nameEn": "Isobaric Process of Ideal Gas",
+    "aliases": ["理想气体等压过程", "Isobaric Process of Ideal Gas"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+    "displayMode": "block",
+    "description": "理想气体等压过程是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V_1, T_1",
+        "meaning": "初态的体积和热力学温度"
+      },
+      {
+        "symbol": "V_2, T_2",
+        "meaning": "末态的体积和热力学温度"
+      }
+    ],
+    "conditions": ["适用于一定质量的理想气体等压过程；V 为体积，T 为热力学温度，压强保持不变。"],
+    "examples": ["一定质量气体等压变化，V₁ = 2 L、T₁ = 300 K，温度升至 T₂ = 600 K 时，V₂ = V₁T₂/T₁ = 4 L。"],
+    "pitfalls": ["等压过程 V/T=常量，W=pΔV，Q=ΔU+pΔV；T 用 K，ΔV 要带符号。"]
+  },
+  {
+    "id": "physics-0057",
+    "name": "查理定律",
+    "nameEn": "Charles's Law",
+    "aliases": ["查理定律", "Charles's Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\frac{p_1}{T_1} = \\frac{p_2}{T_2}",
+    "displayMode": "block",
+    "description": "查理定律是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p_1, T_1",
+        "meaning": "初态的压强和热力学温度"
+      },
+      {
+        "symbol": "p_2, T_2",
+        "meaning": "末态的压强和热力学温度"
+      }
+    ],
+    "conditions": ["适用于一定质量的理想气体等容过程；p 为压强，T 为热力学温度，体积保持不变。"],
+    "examples": [
+      "一定质量气体体积不变，p₁ = 100 kPa、T₁ = 300 K，温度升至 T₂ = 600 K 时，p₂ = p₁T₂/T₁ = 200 kPa。"
+    ],
+    "pitfalls": ["p/T=常量（等容）或 V/T=常量（等压），T 必须用热力学温度 K，别用摄氏度直接比值。"]
+  },
+  {
+    "id": "physics-0058",
+    "name": "理想气体压强公式",
+    "nameEn": "Pressure of an Ideal Gas",
+    "aliases": ["理想气体压强公式", "Pressure of an Ideal Gas"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "p = \\frac{1}{3}\\rho \\overline{v^2}",
+    "displayMode": "block",
+    "description": "理想气体压强公式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "气体压强"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "气体密度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "气体分子的方均根速率"
+      }
+    ],
+    "conditions": ["适用于理想气体；ρ 为气体密度，v² 的平均值表示分子速率平方的平均值，p 为气体压强。"],
+    "examples": ["1 mol 理想气体在 T = 300 K、V = 24.9 L 时，p = nRT/V ≈ 100 kPa。"],
+    "pitfalls": ["p=⅓nm v̄²，n 是分子数密度（个/m³）不是物质的量，v̄² 是速率平方的平均值。"]
+  },
+  {
+    "id": "physics-0059",
+    "name": "分子平均平动动能",
+    "nameEn": "Average Translational Kinetic Energy",
+    "aliases": ["分子平均平动动能", "Average Translational Kinetic Energy"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\overline{E_k} = \\frac{3}{2}kT",
+    "displayMode": "block",
+    "description": "分子平均平动动能是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_{k}",
+        "meaning": "分子平均平动动能"
+      },
+      {
+        "symbol": "k",
+        "meaning": "玻尔兹曼常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "conditions": ["适用于理想气体分子；k 为玻尔兹曼常量，T 为热力学温度，结果为单个分子的平均平动动能。"],
+    "examples": ["温度 T = 300 K 时，分子平均平动动能 Ē_k = 3/2 kT ≈ 6.21×10⁻²¹ J。"],
+    "pitfalls": ["ε̄=3/2 kT，T 用 K，k 是玻尔兹曼常数；这里只算平动，不是总内能。"]
+  },
+  {
+    "id": "physics-0060",
+    "name": "理想气体内能公式",
+    "nameEn": "Internal Energy of an Ideal Gas",
+    "aliases": ["理想气体内能公式", "Internal Energy of an Ideal Gas"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "U = \\frac{i}{2}nRT",
+    "displayMode": "block",
+    "description": "理想气体内能公式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "内能"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分子的自由度"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "conditions": ["适用于理想气体；i 为分子自由度（单原子 3、双原子 5 等），n 为物质的量，T 为热力学温度。"],
+    "examples": ["取 i = 2、n = 2、R = 8.31、T = 298，由「理想气体内能公式」得 U = 4953。"],
+    "pitfalls": ["U=(i/2)nRT，i 是自由度（单原子 3、双原子 5）；T 用 K，别漏 i 或 n。"]
+  },
+  {
+    "id": "physics-0061",
+    "name": "熵变定义式",
+    "nameEn": "Definition of Entropy Change",
+    "aliases": ["熵变定义式", "Definition of Entropy Change"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\Delta S = \\int \\frac{dQ}{T}",
+    "displayMode": "block",
+    "description": "熵变定义式是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta S",
+        "meaning": "系统的熵变"
+      },
+      {
+        "symbol": "dQ",
+        "meaning": "微元过程中吸收的热量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "conditions": [
+      "适用于可逆过程；ΔS 为熵变，dQ 为可逆过程中吸收的微小热量，T 为热力学温度；不可逆过程需设计可逆路径计算。"
+    ],
+    "examples": ["1 kg 水在 373 K 汽化，汽化热约 2.26×10⁶ J/kg，熵变 ΔS = Q/T ≈ 6060 J/K。"],
+    "pitfalls": ["ΔS=∫dQ_rev/T，可逆过程积分且 T 用 K；不可逆过程要设计可逆路径计算。"]
+  },
+  {
+    "id": "physics-0062",
+    "name": "卡诺循环效率",
+    "nameEn": "Carnot Efficiency",
+    "aliases": ["卡诺循环效率", "Carnot Efficiency"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\eta = 1 - \\frac{T_2}{T_1}",
+    "displayMode": "block",
+    "description": "卡诺循环效率是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "卡诺循环的效率"
+      },
+      {
+        "symbol": "T_2",
+        "meaning": "低温热源的热力学温度"
+      },
+      {
+        "symbol": "T_1",
+        "meaning": "高温热源的热力学温度"
+      }
+    ],
+    "conditions": ["适用于在高温热源 T₁ 和低温热源 T₂ 之间工作的理想可逆卡诺热机；T₁、T₂ 为热力学温度。"],
+    "examples": ["高温热源 T₁ = 600 K、低温热源 T₂ = 300 K，卡诺循环效率 η = 1 − T₂/T₁ = 50%。"],
+    "pitfalls": ["η=1−T₂/T₁，T₁ 是高温热源、T₂ 是低温热源，均用 K；别把温度写反。"]
+  },
+  {
+    "id": "physics-0063",
+    "name": "绝热过程方程",
+    "nameEn": "Adiabatic Process Equation",
+    "aliases": ["绝热过程方程", "Adiabatic Process Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "T V^{\\gamma - 1} = \\text{const}",
+    "displayMode": "inline",
+    "description": "绝热过程方程是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "\\gamma",
+        "meaning": "气体的比热比"
+      }
+    ],
+    "conditions": ["适用于一定质量的理想气体可逆绝热过程；γ = C_p/C_V 为绝热指数，TV^(γ−1) 为常数。"],
+    "examples": ["绝热过程满足 pV^γ = 常量；空气 γ ≈ 1.4，体积压缩为原来 1/2 时压强变为原来的 2^1.4 倍。"],
+    "pitfalls": ["pV^γ=常量，γ=C_p/C_v；绝热 Q=0，别把绝热过程当成等温过程。"]
+  },
+  {
+    "id": "physics-0064",
+    "name": "热传导定律",
+    "nameEn": "Fourier's Law of Heat Conduction",
+    "aliases": ["热传导定律", "Fourier's Law of Heat Conduction"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\Phi = \\frac{\\lambda A \\Delta T}{d}",
+    "displayMode": "block",
+    "description": "热传导定律是热学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Phi",
+        "meaning": "热传导的热流量"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "材料的导热系数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "导热面积"
+      },
+      {
+        "symbol": "\\Delta T",
+        "meaning": "温度差"
+      },
+      {
+        "symbol": "d",
+        "meaning": "导热层的厚度"
+      }
+    ],
+    "conditions": ["适用于稳定热传导；Φ 为热流率，λ 为热导率，A 为传热面积，ΔT 为两侧温差，d 为材料厚度。"],
+    "examples": ["取 λ = 3、A = 10、Δ T = 300、d = 5，由「热传导定律」得 Φ = 1800。"],
+    "pitfalls": ["Q/t=kAΔT/d，d 是厚度、A 是截面积、k 是热导率；别漏面积或厚度，单位统一。"]
+  },
+  {
+    "id": "physics-0254",
+    "name": "相变潜热公式",
+    "nameEn": "Latent Heat of Phase Change",
+    "aliases": ["相变潜热公式", "Latent Heat of Phase Change", "熔化热公式", "汽化热公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "Q=mL",
+    "displayMode": "block",
+    "description": "晶体熔化或液体汽化时吸收的热量等于质量乘以相变潜热，凝固或液化时放热同理。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m 为发生相变的物质质量，L 为对应潜热。"],
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "热量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "L",
+        "meaning": "相变潜热或长度"
+      }
+    ],
+    "examples": ["取水的质量 m = 2 kg、汽化潜热 L = 2.26×10⁶ J/kg，则汽化吸热 Q = mL = 4.52×10⁶ J。"],
+    "pitfalls": ["Q=mL 中相变过程温度不变，L 是熔化/汽化潜热；别再同时用 cmΔt 计算同一过程。"]
+  },
+  {
+    "id": "physics-0255",
+    "name": "加热炉效率",
+    "nameEn": "Heating Efficiency",
+    "aliases": ["加热炉效率", "Heating Efficiency", "炉子效率"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\eta=\\frac{Q_{\\text{吸}}}{Q_{\\text{放}}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "炉具加热物体时，被有效吸收的热量与燃料完全燃烧放出的热量之比称为加热效率。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Q吸 为被加热物体吸收的热量，Q放 为燃料完全燃烧放出的热量。"],
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "效率"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "热量"
+      }
+    ],
+    "examples": ["某加热炉供给热量 Q放 = 100 kJ、被物料有效吸收 Q吸 = 60 kJ，热效率 η = 60/100×100% = 60%。"],
+    "pitfalls": ["η=Q有效/Q燃料×100%，有效吸热与燃料放热要对应，结果别忘乘 100%。"]
+  },
+  {
+    "id": "physics-0256",
+    "name": "混合末温公式",
+    "nameEn": "Final Temperature of a Mixture",
+    "aliases": ["混合末温公式", "Final Temperature of a Mixture"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "t=\\frac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}",
+    "displayMode": "block",
+    "description": "不计热量损失时，比热容分别为 c₁、c₂ 的两物体混合后的共同末温由热平衡方程得出。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两物体不发生相变，无热量散失。"],
+    "variables": [
+      {
+        "symbol": "t",
+        "meaning": "混合后的末温"
+      },
+      {
+        "symbol": "c_1, c_2",
+        "meaning": "两种物质的比热容"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两种物质的质量"
+      },
+      {
+        "symbol": "t_1, t_2",
+        "meaning": "两种物质的初温"
+      }
+    ],
+    "examples": [
+      "同种液体 c₁ = c₂，取 m₁ = 2 kg、m₂ = 1 kg，初温 t₁ = 80 ℃、t₂ = 20 ℃，混合末温 t = (2×80 + 1×20)/(2+1) = 60 ℃。"
+    ],
+    "pitfalls": ["由 Q吸=Q放 得 c₁m₁(t−t₁)=c₂m₂(t₂−t)，末温必在两初温之间；比热容和质量要对应。"]
+  },
+  {
+    "id": "physics-0257",
+    "name": "线膨胀公式",
+    "nameEn": "Linear Thermal Expansion",
+    "aliases": ["线膨胀公式", "Linear Thermal Expansion", "热膨胀公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\Delta L=\\alpha L\\Delta T",
+    "displayMode": "block",
+    "description": "固体温度升高 ΔT 时，长度伸长量等于线膨胀系数、原长与温升的乘积。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["α 为线膨胀系数，ΔT 为温度变化量。"],
+    "variables": [
+      {
+        "symbol": "\\Delta L",
+        "meaning": "长度的变化量"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "线膨胀系数"
+      },
+      {
+        "symbol": "L",
+        "meaning": "原长"
+      },
+      {
+        "symbol": "\\Delta T",
+        "meaning": "温度的变化量"
+      }
+    ],
+    "examples": [
+      "铜的线膨胀系数 α ≈ 1.2×10⁻⁵/K，1 m 长的铜杆温度升高 100 K，伸长量 ΔL = αLΔT = 1.2×10⁻³ m = 1.2 mm。"
+    ],
+    "pitfalls": ["ΔL=αL₀ΔT 中 L₀ 是原长、ΔT 是温差（℃与 K 差值相同），别用末温代替温差。"]
+  },
+  {
+    "id": "physics-0258",
+    "name": "体膨胀公式",
+    "nameEn": "Volumetric Thermal Expansion",
+    "aliases": ["体膨胀公式", "Volumetric Thermal Expansion"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "thermodynamics",
+    "tags": ["热学", "中学", "物理"],
+    "latex": "\\Delta V=\\beta V\\Delta T",
+    "displayMode": "block",
+    "description": "物体温度升高时，体积变化量等于体膨胀系数、原体积与温升的乘积。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["β 为体膨胀系数；各向同性固体近似 β = 3α。"],
+    "variables": [
+      {
+        "symbol": "\\Delta V",
+        "meaning": "体积的变化量"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "体膨胀系数"
+      },
+      {
+        "symbol": "V",
+        "meaning": "原体积"
+      },
+      {
+        "symbol": "\\Delta T",
+        "meaning": "温度的变化量"
+      }
+    ],
+    "examples": [
+      "体积膨胀系数 β = 3.6×10⁻⁵/K 的液体，1 m³ 温度升高 100 K，体积增量 ΔV = βVΔT = 3.6×10⁻³ m³。"
+    ],
+    "pitfalls": ["ΔV=βV₀ΔT，各向同性固体 β≈3α；别漏原体积 V₀ 或把 α 直接代入。"]
+  },
+  {
+    "id": "physics-0259",
+    "name": "热阻公式",
+    "nameEn": "Thermal Resistance",
+    "aliases": ["热阻公式", "Thermal Resistance", "导热热阻"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "R=\\frac{d}{\\lambda A}",
+    "displayMode": "block",
+    "description": "厚度为 d、导热系数为 λ、截面积为 A 的均匀介质，其热阻由该式给出。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["一维稳定导热，材料均匀。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "材料的热阻",
+        "unit": "K/W"
+      },
+      {
+        "symbol": "d",
+        "meaning": "材料层的厚度",
+        "unit": "m"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "材料的热导率",
+        "unit": "W/(m·K)"
+      },
+      {
+        "symbol": "A",
+        "meaning": "传热面积",
+        "unit": "m²"
+      }
+    ],
+    "examples": ["取 d = 5 m、λ = 2 W/(m·K)、A = 10 m²，由「热阻公式」得 R = 0.25 K/W。"],
+    "pitfalls": ["R=d/(kA)，单位 K/W；串联热阻相加、并联倒数和，规律类似电阻。"]
+  },
+  {
+    "id": "physics-0260",
+    "name": "焓的定义",
+    "nameEn": "Definition of Enthalpy",
+    "aliases": ["焓的定义", "Definition of Enthalpy", "焓公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "H=U+pV",
+    "displayMode": "block",
+    "description": "热力学中焓定义为内能 U 加上压强与体积的乘积，是等压过程常用的状态函数。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "焓"
+      },
+      {
+        "symbol": "U",
+        "meaning": "内能"
+      },
+      {
+        "symbol": "p",
+        "meaning": "压强"
+      },
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      }
+    ],
+    "conditions": ["适用于任一热力学系统；H 为焓，U 为内能，p 为压强，V 为体积，单位为焦耳（J）。"],
+    "examples": ["取 U = 6、p = 3、V = 6，由「焓的定义」得 H = 24。"],
+    "pitfalls": ["H=U+pV，焓是状态量；ΔH=Q_p 仅在等压且只做体积功时成立。"]
+  },
+  {
+    "id": "physics-0261",
+    "name": "等压焓变关系",
+    "nameEn": "Enthalpy Change at Constant Pressure",
+    "aliases": ["等压焓变关系", "Enthalpy Change at Constant Pressure"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\Delta H=\\Delta U+p\\Delta V",
+    "displayMode": "block",
+    "description": "等压过程中系统的焓变等于内能变化加上压强与体积变化的乘积。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["p 恒定。"],
+    "variables": [
+      {
+        "symbol": "\\Delta H",
+        "meaning": "焓变"
+      },
+      {
+        "symbol": "\\Delta U",
+        "meaning": "内能变化"
+      },
+      {
+        "symbol": "p",
+        "meaning": "压强"
+      },
+      {
+        "symbol": "\\Delta V",
+        "meaning": "体积的变化量"
+      }
+    ],
+    "examples": ["取 Δ U = 6、p = 3、Δ V = 6，由「等压焓变关系」得 Δ H = 24。"],
+    "pitfalls": ["ΔH=Q_p=C_pΔT，要求等压且无非体积功；温度差用 K，别漏摩尔数。"]
+  },
+  {
+    "id": "physics-0262",
+    "name": "定容摩尔热容",
+    "nameEn": "Molar Heat Capacity at Constant Volume",
+    "aliases": ["定容摩尔热容", "Molar Heat Capacity at Constant Volume"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "C_{V,m}=\\frac{i}{2}R",
+    "displayMode": "block",
+    "description": "理想气体的定容摩尔热容等于自由度 i 与气体常量 R 乘积的一半。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体，i 为分子自由度。"],
+    "variables": [
+      {
+        "symbol": "C_{V,m}",
+        "meaning": "定容摩尔热容"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分子的自由度"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      }
+    ],
+    "examples": [
+      "取双原子分子自由度 i = 5、R = 8.31 J/(mol·K)，则定容摩尔热容 C_V,ₘ = (5/2)R ≈ 20.8 J/(mol·K)。"
+    ],
+    "pitfalls": ["C_v=(i/2)R，单原子 i=3、常温双原子 i=5；别漏除以 2 或把自由度写错。"]
+  },
+  {
+    "id": "physics-0263",
+    "name": "定压摩尔热容",
+    "nameEn": "Molar Heat Capacity at Constant Pressure",
+    "aliases": ["定压摩尔热容", "Molar Heat Capacity at Constant Pressure"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "C_{p,m}=\\frac{i+2}{2}R",
+    "displayMode": "block",
+    "description": "理想气体的定压摩尔热容等于定容摩尔热容加上 R，即 (i + 2)R/2。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体，i 为分子自由度。"],
+    "variables": [
+      {
+        "symbol": "C_{p,m}",
+        "meaning": "定压摩尔热容"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分子的自由度"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      }
+    ],
+    "examples": [
+      "取双原子分子自由度 i = 5、R = 8.31 J/(mol·K)，则定压摩尔热容 Cₚ,ₘ = (5+2)/2×R ≈ 29.1 J/(mol·K)。"
+    ],
+    "pitfalls": ["C_p=C_v+R=(i+2)R/2，比定容热容大 R；别漏 R 或系数。"]
+  },
+  {
+    "id": "physics-0264",
+    "name": "迈耶公式",
+    "nameEn": "Mayer's Relation",
+    "aliases": ["迈耶公式", "Mayer's Relation", "理想气体热容关系"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "C_{p,m}-C_{V,m}=R",
+    "displayMode": "block",
+    "description": "理想气体的定压摩尔热容与定容摩尔热容之差等于摩尔气体常量 R。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体。"],
+    "variables": [
+      {
+        "symbol": "C_{p,m}",
+        "meaning": "定压摩尔热容"
+      },
+      {
+        "symbol": "C_{V,m}",
+        "meaning": "定容摩尔热容"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      }
+    ],
+    "examples": [
+      "理想气体定压摩尔热容 Cₚ,ₘ = 29.1 J/(mol·K)、定容摩尔热容 C_V,ₘ = 20.8 J/(mol·K)，则 R = Cₚ,ₘ − C_V,ₘ = 8.3 J/(mol·K)。"
+    ],
+    "pitfalls": ["C_p−C_v=R，适用于理想气体；单位 J/(mol·K)，别把 R 当气体常数与温度混。"]
+  },
+  {
+    "id": "physics-0265",
+    "name": "比热比",
+    "nameEn": "Heat Capacity Ratio",
+    "aliases": ["比热比", "Heat Capacity Ratio", "绝热指数"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\gamma=\\frac{C_{p,m}}{C_{V,m}}=\\frac{i+2}{i}",
+    "displayMode": "block",
+    "description": "定压热容与定容热容之比称为比热比（绝热指数），理想气体可表示为 (i + 2)/i。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体。"],
+    "variables": [
+      {
+        "symbol": "\\gamma",
+        "meaning": "比热比"
+      },
+      {
+        "symbol": "C_{p,m}",
+        "meaning": "定压摩尔热容"
+      },
+      {
+        "symbol": "C_{V,m}",
+        "meaning": "定容摩尔热容"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分子的自由度"
+      }
+    ],
+    "examples": ["空气定压比热 c_p ≈ 1005 J/(kg·K)、定容比热 c_v ≈ 718 J/(kg·K)，γ = cp/cv ≈ 1.4。"],
+    "pitfalls": ["γ=C_p/C_v=(i+2)/i 且 γ>1（空气约 1.4）；别写成 C_v/C_p。"]
+  },
+  {
+    "id": "physics-0266",
+    "name": "多方过程方程",
+    "nameEn": "Polytropic Process Equation",
+    "aliases": ["多方过程方程", "Polytropic Process Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "pV^n=\\text{const}",
+    "displayMode": "block",
+    "description": "理想气体经历多方过程时，压强与体积的 n 次幂的乘积保持不变，n 为多方指数。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为常数；n = 1 为等温，n = γ 为绝热，n = 0 为等压，n → ∞ 为等容。"],
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "压强"
+      },
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      }
+    ],
+    "examples": ["多方过程满足 pV^n = 常量；n = 1 为等温过程，n = γ 为绝热过程，n = 0 为等压过程。"],
+    "pitfalls": ["pVⁿ=常量：n=0 等压、n=1 等温、n=γ 绝热、n→∞ 等容，别混用各类过程。"]
+  },
+  {
+    "id": "physics-0267",
+    "name": "等温过程做功",
+    "nameEn": "Work Done in an Isothermal Process",
+    "aliases": ["等温过程做功", "Work Done in an Isothermal Process", "等温膨胀做功"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "W=nRT\\ln\\frac{V_2}{V_1}=nRT\\ln\\frac{p_1}{p_2}",
+    "displayMode": "block",
+    "description": "理想气体等温膨胀或压缩时，对外做功等于 nRT 乘体积比或压强反比的自然对数。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["温度恒定，过程可逆。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "等温过程所做的功"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "V_2, V_1",
+        "meaning": "末态和初态的体积"
+      },
+      {
+        "symbol": "p_1, p_2",
+        "meaning": "初态和末态的压强"
+      }
+    ],
+    "examples": ["1 mol 理想气体在 300 K 下等温膨胀体积加倍，做功 W = nRT ln2 ≈ 1.73×10³ J。"],
+    "pitfalls": ["W=nRT ln(V₂/V₁)（气体对外），V₂>V₁ 时为正；T 用 K，比值为体积比。"]
+  },
+  {
+    "id": "physics-0268",
+    "name": "等压过程做功",
+    "nameEn": "Work Done in an Isobaric Process",
+    "aliases": ["等压过程做功", "Work Done in an Isobaric Process", "等压膨胀做功"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "W=p\\Delta V=nR\\Delta T",
+    "displayMode": "block",
+    "description": "理想气体在恒定压强下体积变化所做功等于压强乘体积变化量，也等于 nRΔT。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["压强恒定，理想气体。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "等压过程所做的功"
+      },
+      {
+        "symbol": "p",
+        "meaning": "压强"
+      },
+      {
+        "symbol": "\\Delta V",
+        "meaning": "体积的变化量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "\\Delta T",
+        "meaning": "温度的变化量"
+      }
+    ],
+    "examples": ["1 mol 理想气体在 100 kPa 下等压膨胀、体积增加 2 L，做功 W = pΔV = 200 J。"],
+    "pitfalls": ["W=pΔV=nRΔT，ΔV 是末减初并带符号；别漏 p 或把 ΔT 的符号写反。"]
+  },
+  {
+    "id": "physics-0269",
+    "name": "绝热过程做功",
+    "nameEn": "Work Done in an Adiabatic Process",
+    "aliases": ["绝热过程做功", "Work Done in an Adiabatic Process", "绝热膨胀做功"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "W=\\frac{p_1V_1-p_2V_2}{\\gamma-1}=\\frac{nR(T_1-T_2)}{\\gamma-1}",
+    "displayMode": "block",
+    "description": "理想气体绝热膨胀对外做功等于初末状态压强体积之差除以 γ − 1，也由温度降低量决定。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["绝热过程，γ ≠ 1，理想气体。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "绝热过程所做的功"
+      },
+      {
+        "symbol": "p_1, V_1",
+        "meaning": "初态的压强和体积"
+      },
+      {
+        "symbol": "p_2, V_2",
+        "meaning": "末态的压强和体积"
+      },
+      {
+        "symbol": "\\gamma",
+        "meaning": "比热比"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T_1, T_2",
+        "meaning": "初态和末态的热力学温度"
+      }
+    ],
+    "examples": ["一定质量气体绝热膨胀对外做功 500 J，与外界无热交换（Q = 0），内能减少 500 J。"],
+    "pitfalls": ["W=(p₁V₁−p₂V₂)/(γ−1)（对外），γ=C_p/C_v≠1；按过程方向判断符号。"]
+  },
+  {
+    "id": "physics-0270",
+    "name": "克劳修斯不等式",
+    "nameEn": "Clausius Inequality",
+    "aliases": ["克劳修斯不等式", "Clausius Inequality"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\oint\\frac{\\delta Q}{T}\\le 0",
+    "displayMode": "block",
+    "description": "任意循环过程中，微小吸热量除以温度的环积分不大于零，是热力学第二定律的数学表述。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["可逆循环取等号，不可逆循环小于零；T 为热源温度。"],
+    "variables": [
+      {
+        "symbol": "\\delta Q",
+        "meaning": "微元过程中交换的热量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "examples": [
+      "可逆循环满足 ∮dQ/T = 0，不可逆循环 ∮dQ/T < 0；热机从高温热源吸热、向低温热源放热，总熵变不小于零。"
+    ],
+    "pitfalls": ["∮dQ/T≤0，可逆过程取等号；T 必须用热力学温度 K，不能代入摄氏度。"]
+  },
+  {
+    "id": "physics-0271",
+    "name": "孤立系统熵增原理",
+    "nameEn": "Entropy Increase Principle",
+    "aliases": ["孤立系统熵增原理", "Entropy Increase Principle", "熵增原理"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\Delta S_{\\text{iso}}\\ge 0",
+    "displayMode": "block",
+    "description": "孤立系统（或绝热系统）中发生的过程总是朝熵增加的方向进行，可逆过程熵不变。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["孤立系统或绝热过程；ΔS = 0 对应可逆过程。"],
+    "variables": [
+      {
+        "symbol": "\\Delta S",
+        "meaning": "孤立系统的熵变"
+      }
+    ],
+    "examples": ["由「孤立系统熵增原理」得 Δ S ≥ 0。"],
+    "pitfalls": ["孤立系统 ΔS≥0，可逆时 ΔS=0、不可逆时 ΔS>0；非孤立系统要看系统与外界总熵。"]
+  },
+  {
+    "id": "physics-0272",
+    "name": "卡诺制冷系数",
+    "nameEn": "Coefficient of Performance of a Carnot Refrigerator",
+    "aliases": ["卡诺制冷系数", "Coefficient of Performance of a Carnot Refrigerator", "制冷系数公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\varepsilon=\\frac{T_2}{T_1-T_2}",
+    "displayMode": "block",
+    "description": "在温度为 T₁ 的高温热源与 T₂ 的低温热源之间工作的可逆制冷机，制冷系数由温度决定。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["T₁ > T₂，温度用热力学温标。"],
+    "variables": [
+      {
+        "symbol": "\\varepsilon",
+        "meaning": "卡诺制冷系数"
+      },
+      {
+        "symbol": "T_2",
+        "meaning": "低温热源温度"
+      },
+      {
+        "symbol": "T_1",
+        "meaning": "高温热源温度"
+      }
+    ],
+    "examples": [
+      "卡诺制冷机高温热源 T₁ = 300 K、低温热源 T₂ = 270 K，制冷系数 ε = T₂/(T₁ − T₂) = 270/30 = 9。"
+    ],
+    "pitfalls": ["COP=T₂/(T₁−T₂)，T₂ 是低温热源、T₁ 是高温热源，均用 K；别与热机效率混淆。"]
+  },
+  {
+    "id": "physics-0273",
+    "name": "热泵性能系数",
+    "nameEn": "Coefficient of Performance of a Heat Pump",
+    "aliases": ["热泵性能系数", "Coefficient of Performance of a Heat Pump", "热泵制热系数"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\varepsilon_{\\text{hp}}=\\frac{T_1}{T_1-T_2}",
+    "displayMode": "block",
+    "description": "可逆热泵向高温热源供热时，性能系数等于高温热源温度除以两热源温差。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["T₁ > T₂，温度用热力学温标。"],
+    "variables": [
+      {
+        "symbol": "\\varepsilon",
+        "meaning": "热泵性能系数"
+      },
+      {
+        "symbol": "T_1",
+        "meaning": "高温热源温度"
+      },
+      {
+        "symbol": "T_2",
+        "meaning": "低温热源温度"
+      }
+    ],
+    "examples": ["热泵高温热源 T₁ = 300 K、低温热源 T₂ = 270 K，性能系数 ε = T₁/(T₁ − T₂) = 300/30 = 10。"],
+    "pitfalls": ["COP=Q放/W=T₁/(T₁−T₂)，与制冷系数形式不同；温度都用 K。"]
+  },
+  {
+    "id": "physics-0274",
+    "name": "最概然速率",
+    "nameEn": "Most Probable Speed",
+    "aliases": ["最概然速率", "Most Probable Speed", "气体分子最概然速率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "v_p=\\sqrt{\\frac{2RT}{M}}",
+    "displayMode": "block",
+    "description": "气体分子速率分布曲线上出现峰值的速率，称为最概然速率，M 为摩尔质量。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平衡态理想气体，M 为摩尔质量（kg/mol）。"],
+    "variables": [
+      {
+        "symbol": "v_p",
+        "meaning": "最概然速率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "M",
+        "meaning": "气体的摩尔质量"
+      }
+    ],
+    "examples": [
+      "氧气摩尔质量 M = 0.032 kg/mol，T = 300 K、R = 8.31 J/(mol·K)，最概然速率 v_p = √(2RT/M) ≈ 395 m/s。"
+    ],
+    "pitfalls": ["v_p=√(2RT/M)，M 用 kg/mol，别漏 2 或根号；与平均速率、方均根速率区分。"]
+  },
+  {
+    "id": "physics-0275",
+    "name": "平均速率",
+    "nameEn": "Mean Molecular Speed",
+    "aliases": ["平均速率", "Mean Molecular Speed", "气体分子平均速率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\bar{v}=\\sqrt{\\frac{8RT}{\\pi M}}",
+    "displayMode": "block",
+    "description": "麦克斯韦速率分布下所有分子速率的平均值。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平衡态理想气体。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "气体分子的平均速率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "M",
+        "meaning": "气体的摩尔质量"
+      }
+    ],
+    "examples": ["氧气分子在 300 K 时平均速率 v̄ = √(8RT/(πM)) ≈ 445 m/s。"],
+    "pitfalls": ["v̄=√(8RT/(πM))，M 是摩尔质量 kg/mol，别漏 8 或 π。"]
+  },
+  {
+    "id": "physics-0276",
+    "name": "方均根速率",
+    "nameEn": "Root-Mean-Square Speed",
+    "aliases": ["方均根速率", "Root-Mean-Square Speed", "气体分子方均根速率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "v_{\\text{rms}}=\\sqrt{\\frac{3RT}{M}}",
+    "displayMode": "block",
+    "description": "气体分子速率平方的平均值再开方，与分子平均平动动能直接相关。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平衡态理想气体。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "气体分子的方均根速率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "M",
+        "meaning": "气体的摩尔质量"
+      }
+    ],
+    "examples": [
+      "氧气摩尔质量 M = 0.032 kg/mol，T = 300 K、R = 8.31 J/(mol·K)，方均根速率 v_rms = √(3RT/M) ≈ 483 m/s。"
+    ],
+    "pitfalls": ["v_rms=√(3RT/M)，M 用 kg/mol，别漏 3 或根号。"]
+  },
+  {
+    "id": "physics-0277",
+    "name": "平均自由程",
+    "nameEn": "Mean Free Path",
+    "aliases": ["平均自由程", "Mean Free Path", "分子平均自由程"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\bar{\\lambda}=\\frac{kT}{\\sqrt{2}\\pi d^2 p}",
+    "displayMode": "block",
+    "description": "气体分子在两次连续碰撞之间平均走过的距离，与温度成正比、与压强和分子直径平方成反比。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体近似，d 为分子有效直径。"],
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "分子平均自由程"
+      },
+      {
+        "symbol": "k",
+        "meaning": "玻尔兹曼常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "d",
+        "meaning": "分子有效直径"
+      },
+      {
+        "symbol": "p",
+        "meaning": "气体压强"
+      }
+    ],
+    "examples": [
+      "气体分子数密度 n = 2.5×10²⁵ m⁻³、分子直径 d = 3×10⁻¹⁰ m，平均自由程 λ = 1/(√2 π d²n) ≈ 1.0×10⁻⁷ m。"
+    ],
+    "pitfalls": ["λ=1/(√2 πd²n)，n 是分子数密度、d 是分子直径；别漏 √2 或直径平方。"]
+  },
+  {
+    "id": "physics-0278",
+    "name": "范德瓦耳斯方程",
+    "nameEn": "van der Waals Equation",
+    "aliases": ["范德瓦耳斯方程", "van der Waals Equation", "实际气体状态方程"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\left(p+\\frac{an^2}{V^2}\\right)(V-nb)=nRT",
+    "displayMode": "block",
+    "description": "考虑分子间引力和分子自身体积后，实际气体的状态方程由范德瓦耳斯方程修正。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为物质的量，a、b 为与气体种类有关的常数。"],
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "气体压强"
+      },
+      {
+        "symbol": "a",
+        "meaning": "范德瓦耳斯常量 a"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量"
+      },
+      {
+        "symbol": "V",
+        "meaning": "气体体积"
+      },
+      {
+        "symbol": "b",
+        "meaning": "范德瓦耳斯常量 b"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "examples": ["1 mol 实际气体满足 (p + a/V²)(V − b) = RT，需修正分子间引力和分子体积。"],
+    "pitfalls": ["（p+an²/V²)(V−nb)=nRT，a、b 是物质常数；注意 n、V 的方次和修正项方向。"]
+  },
+  {
+    "id": "physics-0279",
+    "name": "热力学基本方程",
+    "nameEn": "Fundamental Thermodynamic Relation",
+    "aliases": ["热力学基本方程", "Fundamental Thermodynamic Relation", "热力学基本关系式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "dU=T\\,dS-p\\,dV",
+    "displayMode": "block",
+    "description": "封闭系统在可逆过程中内能变化等于温度乘熵变减去压强乘体积变化。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["封闭系统，可逆过程，组成不变。"],
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "内能"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "S",
+        "meaning": "熵"
+      },
+      {
+        "symbol": "p",
+        "meaning": "压强"
+      },
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      }
+    ],
+    "examples": ["dU = TdS − pdV；可逆过程中内能变化由熵变与体积功共同决定。"],
+    "pitfalls": ["热力学基本方程 dU=T dS−p dV 适用于封闭系统可逆过程且组成不变；注意 T dS 与 −p dV 的符号。"]
+  },
+  {
+    "id": "physics-0280",
+    "name": "斯特藩-玻尔兹曼定律",
+    "nameEn": "Stefan-Boltzmann Law",
+    "aliases": ["斯特藩-玻尔兹曼定律", "Stefan-Boltzmann Law", "黑体辐射功率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "P=\\varepsilon\\sigma AT^4",
+    "displayMode": "block",
+    "description": "黑体或实际物体单位时间辐射的总能量与表面积、发射率及热力学温度的四次方成正比。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ε 为发射率（黑体为 1），σ 为斯特藩-玻尔兹曼常量。"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "物体辐射的总功率"
+      },
+      {
+        "symbol": "\\varepsilon",
+        "meaning": "物体的发射率"
+      },
+      {
+        "symbol": "\\sigma",
+        "meaning": "斯特藩-玻尔兹曼常量"
+      },
+      {
+        "symbol": "A",
+        "meaning": "辐射表面积"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      }
+    ],
+    "examples": ["黑体温度 T = 1000 K、σ = 5.67×10⁻⁸ W/(m²·K⁴)，辐射出射度 M = σT⁴ ≈ 5.67×10⁴ W/m²。"],
+    "pitfalls": ["P=εσAT⁴，T 用 K，四次方和面积 A 不要漏；黑体 ε=1。"]
+  },
+  {
+    "id": "physics-0281",
+    "name": "维恩位移定律",
+    "nameEn": "Wien's Displacement Law",
+    "aliases": ["维恩位移定律", "Wien's Displacement Law", "维恩定律"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "thermodynamics",
+    "tags": ["热学", "大学", "物理"],
+    "latex": "\\lambda_{\\max}T=b",
+    "displayMode": "block",
+    "description": "黑体辐射光谱中辐射最强的波长与热力学温度成反比，二者乘积为常数 b。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["T 为热力学温度，b ≈ 2.898×10⁻³ m·K。"],
+    "variables": [
+      {
+        "symbol": "\\lambda_{\\max}",
+        "meaning": "单色辐射本领最大时的波长"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "b",
+        "meaning": "维恩位移常量"
+      }
+    ],
+    "examples": ["黑体温度 T = 5000 K 时辐射峰值波长 λ_max = b/T = 2.898×10⁻³/5000 ≈ 5.80×10⁻⁷ m = 580 nm。"],
+    "pitfalls": ["λ_max T=b，T 用 K，峰值波长与温度成反比；别把 b 的常数或方向写错。"]
+  }
+]

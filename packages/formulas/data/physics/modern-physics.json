@@ -1,0 +1,1262 @@
+[
+  {
+    "id": "physics-0115",
+    "name": "质能方程",
+    "nameEn": "Mass-Energy Equivalence",
+    "aliases": ["质能方程", "Mass-Energy Equivalence"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E = mc^2",
+    "displayMode": "inline",
+    "description": "质能方程是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "能量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "conditions": [
+      "适用于静止质量为 m 的物体，E 为总能量；c 为真空中的光速，质量亏损时释放的能量为 ΔE = Δmc²。"
+    ],
+    "examples": ["1 g 质量对应的能量 E = mc² = 1×10⁻³×(3×10⁸)² = 9×10¹³ J。"],
+    "pitfalls": ["E=mc² 中 m 用 kg、c 为真空中光速；动能与静能不同，别漏 c²。"]
+  },
+  {
+    "id": "physics-0116",
+    "name": "光子能量公式",
+    "nameEn": "Photon Energy",
+    "aliases": ["光子能量公式", "Photon Energy"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E = h\\nu",
+    "displayMode": "inline",
+    "description": "光子能量公式是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "能量"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\nu",
+        "meaning": "频率"
+      }
+    ],
+    "conditions": ["适用于光子；h 为普朗克常量，ν 为光的频率；也可写为 E = hc/λ。"],
+    "examples": ["波长 500 nm 的光子能量 E = hc/λ ≈ 3.97×10⁻¹⁹ J ≈ 2.48 eV。"],
+    "pitfalls": ["E=hν=hc/λ，ν 是频率不是波长；波长越大光子能量越小。"]
+  },
+  {
+    "id": "physics-0117",
+    "name": "光电效应方程",
+    "nameEn": "Photoelectric Equation",
+    "aliases": ["光电效应方程", "Photoelectric Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E_k = h\\nu - W_0",
+    "displayMode": "inline",
+    "description": "光电效应方程是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_{k}",
+        "meaning": "动能"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\nu",
+        "meaning": "频率"
+      },
+      {
+        "symbol": "W_{0}",
+        "meaning": "逸出功"
+      }
+    ],
+    "conditions": [
+      "适用于光电效应；E_k 为光电子最大初动能，W₀ 为金属逸出功，ν 为入射光频率；需 ν > 逸出极限频率。"
+    ],
+    "examples": [
+      "用波长 400 nm 的光照射逸出功 2.0 eV 的金属，光子能量 E ≈ 3.1 eV，最大初动能 E_k ≈ 1.1 eV。"
+    ],
+    "pitfalls": ["E_kmax=hν−W₀，E_kmax 是最大初动能，W₀ 是逸出功；截止电压满足 eU_c=E_kmax。"]
+  },
+  {
+    "id": "physics-0118",
+    "name": "德布罗意波长公式",
+    "nameEn": "de Broglie Wavelength",
+    "aliases": ["德布罗意波长公式", "de Broglie Wavelength"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\lambda = \\frac{h}{p}",
+    "displayMode": "block",
+    "description": "德布罗意波长公式是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "p",
+        "meaning": "动量"
+      }
+    ],
+    "conditions": ["适用于所有微观粒子；λ 为物质波波长，h 为普朗克常量，p 为粒子动量。"],
+    "examples": ["电子质量 9.1×10⁻³¹ kg、速度 1×10⁶ m/s，其德布罗意波长 λ = h/(mv) ≈ 0.73 nm。"],
+    "pitfalls": ["λ=h/p，p=mv 是动量；宏观物体波长极小，别漏 h 或把频率当动量。"]
+  },
+  {
+    "id": "physics-0119",
+    "name": "不确定性原理",
+    "nameEn": "Heisenberg Uncertainty Principle",
+    "aliases": ["不确定性原理", "Heisenberg Uncertainty Principle"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\Delta x \\Delta p \\geq \\frac{\\hbar}{2}",
+    "displayMode": "block",
+    "description": "不确定性原理是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta x",
+        "meaning": "位置的不确定量"
+      },
+      {
+        "symbol": "\\Delta p",
+        "meaning": "动量的不确定量"
+      }
+    ],
+    "conditions": ["适用于微观粒子；Δx、Δp 分别为位置和动量的不确定量，ℏ = h/(2π)，极限情形为 ≥ ℏ/2。"],
+    "examples": ["电子位置不确定量 Δx = 1×10⁻¹⁰ m，由 Δx·Δp ≥ h/(4π) 得动量不确定量 Δp ≥ 5.3×10⁻²⁵ kg·m/s。"],
+    "pitfalls": ["Δx·Δp≥ħ/2，ħ=h/(2π)；位置与动量不能同时精确确定，别漏 ħ。"]
+  },
+  {
+    "id": "physics-0120",
+    "name": "薛定谔方程",
+    "nameEn": "Schrödinger Equation",
+    "aliases": ["薛定谔方程", "Schrödinger Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "i\\hbar\\frac{\\partial\\psi}{\\partial t} = H\\psi",
+    "displayMode": "block",
+    "description": "薛定谔方程是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      },
+      {
+        "symbol": "\\psi",
+        "meaning": "波函数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "H",
+        "meaning": "哈密顿算符"
+      }
+    ],
+    "conditions": ["适用于非相对论量子力学；i 为虚数单位，ℏ 为约化普朗克常量，ψ 为波函数，H 为哈密顿算符。"],
+    "examples": ["一维无限深势阱中粒子能量 Eₙ = n²h²/(8mL²)，|ψ(x)|² 表示粒子在 x 处出现的概率密度。"],
+    "pitfalls": ["解给出波函数 ψ，|ψ|² 表示概率密度；势场形式决定能级，不能随意套自由粒子。"]
+  },
+  {
+    "id": "physics-0121",
+    "name": "氢原子能级公式",
+    "nameEn": "Hydrogen Energy Levels",
+    "aliases": ["氢原子能级公式", "Hydrogen Energy Levels"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E_n = -\\frac{13.6}{n^2}\\ \\text{eV}",
+    "displayMode": "block",
+    "description": "氢原子能级公式是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_{n}",
+        "meaning": "第 n 个能级能量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "量子数或正整数"
+      }
+    ],
+    "conditions": ["适用于氢原子或类氢离子；n 为主量子数（n = 1, 2, 3, …），公式结果为电子能级（单位 eV）。"],
+    "examples": ["氢原子能级 Eₙ = −13.6/n² eV；n = 2 时 E₂ = −3.4 eV。"],
+    "pitfalls": ["Eₙ=−13.6 eV/n²，基态能量为负且 n 从 1 开始；能级差决定光子频率。"]
+  },
+  {
+    "id": "physics-0122",
+    "name": "玻尔频率条件",
+    "nameEn": "Bohr Frequency Condition",
+    "aliases": ["玻尔频率条件", "Bohr Frequency Condition"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "h\\nu = E_m - E_n",
+    "displayMode": "inline",
+    "description": "玻尔频率条件是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\nu",
+        "meaning": "频率"
+      },
+      {
+        "symbol": "E_{m}",
+        "meaning": "光子能量或激发态能量"
+      },
+      {
+        "symbol": "E_{n}",
+        "meaning": "第 n 个能级能量"
+      }
+    ],
+    "conditions": [
+      "适用于氢原子能级跃迁；hν 为光子能量，E_m、E_n 分别为跃迁前后能级，需满足 E_m > E_n 时光子发射。"
+    ],
+    "examples": ["氢原子从 n = 3 跃迁到 n = 2，辐射光子能量 hν = E₃ − E₂ ≈ 1.89 eV。"],
+    "pitfalls": ["hν=|E_m−E_n|，吸收或发射光子能量等于能级差；别漏 h 或把能级差符号写反。"]
+  },
+  {
+    "id": "physics-0123",
+    "name": "放射性衰变定律",
+    "nameEn": "Radioactive Decay Law",
+    "aliases": ["放射性衰变定律", "Radioactive Decay Law"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "N = N_0 e^{-\\lambda t}",
+    "displayMode": "inline",
+    "description": "放射性衰变定律是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "粒子数或核子数"
+      },
+      {
+        "symbol": "N_{0}",
+        "meaning": "初始粒子数"
+      },
+      {
+        "symbol": "e",
+        "meaning": "电子电荷量或自然常数"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于大量放射性核的统计衰变规律；N₀ 为初始核数，λ 为衰变常量，t 为经过时间。"],
+    "examples": ["某放射性核素半衰期 T = 5 天，经过 15 天（3 个半衰期）后剩余质量为原来的 (1/2)³ = 1/8。"],
+    "pitfalls": ["N=N₀e^{−λt}，λ 是衰变常数、t 单位要匹配；半衰期 T½=ln2/λ。"]
+  },
+  {
+    "id": "physics-0124",
+    "name": "半衰期公式",
+    "nameEn": "Half-Life Formula",
+    "aliases": ["半衰期公式", "Half-Life Formula"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "T_{1/2} = \\frac{\\ln 2}{\\lambda}",
+    "displayMode": "block",
+    "description": "半衰期公式是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T_{1/2}",
+        "meaning": "放射性元素的半衰期"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "衰变常量"
+      }
+    ],
+    "conditions": [
+      "适用于放射性同位素的统计衰变；T_{1/2} 为半衰期，λ 为衰变常量，与温度、压强等外界条件无关。"
+    ],
+    "examples": ["取衰变常数 λ = 0.1 s⁻¹，则半衰期 T₁/₂ = ln2/λ ≈ 0.693/0.1 = 6.93 s。"],
+    "pitfalls": ["T½=ln2/λ，是大量原子核的统计规律；半衰期与温度、压强无关。"]
+  },
+  {
+    "id": "physics-0125",
+    "name": "康普顿波长偏移",
+    "nameEn": "Compton Shift",
+    "aliases": ["康普顿波长偏移", "Compton Shift"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\Delta\\lambda = \\frac{h}{mc}(1 - \\cos\\theta)",
+    "displayMode": "block",
+    "description": "康普顿波长偏移是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta\\lambda",
+        "meaning": "康普顿波长偏移量"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "电子的静止质量"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "散射角"
+      }
+    ],
+    "conditions": ["适用于 X 射线或 γ 射线与静止自由电子的康普顿散射；θ 为散射角，m 为电子静止质量。"],
+    "examples": [
+      "波长 0.01 nm 的 X 射线发生 90° 康普顿散射，波长偏移 Δλ = h/(m_e c)(1−cos90°) ≈ 2.43×10⁻¹² m。"
+    ],
+    "pitfalls": ["Δλ=λ_C(1−cosθ)，θ 是散射角；散射后波长变长，别漏 λ_C。"]
+  },
+  {
+    "id": "physics-0126",
+    "name": "相对论长度收缩",
+    "nameEn": "Length Contraction",
+    "aliases": ["相对论长度收缩", "Length Contraction"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "L = L_0\\sqrt{1 - \\frac{v^2}{c^2}}",
+    "displayMode": "block",
+    "description": "相对论长度收缩是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "角动量或长度"
+      },
+      {
+        "symbol": "L_{0}",
+        "meaning": "固有长度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "conditions": ["适用于相对论性长度收缩；L₀ 为固有长度，v 为相对运动速度，v 远小于 c 时退化为 L ≈ L₀。"],
+    "examples": ["静止长度 1 m 的尺子以 0.6c 运动，观察者测得长度 L = L₀√(1−v²/c²) = 0.8 m。"],
+    "pitfalls": ["L=L₀√(1−v²/c²)，L₀ 是静止长度，只有沿运动方向收缩；v≪c 时近似不变。"]
+  },
+  {
+    "id": "physics-0127",
+    "name": "相对论时间膨胀",
+    "nameEn": "Time Dilation",
+    "aliases": ["相对论时间膨胀", "Time Dilation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\Delta t = \\frac{\\Delta t_0}{\\sqrt{1 - \\frac{v^2}{c^2}}}",
+    "displayMode": "block",
+    "description": "相对论时间膨胀是近代物理中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta t",
+        "meaning": "运动参考系中测得的时间间隔"
+      },
+      {
+        "symbol": "\\Delta t_0",
+        "meaning": "固有时间间隔"
+      },
+      {
+        "symbol": "t_0",
+        "meaning": "固有时间间隔"
+      },
+      {
+        "symbol": "v",
+        "meaning": "相对运动速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "conditions": ["适用于相对论性时间膨胀；Δt₀ 为固有时间间隔，v 为相对运动速度，v 必须小于 c。"],
+    "examples": [
+      "固有时间间隔 Δt₀ = 1 s，物体以 v = 0.6c 运动，则 γ = 1.25，地面测得时间间隔 Δt = γΔt₀ = 1.25 s。"
+    ],
+    "pitfalls": ["Δt=γΔt₀，Δt₀ 是固有时间（同一地点测得），γ>1；运动时钟变慢。"]
+  },
+  {
+    "id": "physics-0216",
+    "name": "光子动量",
+    "nameEn": "Momentum of a Photon",
+    "aliases": ["光子动量", "Momentum of a Photon", "光子动量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "p=\\frac{h}{\\lambda}",
+    "displayMode": "block",
+    "description": "光子的动量等于普朗克常量除以波长，也可写为 hν/c。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["h 为普朗克常量，λ 为真空中的波长。"],
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "动量"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      }
+    ],
+    "examples": ["波长 500 nm 的光子动量 p = h/λ ≈ 1.33×10⁻²⁷ kg·m/s。"],
+    "pitfalls": ["p=h/λ=E/c，光子动量与波长成反比，静质量为零；别把 p 与能量混淆。"]
+  },
+  {
+    "id": "physics-0217",
+    "name": "能量量子化",
+    "nameEn": "Energy Quantization",
+    "aliases": ["能量量子化", "Energy Quantization", "普朗克能量子假说"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E=nh\\nu",
+    "displayMode": "block",
+    "description": "微观振子的能量只能取分立的数值，等于整数倍的能量子 hν。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n = 1, 2, 3, …，ν 为振动频率。"],
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "能量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "量子数或正整数"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\nu",
+        "meaning": "频率"
+      }
+    ],
+    "examples": ["频率 ν = 5×10¹⁴ Hz 的光子能量 E = hν ≈ 3.32×10⁻¹⁹ J。"],
+    "pitfalls": ["E=n hν，n 为正整数；能量取分立值，别与连续谱混淆。"]
+  },
+  {
+    "id": "physics-0218",
+    "name": "玻尔角动量量子化",
+    "nameEn": "Bohr Quantization of Angular Momentum",
+    "aliases": ["玻尔角动量量子化", "Bohr Quantization of Angular Momentum", "角动量量子化条件"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "L=n\\frac{h}{2\\pi}=n\\hbar",
+    "displayMode": "block",
+    "description": "氢原子中电子绕核运动的角动量只能取 ħ 的整数倍，这是玻尔理论的基本假设之一。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n = 1, 2, 3, …，ħ = h/(2π)。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "电子的角动量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "量子数"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      }
+    ],
+    "examples": ["电子处于 n = 1 轨道时角动量 L = nh/(2π) ≈ 1.055×10⁻³⁴ J·s。"],
+    "pitfalls": ["L=nh/(2π)，n=1,2,…；注意 h 与 ħ 的区别，别漏 2π。"]
+  },
+  {
+    "id": "physics-0219",
+    "name": "氢原子轨道半径",
+    "nameEn": "Bohr Radius of Hydrogen",
+    "aliases": ["氢原子轨道半径", "Bohr Radius of Hydrogen", "玻尔半径公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "r_n=n^2a_0",
+    "displayMode": "block",
+    "description": "氢原子中第 n 条玻尔轨道半径为基态半径 a₀ 的 n² 倍，a₀ ≈ 0.053 nm。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["氢原子或类氢离子（需考虑核电荷数修正），n = 1, 2, 3, …。"],
+    "variables": [
+      {
+        "symbol": "r_n",
+        "meaning": "第 n 个轨道半径"
+      },
+      {
+        "symbol": "n",
+        "meaning": "量子数"
+      },
+      {
+        "symbol": "a_0",
+        "meaning": "玻尔半径"
+      }
+    ],
+    "examples": ["取 n = 3、a₀ = 1，由「氢原子轨道半径」得 rₙ = 9。"],
+    "pitfalls": ["rₙ=n²a₀，a₀ 是玻尔半径，n 取正整数；别漏平方。"]
+  },
+  {
+    "id": "physics-0220",
+    "name": "里德伯公式",
+    "nameEn": "Rydberg Formula",
+    "aliases": ["里德伯公式", "Rydberg Formula", "氢原子光谱公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\frac{1}{\\lambda}=R\\left(\\frac{1}{n_1^2}-\\frac{1}{n_2^2}\\right)",
+    "displayMode": "block",
+    "description": "氢原子光谱谱线波长的倒数可表示为里德伯常量与两个整数平方倒数之差的乘积。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n₂ > n₁，均为正整数；R ≈ 1.097×10⁷ m⁻¹。"],
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "跃迁辐射的波长"
+      },
+      {
+        "symbol": "R",
+        "meaning": "里德伯常量"
+      },
+      {
+        "symbol": "n_1",
+        "meaning": "低能级量子数"
+      },
+      {
+        "symbol": "n_2",
+        "meaning": "高能级量子数"
+      }
+    ],
+    "examples": ["氢原子巴尔末系 n = 3 → 2 时波数 ν̃ = R_H(1/2² − 1/3²) ≈ 1.52×10⁶ m⁻¹。"],
+    "pitfalls": ["1/λ=R(1/n₁²−1/n₂²)，n₂>n₁ 且为正整数；波长与波数不要写反。"]
+  },
+  {
+    "id": "physics-0221",
+    "name": "巴尔末线系波长",
+    "nameEn": "Balmer Series Wavelength",
+    "aliases": ["巴尔末线系波长", "Balmer Series Wavelength", "巴尔末公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\frac{1}{\\lambda}=R_H\\left(\\frac{1}{4}-\\frac{1}{n^2}\\right)",
+    "displayMode": "block",
+    "description": "氢原子电子从高能级跃迁到 n = 2 能级时辐射出的谱线属于可见光区的巴尔末线系。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n = 3, 4, 5, …；R_H 为氢的里德伯常量。"],
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "巴尔末线系辐射波长"
+      },
+      {
+        "symbol": "R_H",
+        "meaning": "里德伯常量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "高能级量子数（n>2）"
+      }
+    ],
+    "examples": ["巴尔末线系最长波长对应 n = 3 → 2，λ = 1/[R_H(1/2² − 1/3²)] ≈ 656 nm。"],
+    "pitfalls": ["巴尔末系对应 n₁=2、n₂=3,4,5…；别把 n₁ 写成 1，位于可见光区。"]
+  },
+  {
+    "id": "physics-0222",
+    "name": "质能方程与结合能",
+    "nameEn": "Mass Defect and Binding Energy",
+    "aliases": ["质能方程与结合能", "Mass Defect and Binding Energy", "结合能公式", "质量亏损公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E_b=\\Delta m c^2",
+    "displayMode": "block",
+    "description": "原子核的结合能等于核子结合成核时质量亏损 Δm 乘以真空中光速的平方。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Δm 为自由核子总质量与原子核质量之差。"],
+    "variables": [
+      {
+        "symbol": "E_b",
+        "meaning": "核的结合能"
+      },
+      {
+        "symbol": "\\Delta m",
+        "meaning": "质量亏损"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "examples": ["氘核质量亏损 Δm ≈ 0.00239 u，结合能 E = Δmc² ≈ 2.23 MeV。"],
+    "pitfalls": ["ΔE=Δm c²，Δm 是质量亏损；1 u 对应约 931.5 MeV，单位换算不要漏。"]
+  },
+  {
+    "id": "physics-0223",
+    "name": "原子核半径公式",
+    "nameEn": "Nuclear Radius Formula",
+    "aliases": ["原子核半径公式", "Nuclear Radius Formula", "核半径经验公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "R=r_0A^{\\frac{1}{3}}",
+    "displayMode": "block",
+    "description": "原子核的半径近似与核子数 A 的三分之一次方成正比，r₀ 约为 1.2 fm。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为质量数；适用于中等及重核的近似估算。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "原子核半径"
+      },
+      {
+        "symbol": "r_0",
+        "meaning": "核半径常量"
+      },
+      {
+        "symbol": "A",
+        "meaning": "质量数"
+      }
+    ],
+    "examples": ["取核半径常量 r₀ = 1.2 fm、质量数 A = 8，则原子核半径 R = 1.2×8^(1/3) = 2.4 fm。"],
+    "pitfalls": ["R=R₀A^{1/3}，A 是质量数，开三次方；别把 A 当成电荷数。"]
+  },
+  {
+    "id": "physics-0224",
+    "name": "比结合能",
+    "nameEn": "Binding Energy per Nucleon",
+    "aliases": ["比结合能", "Binding Energy per Nucleon", "平均结合能"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\bar{E}_b=\\frac{E_b}{A}",
+    "displayMode": "block",
+    "description": "原子核的结合能除以核子数 A 得到比结合能，反映原子核的稳定程度。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为质量数。"],
+    "variables": [
+      {
+        "symbol": "\\bar{E}_b",
+        "meaning": "比结合能"
+      },
+      {
+        "symbol": "E_b",
+        "meaning": "原子核的结合能"
+      },
+      {
+        "symbol": "A",
+        "meaning": "核子数（质量数）"
+      }
+    ],
+    "examples": [
+      "氦核 ⁴He 的结合能 E_b = 28.3 MeV、核子数 A = 4，则比结合能 E_b/A = 28.3/4 ≈ 7.08 MeV/核子。"
+    ],
+    "pitfalls": ["比结合能=结合能/核子数，越大原子核越稳定；不能只看总结合能。"]
+  },
+  {
+    "id": "physics-0225",
+    "name": "放射性活度",
+    "nameEn": "Radioactive Activity",
+    "aliases": ["放射性活度", "Radioactive Activity", "放射活度公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "A=\\lambda N",
+    "displayMode": "block",
+    "description": "放射源单位时间发生衰变的原子核数等于衰变常量与当前未衰变核数 N 的乘积。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["λ 为衰变常量；单位为贝可勒尔（Bq）。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "质量数或面积"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      },
+      {
+        "symbol": "N",
+        "meaning": "粒子数或核子数"
+      }
+    ],
+    "examples": ["取 λ = 2、N = 4，由「放射性活度」得 A = 8。"],
+    "pitfalls": ["A=λN，N 是当前未衰变核数、λ 是衰变常数；单位 Bq 表示每秒衰变数。"]
+  },
+  {
+    "id": "physics-0226",
+    "name": "放射性平均寿命",
+    "nameEn": "Mean Lifetime of Radioactive Decay",
+    "aliases": ["放射性平均寿命", "Mean Lifetime of Radioactive Decay", "平均寿命公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\tau=\\frac{1}{\\lambda}=\\frac{T_{1/2}}{\\ln 2}",
+    "displayMode": "block",
+    "description": "放射性原子核的平均寿命等于衰变常量的倒数，约等于半衰期的 1.44 倍。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["λ 为衰变常量，T₁/₂ 为半衰期。"],
+    "variables": [
+      {
+        "symbol": "\\tau",
+        "meaning": "放射性核的平均寿命"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "衰变常量"
+      },
+      {
+        "symbol": "T_{1/2}",
+        "meaning": "半衰期"
+      }
+    ],
+    "examples": ["某放射性核素衰变常数 λ = 0.1 s⁻¹，平均寿命 τ = 1/λ = 10 s，半衰期 T₁/₂ = ln2/λ ≈ 6.93 s。"],
+    "pitfalls": ["τ=1/λ=T½/ln2，平均寿命大于半衰期；别把两者混用。"]
+  },
+  {
+    "id": "physics-0227",
+    "name": "碳-14 测年公式",
+    "nameEn": "Carbon-14 Dating Formula",
+    "aliases": ["碳-14 测年公式", "Carbon-14 Dating Formula", "放射性测年公式", "碳十四测年"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "t=\\frac{T_{1/2}}{\\ln 2}\\ln\\frac{N_0}{N}",
+    "displayMode": "block",
+    "description": "利用碳-14 的半衰期和样品中剩余碳-14 与初始含量之比，可估算生物遗骸的年代。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["样品封闭后碳-14 无交换；T₁/₂ 为碳-14 半衰期，N₀ 为初始含量。"],
+    "variables": [
+      {
+        "symbol": "t",
+        "meaning": "样品的年龄"
+      },
+      {
+        "symbol": "T_{1/2}",
+        "meaning": "碳-14 的半衰期"
+      },
+      {
+        "symbol": "N_0",
+        "meaning": "初始碳-14 原子数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "剩余碳-14 原子数"
+      }
+    ],
+    "examples": [
+      "碳-14 半衰期 T₁/₂ = 5730 年，测得样品剩余碳-14 为初始量的 1/4，则 t = (5730/ln2)×ln4 ≈ 11460 年。"
+    ],
+    "pitfalls": ["t=ln(N₀/N)/λ，需假定死亡后与外界碳交换停止且初始比率已知；λ=ln2/T½。"]
+  },
+  {
+    "id": "physics-0228",
+    "name": "核反应守恒定律",
+    "nameEn": "Conservation Laws in Nuclear Reactions",
+    "aliases": ["核反应守恒定律", "Conservation Laws in Nuclear Reactions", "核反应配平"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "A_1+A_2=A_3+A_4,\\quad Z_1+Z_2=Z_3+Z_4",
+    "displayMode": "block",
+    "description": "核反应前后质量数与电荷数（质子数）分别守恒，是配平核反应方程的依据。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["反应前后质量数和电荷数分别相等；质量亏损对应能量释放。"],
+    "variables": [
+      {
+        "symbol": "A_1, A_2",
+        "meaning": "反应前两粒子的质量数"
+      },
+      {
+        "symbol": "A_3, A_4",
+        "meaning": "反应后两粒子的质量数"
+      },
+      {
+        "symbol": "Z_1, Z_2",
+        "meaning": "反应前两粒子的电荷数"
+      },
+      {
+        "symbol": "Z_3, Z_4",
+        "meaning": "反应后两粒子的电荷数"
+      }
+    ],
+    "examples": [
+      "核反应中质量数守恒、电荷数守恒；如 ²³⁵U + n → ¹⁴¹Ba + ⁹²Kr + 3n 两边质量数和电荷数均守恒。"
+    ],
+    "pitfalls": ["核反应方程要同时满足质量数守恒和电荷数守恒，能量、动量也守恒；配平时别漏粒子。"]
+  },
+  {
+    "id": "physics-0229",
+    "name": "相对论质速关系",
+    "nameEn": "Relativistic Mass-Velocity Relation",
+    "aliases": ["相对论质速关系", "Relativistic Mass-Velocity Relation", "质速关系"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "m=\\frac{m_0}{\\sqrt{1-\\frac{v^2}{c^2}}}",
+    "displayMode": "block",
+    "description": "物体以速度 v 运动时的相对论质量等于静止质量 m₀ 除以洛伦兹因子。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v < c；m₀ 为静止质量。"],
+    "variables": [
+      {
+        "symbol": "m",
+        "meaning": "相对论质量"
+      },
+      {
+        "symbol": "m_0",
+        "meaning": "静止质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "物体速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "examples": ["物体静止质量 m₀ = 2 kg，以 v = 0.6c 运动时 γ = 1.25，相对论质量 m = γm₀ = 2.5 kg。"],
+    "pitfalls": ["m=m₀/√(1−v²/c²)，v 接近 c 时质量增大；v 不能达到或超过 c，m₀ 是静质量。"]
+  },
+  {
+    "id": "physics-0230",
+    "name": "相对论动量",
+    "nameEn": "Relativistic Momentum",
+    "aliases": ["相对论动量", "Relativistic Momentum", "相对论动量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "p=\\frac{m_0v}{\\sqrt{1-\\frac{v^2}{c^2}}}",
+    "displayMode": "block",
+    "description": "相对论动量等于静止质量乘速度再乘洛伦兹因子。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v < c。"],
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "相对论动量"
+      },
+      {
+        "symbol": "m_0",
+        "meaning": "静止质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "物体速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "examples": [
+      "物体静止质量 m₀ = 2 kg，以 v = 0.6c = 1.8×10⁸ m/s 运动，相对论动量 p = γm₀v = 1.25×2×1.8×10⁸ = 4.5×10⁸ kg·m/s。"
+    ],
+    "pitfalls": ["p=γm₀v=mv，高速时不能直接用 p=m₀v；别漏洛伦兹因子 γ。"]
+  },
+  {
+    "id": "physics-0231",
+    "name": "相对论动能",
+    "nameEn": "Relativistic Kinetic Energy",
+    "aliases": ["相对论动能", "Relativistic Kinetic Energy", "相对论动能公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E_k=\\left(\\frac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}-1\\right)m_0c^2",
+    "displayMode": "block",
+    "description": "相对论动能等于总能量减静止能量，低速时近似为 1/2 m₀v²。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v < c；v ≪ c 时退化为经典动能。"],
+    "variables": [
+      {
+        "symbol": "E_k",
+        "meaning": "相对论动能"
+      },
+      {
+        "symbol": "v",
+        "meaning": "物体速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      },
+      {
+        "symbol": "m_0",
+        "meaning": "静止质量"
+      }
+    ],
+    "examples": [
+      "物体静止质量 m₀ = 1 kg，以 v = 0.6c 运动（γ = 1.25），相对论动能 Eₖ = (γ − 1)m₀c² = 0.25×9×10¹⁶ = 2.25×10¹⁶ J。"
+    ],
+    "pitfalls": ["E_k=(γ−1)m₀c²，总能量 E=γm₀c²；别漏减去静能 m₀c²。"]
+  },
+  {
+    "id": "physics-0232",
+    "name": "洛伦兹因子",
+    "nameEn": "Lorentz Factor",
+    "aliases": ["洛伦兹因子", "Lorentz Factor", "洛伦兹因子公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\gamma=\\frac{1}{\\sqrt{1-\\frac{v^2}{c^2}}}",
+    "displayMode": "block",
+    "description": "洛伦兹因子描述高速运动中的时间膨胀、长度收缩与质量增加，速度越大因子越大。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v < c，γ ≥ 1。"],
+    "variables": [
+      {
+        "symbol": "\\gamma",
+        "meaning": "洛伦兹因子"
+      },
+      {
+        "symbol": "v",
+        "meaning": "物体速度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      }
+    ],
+    "examples": ["物体以 v = 0.6c 运动，则 v²/c² = 0.36，洛伦兹因子 γ = 1/√(1 − 0.36) = 1.25。"],
+    "pitfalls": ["γ=1/√(1−v²/c²)≥1，v=0 时为 1；v 必须小于 c。"]
+  },
+  {
+    "id": "physics-0233",
+    "name": "X 射线最短波长",
+    "nameEn": "Minimum Wavelength of X-rays",
+    "aliases": ["X 射线最短波长", "Minimum Wavelength of X-rays", "X射线截止波长"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\lambda_{\\min}=\\frac{hc}{eU}",
+    "displayMode": "block",
+    "description": "电子经加速电压 U 加速后撞击靶产生的 X 射线存在最短波长，对应电子动能全部转化为一个光子。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["U 为加速电压，e 为元电荷。"],
+    "variables": [
+      {
+        "symbol": "\\lambda_{\\min}",
+        "meaning": "X 射线的最短波长"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      },
+      {
+        "symbol": "e",
+        "meaning": "电子电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "加速电压"
+      }
+    ],
+    "examples": ["电子经 U = 30 kV 加速轰击靶，X 射线最短波长 λ_min = hc/(eU) ≈ 4.14×10⁻¹¹ m。"],
+    "pitfalls": ["λ_min=hc/(eU)，U 是加速电压；eU 是电子动能，别漏 hc 或 e。"]
+  },
+  {
+    "id": "physics-0234",
+    "name": "布拉格衍射公式",
+    "nameEn": "Bragg's Law",
+    "aliases": ["布拉格衍射公式", "Bragg's Law", "布拉格方程"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "2d\\sin\\theta=n\\lambda",
+    "displayMode": "block",
+    "description": "X 射线在晶体点阵面上发生衍射时，相邻晶面反射光干涉加强的条件由布拉格公式给出。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["d 为晶面间距，θ 为掠射角；n 为正整数。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "晶面间距"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "布拉格衍射角"
+      },
+      {
+        "symbol": "n",
+        "meaning": "衍射级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "X 射线波长"
+      }
+    ],
+    "examples": ["晶面间距 d = 0.2 nm、X 射线 λ = 0.1 nm，一级衍射 2d sinθ = λ，sinθ = 0.25，θ ≈ 14.5°。"],
+    "pitfalls": ["2d sinθ=kλ，θ 是掠射角（与晶面夹角），不是法线与晶面的其他夹角，别漏 2。"]
+  },
+  {
+    "id": "physics-0235",
+    "name": "光电效应截止频率",
+    "nameEn": "Threshold Frequency of Photoelectric Effect",
+    "aliases": ["光电效应截止频率", "Threshold Frequency of Photoelectric Effect", "红限频率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "\\nu_0=\\frac{W_0}{h}",
+    "displayMode": "block",
+    "description": "入射光频率必须大于截止频率 ν₀ 才能发生光电效应，ν₀ 等于逸出功除以普朗克常量。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["W₀ 为金属逸出功。"],
+    "variables": [
+      {
+        "symbol": "\\nu_0",
+        "meaning": "光电效应的截止频率"
+      },
+      {
+        "symbol": "W_0",
+        "meaning": "金属的逸出功"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      }
+    ],
+    "examples": ["金属逸出功 W₀ = 2.0 eV，截止频率 ν₀ = W₀/h ≈ 4.84×10¹⁴ Hz。"],
+    "pitfalls": ["ν₀=W₀/h，入射光频率需大于截止频率才能发生光电效应，与光强无关。"]
+  },
+  {
+    "id": "physics-0236",
+    "name": "一维无限深势阱能级",
+    "nameEn": "Energy Levels of a 1D Infinite Square Well",
+    "aliases": ["一维无限深势阱能级", "Energy Levels of a 1D Infinite Square Well", "无限深势阱能级公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "modern-physics",
+    "tags": ["近代物理", "大学", "物理"],
+    "latex": "E_n=\\frac{n^2h^2}{8mL^2}",
+    "displayMode": "block",
+    "description": "宽度为 L 的一维无限深势阱中粒子的能量只能取分立值，与 n² 成正比。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n = 1, 2, 3, …；m 为粒子质量，L 为势阱宽度。"],
+    "variables": [
+      {
+        "symbol": "E_n",
+        "meaning": "第 n 个能级的能量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "量子数"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      },
+      {
+        "symbol": "L",
+        "meaning": "势阱宽度"
+      }
+    ],
+    "examples": ["电子在宽度 L = 1 nm 的一维无限深势阱中，基态能量 E₁ = h²/(8mL²) ≈ 0.376 eV。"],
+    "pitfalls": ["Eₙ=n²h²/(8mL²)，n=1,2,…且 L 是势阱宽度；别漏平方或取 n=0。"]
+  }
+]

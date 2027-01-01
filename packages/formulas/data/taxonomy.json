@@ -1,0 +1,105 @@
+{
+  "subjects": [
+    { "slug": "math", "name": "数学", "nameEn": "Mathematics", "order": 1 },
+    { "slug": "physics", "name": "物理", "nameEn": "Physics", "order": 2 },
+    { "slug": "chemistry", "name": "化学", "nameEn": "Chemistry", "order": 3 },
+    { "slug": "biology", "name": "生物", "nameEn": "Biology", "order": 4 }
+  ],
+  "stages": [
+    { "slug": "primary", "name": "小学", "nameEn": "Primary", "order": 1 },
+    { "slug": "secondary", "name": "中学", "nameEn": "Secondary", "order": 2 },
+    { "slug": "university", "name": "大学", "nameEn": "University", "order": 3 }
+  ],
+  "categories": [
+    { "subject": "math", "slug": "algebra", "name": "代数", "nameEn": "Algebra", "order": 1 },
+    { "subject": "math", "slug": "geometry", "name": "几何", "nameEn": "Geometry", "order": 2 },
+    { "subject": "math", "slug": "trigonometry", "name": "三角", "nameEn": "Trigonometry", "order": 3 },
+    { "subject": "math", "slug": "calculus", "name": "微积分", "nameEn": "Calculus", "order": 4 },
+    {
+      "subject": "math",
+      "slug": "linear-algebra",
+      "name": "线性代数",
+      "nameEn": "Linear Algebra",
+      "order": 5
+    },
+    {
+      "subject": "math",
+      "slug": "probability-statistics",
+      "name": "概率统计",
+      "nameEn": "Probability & Statistics",
+      "order": 6
+    },
+    { "subject": "math", "slug": "sequences", "name": "数列", "nameEn": "Sequences", "order": 7 },
+    { "subject": "math", "slug": "sets-logic", "name": "集合与逻辑", "nameEn": "Sets & Logic", "order": 8 },
+    { "subject": "physics", "slug": "mechanics", "name": "力学", "nameEn": "Mechanics", "order": 1 },
+    {
+      "subject": "physics",
+      "slug": "thermodynamics",
+      "name": "热学",
+      "nameEn": "Thermodynamics",
+      "order": 2
+    },
+    {
+      "subject": "physics",
+      "slug": "electromagnetism",
+      "name": "电磁学",
+      "nameEn": "Electromagnetism",
+      "order": 3
+    },
+    { "subject": "physics", "slug": "optics", "name": "光学", "nameEn": "Optics", "order": 4 },
+    { "subject": "physics", "slug": "waves", "name": "振动与波", "nameEn": "Vibrations & Waves", "order": 5 },
+    {
+      "subject": "physics",
+      "slug": "modern-physics",
+      "name": "近代物理",
+      "nameEn": "Modern Physics",
+      "order": 6
+    },
+    {
+      "subject": "chemistry",
+      "slug": "reactions",
+      "name": "反应方程式",
+      "nameEn": "Reaction Equations",
+      "order": 1
+    },
+    {
+      "subject": "chemistry",
+      "slug": "inorganic",
+      "name": "无机化学",
+      "nameEn": "Inorganic Chemistry",
+      "order": 2
+    },
+    {
+      "subject": "chemistry",
+      "slug": "organic",
+      "name": "有机化学",
+      "nameEn": "Organic Chemistry",
+      "order": 3
+    },
+    {
+      "subject": "chemistry",
+      "slug": "physical-chemistry",
+      "name": "物理化学",
+      "nameEn": "Physical Chemistry",
+      "order": 4
+    },
+    {
+      "subject": "chemistry",
+      "slug": "analytical",
+      "name": "分析化学",
+      "nameEn": "Analytical Chemistry",
+      "order": 5
+    },
+    { "subject": "biology", "slug": "genetics", "name": "遗传学", "nameEn": "Genetics", "order": 1 },
+    {
+      "subject": "biology",
+      "slug": "cell-biochemistry",
+      "name": "细胞与生物化学",
+      "nameEn": "Cell & Biochemistry",
+      "order": 2
+    },
+    { "subject": "biology", "slug": "physiology", "name": "生理学", "nameEn": "Physiology", "order": 3 },
+    { "subject": "biology", "slug": "ecology", "name": "生态学", "nameEn": "Ecology", "order": 4 },
+    { "subject": "biology", "slug": "evolution", "name": "进化", "nameEn": "Evolution", "order": 5 }
+  ]
+}

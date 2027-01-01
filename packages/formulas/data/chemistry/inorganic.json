@@ -1,0 +1,2367 @@
+[
+  {
+    "id": "chemistry-0026",
+    "name": "水的化学式",
+    "nameEn": "Chemical Formula of Water",
+    "aliases": ["水的化学式", "Chemical Formula of Water"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{H2O}",
+    "displayMode": "inline",
+    "description": "水的化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2O",
+        "meaning": "水"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂O 的摩尔质量约为 18 g/mol，其中 O 约占 88.8%、H 约占 11.2%。"],
+    "pitfalls": [
+      "H₂O 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0027",
+    "name": "二氧化碳化学式",
+    "nameEn": "Chemical Formula of Carbon Dioxide",
+    "aliases": ["二氧化碳化学式", "Chemical Formula of Carbon Dioxide"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{CO2}",
+    "displayMode": "inline",
+    "description": "二氧化碳化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CO₂ 的摩尔质量约为 44 g/mol，其中 O 约占 72.7%、C 约占 27.3%。"],
+    "pitfalls": [
+      "CO₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0028",
+    "name": "硫酸化学式",
+    "nameEn": "Chemical Formula of Sulfuric Acid",
+    "aliases": ["硫酸化学式", "Chemical Formula of Sulfuric Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{H2SO4}",
+    "displayMode": "inline",
+    "description": "硫酸化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2SO4",
+        "meaning": "硫酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂SO₄ 的摩尔质量约为 98.1 g/mol，其中 O 约占 65.3%、S 约占 32.7%、H 约占 2.1%。"],
+    "pitfalls": [
+      "H₂SO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；强酸完全电离，注意可电离的 H⁺ 数目。"
+    ]
+  },
+  {
+    "id": "chemistry-0029",
+    "name": "硝酸化学式",
+    "nameEn": "Chemical Formula of Nitric Acid",
+    "aliases": ["硝酸化学式", "Chemical Formula of Nitric Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{HNO3}",
+    "displayMode": "inline",
+    "description": "硝酸化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HNO3",
+        "meaning": "硝酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["HNO₃ 的摩尔质量约为 63 g/mol，其中 O 约占 76.2%、N 约占 22.2%、H 约占 1.6%。"],
+    "pitfalls": [
+      "HNO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；强酸完全电离，注意可电离的 H⁺ 数目。"
+    ]
+  },
+  {
+    "id": "chemistry-0030",
+    "name": "盐酸化学式",
+    "nameEn": "Chemical Formula of Hydrochloric Acid",
+    "aliases": ["盐酸化学式", "Chemical Formula of Hydrochloric Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{HCl}",
+    "displayMode": "inline",
+    "description": "盐酸化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）"
+      }
+    ],
+    "conditions": ["HCl 是氯化氢的化学式；盐酸是 HCl 的水溶液，计算溶质时按 HCl 计，属于混合物。"],
+    "examples": ["HCl 的摩尔质量约为 36.5 g/mol，其中 Cl 约占 97.2%、H 约占 2.8%。"],
+    "pitfalls": [
+      "写 HCl 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；强酸完全电离，注意可电离的 H⁺ 数目。"
+    ]
+  },
+  {
+    "id": "chemistry-0031",
+    "name": "氢氧化钠化学式",
+    "nameEn": "Chemical Formula of Sodium Hydroxide",
+    "aliases": ["氢氧化钠化学式", "Chemical Formula of Sodium Hydroxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NaOH}",
+    "displayMode": "inline",
+    "description": "氢氧化钠化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NaOH 的摩尔质量约为 40 g/mol，其中 Na 约占 57.5%、O 约占 40.0%、H 约占 2.5%。"],
+    "pitfalls": [
+      "写 NaOH 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0032",
+    "name": "氢氧化钙化学式",
+    "nameEn": "Chemical Formula of Calcium Hydroxide",
+    "aliases": ["氢氧化钙化学式", "Chemical Formula of Calcium Hydroxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Ca(OH)2}",
+    "displayMode": "inline",
+    "description": "氢氧化钙化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Ca(OH)2",
+        "meaning": "氢氧化钙"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Ca(OH)₂ 的摩尔质量约为 74.1 g/mol，其中 Ca 约占 54.1%、O 约占 43.2%、H 约占 2.7%。"],
+    "pitfalls": [
+      "Ca(OH)₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。"
+    ]
+  },
+  {
+    "id": "chemistry-0033",
+    "name": "碳酸钠化学式",
+    "nameEn": "Chemical Formula of Sodium Carbonate",
+    "aliases": ["碳酸钠化学式", "Chemical Formula of Sodium Carbonate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Na2CO3}",
+    "displayMode": "inline",
+    "description": "碳酸钠化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2CO3",
+        "meaning": "碳酸钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Na₂CO₃ 的摩尔质量约为 106 g/mol，其中 O 约占 45.3%、Na 约占 43.4%、C 约占 11.3%。"],
+    "pitfalls": [
+      "Na₂CO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0034",
+    "name": "碳酸氢钠化学式",
+    "nameEn": "Chemical Formula of Sodium Bicarbonate",
+    "aliases": ["碳酸氢钠化学式", "Chemical Formula of Sodium Bicarbonate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NaHCO3}",
+    "displayMode": "inline",
+    "description": "碳酸氢钠化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaHCO3",
+        "meaning": "碳酸氢钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NaHCO₃ 的摩尔质量约为 84 g/mol，其中 O 约占 57.1%、Na 约占 27.4%、C 约占 14.3%。"],
+    "pitfalls": [
+      "NaHCO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0035",
+    "name": "氯化钠化学式",
+    "nameEn": "Chemical Formula of Sodium Chloride",
+    "aliases": ["氯化钠化学式", "Chemical Formula of Sodium Chloride"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NaCl}",
+    "displayMode": "inline",
+    "description": "氯化钠化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NaCl 的摩尔质量约为 58.4 g/mol，其中 Cl 约占 60.7%、Na 约占 39.3%。"],
+    "pitfalls": [
+      "写 NaCl 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0036",
+    "name": "氧化铁化学式",
+    "nameEn": "Chemical Formula of Iron(III) Oxide",
+    "aliases": ["氧化铁化学式", "Chemical Formula of Iron(III) Oxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Fe2O3}",
+    "displayMode": "inline",
+    "description": "氧化铁化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe2O3",
+        "meaning": "氧化铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Fe₂O₃ 的摩尔质量约为 159.7 g/mol，其中 Fe 约占 69.9%、O 约占 30.1%。"],
+    "pitfalls": [
+      "Fe₂O₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。",
+      "注意金属价态与氧原子数对应，Fe₃O₄ 可看作 FeO·Fe₂O₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0037",
+    "name": "四氧化三铁化学式",
+    "nameEn": "Chemical Formula of Iron(II,III) Oxide",
+    "aliases": ["四氧化三铁化学式", "Chemical Formula of Iron(II,III) Oxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Fe3O4}",
+    "displayMode": "inline",
+    "description": "四氧化三铁化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe3O4",
+        "meaning": "四氧化三铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Fe₃O₄ 的摩尔质量约为 231.5 g/mol，其中 Fe 约占 72.4%、O 约占 27.6%。"],
+    "pitfalls": [
+      "Fe₃O₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。",
+      "注意金属价态与氧原子数对应，Fe₃O₄ 可看作 FeO·Fe₂O₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0038",
+    "name": "硫酸铜化学式",
+    "nameEn": "Chemical Formula of Copper(II) Sulfate",
+    "aliases": ["硫酸铜化学式", "Chemical Formula of Copper(II) Sulfate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{CuSO4}",
+    "displayMode": "inline",
+    "description": "硫酸铜化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CuSO4",
+        "meaning": "硫酸铜"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CuSO₄ 的摩尔质量约为 159.6 g/mol，其中 O 约占 40.1%、Cu 约占 39.8%、S 约占 20.1%。"],
+    "pitfalls": [
+      "CuSO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0039",
+    "name": "高锰酸钾化学式",
+    "nameEn": "Chemical Formula of Potassium Permanganate",
+    "aliases": ["高锰酸钾化学式", "Chemical Formula of Potassium Permanganate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{KMnO4}",
+    "displayMode": "inline",
+    "description": "高锰酸钾化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KMnO4",
+        "meaning": "高锰酸钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["KMnO₄ 的摩尔质量约为 158 g/mol，其中 O 约占 40.5%、Mn 约占 34.8%、K 约占 24.7%。"],
+    "pitfalls": [
+      "KMnO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0040",
+    "name": "氯酸钾化学式",
+    "nameEn": "Chemical Formula of Potassium Chlorate",
+    "aliases": ["氯酸钾化学式", "Chemical Formula of Potassium Chlorate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{KClO3}",
+    "displayMode": "inline",
+    "description": "氯酸钾化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KClO3",
+        "meaning": "氯酸钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["KClO₃ 的摩尔质量约为 122.5 g/mol，其中 O 约占 39.2%、K 约占 31.9%、Cl 约占 28.9%。"],
+    "pitfalls": [
+      "KClO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0041",
+    "name": "氨气化学式",
+    "nameEn": "Chemical Formula of Ammonia",
+    "aliases": ["氨气化学式", "Chemical Formula of Ammonia"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NH3}",
+    "displayMode": "inline",
+    "description": "氨气化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH3",
+        "meaning": "氨"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NH₃ 的摩尔质量约为 17 g/mol，其中 N 约占 82.2%、H 约占 17.8%。"],
+    "pitfalls": [
+      "NH₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0042",
+    "name": "甲烷化学式",
+    "nameEn": "Chemical Formula of Methane",
+    "aliases": ["甲烷化学式", "Chemical Formula of Methane"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{CH4}",
+    "displayMode": "inline",
+    "description": "甲烷化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH4",
+        "meaning": "甲烷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₄ 的摩尔质量约为 16 g/mol，其中 C 约占 74.9%、H 约占 25.1%。"],
+    "pitfalls": [
+      "CH₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0043",
+    "name": "乙醇化学式",
+    "nameEn": "Chemical Formula of Ethanol",
+    "aliases": ["乙醇化学式", "Chemical Formula of Ethanol"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{C2H5OH}",
+    "displayMode": "inline",
+    "description": "乙醇化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₂H₅OH 的摩尔质量约为 46.1 g/mol，其中 C 约占 52.1%、O 约占 34.7%、H 约占 13.1%。"],
+    "pitfalls": [
+      "C₂H₅OH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羟基 —OH 含一个 O 和一个 H，注意与醚类同分异构，计算摩尔质量不要漏氧。"
+    ]
+  },
+  {
+    "id": "chemistry-0044",
+    "name": "葡萄糖化学式",
+    "nameEn": "Chemical Formula of Glucose",
+    "aliases": ["葡萄糖化学式", "Chemical Formula of Glucose"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{C6H12O6}",
+    "displayMode": "inline",
+    "description": "葡萄糖化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H12O6",
+        "meaning": "葡萄糖"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₆H₁₂O₆ 的摩尔质量约为 180.2 g/mol，其中 O 约占 53.3%、C 约占 40.0%、H 约占 6.7%。"],
+    "pitfalls": [
+      "C₆H₁₂O₆ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0045",
+    "name": "氧化钙化学式",
+    "nameEn": "Chemical Formula of Calcium Oxide",
+    "aliases": ["氧化钙化学式", "Chemical Formula of Calcium Oxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{CaO}",
+    "displayMode": "inline",
+    "description": "氧化钙化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CaO",
+        "meaning": "氧化钙"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CaO 的摩尔质量约为 56.1 g/mol，其中 Ca 约占 71.5%、O 约占 28.5%。"],
+    "pitfalls": [
+      "写 CaO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0046",
+    "name": "过氧化氢化学式",
+    "nameEn": "Chemical Formula of Hydrogen Peroxide",
+    "aliases": ["过氧化氢化学式", "Chemical Formula of Hydrogen Peroxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{H2O2}",
+    "displayMode": "inline",
+    "description": "过氧化氢化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2O2",
+        "meaning": "过氧化氢"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂O₂ 的摩尔质量约为 34 g/mol，其中 O 约占 94.1%、H 约占 5.9%。"],
+    "pitfalls": [
+      "H₂O₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；过氧根 O₂²⁻ 中氧为 −1 价，整体带 2 个负电荷，不要按 O²⁻ 拆开。"
+    ]
+  },
+  {
+    "id": "chemistry-0047",
+    "name": "亚硫酸化学式",
+    "nameEn": "Chemical Formula of Sulfurous Acid",
+    "aliases": ["亚硫酸化学式", "Chemical Formula of Sulfurous Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{H2SO3}",
+    "displayMode": "inline",
+    "description": "亚硫酸化学式是无机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2SO3",
+        "meaning": "亚硫酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂SO₃ 的摩尔质量约为 82.1 g/mol，其中 O 约占 58.5%、S 约占 39.1%、H 约占 2.5%。"],
+    "pitfalls": [
+      "H₂SO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；“亚”表示较低价态，注意与高价对应物（如硫酸/亚硫酸、铁/亚铁）区分。",
+      "弱酸分步部分电离，写离子方程式时保留化学式。"
+    ]
+  },
+  {
+    "id": "chemistry-0139",
+    "name": "氧气化学式",
+    "nameEn": "Chemical Formula of Oxygen",
+    "aliases": ["氧气化学式", "Chemical Formula of Oxygen", "氧气"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{O2}",
+    "displayMode": "block",
+    "description": "氧气是由两个氧原子构成的双原子分子，化学式为 O₂。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "O2",
+        "meaning": "氧气"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["O₂ 的摩尔质量约为 32 g/mol，其中 O 约占 100.0%。"],
+    "pitfalls": [
+      "O₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0140",
+    "name": "氮气化学式",
+    "nameEn": "Chemical Formula of Nitrogen",
+    "aliases": ["氮气化学式", "Chemical Formula of Nitrogen", "氮气"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{N2}",
+    "displayMode": "block",
+    "description": "氮气是由两个氮原子构成的双原子分子，化学式为 N₂。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "N2",
+        "meaning": "氮气"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["N₂ 的摩尔质量约为 28 g/mol，其中 N 约占 100.0%。"],
+    "pitfalls": [
+      "N₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0141",
+    "name": "氢气化学式",
+    "nameEn": "Chemical Formula of Hydrogen",
+    "aliases": ["氢气化学式", "Chemical Formula of Hydrogen", "氢气"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{H2}",
+    "displayMode": "block",
+    "description": "氢气是由两个氢原子构成的双原子分子，化学式为 H₂。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2",
+        "meaning": "氢气"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂ 的摩尔质量约为 2 g/mol，其中 H 约占 100.0%。"],
+    "pitfalls": [
+      "H₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0142",
+    "name": "氦气化学式",
+    "nameEn": "Chemical Formula of Helium",
+    "aliases": ["氦气化学式", "Chemical Formula of Helium", "氦气"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{He}",
+    "displayMode": "block",
+    "description": "氦气是稀有气体，由单个氦原子构成，化学式为 He。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "He",
+        "meaning": "氦气"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["He 的摩尔质量约为 4 g/mol，其中 He 约占 100.0%。"],
+    "pitfalls": [
+      "写 He 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0143",
+    "name": "铁化学式",
+    "nameEn": "Chemical Formula of Iron",
+    "aliases": ["铁化学式", "Chemical Formula of Iron", "铁单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{Fe}",
+    "displayMode": "block",
+    "description": "铁是金属单质，元素符号为 Fe。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe",
+        "meaning": "铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Fe 的摩尔质量约为 55.8 g/mol，其中 Fe 约占 100.0%。"],
+    "pitfalls": [
+      "写 Fe 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0144",
+    "name": "铜化学式",
+    "nameEn": "Chemical Formula of Copper",
+    "aliases": ["铜化学式", "Chemical Formula of Copper", "铜单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{Cu}",
+    "displayMode": "block",
+    "description": "铜是紫红色金属单质，元素符号为 Cu。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Cu",
+        "meaning": "铜"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Cu 的摩尔质量约为 63.5 g/mol，其中 Cu 约占 100.0%。"],
+    "pitfalls": [
+      "写 Cu 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0145",
+    "name": "铝化学式",
+    "nameEn": "Chemical Formula of Aluminum",
+    "aliases": ["铝化学式", "Chemical Formula of Aluminum", "铝单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{Al}",
+    "displayMode": "block",
+    "description": "铝是银白色金属单质，元素符号为 Al。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al",
+        "meaning": "铝"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Al 的摩尔质量约为 27 g/mol，其中 Al 约占 100.0%。"],
+    "pitfalls": [
+      "写 Al 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；Al 常见化合价为 +3，注意化学式中下标使总电荷为 0。",
+      "注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0146",
+    "name": "碳化学式",
+    "nameEn": "Chemical Formula of Carbon",
+    "aliases": ["碳化学式", "Chemical Formula of Carbon", "碳单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{C}",
+    "displayMode": "block",
+    "description": "碳单质（金刚石、石墨等）的元素符号为 C。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "碳"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C 的摩尔质量约为 12 g/mol，其中 C 约占 100.0%。"],
+    "pitfalls": [
+      "写 C 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0147",
+    "name": "硫化学式",
+    "nameEn": "Chemical Formula of Sulfur",
+    "aliases": ["硫化学式", "Chemical Formula of Sulfur", "硫单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{S}",
+    "displayMode": "block",
+    "description": "硫单质（硫磺）的化学式为 S。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "硫"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["S 的摩尔质量约为 32.1 g/mol，其中 S 约占 100.0%。"],
+    "pitfalls": [
+      "写 S 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0148",
+    "name": "磷化学式",
+    "nameEn": "Chemical Formula of Phosphorus",
+    "aliases": ["磷化学式", "Chemical Formula of Phosphorus", "磷单质"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{P}",
+    "displayMode": "block",
+    "description": "磷单质（白磷、红磷）的元素符号为 P。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "磷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["P 的摩尔质量约为 31 g/mol，其中 P 约占 100.0%。"],
+    "pitfalls": [
+      "写 P 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意单质分子是双原子还是单原子以及元素符号大小写，不要与化合物混淆。"
+    ]
+  },
+  {
+    "id": "chemistry-0149",
+    "name": "氯化钾化学式",
+    "nameEn": "Chemical Formula of Potassium Chloride",
+    "aliases": ["氯化钾化学式", "Chemical Formula of Potassium Chloride", "氯化钾"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{KCl}",
+    "displayMode": "block",
+    "description": "钾离子与氯离子按 1:1 结合形成氯化钾，化学式为 KCl。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KCl",
+        "meaning": "氯化钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["KCl 的摩尔质量约为 74.5 g/mol，其中 K 约占 52.4%、Cl 约占 47.6%。"],
+    "pitfalls": [
+      "写 KCl 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0150",
+    "name": "氧化镁化学式",
+    "nameEn": "Chemical Formula of Magnesium Oxide",
+    "aliases": ["氧化镁化学式", "Chemical Formula of Magnesium Oxide", "氧化镁"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{MgO}",
+    "displayMode": "block",
+    "description": "镁为 +2 价、氧为 −2 价，氧化镁的化学式为 MgO。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "MgO",
+        "meaning": "氧化镁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["MgO 的摩尔质量约为 40.3 g/mol，其中 Mg 约占 60.3%、O 约占 39.7%。"],
+    "pitfalls": [
+      "写 MgO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0151",
+    "name": "氧化铝化学式",
+    "nameEn": "Chemical Formula of Aluminum Oxide",
+    "aliases": ["氧化铝化学式", "Chemical Formula of Aluminum Oxide", "氧化铝"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{Al2O3}",
+    "displayMode": "block",
+    "description": "铝为 +3 价、氧为 −2 价，氧化铝的化学式为 Al₂O₃。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al2O3",
+        "meaning": "氧化铝"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Al₂O₃ 的摩尔质量约为 102 g/mol，其中 Al 约占 52.9%、O 约占 47.1%。"],
+    "pitfalls": [
+      "Al₂O₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；Al 常见化合价为 +3，注意化学式中下标使总电荷为 0。"
+    ]
+  },
+  {
+    "id": "chemistry-0152",
+    "name": "二氧化硫化学式",
+    "nameEn": "Chemical Formula of Sulfur Dioxide",
+    "aliases": ["二氧化硫化学式", "Chemical Formula of Sulfur Dioxide", "二氧化硫"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{SO2}",
+    "displayMode": "block",
+    "description": "二氧化硫由一个硫原子和两个氧原子构成，化学式为 SO₂。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "SO2",
+        "meaning": "二氧化硫"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["SO₂ 的摩尔质量约为 64.1 g/mol，其中 S 约占 50.0%、O 约占 50.0%。"],
+    "pitfalls": [
+      "SO₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0153",
+    "name": "二氧化氮化学式",
+    "nameEn": "Chemical Formula of Nitrogen Dioxide",
+    "aliases": ["二氧化氮化学式", "Chemical Formula of Nitrogen Dioxide", "二氧化氮"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{NO2}",
+    "displayMode": "block",
+    "description": "二氧化氮由一个氮原子和两个氧原子构成，红棕色，化学式为 NO₂。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NO2",
+        "meaning": "二氧化氮"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NO₂ 的摩尔质量约为 46 g/mol，其中 O 约占 69.6%、N 约占 30.4%。"],
+    "pitfalls": [
+      "NO₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0154",
+    "name": "一氧化氮化学式",
+    "nameEn": "Chemical Formula of Nitric Oxide",
+    "aliases": ["一氧化氮化学式", "Chemical Formula of Nitric Oxide", "一氧化氮"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{NO}",
+    "displayMode": "block",
+    "description": "一氧化氮由一个氮原子和一个氧原子构成，无色，化学式为 NO。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NO",
+        "meaning": "一氧化氮"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NO 的摩尔质量约为 30 g/mol，其中 O 约占 53.3%、N 约占 46.7%。"],
+    "pitfalls": [
+      "写 NO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0155",
+    "name": "一氧化碳化学式",
+    "nameEn": "Chemical Formula of Carbon Monoxide",
+    "aliases": ["一氧化碳化学式", "Chemical Formula of Carbon Monoxide", "一氧化碳"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{CO}",
+    "displayMode": "block",
+    "description": "一氧化碳由一个碳原子和一个氧原子构成，化学式为 CO。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CO",
+        "meaning": "一氧化碳"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CO 的摩尔质量约为 28 g/mol，其中 O 约占 57.1%、C 约占 42.9%。"],
+    "pitfalls": [
+      "写 CO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0156",
+    "name": "碳酸化学式",
+    "nameEn": "Chemical Formula of Carbonic Acid",
+    "aliases": ["碳酸化学式", "Chemical Formula of Carbonic Acid", "碳酸"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{H2CO3}",
+    "displayMode": "block",
+    "description": "碳酸是二元弱酸，化学式为 H₂CO₃。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2CO3",
+        "meaning": "碳酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂CO₃ 的摩尔质量约为 62 g/mol，其中 O 约占 77.4%、C 约占 19.4%、H 约占 3.3%。"],
+    "pitfalls": [
+      "H₂CO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；弱酸分步部分电离，写离子方程式时保留化学式。"
+    ]
+  },
+  {
+    "id": "chemistry-0157",
+    "name": "磷酸化学式",
+    "nameEn": "Chemical Formula of Phosphoric Acid",
+    "aliases": ["磷酸化学式", "Chemical Formula of Phosphoric Acid", "磷酸"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{H3PO4}",
+    "displayMode": "block",
+    "description": "磷酸是三元中强酸，化学式为 H₃PO₄。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H3PO4",
+        "meaning": "磷酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₃PO₄ 的摩尔质量约为 98 g/mol，其中 O 约占 65.3%、P 约占 31.6%、H 约占 3.1%。"],
+    "pitfalls": [
+      "H₃PO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；弱酸分步部分电离，写离子方程式时保留化学式。"
+    ]
+  },
+  {
+    "id": "chemistry-0158",
+    "name": "氢氧化钾化学式",
+    "nameEn": "Chemical Formula of Potassium Hydroxide",
+    "aliases": ["氢氧化钾化学式", "Chemical Formula of Potassium Hydroxide", "氢氧化钾"],
+    "subject": "chemistry",
+    "stage": "primary",
+    "category": "inorganic",
+    "tags": ["无机化学", "小学", "化学"],
+    "latex": "\\ce{KOH}",
+    "displayMode": "block",
+    "description": "氢氧化钾是强碱，由钾离子与氢氧根按 1:1 构成，化学式为 KOH。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KOH",
+        "meaning": "氢氧化钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["KOH 的摩尔质量约为 56.1 g/mol，其中 K 约占 69.7%、O 约占 28.5%、H 约占 1.8%。"],
+    "pitfalls": [
+      "写 KOH 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0159",
+    "name": "硫酸钡化学式",
+    "nameEn": "Chemical Formula of Barium Sulfate",
+    "aliases": ["硫酸钡化学式", "Chemical Formula of Barium Sulfate", "硫酸钡"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{BaSO4}",
+    "displayMode": "block",
+    "description": "钡离子与硫酸根按 1:1 结合形成硫酸钡，不溶于水和酸，化学式为 BaSO₄。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "BaSO4",
+        "meaning": "硫酸钡"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["BaSO₄ 的摩尔质量约为 233.4 g/mol，其中 Ba 约占 58.8%、O 约占 27.4%、S 约占 13.7%。"],
+    "pitfalls": [
+      "BaSO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0160",
+    "name": "氯化钙化学式",
+    "nameEn": "Chemical Formula of Calcium Chloride",
+    "aliases": ["氯化钙化学式", "Chemical Formula of Calcium Chloride", "氯化钙"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{CaCl2}",
+    "displayMode": "block",
+    "description": "钙离子为 +2 价、氯离子为 −1 价，氯化钙的化学式为 CaCl₂。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CaCl2",
+        "meaning": "氯化钙"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CaCl₂ 的摩尔质量约为 111 g/mol，其中 Cl 约占 63.9%、Ca 约占 36.1%。"],
+    "pitfalls": [
+      "CaCl₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0161",
+    "name": "硫酸锌化学式",
+    "nameEn": "Chemical Formula of Zinc Sulfate",
+    "aliases": ["硫酸锌化学式", "Chemical Formula of Zinc Sulfate", "硫酸锌"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{ZnSO4}",
+    "displayMode": "block",
+    "description": "锌离子与硫酸根按 1:1 结合形成硫酸锌，化学式为 ZnSO₄。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "ZnSO4",
+        "meaning": "硫酸锌"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["ZnSO₄ 的摩尔质量约为 161.4 g/mol，其中 Zn 约占 40.5%、O 约占 39.6%、S 约占 19.9%。"],
+    "pitfalls": [
+      "ZnSO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0162",
+    "name": "硝酸银化学式",
+    "nameEn": "Chemical Formula of Silver Nitrate",
+    "aliases": ["硝酸银化学式", "Chemical Formula of Silver Nitrate", "硝酸银"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{AgNO3}",
+    "displayMode": "block",
+    "description": "银离子与硝酸根按 1:1 结合形成硝酸银，化学式为 AgNO₃。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "AgNO3",
+        "meaning": "硝酸银"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["AgNO₃ 的摩尔质量约为 169.9 g/mol，其中 Ag 约占 63.5%、O 约占 28.3%、N 约占 8.2%。"],
+    "pitfalls": [
+      "AgNO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0163",
+    "name": "氯化铵化学式",
+    "nameEn": "Chemical Formula of Ammonium Chloride",
+    "aliases": ["氯化铵化学式", "Chemical Formula of Ammonium Chloride", "氯化铵"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NH4Cl}",
+    "displayMode": "block",
+    "description": "铵根离子与氯离子按 1:1 结合形成氯化铵，化学式为 NH₄Cl。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH4Cl",
+        "meaning": "氯化铵"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NH₄Cl 的摩尔质量约为 53.5 g/mol，其中 Cl 约占 66.3%、N 约占 26.2%、H 约占 7.5%。"],
+    "pitfalls": [
+      "NH₄Cl 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；铵根 NH₄⁺ 是整体原子团，括号外下标要乘整个原子团。"
+    ]
+  },
+  {
+    "id": "chemistry-0164",
+    "name": "硫化氢化学式",
+    "nameEn": "Chemical Formula of Hydrogen Sulfide",
+    "aliases": ["硫化氢化学式", "Chemical Formula of Hydrogen Sulfide", "硫化氢"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{H2S}",
+    "displayMode": "block",
+    "description": "硫化氢是二元弱酸，化学式为 H₂S，具有臭鸡蛋气味。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2S",
+        "meaning": "硫化氢"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["H₂S 的摩尔质量约为 34.1 g/mol，其中 S 约占 94.1%、H 约占 5.9%。"],
+    "pitfalls": [
+      "H₂S 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0165",
+    "name": "二氧化硅化学式",
+    "nameEn": "Chemical Formula of Silicon Dioxide",
+    "aliases": ["二氧化硅化学式", "Chemical Formula of Silicon Dioxide", "二氧化硅"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{SiO2}",
+    "displayMode": "block",
+    "description": "二氧化硅是二氧化硅晶体的主要成分，化学式为 SiO₂。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "SiO2",
+        "meaning": "二氧化硅"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["SiO₂ 的摩尔质量约为 60.1 g/mol，其中 O 约占 53.3%、Si 约占 46.7%。"],
+    "pitfalls": [
+      "SiO₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0166",
+    "name": "五氧化二磷化学式",
+    "nameEn": "Chemical Formula of Phosphorus Pentoxide",
+    "aliases": ["五氧化二磷化学式", "Chemical Formula of Phosphorus Pentoxide", "五氧化二磷"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{P2O5}",
+    "displayMode": "block",
+    "description": "磷在氧气中充分燃烧的产物是五氧化二磷，化学式为 P₂O₅。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "P2O5",
+        "meaning": "五氧化二磷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["P₂O₅ 的摩尔质量约为 141.9 g/mol，其中 O 约占 56.4%、P 约占 43.6%。"],
+    "pitfalls": [
+      "P₂O₅ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0167",
+    "name": "氧化铜化学式",
+    "nameEn": "Chemical Formula of Copper(II) Oxide",
+    "aliases": ["氧化铜化学式", "Chemical Formula of Copper(II) Oxide", "氧化铜"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{CuO}",
+    "displayMode": "block",
+    "description": "铜为 +2 价、氧为 −2 价，氧化铜的化学式为 CuO，呈黑色。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CuO",
+        "meaning": "氧化铜"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CuO 的摩尔质量约为 79.5 g/mol，其中 Cu 约占 79.9%、O 约占 20.1%。"],
+    "pitfalls": [
+      "写 CuO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。",
+      "注意金属价态与氧原子数对应，Fe₃O₄ 可看作 FeO·Fe₂O₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0168",
+    "name": "过氧化钠化学式",
+    "nameEn": "Chemical Formula of Sodium Peroxide",
+    "aliases": ["过氧化钠化学式", "Chemical Formula of Sodium Peroxide", "过氧化钠"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Na2O2}",
+    "displayMode": "block",
+    "description": "过氧化钠中氧为 −1 价，化学式为 Na₂O₂，可与水或二氧化碳反应放出氧气。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2O2",
+        "meaning": "过氧化钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Na₂O₂ 的摩尔质量约为 78 g/mol，其中 Na 约占 59.0%、O 约占 41.0%。"],
+    "pitfalls": [
+      "Na₂O₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；过氧根 O₂²⁻ 中氧为 −1 价，整体带 2 个负电荷，不要按 O²⁻ 拆开。",
+      "注意金属价态与氧原子数对应，Fe₃O₄ 可看作 FeO·Fe₂O₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0169",
+    "name": "氧化钠化学式",
+    "nameEn": "Chemical Formula of Sodium Oxide",
+    "aliases": ["氧化钠化学式", "Chemical Formula of Sodium Oxide", "氧化钠"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Na2O}",
+    "displayMode": "block",
+    "description": "钠为 +1 价、氧为 −2 价，氧化钠的化学式为 Na₂O。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2O",
+        "meaning": "氧化钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Na₂O 的摩尔质量约为 62 g/mol，其中 Na 约占 74.2%、O 约占 25.8%。"],
+    "pitfalls": [
+      "Na₂O 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意金属价态与氧原子数对应，Fe₃O₄ 可看作 FeO·Fe₂O₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0170",
+    "name": "氧化亚铁化学式",
+    "nameEn": "Chemical Formula of Iron(II) Oxide",
+    "aliases": ["氧化亚铁化学式", "Chemical Formula of Iron(II) Oxide", "氧化亚铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{FeO}",
+    "displayMode": "block",
+    "description": "铁为 +2 价、氧为 −2 价，氧化亚铁的化学式为 FeO。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeO",
+        "meaning": "氧化亚铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["FeO 的摩尔质量约为 71.8 g/mol，其中 Fe 约占 77.7%、O 约占 22.3%。"],
+    "pitfalls": [
+      "写 FeO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；“亚”表示较低价态，注意与高价对应物（如硫酸/亚硫酸、铁/亚铁）区分。",
+      "注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0171",
+    "name": "氢氧化铝化学式",
+    "nameEn": "Chemical Formula of Aluminum Hydroxide",
+    "aliases": ["氢氧化铝化学式", "Chemical Formula of Aluminum Hydroxide", "氢氧化铝"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Al(OH)3}",
+    "displayMode": "block",
+    "description": "铝离子为 +3 价、氢氧根为 −1 价，氢氧化铝的化学式为 Al(OH)₃，是两性氢氧化物。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al(OH)3",
+        "meaning": "氢氧化铝"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Al(OH)₃ 的摩尔质量约为 78 g/mol，其中 O 约占 61.5%、Al 约占 34.6%、H 约占 3.9%。"],
+    "pitfalls": [
+      "Al(OH)₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "Al 常见化合价为 +3，注意化学式中下标使总电荷为 0。"
+    ]
+  },
+  {
+    "id": "chemistry-0172",
+    "name": "氢氧化镁化学式",
+    "nameEn": "Chemical Formula of Magnesium Hydroxide",
+    "aliases": ["氢氧化镁化学式", "Chemical Formula of Magnesium Hydroxide", "氢氧化镁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Mg(OH)2}",
+    "displayMode": "block",
+    "description": "镁离子为 +2 价、氢氧根为 −1 价，氢氧化镁的化学式为 Mg(OH)₂，难溶于水。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Mg(OH)2",
+        "meaning": "氢氧化镁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Mg(OH)₂ 的摩尔质量约为 58.3 g/mol，其中 O 约占 54.9%、Mg 约占 41.7%、H 约占 3.5%。"],
+    "pitfalls": [
+      "Mg(OH)₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。"
+    ]
+  },
+  {
+    "id": "chemistry-0173",
+    "name": "氯化钡化学式",
+    "nameEn": "Chemical Formula of Barium Chloride",
+    "aliases": ["氯化钡化学式", "Chemical Formula of Barium Chloride", "氯化钡"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{BaCl2}",
+    "displayMode": "block",
+    "description": "钡离子为 +2 价、氯离子为 −1 价，氯化钡的化学式为 BaCl₂。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "BaCl2",
+        "meaning": "氯化钡"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["BaCl₂ 的摩尔质量约为 208.2 g/mol，其中 Ba 约占 66.0%、Cl 约占 34.0%。"],
+    "pitfalls": [
+      "BaCl₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0174",
+    "name": "硝酸钾化学式",
+    "nameEn": "Chemical Formula of Potassium Nitrate",
+    "aliases": ["硝酸钾化学式", "Chemical Formula of Potassium Nitrate", "硝酸钾"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{KNO3}",
+    "displayMode": "block",
+    "description": "钾离子与硝酸根按 1:1 结合形成硝酸钾，化学式为 KNO₃。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KNO3",
+        "meaning": "硝酸钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["KNO₃ 的摩尔质量约为 101.1 g/mol，其中 O 约占 47.5%、K 约占 38.7%、N 约占 13.9%。"],
+    "pitfalls": [
+      "KNO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0175",
+    "name": "硫酸亚铁化学式",
+    "nameEn": "Chemical Formula of Iron(II) Sulfate",
+    "aliases": ["硫酸亚铁化学式", "Chemical Formula of Iron(II) Sulfate", "硫酸亚铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{FeSO4}",
+    "displayMode": "block",
+    "description": "亚铁离子与硫酸根按 1:1 结合形成硫酸亚铁，化学式为 FeSO₄。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeSO4",
+        "meaning": "硫酸亚铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["FeSO₄ 的摩尔质量约为 151.9 g/mol，其中 O 约占 42.1%、Fe 约占 36.8%、S 约占 21.1%。"],
+    "pitfalls": [
+      "FeSO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；“亚”表示较低价态，注意与高价对应物（如硫酸/亚硫酸、铁/亚铁）区分。",
+      "注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0176",
+    "name": "氯化铁化学式",
+    "nameEn": "Chemical Formula of Iron(III) Chloride",
+    "aliases": ["氯化铁化学式", "Chemical Formula of Iron(III) Chloride", "氯化铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{FeCl3}",
+    "displayMode": "block",
+    "description": "铁离子为 +3 价、氯离子为 −1 价，氯化铁的化学式为 FeCl₃。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeCl3",
+        "meaning": "氯化铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["FeCl₃ 的摩尔质量约为 162.2 g/mol，其中 Cl 约占 65.6%、Fe 约占 34.4%。"],
+    "pitfalls": [
+      "FeCl₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0177",
+    "name": "氯化亚铁化学式",
+    "nameEn": "Chemical Formula of Iron(II) Chloride",
+    "aliases": ["氯化亚铁化学式", "Chemical Formula of Iron(II) Chloride", "氯化亚铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{FeCl2}",
+    "displayMode": "block",
+    "description": "亚铁离子为 +2 价、氯离子为 −1 价，氯化亚铁的化学式为 FeCl₂。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeCl2",
+        "meaning": "氯化亚铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["FeCl₂ 的摩尔质量约为 126.7 g/mol，其中 Cl 约占 55.9%、Fe 约占 44.1%。"],
+    "pitfalls": [
+      "FeCl₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；“亚”表示较低价态，注意与高价对应物（如硫酸/亚硫酸、铁/亚铁）区分。",
+      "注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0178",
+    "name": "硫酸铁化学式",
+    "nameEn": "Chemical Formula of Iron(III) Sulfate",
+    "aliases": ["硫酸铁化学式", "Chemical Formula of Iron(III) Sulfate", "硫酸铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Fe2(SO4)3}",
+    "displayMode": "block",
+    "description": "铁离子为 +3 价、硫酸根为 −2 价，硫酸铁的化学式为 Fe₂(SO₄)₃。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe2(SO4)3",
+        "meaning": "硫酸铁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Fe₂(SO₄)₃ 的摩尔质量约为 399.9 g/mol，其中 O 约占 48.0%、Fe 约占 27.9%、S 约占 24.1%。"],
+    "pitfalls": [
+      "Fe₂(SO₄)₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "注意 Fe、Cu 的价态与下标对应，Fe³⁺ 与 Fe²⁺、Cu²⁺ 与 Cu⁺ 不要混。"
+    ]
+  },
+  {
+    "id": "chemistry-0179",
+    "name": "硫酸铝化学式",
+    "nameEn": "Chemical Formula of Aluminum Sulfate",
+    "aliases": ["硫酸铝化学式", "Chemical Formula of Aluminum Sulfate", "硫酸铝"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Al2(SO4)3}",
+    "displayMode": "block",
+    "description": "铝离子为 +3 价、硫酸根为 −2 价，硫酸铝的化学式为 Al₂(SO₄)₃。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al2(SO4)3",
+        "meaning": "硫酸铝"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Al₂(SO₄)₃ 的摩尔质量约为 342.1 g/mol，其中 O 约占 56.1%、S 约占 28.1%、Al 约占 15.8%。"],
+    "pitfalls": [
+      "Al₂(SO₄)₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "Al 常见化合价为 +3，注意化学式中下标使总电荷为 0。"
+    ]
+  },
+  {
+    "id": "chemistry-0180",
+    "name": "碳酸钾化学式",
+    "nameEn": "Chemical Formula of Potassium Carbonate",
+    "aliases": ["碳酸钾化学式", "Chemical Formula of Potassium Carbonate", "碳酸钾"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{K2CO3}",
+    "displayMode": "block",
+    "description": "钾离子为 +1 价、碳酸根为 −2 价，碳酸钾的化学式为 K₂CO₃。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "K2CO3",
+        "meaning": "碳酸钾"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["K₂CO₃ 的摩尔质量约为 138.2 g/mol，其中 K 约占 56.6%、O 约占 34.7%、C 约占 8.7%。"],
+    "pitfalls": [
+      "K₂CO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0181",
+    "name": "硝酸铵化学式",
+    "nameEn": "Chemical Formula of Ammonium Nitrate",
+    "aliases": ["硝酸铵化学式", "Chemical Formula of Ammonium Nitrate", "硝酸铵"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NH4NO3}",
+    "displayMode": "block",
+    "description": "铵根为 +1 价、硝酸根为 −1 价，硝酸铵的化学式为 NH₄NO₃。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH4NO3",
+        "meaning": "硝酸铵"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NH₄NO₃ 的摩尔质量约为 80 g/mol，其中 O 约占 60.0%、N 约占 35.0%、H 约占 5.0%。"],
+    "pitfalls": [
+      "NH₄NO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；铵根 NH₄⁺ 是整体原子团，括号外下标要乘整个原子团。"
+    ]
+  },
+  {
+    "id": "chemistry-0182",
+    "name": "硫酸铵化学式",
+    "nameEn": "Chemical Formula of Ammonium Sulfate",
+    "aliases": ["硫酸铵化学式", "Chemical Formula of Ammonium Sulfate", "硫酸铵"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{(NH4)2SO4}",
+    "displayMode": "block",
+    "description": "铵根为 +1 价、硫酸根为 −2 价，硫酸铵的化学式为 (NH₄)₂SO₄。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "(NH4)2SO4",
+        "meaning": "硫酸铵"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["(NH₄)₂SO₄ 的摩尔质量约为 132.1 g/mol，其中 O 约占 48.4%、S 约占 24.3%、N 约占 21.2%。"],
+    "pitfalls": [
+      "(NH₄)₂SO₄ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "铵根 NH₄⁺ 是整体原子团，括号外下标要乘整个原子团。"
+    ]
+  },
+  {
+    "id": "chemistry-0183",
+    "name": "碳酸氢铵化学式",
+    "nameEn": "Chemical Formula of Ammonium Bicarbonate",
+    "aliases": ["碳酸氢铵化学式", "Chemical Formula of Ammonium Bicarbonate", "碳酸氢铵"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{NH4HCO3}",
+    "displayMode": "block",
+    "description": "碳酸氢铵由铵根与碳酸氢根构成，化学式为 NH₄HCO₃，受热易分解。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH4HCO3",
+        "meaning": "碳酸氢铵"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NH₄HCO₃ 的摩尔质量约为 79.1 g/mol，其中 O 约占 60.7%、N 约占 17.7%、C 约占 15.2%。"],
+    "pitfalls": [
+      "NH₄HCO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；铵根 NH₄⁺ 是整体原子团，括号外下标要乘整个原子团。"
+    ]
+  },
+  {
+    "id": "chemistry-0184",
+    "name": "氢氧化钡化学式",
+    "nameEn": "Chemical Formula of Barium Hydroxide",
+    "aliases": ["氢氧化钡化学式", "Chemical Formula of Barium Hydroxide", "氢氧化钡"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Ba(OH)2}",
+    "displayMode": "block",
+    "description": "钡离子为 +2 价、氢氧根为 −1 价，氢氧化钡的化学式为 Ba(OH)₂。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Ba(OH)2",
+        "meaning": "氢氧化钡"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Ba(OH)₂ 的摩尔质量约为 171.3 g/mol，其中 Ba 约占 80.1%、O 约占 18.7%、H 约占 1.2%。"],
+    "pitfalls": [
+      "Ba(OH)₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。"
+    ]
+  },
+  {
+    "id": "chemistry-0185",
+    "name": "次氯酸化学式",
+    "nameEn": "Chemical Formula of Hypochlorous Acid",
+    "aliases": ["次氯酸化学式", "Chemical Formula of Hypochlorous Acid", "次氯酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{HClO}",
+    "displayMode": "block",
+    "description": "次氯酸是弱酸且具有强氧化性，化学式为 HClO。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HClO",
+        "meaning": "次氯酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["HClO 的摩尔质量约为 52.5 g/mol，其中 Cl 约占 67.6%、O 约占 30.5%、H 约占 1.9%。"],
+    "pitfalls": [
+      "写 HClO 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；次氯酸 HClO 中 Cl 为 +1 价，是弱酸，写离子方程式时保留化学式。"
+    ]
+  },
+  {
+    "id": "chemistry-0186",
+    "name": "漂白粉有效成分",
+    "nameEn": "Active Ingredient of Bleaching Powder",
+    "aliases": ["漂白粉有效成分", "Active Ingredient of Bleaching Powder", "次氯酸钙"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Ca(ClO)2}",
+    "displayMode": "block",
+    "description": "漂白粉的有效成分是次氯酸钙，化学式为 Ca(ClO)₂。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Ca(ClO)2",
+        "meaning": "次氯酸钙"
+      }
+    ],
+    "conditions": ["Ca(ClO)₂ 是漂白粉的有效成分；适用于该化合物组成的表示，漂白粉本身为混合物。"],
+    "examples": ["Ca(ClO)₂ 的摩尔质量约为 143 g/mol，其中 Cl 约占 49.6%、Ca 约占 28.0%、O 约占 22.4%。"],
+    "pitfalls": [
+      "Ca(ClO)₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "漂白粉有效成分 Ca(ClO)₂ 中次氯酸根 ClO⁻ 是整体，括号外下标 2 不要漏。"
+    ]
+  },
+  {
+    "id": "chemistry-0187",
+    "name": "明矾化学式",
+    "nameEn": "Chemical Formula of Alum",
+    "aliases": ["明矾化学式", "Chemical Formula of Alum", "十二水合硫酸铝钾"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{KAl(SO4)2.12H2O}",
+    "displayMode": "block",
+    "description": "明矾是十二水合硫酸铝钾，化学式为 KAl(SO₄)₂·12H₂O，溶于水后可净水。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KAl(SO4)2.12H2O",
+        "meaning": "明矾"
+      }
+    ],
+    "conditions": ["KAl(SO₄)₂·12H₂O 表示明矾的化学式；十二水合硫酸铝钾，加热可失去结晶水。"],
+    "examples": ["明矾 KAl(SO₄)₂·12H₂O 的摩尔质量约为 39 + 27 + 2×(32 + 64) + 12×18 = 474 g/mol。"],
+    "pitfalls": [
+      "KAl(SO₄)₂·12H₂O 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "“·”后的结晶水要单独计数并计入摩尔质量，不能把水合并进主盐。"
+    ]
+  },
+  {
+    "id": "chemistry-0188",
+    "name": "氯化镁化学式",
+    "nameEn": "Chemical Formula of Magnesium Chloride",
+    "aliases": ["氯化镁化学式", "Chemical Formula of Magnesium Chloride", "氯化镁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{MgCl2}",
+    "displayMode": "block",
+    "description": "镁离子为 +2 价、氯离子为 −1 价，氯化镁的化学式为 MgCl₂。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "MgCl2",
+        "meaning": "氯化镁"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["MgCl₂ 的摩尔质量约为 95.2 g/mol，其中 Cl 约占 74.5%、Mg 约占 25.5%。"],
+    "pitfalls": [
+      "MgCl₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0189",
+    "name": "氯化银化学式",
+    "nameEn": "Chemical Formula of Silver Chloride",
+    "aliases": ["氯化银化学式", "Chemical Formula of Silver Chloride", "氯化银"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{AgCl}",
+    "displayMode": "block",
+    "description": "银离子与氯离子按 1:1 结合形成氯化银，不溶于稀硝酸，化学式为 AgCl。",
+    "status": "published",
+    "order": 73,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "AgCl",
+        "meaning": "氯化银"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["AgCl 的摩尔质量约为 143.3 g/mol，其中 Ag 约占 75.3%、Cl 约占 24.7%。"],
+    "pitfalls": [
+      "写 AgCl 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0190",
+    "name": "碳酸钡化学式",
+    "nameEn": "Chemical Formula of Barium Carbonate",
+    "aliases": ["碳酸钡化学式", "Chemical Formula of Barium Carbonate", "碳酸钡"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{BaCO3}",
+    "displayMode": "block",
+    "description": "钡离子为 +2 价、碳酸根为 −2 价，碳酸钡的化学式为 BaCO₃。",
+    "status": "published",
+    "order": 74,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "BaCO3",
+        "meaning": "碳酸钡"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["BaCO₃ 的摩尔质量约为 197.3 g/mol，其中 Ba 约占 69.6%、O 约占 24.3%、C 约占 6.1%。"],
+    "pitfalls": [
+      "BaCO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0191",
+    "name": "硅酸钠化学式",
+    "nameEn": "Chemical Formula of Sodium Silicate",
+    "aliases": ["硅酸钠化学式", "Chemical Formula of Sodium Silicate", "硅酸钠", "水玻璃"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Na2SiO3}",
+    "displayMode": "block",
+    "description": "钠离子为 +1 价、硅酸根为 −2 价，硅酸钠的化学式为 Na₂SiO₃，其水溶液俗称水玻璃。",
+    "status": "published",
+    "order": 75,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2SiO3",
+        "meaning": "硅酸钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Na₂SiO₃ 的摩尔质量约为 122.1 g/mol，其中 O 约占 39.3%、Na 约占 37.7%、Si 约占 23.0%。"],
+    "pitfalls": [
+      "Na₂SiO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意区分名称相近但元素组成或价态不同的物质。"
+    ]
+  },
+  {
+    "id": "chemistry-0192",
+    "name": "亚硫酸钠化学式",
+    "nameEn": "Chemical Formula of Sodium Sulfite",
+    "aliases": ["亚硫酸钠化学式", "Chemical Formula of Sodium Sulfite", "亚硫酸钠"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "inorganic",
+    "tags": ["无机化学", "中学", "化学"],
+    "latex": "\\ce{Na2SO3}",
+    "displayMode": "block",
+    "description": "钠离子为 +1 价、亚硫酸根为 −2 价，亚硫酸钠的化学式为 Na₂SO₃。",
+    "status": "published",
+    "order": 76,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2SO3",
+        "meaning": "亚硫酸钠"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["Na₂SO₃ 的摩尔质量约为 126 g/mol，其中 O 约占 38.1%、Na 约占 36.5%、S 约占 25.4%。"],
+    "pitfalls": [
+      "Na₂SO₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；“亚”表示较低价态，注意与高价对应物（如硫酸/亚硫酸、铁/亚铁）区分。"
+    ]
+  }
+]

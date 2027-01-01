@@ -1,0 +1,38 @@
+{
+  "name": "xformula",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@12.21.0",
+  "scripts": {
+    "dev": "pnpm build:index && pnpm --filter @xformula/web dev",
+    "build": "pnpm validate:content && pnpm build:index && pnpm --filter @xformula/web build",
+    "build:index": "pnpm --filter @xformula/formulas build:index",
+    "validate:content": "pnpm --filter @xformula/formulas validate",
+    "check:i18n": "tsx scripts/check-i18n.ts",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "test": "pnpm build:index && vitest run",
+    "verify": "pnpm validate:content && pnpm build:index && pnpm check:i18n && pnpm lint && pnpm typecheck && pnpm test && pnpm build && pnpm theme:smoke && pnpm build:extension",
+    "desktop:dev": "pnpm --filter @xformula/desktop dev",
+    "desktop:build": "pnpm --filter @xformula/desktop build",
+    "theme:smoke": "node scripts/theme-smoke.mjs",
+    "build:extension": "pnpm --filter @xformula/extension build",
+    "desktop:version:sync": "node scripts/sync-desktop-version.mjs",
+    "desktop:version:check": "node scripts/check-desktop-version.mjs",
+    "desktop:manifest": "node scripts/desktop-manifest.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.35.0",
+    "@types/node": "^22.15.0",
+    "eslint": "^9.35.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.3.0",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.42.0",
+    "vitest": "^3.2.4"
+  }
+}

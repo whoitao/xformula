@@ -1,0 +1,3344 @@
+[
+  {
+    "id": "physics-0001",
+    "name": "速度公式",
+    "nameEn": "Speed Formula",
+    "aliases": ["速度公式", "speed formula", "路程除以时间"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["运动", "速度", "小学"],
+    "latex": "v = \\frac{s}{t}",
+    "displayMode": "inline",
+    "description": "物体做匀速直线运动时，速度等于路程与时间之比。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "速度",
+        "unit": "m/s"
+      },
+      {
+        "symbol": "s",
+        "meaning": "路程",
+        "unit": "m"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间",
+        "unit": "s"
+      }
+    ],
+    "conditions": ["适用于匀速直线运动或求平均速度；各物理量的单位需统一。"],
+    "pitfalls": ["计算平均速度时必须用总路程除以总时间，不能把各段速度直接取算术平均。"],
+    "examples": ["小车 10 s 内行驶 50 m，速度 v = 50 / 10 = 5 m/s。"],
+    "references": ["人教版小学科学与初中物理八年级《机械运动》。"],
+    "translations": {
+      "en": {
+        "description": "For an object moving at constant velocity in a straight line, speed equals distance divided by time.",
+        "variables": [
+          {
+            "symbol": "v",
+            "meaning": "Speed",
+            "unit": "m/s"
+          },
+          {
+            "symbol": "s",
+            "meaning": "Distance",
+            "unit": "m"
+          },
+          {
+            "symbol": "t",
+            "meaning": "Time",
+            "unit": "s"
+          }
+        ],
+        "conditions": ["Applies to uniform rectilinear motion or average speed; units must be consistent."],
+        "pitfalls": [
+          "For average speed, divide total distance by total time — do not simply average the speeds of each segment."
+        ],
+        "examples": ["A cart travels 50 m in 10 s, so v = 50 / 10 = 5 m/s."],
+        "references": ["PEP Primary Science and Grade 8 Physics, 'Mechanical Motion'."]
+      }
+    }
+  },
+  {
+    "id": "physics-0002",
+    "name": "密度公式",
+    "nameEn": "Density Formula",
+    "aliases": ["密度公式", "density formula", "质量除以体积"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["密度", "质量", "体积"],
+    "latex": "\\rho = \\frac{m}{V}",
+    "displayMode": "inline",
+    "description": "物质的密度等于其质量与体积之比，是物质的一种特性。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\rho",
+        "meaning": "密度",
+        "unit": "kg/m³"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量",
+        "unit": "kg"
+      },
+      {
+        "symbol": "V",
+        "meaning": "体积",
+        "unit": "m³"
+      }
+    ],
+    "conditions": ["适用于均匀物质；密度与温度、状态有关。"],
+    "pitfalls": ["单位换算：1 g/cm³ = 1000 kg/m³；体积单位不要漏换算。"],
+    "examples": ["水的密度约为 1.0 × 10³ kg/m³，即 1 g/cm³。"],
+    "references": ["人教版初中物理八年级上册《质量与密度》。"],
+    "translations": {
+      "en": {
+        "description": "Density equals mass divided by volume and is a characteristic property of a substance.",
+        "variables": [
+          {
+            "symbol": "\\rho",
+            "meaning": "Density",
+            "unit": "kg/m³"
+          },
+          {
+            "symbol": "m",
+            "meaning": "Mass",
+            "unit": "kg"
+          },
+          {
+            "symbol": "V",
+            "meaning": "Volume",
+            "unit": "m³"
+          }
+        ],
+        "conditions": ["Applies to homogeneous substances; density depends on temperature and state."],
+        "pitfalls": ["Unit conversion: 1 g/cm³ = 1000 kg/m³; do not forget to convert volume units."],
+        "examples": ["The density of water is about 1.0 × 10³ kg/m³, i.e. 1 g/cm³."],
+        "references": ["PEP Grade 8 Physics, Volume 1, 'Mass and Density'."]
+      }
+    }
+  },
+  {
+    "id": "physics-0003",
+    "name": "压强公式",
+    "nameEn": "Pressure Formula",
+    "aliases": ["压强公式", "pressure formula", "压力除以受力面积"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["压强", "压力", "受力面积"],
+    "latex": "p = \\frac{F}{S}",
+    "displayMode": "inline",
+    "description": "物体单位面积上受到的压力叫做压强，数值上等于压力与受力面积之比。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "压强",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "F",
+        "meaning": "垂直于受力面的压力",
+        "unit": "N"
+      },
+      {
+        "symbol": "S",
+        "meaning": "受力面积",
+        "unit": "m²"
+      }
+    ],
+    "conditions": ["压力垂直于受力面；液体压强需用 p = ρgh，不能直接用此式。"],
+    "pitfalls": ["受力面积 S 是实际接触面积，不是物体底面积。"],
+    "examples": ["重 100 N 的物体放在 0.5 m² 的水平面上，压强 p = 100 / 0.5 = 200 Pa。"],
+    "references": ["人教版初中物理八年级下册《压强》。"],
+    "translations": {
+      "en": {
+        "description": "Pressure is the force per unit area; numerically it equals the pressure force divided by the contact area.",
+        "variables": [
+          {
+            "symbol": "p",
+            "meaning": "Pressure",
+            "unit": "Pa"
+          },
+          {
+            "symbol": "F",
+            "meaning": "Force perpendicular to the surface",
+            "unit": "N"
+          },
+          {
+            "symbol": "S",
+            "meaning": "Contact area",
+            "unit": "m²"
+          }
+        ],
+        "conditions": [
+          "Force is perpendicular to the surface; liquid pressure uses p = ρgh instead of this formula."
+        ],
+        "pitfalls": ["The contact area S is the actual contact area, not the whole base area of the object."],
+        "examples": ["A 100 N object resting on a 0.5 m² horizontal surface exerts p = 100 / 0.5 = 200 Pa."],
+        "references": ["PEP Grade 8 Physics, Volume 2, 'Pressure'."]
+      }
+    }
+  },
+  {
+    "id": "physics-0004",
+    "name": "牛顿第二定律",
+    "nameEn": "Newton's Second Law",
+    "aliases": ["牛顿第二定律", "Newton's second law", "F=ma"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力", "加速度", "质量"],
+    "latex": "F = ma",
+    "displayMode": "block",
+    "description": "物体加速度的大小与所受合外力成正比、与质量成反比，加速度方向与合外力方向相同。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "物体所受的合外力",
+        "unit": "N"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物体质量",
+        "unit": "kg"
+      },
+      {
+        "symbol": "a",
+        "meaning": "加速度",
+        "unit": "m/s²"
+      }
+    ],
+    "conditions": ["适用于惯性参考系中的低速宏观物体；F 必须是合外力。"],
+    "pitfalls": ["F 是合外力而不是某一个力；加速度方向与合外力方向相同，与速度方向无关。"],
+    "examples": ["质量 2 kg 的物体受到 6 N 的合外力，加速度 a = 6 / 2 = 3 m/s²。"],
+    "references": ["人教版初中物理八年级下册与普通高中物理必修第一册《运动和力的关系》。"],
+    "translations": {
+      "en": {
+        "description": "The acceleration of an object is directly proportional to the net external force and inversely proportional to its mass, and points in the same direction as the net force.",
+        "variables": [
+          {
+            "symbol": "F",
+            "meaning": "Net external force on the object",
+            "unit": "N"
+          },
+          {
+            "symbol": "m",
+            "meaning": "Mass of the object",
+            "unit": "kg"
+          },
+          {
+            "symbol": "a",
+            "meaning": "Acceleration",
+            "unit": "m/s²"
+          }
+        ],
+        "conditions": [
+          "Applies to low-speed macroscopic objects in inertial reference frames; F must be the net external force."
+        ],
+        "pitfalls": [
+          "F is the net external force, not a single force; acceleration has the same direction as the net force and is independent of the velocity direction."
+        ],
+        "examples": ["A 2 kg object experiences a net force of 6 N, so a = 6 / 2 = 3 m/s²."],
+        "references": [
+          "PEP Grade 8 Physics, Volume 2 and PEP High School Physics Compulsory Volume 1, 'Motion and Force'."
+        ]
+      }
+    }
+  },
+  {
+    "id": "physics-0005",
+    "name": "功的计算",
+    "nameEn": "Work Formula",
+    "aliases": ["功的计算", "work formula", "W=Fs"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["功", "力", "位移"],
+    "latex": "W = F s \\cos\\theta",
+    "displayMode": "block",
+    "description": "力对物体做的功等于力的大小、位移的大小与力与位移方向夹角余弦的乘积。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "功",
+        "unit": "J"
+      },
+      {
+        "symbol": "F",
+        "meaning": "恒力大小",
+        "unit": "N"
+      },
+      {
+        "symbol": "s",
+        "meaning": "位移大小",
+        "unit": "m"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "力与位移方向的夹角"
+      }
+    ],
+    "conditions": ["适用于恒力做功；变力做功需用微元法或动能定理等间接求解。"],
+    "pitfalls": ["θ 是力与位移的夹角；当 θ = 90° 时力不做功。"],
+    "examples": ["用 10 N 的水平力推物体前进 3 m，W = 10 × 3 × cos 0° = 30 J。"],
+    "references": ["人教版初中物理八年级下册《功和机械能》。"],
+    "translations": {
+      "en": {
+        "description": "Work done by a force equals the product of the force magnitude, the displacement magnitude, and the cosine of the angle between them.",
+        "variables": [
+          {
+            "symbol": "W",
+            "meaning": "Work",
+            "unit": "J"
+          },
+          {
+            "symbol": "F",
+            "meaning": "Magnitude of the constant force",
+            "unit": "N"
+          },
+          {
+            "symbol": "s",
+            "meaning": "Magnitude of displacement",
+            "unit": "m"
+          },
+          {
+            "symbol": "\\theta",
+            "meaning": "Angle between the force and the displacement"
+          }
+        ],
+        "conditions": [
+          "Applies to work done by a constant force; work by a variable force requires integration or the work–energy theorem."
+        ],
+        "pitfalls": [
+          "θ is the angle between the force and the displacement; when θ = 90° the force does no work."
+        ],
+        "examples": ["Pushing an object 3 m with a 10 N horizontal force gives W = 10 × 3 × cos 0° = 30 J."],
+        "references": ["PEP Grade 8 Physics, Volume 2, 'Work and Mechanical Energy'."]
+      }
+    }
+  },
+  {
+    "id": "physics-0006",
+    "name": "万有引力定律",
+    "nameEn": "Law of Universal Gravitation",
+    "aliases": ["万有引力定律", "law of universal gravitation", "万有引力"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["引力", "天体", "卫星"],
+    "latex": "F = G\\frac{m_1 m_2}{r^2}",
+    "displayMode": "block",
+    "description": "任何两个质点之间都存在相互吸引的力，大小与两质点质量的乘积成正比，与它们距离的平方成反比。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "两质点间的万有引力",
+        "unit": "N"
+      },
+      {
+        "symbol": "G",
+        "meaning": "引力常量",
+        "unit": "N·m²/kg²",
+        "note": "约 6.67 × 10⁻¹¹"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两质点的质量",
+        "unit": "kg"
+      },
+      {
+        "symbol": "r",
+        "meaning": "两质点间的距离",
+        "unit": "m"
+      }
+    ],
+    "conditions": ["适用于可视为质点的物体；对均匀球体，r 为两球心间距离。"],
+    "pitfalls": ["轨道半径与天体半径不要混淆；r 是两球心距离。"],
+    "examples": ["地球表面附近 G M m / R² ≈ mg，可估算重力加速度 g ≈ 9.8 m/s²。"],
+    "references": ["普通高中物理必修第二册《万有引力与宇宙航行》。"],
+    "translations": {
+      "en": {
+        "description": "Any two particles attract each other with a force proportional to the product of their masses and inversely proportional to the square of the distance between them.",
+        "variables": [
+          {
+            "symbol": "F",
+            "meaning": "Gravitational force between the two particles",
+            "unit": "N"
+          },
+          {
+            "symbol": "G",
+            "meaning": "Gravitational constant",
+            "unit": "N·m²/kg²",
+            "note": "≈ 6.67 × 10⁻¹¹"
+          },
+          {
+            "symbol": "m_1, m_2",
+            "meaning": "Masses of the two particles",
+            "unit": "kg"
+          },
+          {
+            "symbol": "r",
+            "meaning": "Distance between the two particles",
+            "unit": "m"
+          }
+        ],
+        "conditions": [
+          "Applies to objects that can be treated as point masses; for uniform spheres, r is the distance between their centers."
+        ],
+        "pitfalls": [
+          "Do not confuse the orbital radius with the radius of the body; r is the distance between the two centers."
+        ],
+        "examples": ["Near Earth's surface G M m / R² ≈ mg, giving g ≈ 9.8 m/s²."],
+        "references": [
+          "PEP High School Physics Compulsory Volume 2, 'Universal Gravitation and Spaceflight'."
+        ]
+      }
+    }
+  },
+  {
+    "id": "physics-0007",
+    "name": "动能公式",
+    "nameEn": "Kinetic Energy",
+    "aliases": ["动能公式", "kinetic energy", "动能"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["动能", "能量", "速度"],
+    "latex": "E_k = \\frac{1}{2} m v^2",
+    "displayMode": "block",
+    "description": "物体由于运动而具有的能量叫做动能，等于质量与速度平方乘积的一半。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_k",
+        "meaning": "动能",
+        "unit": "J"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物体质量",
+        "unit": "kg"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度大小",
+        "unit": "m/s"
+      }
+    ],
+    "conditions": ["适用于经典力学中的低速运动；v 为相对参考系的速度，需先选定参考系。"],
+    "pitfalls": ["动能与速度的平方成正比，速度翻倍时动能变为原来的 4 倍。"],
+    "examples": ["质量 2 kg、速度 3 m/s 的小球，E_k = 1/2 × 2 × 3² = 9 J。"],
+    "references": ["人教版初中物理八年级下册；普通高中物理必修第二册《机械能守恒定律》。"]
+  },
+  {
+    "id": "physics-0008",
+    "name": "重力公式",
+    "nameEn": "Gravity Formula",
+    "aliases": ["重力公式", "Gravity Formula"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "G = mg",
+    "displayMode": "inline",
+    "description": "重力公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "G",
+        "meaning": "物体所受重力"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物体质量"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "conditions": ["适用于地球表面附近；g 为当地重力加速度（通常取 9.8 N/kg，粗略计算可取 10 N/kg）。"],
+    "examples": ["取 m = 10、g = 9.8，由「重力公式」得 G = 98。"],
+    "pitfalls": ["重力 G=mg 中 g 随位置变化，通常取 9.8 N/kg；质量 m 用 kg，别与重量单位混淆。"]
+  },
+  {
+    "id": "physics-0009",
+    "name": "杠杆平衡条件",
+    "nameEn": "Lever Balance Condition",
+    "aliases": ["杠杆平衡条件", "Lever Balance Condition"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "F_1 l_1 = F_2 l_2",
+    "displayMode": "inline",
+    "description": "杠杆平衡条件是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F_1",
+        "meaning": "动力"
+      },
+      {
+        "symbol": "l_1",
+        "meaning": "动力臂"
+      },
+      {
+        "symbol": "F_2",
+        "meaning": "阻力"
+      },
+      {
+        "symbol": "l_2",
+        "meaning": "阻力臂"
+      }
+    ],
+    "conditions": [
+      "适用于处于静止或匀速转动的杠杆；l₁、l₂ 为力到支点的力臂（力的作用线到支点的垂直距离），需考虑力臂方向。"
+    ],
+    "examples": ["杠杆动力臂 L₁ = 0.4 m、阻力臂 L₂ = 0.2 m，阻力 F₂ = 100 N，则动力 F₁ = F₂L₂/L₁ = 50 N。"],
+    "pitfalls": ["杠杆平衡条件中力臂是支点到力作用线的垂直距离，不是支点到力作用点的距离。"]
+  },
+  {
+    "id": "physics-0010",
+    "name": "滑轮组省力公式",
+    "nameEn": "Force in a Pulley System",
+    "aliases": ["滑轮组省力公式", "Force in a Pulley System"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "F = \\frac{G}{n}",
+    "displayMode": "block",
+    "description": "滑轮组省力公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "绳端的拉力"
+      },
+      {
+        "symbol": "G",
+        "meaning": "物体所受重力"
+      },
+      {
+        "symbol": "n",
+        "meaning": "承担物重的绳子段数"
+      }
+    ],
+    "conditions": ["适用于理想滑轮组；忽略动滑轮重、绳重和摩擦，n 为承担物重的绳子段数。"],
+    "examples": ["取 G = 5、n = 3，由「滑轮组省力公式」得 F = 1.667。"],
+    "pitfalls": ["滑轮组省力公式 F=G/n 中 n 是承担物重的绳子段数，动滑轮和定滑轮不要数错。"]
+  },
+  {
+    "id": "physics-0011",
+    "name": "浮力公式",
+    "nameEn": "Buoyant Force Formula",
+    "aliases": ["浮力公式", "Buoyant Force Formula"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "F_{\\text{浮}} = \\rho_{\\text{液}} g V_{\\text{排}}",
+    "displayMode": "inline",
+    "description": "浮力公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "浮力"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "液体密度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "V",
+        "meaning": "排开液体的体积"
+      }
+    ],
+    "conditions": ["适用于浸在液体或气体中的物体；ρ_液 为液体（气体）密度，V_排 为物体排开液体的体积。"],
+    "examples": ["取 ρ = 2、g = 9.8、V = 6，由「浮力公式」得 F = 117.6。"],
+    "pitfalls": ["浮力公式中 V 是排开液体的体积，不是物体总体积；物体漂浮时 V排<V物。"]
+  },
+  {
+    "id": "physics-0012",
+    "name": "液体压强公式",
+    "nameEn": "Liquid Pressure Formula",
+    "aliases": ["液体压强公式", "Liquid Pressure Formula"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "p = \\rho gh",
+    "displayMode": "inline",
+    "description": "液体压强公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "液体压强"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "液体密度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "h",
+        "meaning": "液面下的深度"
+      }
+    ],
+    "conditions": ["适用于静止、均匀液体内部；h 为液面到该点的竖直深度，p 为液体产生的压强。"],
+    "examples": ["取 ρ = 2、g = 9.8、h = 2，由「液体压强公式」得 p = 39.2。"],
+    "pitfalls": ["液体压强 p=ρgh 中 h 是液面到该点的竖直深度，不是容器高度或斜长。"]
+  },
+  {
+    "id": "physics-0013",
+    "name": "功率公式",
+    "nameEn": "Power Formula",
+    "aliases": ["功率公式", "Power Formula"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "P = \\frac{W}{t}",
+    "displayMode": "block",
+    "description": "功率公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "功率"
+      },
+      {
+        "symbol": "W",
+        "meaning": "功"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["P = W/t 为平均功率，适用于任何做功过程；P 与 W、t 的对应关系需明确。"],
+    "examples": ["取 W = 30、t = 2，由「功率公式」得 P = 15。"],
+    "pitfalls": ["功率 P=W/t 中 W 是总功，t 是所用时间；注意 W 与瓦特单位不要混。"]
+  },
+  {
+    "id": "physics-0014",
+    "name": "机械效率公式",
+    "nameEn": "Mechanical Efficiency",
+    "aliases": ["机械效率公式", "Mechanical Efficiency"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "\\eta = \\frac{W_{\\text{有}}}{W_{\\text{总}}} \\times 100\\%",
+    "displayMode": "block",
+    "description": "机械效率公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "机械效率"
+      },
+      {
+        "symbol": "W_有",
+        "meaning": "有用功"
+      },
+      {
+        "symbol": "W_总",
+        "meaning": "总功"
+      }
+    ],
+    "conditions": ["适用于任何机械；W_有 为有用功，W_总 为总功，机械效率总小于 1。"],
+    "examples": [
+      "用 100 N 的力沿长 4 m 的斜面把重 200 N 的物体匀速推上高 1 m，有用功 200 J、总功 400 J，机械效率 η = 50%。"
+    ],
+    "pitfalls": ["机械效率是有用功与总功之比，结果小于 1（常写百分数），不要用额外功当分母。"]
+  },
+  {
+    "id": "physics-0015",
+    "name": "速度单位换算",
+    "nameEn": "Speed Unit Conversion",
+    "aliases": ["速度单位换算", "Speed Unit Conversion"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "1\\ \\text{m/s} = 3.6\\ \\text{km/h}",
+    "displayMode": "inline",
+    "description": "速度单位换算是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "1 m/s",
+        "meaning": "速度单位：1 米每秒等于 3.6 千米每小时"
+      }
+    ],
+    "conditions": ["1 m/s = 3.6 km/h，换算适用于速度单位换算；需注意时间与长度单位对应。"],
+    "examples": ["72 km/h = 72/3.6 = 20 m/s；15 m/s = 15×3.6 = 54 km/h。"],
+    "pitfalls": ["速度单位换算 1 m/s=3.6 km/h，乘除方向不要反；时间单位分钟/小时要统一。"]
+  },
+  {
+    "id": "physics-0016",
+    "name": "匀变速直线运动速度公式",
+    "nameEn": "Velocity Formula for Uniform Acceleration",
+    "aliases": ["匀变速直线运动速度公式", "Velocity Formula for Uniform Acceleration"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v = v_0 + at",
+    "displayMode": "inline",
+    "description": "匀变速直线运动速度公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "a",
+        "meaning": "加速度或半长轴"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于加速度恒定的直线运动；v₀ 为初速度，a 为加速度，t 为运动时间，需规定统一正方向。"],
+    "examples": ["初速度 v₀ = 2 m/s、加速度 a = 2 m/s²、时间 t = 3 s，则 v = v₀ + at = 8 m/s。"],
+    "pitfalls": ["匀变速速度公式 v=v₀+at 是矢量式，先规定正方向，减速时 a 取负值。"]
+  },
+  {
+    "id": "physics-0017",
+    "name": "匀变速直线运动位移公式",
+    "nameEn": "Displacement Formula for Uniform Acceleration",
+    "aliases": ["匀变速直线运动位移公式", "Displacement Formula for Uniform Acceleration"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "x = v_0 t + \\frac{1}{2}at^2",
+    "displayMode": "block",
+    "description": "匀变速直线运动位移公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "位移"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "a",
+        "meaning": "加速度或半长轴"
+      }
+    ],
+    "conditions": [
+      "适用于加速度恒定的直线运动；x 为位移，v₀ 为初速度，a 为加速度，t 为时间，需规定统一正方向。"
+    ],
+    "examples": ["初速度 2 m/s、加速度 2 m/s²、时间 3 s，位移 x = v₀t + 1/2 at² = 6 + 9 = 15 m。"],
+    "pitfalls": ["位移公式 x=v₀t+½at² 中 t 要平方，½ 别漏；减速时 a 代入负值。"]
+  },
+  {
+    "id": "physics-0018",
+    "name": "速度位移关系式",
+    "nameEn": "Velocity-Displacement Relation",
+    "aliases": ["速度位移关系式", "Velocity-Displacement Relation"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v^2 - v_0^2 = 2ax",
+    "displayMode": "inline",
+    "description": "速度位移关系式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "a",
+        "meaning": "加速度或半长轴"
+      },
+      {
+        "symbol": "x",
+        "meaning": "位移"
+      }
+    ],
+    "conditions": ["适用于加速度恒定的直线运动；不含时间 t，v₀、v、a、x 的符号需按同一正方向确定。"],
+    "examples": ["初速度 2 m/s、加速度 2 m/s²、位移 12 m，由 v² = v₀² + 2ax 得 v² = 52，v ≈ 7.21 m/s。"],
+    "pitfalls": ["速度位移关系 v²−v₀²=2ax 不显含时间，求位移时注意 v₀² 与 v² 的顺序和符号。"]
+  },
+  {
+    "id": "physics-0019",
+    "name": "自由落体位移公式",
+    "nameEn": "Free Fall Displacement",
+    "aliases": ["自由落体位移公式", "Free Fall Displacement"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "h = \\frac{1}{2}gt^2",
+    "displayMode": "block",
+    "description": "自由落体位移公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "h",
+        "meaning": "高度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于从静止开始、只受重力且忽略空气阻力的自由落体运动；g 为当地重力加速度。"],
+    "examples": ["取 g = 9.8、t = 2，由「自由落体位移公式」得 h = 19.6。"],
+    "pitfalls": ["自由落体需初速度为 0 且只受重力；h=½gt² 中不要忘记平方与 ½。"]
+  },
+  {
+    "id": "physics-0020",
+    "name": "自由落体速度公式",
+    "nameEn": "Free Fall Velocity",
+    "aliases": ["自由落体速度公式", "Free Fall Velocity"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v = gt",
+    "displayMode": "inline",
+    "description": "自由落体速度公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于从静止开始、只受重力且忽略空气阻力的自由落体运动；v 为下落时间 t 时的速度。"],
+    "examples": ["取 g = 9.8、t = 2，由「自由落体速度公式」得 v = 19.6。"],
+    "pitfalls": ["自由落体速度 v=gt 只适用于初速度为零的理想情况；实际空气阻力不能忽略。"]
+  },
+  {
+    "id": "physics-0021",
+    "name": "竖直上抛最大高度",
+    "nameEn": "Maximum Height of a Vertical Throw",
+    "aliases": ["竖直上抛最大高度", "Maximum Height of a Vertical Throw"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "H = \\frac{v_0^2}{2g}",
+    "displayMode": "block",
+    "description": "竖直上抛最大高度是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "最大高度"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "conditions": ["适用于忽略空气阻力、只受重力的竖直上抛运动；v₀ 为初速度，H 为上升的最大高度。"],
+    "examples": ["小球以 20 m/s 竖直上抛（g = 10 m/s²），最大高度 h = v₀²/(2g) = 20 m。"],
+    "pitfalls": ["竖直上抛最大高度用 v₀²/(2g)，到达最高点速度为零但加速度仍为 g，不是处于平衡。"]
+  },
+  {
+    "id": "physics-0022",
+    "name": "滑动摩擦力公式",
+    "nameEn": "Kinetic Friction Formula",
+    "aliases": ["滑动摩擦力公式", "Kinetic Friction Formula"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "f = \\mu N",
+    "displayMode": "inline",
+    "description": "滑动摩擦力公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "摩擦力或阻力"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "动摩擦因数或约化质量"
+      },
+      {
+        "symbol": "N",
+        "meaning": "支持力或正压力"
+      }
+    ],
+    "conditions": ["适用于滑动摩擦；μ 为动摩擦因数，N 为正压力，f 方向与相对运动方向相反。"],
+    "examples": ["取 μ = 0.2、N = 10，由「滑动摩擦力公式」得 f = 2。"],
+    "pitfalls": ["滑动摩擦力 f=μN 中 N 是正压力，不一定等于重力；μ 无单位且与接触面积无关。"]
+  },
+  {
+    "id": "physics-0023",
+    "name": "胡克定律",
+    "nameEn": "Hooke's Law",
+    "aliases": ["胡克定律", "Hooke's Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "F = kx",
+    "displayMode": "inline",
+    "description": "胡克定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "k",
+        "meaning": "劲度系数或常量"
+      },
+      {
+        "symbol": "x",
+        "meaning": "位移"
+      }
+    ],
+    "conditions": ["适用于在弹性限度内的弹簧或弹性体；k 为劲度系数，x 为形变量（伸长量或压缩量）。"],
+    "examples": ["取 k = 2、x = 4，由「胡克定律」得 F = 8。"],
+    "pitfalls": ["胡克定律 F=kx 中 x 是形变量（伸长量或压缩量），不是弹簧总长度。"]
+  },
+  {
+    "id": "physics-0024",
+    "name": "动量定义",
+    "nameEn": "Definition of Momentum",
+    "aliases": ["动量定义", "Definition of Momentum"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "p = mv",
+    "displayMode": "inline",
+    "description": "动量定义是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "动量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      }
+    ],
+    "conditions": ["适用于经典力学中低速运动物体；p 为矢量，方向与速度方向相同，m 为物体质量。"],
+    "examples": ["取 m = 10、v = 3，由「动量定义」得 p = 30。"],
+    "pitfalls": ["动量是矢量 p=mv，需规定正方向并带符号运算；动量变化量是末减初。"]
+  },
+  {
+    "id": "physics-0025",
+    "name": "冲量定义",
+    "nameEn": "Definition of Impulse",
+    "aliases": ["冲量定义", "Definition of Impulse"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "I = Ft",
+    "displayMode": "inline",
+    "description": "冲量定义是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "冲量或转动惯量"
+      },
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于恒力作用；I = Ft 为矢量，方向与力的方向相同；变力时 F 应取平均力或改用积分。"],
+    "examples": ["取 F = 10、t = 2，由「冲量定义」得 I = 20。"],
+    "pitfalls": ["冲量是矢量 I=Ft，力与时间对应；求冲量不能只看大小，要注意方向。"]
+  },
+  {
+    "id": "physics-0026",
+    "name": "动量定理",
+    "nameEn": "Impulse-Momentum Theorem",
+    "aliases": ["动量定理", "Impulse-Momentum Theorem"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "Ft = mv - mv_0",
+    "displayMode": "inline",
+    "description": "动量定理是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      }
+    ],
+    "conditions": ["适用于惯性参考系；合外力的冲量等于动量的变化量，需按矢量方向列式。"],
+    "examples": [
+      "质量 0.5 kg、速度 4 m/s 的小球撞墙后以 3 m/s 反弹，动量变化大小 |Δp| = 0.5×(4 + 3) = 3.5 kg·m/s。"
+    ],
+    "pitfalls": ["动量定理中冲量是合外力的冲量，不是某一个力的冲量；矢量式要统一正方向。"]
+  },
+  {
+    "id": "physics-0027",
+    "name": "动量守恒定律",
+    "nameEn": "Conservation of Momentum",
+    "aliases": ["动量守恒定律", "Conservation of Momentum"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "m_1 v_1 + m_2 v_2 = m_1 v_1' + m_2 v_2'",
+    "displayMode": "inline",
+    "description": "动量守恒定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两个物体的质量"
+      },
+      {
+        "symbol": "v_1, v_1'",
+        "meaning": "第一个物体碰撞前后的速度"
+      },
+      {
+        "symbol": "v_2, v_2'",
+        "meaning": "第二个物体碰撞前后的速度"
+      }
+    ],
+    "conditions": [
+      "系统所受合外力为零或内力远大于外力（如碰撞、爆炸）；某一方向合外力为零时该方向动量守恒。"
+    ],
+    "examples": [
+      "质量 2 kg、速度 4 m/s 的小车与静止的 2 kg 小车碰撞后一起运动，由 2×4 = (2+2)v 得 v = 2 m/s。"
+    ],
+    "pitfalls": ["动量守恒条件是系统合外力为零或内力远大于外力（如碰撞、爆炸）；分方向也可能守恒。"]
+  },
+  {
+    "id": "physics-0028",
+    "name": "功率与速度关系",
+    "nameEn": "Power and Velocity Relation",
+    "aliases": ["功率与速度关系", "Power and Velocity Relation"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "P = Fv",
+    "displayMode": "inline",
+    "description": "功率与速度关系是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "功率"
+      },
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      }
+    ],
+    "conditions": ["P = Fv 为瞬时功率，适用于 F 与 v 同向时；若 F 与 v 有夹角，应取 P = Fv cos θ。"],
+    "examples": ["取 F = 10、v = 3，由「功率与速度关系」得 P = 30。"],
+    "pitfalls": ["功率 P=Fvcosθ 中 θ 是力与速度的夹角；瞬时功率与平均功率不要混用。"]
+  },
+  {
+    "id": "physics-0029",
+    "name": "动能定理",
+    "nameEn": "Work-Energy Theorem",
+    "aliases": ["动能定理", "Work-Energy Theorem"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "W_{\\text{合}} = \\Delta E_k",
+    "displayMode": "inline",
+    "description": "动能定理是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "W_合",
+        "meaning": "合外力做的功"
+      },
+      {
+        "symbol": "\\Delta E_k",
+        "meaning": "动能的变化量"
+      }
+    ],
+    "conditions": ["适用于任何运动过程；W_合 为所有外力做功的代数和，ΔE_k 为动能变化量，需选同一参考系。"],
+    "examples": ["质量 2 kg、速度 3 m/s 的物体动能 9 J，受合外力做功 16 J 后动能变为 25 J，速度变为 5 m/s。"],
+    "pitfalls": ["动能定理中 W合 是所有外力做功的代数和，重力、摩擦力等都要计入；动能是标量。"]
+  },
+  {
+    "id": "physics-0030",
+    "name": "重力势能公式",
+    "nameEn": "Gravitational Potential Energy",
+    "aliases": ["重力势能公式", "Gravitational Potential Energy"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "E_p = mgh",
+    "displayMode": "inline",
+    "description": "重力势能公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_{p}",
+        "meaning": "势能"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高度"
+      }
+    ],
+    "conditions": ["适用于地面附近；h 为物体相对所选零势能面的高度，重力势能具有相对性，需先规定零势能面。"],
+    "examples": ["质量 1 kg 的小球从 5 m 高处自由下落（g = 10 m/s²），重力势能减少 50 J，落地动能约 50 J。"],
+    "pitfalls": ["重力势能 Ep=mgh 中 h 是相对参考平面的高度，参考面可任取但同一题要统一。"]
+  },
+  {
+    "id": "physics-0031",
+    "name": "机械能守恒定律",
+    "nameEn": "Conservation of Mechanical Energy",
+    "aliases": ["机械能守恒定律", "Conservation of Mechanical Energy"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "E_{k1} + E_{p1} = E_{k2} + E_{p2}",
+    "displayMode": "inline",
+    "description": "机械能守恒定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_k1, E_k2",
+        "meaning": "初态和末态的动能"
+      },
+      {
+        "symbol": "E_p1, E_p2",
+        "meaning": "初态和末态的势能"
+      }
+    ],
+    "conditions": ["适用于只有重力或系统内弹力做功的系统；忽略空气阻力和摩擦等非保守力做功。"],
+    "examples": [
+      "取 Eₖ₁ = 10、Eₚ₁ = 10、Eₖ₂ = 10、Eₚ₂ = 10 验证「机械能守恒定律」，左边 = 20，右边 = 20，两边相等。"
+    ],
+    "pitfalls": ["机械能守恒条件只有重力或弹力做功，有摩擦或外力做功时必须用能量守恒。"]
+  },
+  {
+    "id": "physics-0032",
+    "name": "向心加速度公式",
+    "nameEn": "Centripetal Acceleration",
+    "aliases": ["向心加速度公式", "Centripetal Acceleration"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "a_n = \\frac{v^2}{r} = \\omega^2 r",
+    "displayMode": "block",
+    "description": "向心加速度公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a_n",
+        "meaning": "向心加速度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "线速度"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆周运动的半径"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      }
+    ],
+    "conditions": ["适用于匀速圆周运动；v 为线速度，ω 为角速度，r 为圆周半径，a 方向始终指向圆心。"],
+    "examples": ["小球以 2 m/s 的速度做半径 0.5 m 的匀速圆周运动，向心加速度 a = v²/r = 8 m/s²。"],
+    "pitfalls": ["向心加速度 a=v²/r=ω²r 方向时刻指向圆心，是变速运动而非平衡状态。"]
+  },
+  {
+    "id": "physics-0033",
+    "name": "向心力公式",
+    "nameEn": "Centripetal Force",
+    "aliases": ["向心力公式", "Centripetal Force"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "F_n = m\\frac{v^2}{r}",
+    "displayMode": "block",
+    "description": "向心力公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F_n",
+        "meaning": "向心力"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "线速度"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆周运动的半径"
+      }
+    ],
+    "conditions": ["适用于匀速圆周运动；F_n 为指向圆心的合外力，m 为物体质量，r 为圆周半径。"],
+    "examples": ["取 m = 10、v = 3、r = 3，由「向心力公式」得 Fₙ = 30。"],
+    "pitfalls": ["向心力是效果力，由实际力的合力或分力提供，受力分析时不要额外再画一个向心力。"]
+  },
+  {
+    "id": "physics-0034",
+    "name": "线速度与角速度关系",
+    "nameEn": "Linear and Angular Velocity Relation",
+    "aliases": ["线速度与角速度关系", "Linear and Angular Velocity Relation"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v = \\omega r",
+    "displayMode": "inline",
+    "description": "线速度与角速度关系是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "线速度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆周运动的半径"
+      }
+    ],
+    "conditions": ["适用于圆周运动；v 为线速度，ω 为角速度，r 为半径，v 与 ω 方向需符合右手螺旋关系。"],
+    "examples": ["取 ω = 2、r = 3，由「线速度与角速度关系」得 v = 6。"],
+    "pitfalls": ["线速度与角速度关系 v=ωr 中 r 是到转轴的距离，不是半径方向随意取点。"]
+  },
+  {
+    "id": "physics-0035",
+    "name": "周期与角速度关系",
+    "nameEn": "Period and Angular Velocity",
+    "aliases": ["周期与角速度关系", "Period and Angular Velocity"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "\\omega = \\frac{2\\pi}{T}",
+    "displayMode": "block",
+    "description": "周期与角速度关系是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "T",
+        "meaning": "圆周运动的周期"
+      }
+    ],
+    "conditions": ["适用于匀速圆周运动；T 为周期，ω 为角速度，2π 为一周对应的弧度。"],
+    "examples": ["取 T = 2，由「周期与角速度关系」得 ω = 3.142。"],
+    "pitfalls": ["周期与角速度 ω=2π/T，角度用弧度；转速单位 r/s 与 r/min 要换算。"]
+  },
+  {
+    "id": "physics-0036",
+    "name": "开普勒第三定律",
+    "nameEn": "Kepler's Third Law",
+    "aliases": ["开普勒第三定律", "Kepler's Third Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "\\frac{T^2}{a^3} = \\frac{4\\pi^2}{GM}",
+    "displayMode": "block",
+    "description": "开普勒第三定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "行星公转周期"
+      },
+      {
+        "symbol": "a",
+        "meaning": "椭圆轨道的半长轴"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M",
+        "meaning": "中心天体质量"
+      }
+    ],
+    "conditions": [
+      "适用于同一中心天体（如太阳）周围的行星或卫星；T 为公转周期，a 为椭圆半长轴，M 为中心天体质量。"
+    ],
+    "examples": ["行星 A、B 轨道半长轴之比为 4:1，则周期之比 T_A/T_B = (4/1)^{3/2} = 8:1。"],
+    "pitfalls": ["开普勒第三定律 a³/T²=k 中 k 只与中心天体质量有关；轨道半长轴与周期要对应。"]
+  },
+  {
+    "id": "physics-0037",
+    "name": "第一宇宙速度",
+    "nameEn": "First Cosmic Velocity",
+    "aliases": ["第一宇宙速度", "First Cosmic Velocity"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v_1 = \\sqrt{\\frac{GM}{R}}",
+    "displayMode": "block",
+    "description": "第一宇宙速度是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v_1",
+        "meaning": "第一宇宙速度"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M",
+        "meaning": "地球质量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "地球半径"
+      }
+    ],
+    "conditions": ["适用于贴近地球表面做匀速圆周运动的人造卫星；R 为地球半径，M 为地球质量，忽略空气阻力。"],
+    "examples": ["地球半径约 6.4×10⁶ m、表面 g ≈ 9.8 m/s²，由 v₁ = √(gR) 估算第一宇宙速度约 7.9 km/s。"],
+    "pitfalls": ["第一宇宙速度是近地卫星环绕速度，也是最小发射速度；不能用其他天体半径代入。"]
+  },
+  {
+    "id": "physics-0038",
+    "name": "力的合成余弦公式",
+    "nameEn": "Resultant Force Formula",
+    "aliases": ["力的合成余弦公式", "Resultant Force Formula"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "F = \\sqrt{F_1^2 + F_2^2 + 2F_1 F_2\\cos\\theta}",
+    "displayMode": "inline",
+    "description": "力的合成余弦公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "合力"
+      },
+      {
+        "symbol": "F_1, F_2",
+        "meaning": "两个分力"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "两分力之间的夹角"
+      }
+    ],
+    "conditions": ["适用于共点力的合成；F₁、F₂ 为两个分力，θ 为两分力间夹角（0 ≤ θ ≤ π）。"],
+    "examples": ["取 F₁ = 10、F₂ = 11、θ = 30°，由「力的合成余弦公式」得 F = 20.29。"],
+    "pitfalls": ["力的合成余弦公式中 θ 是两力夹角，公式里是 cosθ 且夹角越大合力越小；注意反向时相减。"]
+  },
+  {
+    "id": "physics-0039",
+    "name": "转动惯量定义",
+    "nameEn": "Moment of Inertia",
+    "aliases": ["转动惯量定义", "Moment of Inertia"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "I = \\sum_i m_i r_i^2",
+    "displayMode": "block",
+    "description": "转动惯量定义是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "转动惯量"
+      },
+      {
+        "symbol": "i",
+        "meaning": "质点序号"
+      },
+      {
+        "symbol": "m_i",
+        "meaning": "第 i 个质点的质量"
+      },
+      {
+        "symbol": "r_i",
+        "meaning": "第 i 个质点到转轴的距离"
+      }
+    ],
+    "conditions": ["适用于由离散质点组成的质点系；m_i 为第 i 个质点质量，r_i 为到转轴的垂直距离，转轴固定。"],
+    "examples": ["质量 0.5 kg 的质点到转轴距离 0.2 m，转动惯量 I = mr² = 0.5×0.04 = 0.02 kg·m²。"],
+    "pitfalls": ["转动惯量 I=Σmᵢrᵢ² 中 r 是质点到转轴的垂直距离，转轴位置改变 I 也改变。"]
+  },
+  {
+    "id": "physics-0040",
+    "name": "角动量公式",
+    "nameEn": "Angular Momentum",
+    "aliases": ["角动量公式", "Angular Momentum"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "L = I\\omega",
+    "displayMode": "inline",
+    "description": "角动量公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "刚体的角动量"
+      },
+      {
+        "symbol": "I",
+        "meaning": "转动惯量"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      }
+    ],
+    "conditions": ["适用于绕固定轴转动的刚体；L 为角动量，I 为绕该轴的转动惯量，ω 为角速度。"],
+    "examples": ["取 I = 2、ω = 2，由「角动量公式」得 L = 4。"],
+    "pitfalls": ["角动量 L=Iω 中 I 和 ω 必须绕同一转轴；角动量方向由右手螺旋定则确定。"]
+  },
+  {
+    "id": "physics-0041",
+    "name": "角动量守恒定律",
+    "nameEn": "Conservation of Angular Momentum",
+    "aliases": ["角动量守恒定律", "Conservation of Angular Momentum"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "I_1\\omega_1 = I_2\\omega_2",
+    "displayMode": "inline",
+    "description": "角动量守恒定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I_1, I_2",
+        "meaning": "两物体的转动惯量"
+      },
+      {
+        "symbol": "\\omega_1, \\omega_2",
+        "meaning": "两物体的角速度"
+      }
+    ],
+    "conditions": ["适用于系统所受合外力矩为零或外力矩可忽略；I、ω 均相对于同一转轴，方向沿转轴。"],
+    "examples": ["花样滑冰运动员收臂使转动惯量由 4 降为 2 kg·m²，由 I₁ω₁ = I₂ω₂ 得角速度变为原来的 2 倍。"],
+    "pitfalls": ["角动量守恒条件是合外力矩为零；物体转动惯量变化时角速度随之改变，不能直接用动量守恒。"]
+  },
+  {
+    "id": "physics-0042",
+    "name": "万有引力势能",
+    "nameEn": "Gravitational Potential Energy in Orbit",
+    "aliases": ["万有引力势能", "Gravitational Potential Energy in Orbit"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "E_p = -\\frac{GMm}{r}",
+    "displayMode": "block",
+    "description": "万有引力势能是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_p",
+        "meaning": "万有引力势能"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M, m",
+        "meaning": "两物体质量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "两物体间的距离"
+      }
+    ],
+    "conditions": [
+      "适用于两质点（或均匀球体）间，取无穷远处为零势能点；G 为万有引力常量，r 为两球心（质点）间距离。"
+    ],
+    "examples": [
+      "质量 1 kg 的物体从距地心 2R 处落到 R 处，引力势能减少 ΔE_p = GMm(1/R − 1/2R) = 1/2 mgR ≈ 3.1×10⁷ J。"
+    ],
+    "pitfalls": ["万有引力势能 Ep=−GMm/r 取无穷远为零势能，负号不能漏；近处势能更小。"]
+  },
+  {
+    "id": "physics-0043",
+    "name": "逃逸速度公式",
+    "nameEn": "Escape Velocity",
+    "aliases": ["逃逸速度公式", "Escape Velocity"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "v_e = \\sqrt{\\frac{2GM}{R}}",
+    "displayMode": "block",
+    "description": "逃逸速度公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v_e",
+        "meaning": "逃逸速度"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M",
+        "meaning": "天体质量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "天体半径"
+      }
+    ],
+    "conditions": [
+      "适用于从星球表面逃逸且忽略星球自转和空气阻力；M、R 为星球质量和半径，v_e 为第二宇宙速度。"
+    ],
+    "examples": ["地球表面逃逸速度 v₂ = √(2GM/R) = √2 v₁ ≈ 11.2 km/s。"],
+    "pitfalls": ["逃逸速度 v=√(2GM/R) 中 M、R 是中心天体质量和半径；不计自转和大气阻力。"]
+  },
+  {
+    "id": "physics-0044",
+    "name": "质心坐标公式",
+    "nameEn": "Center of Mass",
+    "aliases": ["质心坐标公式", "Center of Mass"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "x_c = \\frac{\\sum_i m_i x_i}{\\sum_i m_i}",
+    "displayMode": "block",
+    "description": "质心坐标公式是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x_c",
+        "meaning": "质心横坐标"
+      },
+      {
+        "symbol": "i",
+        "meaning": "质点序号"
+      },
+      {
+        "symbol": "m_i",
+        "meaning": "第 i 个质点的质量"
+      },
+      {
+        "symbol": "x_i",
+        "meaning": "第 i 个质点的横坐标"
+      }
+    ],
+    "conditions": ["适用于离散质点系；x_i 为第 i 个质点的横坐标，m_i 为其质量，总质量 M = ∑m_i。"],
+    "examples": ["质量 m₁ = 1 kg 位于 x₁ = 0、m₂ = 3 kg 位于 x₂ = 4 m，质心 x = (1×0 + 3×4)/(1+3) = 3 m。"],
+    "pitfalls": ["质心坐标公式是质量加权平均，mᵢ 不能漏；质心不一定在物体内部。"]
+  },
+  {
+    "id": "physics-0045",
+    "name": "刚体转动动能",
+    "nameEn": "Rotational Kinetic Energy",
+    "aliases": ["刚体转动动能", "Rotational Kinetic Energy"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "E_k = \\frac{1}{2}I\\omega^2",
+    "displayMode": "block",
+    "description": "刚体转动动能是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_k",
+        "meaning": "刚体转动动能"
+      },
+      {
+        "symbol": "I",
+        "meaning": "转动惯量"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      }
+    ],
+    "conditions": ["适用于绕固定轴转动的刚体；I 为绕该轴的转动惯量，ω 为角速度。"],
+    "examples": ["取 I = 2、ω = 2，由「刚体转动动能」得 Eₖ = 4。"],
+    "pitfalls": ["刚体转动动能 Ek=½Iω² 中 I 是绕该瞬时轴的转动惯量，½ 与 ω² 不要漏。"]
+  },
+  {
+    "id": "physics-0046",
+    "name": "转动定律",
+    "nameEn": "Rotational Equation of Motion",
+    "aliases": ["转动定律", "Rotational Equation of Motion"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "M = I\\alpha",
+    "displayMode": "inline",
+    "description": "转动定律是力学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "力矩"
+      },
+      {
+        "symbol": "I",
+        "meaning": "转动惯量"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "角加速度"
+      }
+    ],
+    "conditions": ["适用于绕固定轴的刚体；M 为合外力矩，I 为绕该轴的转动惯量，α 为角加速度。"],
+    "examples": ["取 I = 2、α = 2，由「转动定律」得 M = 4。"],
+    "pitfalls": ["转动定律 M=Iα 中 M 是合外力矩，I 是绕同一轴的转动惯量；方向要一致。"]
+  },
+  {
+    "id": "physics-0175",
+    "name": "路程公式",
+    "nameEn": "Distance from Speed and Time",
+    "aliases": ["路程公式", "Distance from Speed and Time", "路程等于速度乘时间"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "s=vt",
+    "displayMode": "inline",
+    "description": "物体以速度 v 匀速运动时间 t，通过的路程等于速度与时间的乘积。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "路程或位移"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于匀速直线运动；s 为路程，v 为速度，t 为时间，三者对应同一运动阶段。"],
+    "examples": ["取 v = 3、t = 2，由「路程公式」得 s = 6。"],
+    "pitfalls": ["路程 s=vt 只适用于匀速直线运动；变速运动要用平均速度或积分。"]
+  },
+  {
+    "id": "physics-0176",
+    "name": "时间公式",
+    "nameEn": "Time from Distance and Speed",
+    "aliases": ["时间公式", "Time from Distance and Speed", "时间等于路程除以速度"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "t=\\frac{s}{v}",
+    "displayMode": "block",
+    "description": "已知路程 s 与速度 v，匀速运动所用时间等于路程除以速度。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "s",
+        "meaning": "路程或位移"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      }
+    ],
+    "examples": ["取 s = 4、v = 3，由「时间公式」得 t = 1.333。"],
+    "pitfalls": ["时间 t=s/v 要求速度恒定且单位统一；平均速度不是速度的算术平均。"]
+  },
+  {
+    "id": "physics-0177",
+    "name": "滑轮组绳端移动距离",
+    "nameEn": "Rope Distance in a Pulley System",
+    "aliases": ["滑轮组绳端移动距离", "Rope Distance in a Pulley System", "滑轮组距离关系"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "s=nh",
+    "displayMode": "inline",
+    "description": "滑轮组由 n 段绳子承担物重时，绳端移动距离是物体上升高度的 n 倍。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "绳端移动的距离"
+      },
+      {
+        "symbol": "n",
+        "meaning": "承担物重的绳子段数"
+      },
+      {
+        "symbol": "h",
+        "meaning": "物体升高的高度"
+      }
+    ],
+    "conditions": [
+      "适用于滑轮组；s 为绳端移动距离，h 为重物上升高度，n 为承担物重的绳子段数，忽略绳重和摩擦。"
+    ],
+    "examples": ["取 n = 3、h = 2，由「滑轮组绳端移动距离」得 s = 6。"],
+    "pitfalls": ["滑轮组绳端移动距离 s=nh 中 n 是承担物重的绳子段数，h 是物体上升高度。"]
+  },
+  {
+    "id": "physics-0178",
+    "name": "物体浮沉条件",
+    "nameEn": "Floating and Sinking Conditions",
+    "aliases": ["物体浮沉条件", "Floating and Sinking Conditions", "浮沉条件"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "F_{\\text{浮}}>G\\ \\text{上浮},\\quad F_{\\text{浮}}<G\\ \\text{下沉}",
+    "displayMode": "block",
+    "description": "浸没在液体中的物体，浮力大于重力时上浮，浮力小于重力时下沉，相等时悬浮或漂浮。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["物体浸没在液体中；漂浮时 F浮 = G。"],
+    "variables": [
+      {
+        "symbol": "F_浮",
+        "meaning": "物体受到的浮力"
+      },
+      {
+        "symbol": "G",
+        "meaning": "物体所受重力"
+      }
+    ],
+    "examples": ["物体密度 0.8×10³ kg/m³ 小于水 1.0×10³ kg/m³，故上浮直至漂浮；密度大于水则下沉。"],
+    "pitfalls": ["浮沉条件比较浮力与重力（或密度），漂浮时 F浮=G物，悬浮时 V排=V物。"]
+  },
+  {
+    "id": "physics-0179",
+    "name": "克服重力做功",
+    "nameEn": "Work Against Gravity",
+    "aliases": ["克服重力做功", "Work Against Gravity", "提升物体做功"],
+    "subject": "physics",
+    "stage": "primary",
+    "category": "mechanics",
+    "tags": ["力学", "小学", "物理"],
+    "latex": "W=Gh",
+    "displayMode": "block",
+    "description": "把物体竖直匀速提升高度 h 时，克服重力所做的功等于重力与提升高度的乘积。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀速提升或高度差为 h。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "克服重力做的功"
+      },
+      {
+        "symbol": "G",
+        "meaning": "物体所受重力"
+      },
+      {
+        "symbol": "h",
+        "meaning": "物体上升的高度"
+      }
+    ],
+    "examples": ["取 G = 5、h = 2，由「克服重力做功」得 W = 10。"],
+    "pitfalls": ["克服重力做功 W=Gh 中 h 是竖直高度差，与路径无关；水平移动不做功。"]
+  },
+  {
+    "id": "physics-0180",
+    "name": "加速度定义式",
+    "nameEn": "Definition of Acceleration",
+    "aliases": ["加速度定义式", "Definition of Acceleration", "加速度公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "a=\\frac{v-v_0}{t}",
+    "displayMode": "block",
+    "description": "加速度等于速度变化量除以所用时间，描述速度变化的快慢。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀变速直线运动或取平均加速度。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "加速度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "末速度"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": ["取 v = 3、v₀ = 2、t = 2，由「加速度定义式」得 a = 0.5。"],
+    "pitfalls": ["加速度 a=(v−v₀)/t 是矢量，方向与速度变化量方向相同，不是速度方向。"]
+  },
+  {
+    "id": "physics-0181",
+    "name": "中间时刻速度",
+    "nameEn": "Velocity at the Midpoint in Time",
+    "aliases": ["中间时刻速度", "Velocity at the Midpoint in Time", "匀变速平均速度"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v_{\\frac{t}{2}}=\\frac{v_0+v}{2}",
+    "displayMode": "block",
+    "description": "匀变速直线运动中，某段时间中间时刻的瞬时速度等于该段时间的平均速度。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["加速度恒定。"],
+    "variables": [
+      {
+        "symbol": "v_{t/2}",
+        "meaning": "中间时刻的瞬时速度"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "末速度"
+      }
+    ],
+    "examples": [
+      "初速度 2 m/s、加速度 2 m/s²、时间 4 s 的匀变速运动，中间时刻速度 v_{t/2} = (v₀+v)/2 = 6 m/s。"
+    ],
+    "pitfalls": ["中间时刻速度等于平均速度只对匀变速直线运动成立；别用于一般运动。"]
+  },
+  {
+    "id": "physics-0182",
+    "name": "中间位置速度",
+    "nameEn": "Velocity at the Midpoint in Displacement",
+    "aliases": ["中间位置速度", "Velocity at the Midpoint in Displacement", "位移中点速度"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v_{\\frac{x}{2}}=\\sqrt{\\frac{v_0^2+v^2}{2}}",
+    "displayMode": "block",
+    "description": "匀变速直线运动中，位移中点处的速度等于初、末速度平方和一半的算术平方根。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["加速度恒定。"],
+    "variables": [
+      {
+        "symbol": "v_{x/2}",
+        "meaning": "中间位置的瞬时速度"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "末速度"
+      }
+    ],
+    "examples": [
+      "初速度 2 m/s、末速度 8 m/s 的匀变速直线运动，中间位置速度 v_{x/2} = √((v₀²+v²)/2) = √34 ≈ 5.83 m/s。"
+    ],
+    "pitfalls": ["中间位置速度公式中两项都是平方，且大于中间时刻速度；不要漏根号或 2。"]
+  },
+  {
+    "id": "physics-0183",
+    "name": "初速度为零的位移比",
+    "nameEn": "Displacement Ratios for Zero Initial Velocity",
+    "aliases": ["初速度为零的位移比", "Displacement Ratios for Zero Initial Velocity", "连续相等时间位移比"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "x_1:x_2:x_3=1:3:5",
+    "displayMode": "block",
+    "description": "初速度为零的匀加速直线运动，在连续相等时间间隔内的位移之比为 1:3:5:…",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["初速度 v₀ = 0，加速度恒定，时间间隔相等。"],
+    "variables": [
+      {
+        "symbol": "x_1, x_2, x_3",
+        "meaning": "连续相等时间内三段位移"
+      }
+    ],
+    "examples": ["初速度为零的匀加速运动，第 1 s、第 2 s、第 3 s 内位移之比为 1:3:5。"],
+    "pitfalls": ["初速度为零的匀加速位移比 1:3:5…对应连续相等时间间隔，不是 1:2:3。"]
+  },
+  {
+    "id": "physics-0184",
+    "name": "平抛水平位移",
+    "nameEn": "Horizontal Displacement in Projectile Motion",
+    "aliases": ["平抛水平位移", "Horizontal Displacement in Projectile Motion", "平抛水平距离"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "x=v_0 t",
+    "displayMode": "block",
+    "description": "平抛运动在水平方向做匀速直线运动，水平位移等于初速度乘运动时间。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "位移"
+      },
+      {
+        "symbol": "v_{0}",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于平抛运动；初速度 v₀ 水平，忽略空气阻力，x 为水平位移，t 为运动时间。"],
+    "examples": ["小球以 2 m/s 水平抛出，下落 0.5 s，水平位移 x = v₀t = 1 m。"],
+    "pitfalls": ["平抛水平位移 x=v₀t 中水平方向匀速，v₀ 与高度无关；时间由竖直运动决定。"]
+  },
+  {
+    "id": "physics-0185",
+    "name": "平抛竖直位移",
+    "nameEn": "Vertical Displacement in Projectile Motion",
+    "aliases": ["平抛竖直位移", "Vertical Displacement in Projectile Motion", "平抛下落高度"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "y=\\frac{1}{2}gt^2",
+    "displayMode": "block",
+    "description": "平抛运动在竖直方向做自由落体运动，下落高度由时间决定。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "竖直位移或纵坐标"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于平抛运动；竖直方向做自由落体运动，忽略空气阻力，g 为重力加速度。"],
+    "examples": ["取 g = 9.8、t = 2，由「平抛竖直位移」得 y = 19.6。"],
+    "pitfalls": ["平抛竖直位移 y=½gt²，时间由高度决定；不要误以为水平初速度越大下落越久。"]
+  },
+  {
+    "id": "physics-0186",
+    "name": "平抛速度偏向角关系",
+    "nameEn": "Velocity and Displacement Angles in Projectile Motion",
+    "aliases": [
+      "平抛速度偏向角关系",
+      "Velocity and Displacement Angles in Projectile Motion",
+      "平抛偏角公式"
+    ],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "\\tan\\theta=2\\tan\\alpha",
+    "displayMode": "block",
+    "description": "平抛运动中，速度偏向角 θ 的正切等于位移偏向角 α 正切的两倍。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["θ 为速度与水平方向夹角，α 为位移与水平方向夹角。"],
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "速度偏向角"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "位移偏向角"
+      }
+    ],
+    "examples": [
+      "平抛运动 tanα = v_y/v₀ = gt/v₀，位移偏角 tanθ = 1/2 tanα；取 t = 1 s、v₀ = 10 m/s 得 tanα = 1。"
+    ],
+    "pitfalls": ["平抛速度偏向角 tanθ=v_y/v₀=gt/v₀，位移偏向角与速度偏向角不是同一个角。"]
+  },
+  {
+    "id": "physics-0187",
+    "name": "平抛轨迹方程",
+    "nameEn": "Trajectory Equation of Projectile Motion",
+    "aliases": ["平抛轨迹方程", "Trajectory Equation of Projectile Motion", "平抛运动轨迹"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "y=\\frac{gx^2}{2v_0^2}",
+    "displayMode": "block",
+    "description": "消去时间 t 后，平抛运动的轨迹是一条开口向下的抛物线。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["以抛出点为原点，x 为水平位移，y 为竖直位移。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "平抛运动的竖直位移"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "x",
+        "meaning": "水平位移"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      }
+    ],
+    "examples": ["取 g = 9.8、x = 4、v₀ = 2，由「平抛轨迹方程」得 y = 19.6。"],
+    "pitfalls": ["平抛轨迹方程是抛物线，y 与 x² 成正比；消去 t 时注意 x=v₀t。"]
+  },
+  {
+    "id": "physics-0188",
+    "name": "斜抛运动射程",
+    "nameEn": "Range of Oblique Projectile Motion",
+    "aliases": ["斜抛运动射程", "Range of Oblique Projectile Motion", "斜抛射程公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "R=\\frac{v_0^2\\sin 2\\theta}{g}",
+    "displayMode": "block",
+    "description": "从地面斜向上抛出的物体落回同一水平面时的水平射程，θ = 45° 时射程最大。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略空气阻力，抛射点与落地点在同一水平面。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "斜抛运动的射程"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "抛射角"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "examples": [
+      "取初速度 v₀ = 20 m/s、抛射角 θ = 30°、g = 10 m/s²，斜抛射程 R = v₀²sin2θ/g = 400×sin60°/10 ≈ 34.6 m。"
+    ],
+    "pitfalls": ["斜抛射程 R=v₀²sin2θ/g 只适用于抛出点与落地点等高且不计阻力；θ 是抛射角。"]
+  },
+  {
+    "id": "physics-0189",
+    "name": "斜抛运动最大高度",
+    "nameEn": "Maximum Height of Oblique Projectile Motion",
+    "aliases": ["斜抛运动最大高度", "Maximum Height of Oblique Projectile Motion", "斜抛射高公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "H=\\frac{v_0^2\\sin^2\\theta}{2g}",
+    "displayMode": "block",
+    "description": "斜抛物体上升的最大高度由初速度竖直分量决定。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略空气阻力。"],
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "斜抛运动的最大高度"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "抛射角"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "examples": ["小球以 20 m/s、仰角 30° 斜抛（g = 10 m/s²），最大高度 H = (v₀sinθ)²/(2g) = 5 m。"],
+    "pitfalls": ["斜抛最大高度 H=v₀²sin²θ/(2g)，别忘平方与 2；最大射程角为 45°。"]
+  },
+  {
+    "id": "physics-0190",
+    "name": "斜抛运动飞行时间",
+    "nameEn": "Time of Flight in Oblique Projectile Motion",
+    "aliases": ["斜抛运动飞行时间", "Time of Flight in Oblique Projectile Motion", "斜抛飞行时间"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "T=\\frac{2v_0\\sin\\theta}{g}",
+    "displayMode": "block",
+    "description": "斜抛物体从抛出到落回同一水平面的总时间等于竖直分速度的双倍除以重力加速度。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略空气阻力，落点与抛射点等高。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "斜抛运动的飞行时间"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "抛射角"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "examples": [
+      "取初速度 v₀ = 20 m/s、抛射角 θ = 30°、g = 10 m/s²，飞行时间 T = 2v₀sinθ/g = 2×20×0.5/10 = 2 s。"
+    ],
+    "pitfalls": ["斜抛飞行时间 T=2v₀sinθ/g 要求落回同一水平面；角度 θ 用与水平方向夹角。"]
+  },
+  {
+    "id": "physics-0191",
+    "name": "周期与线速度关系",
+    "nameEn": "Relation Between Period and Linear Speed",
+    "aliases": ["周期与线速度关系", "Relation Between Period and Linear Speed", "圆周运动周期公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "T=\\frac{2\\pi r}{v}",
+    "displayMode": "block",
+    "description": "匀速圆周运动中，周期等于圆周长除以线速度。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "圆周运动的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "v",
+        "meaning": "线速度"
+      }
+    ],
+    "examples": ["取 r = 3、v = 3，由「周期与线速度关系」得 T = 6.283。"],
+    "pitfalls": ["周期与线速度 T=2πr/v 中 r 是圆周半径，线速度方向沿切线。"]
+  },
+  {
+    "id": "physics-0192",
+    "name": "角速度与转速关系",
+    "nameEn": "Relation Between Angular Velocity and Rotational Speed",
+    "aliases": ["角速度与转速关系", "Relation Between Angular Velocity and Rotational Speed", "转速公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "\\omega=2\\pi n",
+    "displayMode": "block",
+    "description": "转速 n 单位为转每秒时，角速度等于 2π 乘转速；若单位为转每分则需除以 60。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 的单位为 r/s。"],
+    "variables": [
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "n",
+        "meaning": "转速（转每秒）"
+      }
+    ],
+    "examples": ["取 n = 3，由「角速度与转速关系」得 ω = 18.85。"],
+    "pitfalls": ["角速度与转速 ω=2πn 中 n 的单位是 r/s；若给 r/min 要先除以 60。"]
+  },
+  {
+    "id": "physics-0193",
+    "name": "传动装置关系",
+    "nameEn": "Transmission Ratio",
+    "aliases": ["传动装置关系", "Transmission Ratio", "皮带传动公式", "齿轮传动公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v_1=v_2,\\quad \\omega_1r_1=\\omega_2r_2",
+    "displayMode": "block",
+    "description": "皮带传动或齿轮啮合时，轮缘线速度相等，角速度与半径成反比。",
+    "status": "published",
+    "order": 73,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略打滑；同轴转动时角速度相等。"],
+    "variables": [
+      {
+        "symbol": "v_1, v_2",
+        "meaning": "两传动轮边缘的线速度"
+      },
+      {
+        "symbol": "\\omega_1, \\omega_2",
+        "meaning": "两轮的角速度"
+      },
+      {
+        "symbol": "r_1, r_2",
+        "meaning": "两轮的半径"
+      }
+    ],
+    "examples": ["两轮通过皮带传动，边缘线速度相等；若 r₁:r₂ = 2:1，则 ω₁:ω₂ = 1:2。"],
+    "pitfalls": ["传动装置中共线边缘线速度相等、同轴角速度相等；不要把两种关系混用。"]
+  },
+  {
+    "id": "physics-0194",
+    "name": "天体环绕运动方程",
+    "nameEn": "Equation of Circular Orbital Motion",
+    "aliases": ["天体环绕运动方程", "Equation of Circular Orbital Motion", "万有引力提供向心力"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\frac{GMm}{r^2}=\\frac{mv^2}{r}=\\frac{4\\pi^2mr}{T^2}",
+    "displayMode": "block",
+    "description": "天体绕中心天体做匀速圆周运动时，万有引力提供向心力。",
+    "status": "published",
+    "order": 74,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["轨道为圆轨道，r 为轨道半径。"],
+    "variables": [
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M",
+        "meaning": "中心天体质量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "环绕天体质量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "轨道半径"
+      },
+      {
+        "symbol": "v",
+        "meaning": "线速度"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "T",
+        "meaning": "公转周期"
+      }
+    ],
+    "examples": ["卫星绕地球做匀速圆周运动，由 GMm/r² = m v²/r 得 v = √(GM/r)，轨道半径越大速度越小。"],
+    "pitfalls": ["天体环绕运动由万有引力提供向心力：GMm/r²=mv²/r；r 是轨道半径不是天体半径。"]
+  },
+  {
+    "id": "physics-0195",
+    "name": "天体质量估算",
+    "nameEn": "Mass of a Central Body from Orbital Period",
+    "aliases": ["天体质量估算", "Mass of a Central Body from Orbital Period", "中心天体质量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "M=\\frac{4\\pi^2r^3}{GT^2}",
+    "displayMode": "block",
+    "description": "已知环绕天体轨道半径 r 与周期 T，可求中心天体质量 M。",
+    "status": "published",
+    "order": 75,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["环绕天体质量远小于中心天体，轨道近似圆轨道。"],
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "中心天体质量"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "轨道半径"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "公转周期"
+      }
+    ],
+    "examples": [
+      "卫星绕地球做圆周运动，轨道半径 r、周期 T，由 GMm/r² = m(2π/T)²r 得地球质量 M = 4π²r³/(GT²)。"
+    ],
+    "pitfalls": ["天体质量估算只能求中心天体质量，不能求环绕天体质量；注意 r 与周期 T 配套。"]
+  },
+  {
+    "id": "physics-0196",
+    "name": "黄金代换",
+    "nameEn": "Golden Substitution",
+    "aliases": ["黄金代换", "Golden Substitution", "黄金代换式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "GM=gR^2",
+    "displayMode": "block",
+    "description": "忽略中心天体自转时，表面重力加速度 g、半径 R 与引力常量 G、天体质量 M 满足该关系。",
+    "status": "published",
+    "order": 76,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["物体在中心天体表面附近，忽略自转影响。"],
+    "variables": [
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "M",
+        "meaning": "地球质量"
+      },
+      {
+        "symbol": "g",
+        "meaning": "地球表面重力加速度"
+      },
+      {
+        "symbol": "R",
+        "meaning": "地球半径"
+      }
+    ],
+    "examples": ["由 GMm/R² = mg 得 GM = gR²；取 g = 9.8 m/s²、R = 6.4×10⁶ m，得 GM ≈ 4.0×10¹⁴ m³/s²。"],
+    "pitfalls": ["黄金代换 GM=gR² 只适用于天体表面附近且忽略自转；g 和 R 要对应同一天体。"]
+  },
+  {
+    "id": "physics-0197",
+    "name": "双星系统周期",
+    "nameEn": "Period of a Binary Star System",
+    "aliases": ["双星系统周期", "Period of a Binary Star System", "双星周期公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "T=2\\pi\\sqrt{\\frac{L^3}{G(m_1+m_2)}}",
+    "displayMode": "block",
+    "description": "两星绕共同质心做圆周运动，周期由两星总质量与间距 L 决定。",
+    "status": "published",
+    "order": 77,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两星间距为 L，引力提供各自向心力。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "双星运动周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "L",
+        "meaning": "双星间距离"
+      },
+      {
+        "symbol": "G",
+        "meaning": "万有引力常量"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两星的质量"
+      }
+    ],
+    "examples": [
+      "双星质量 m₁、m₂ 相距 L，绕共同质心运动且周期相同，由万有引力提供向心力可求得 T = 2π√(L³/(G(m₁+m₂)))。"
+    ],
+    "pitfalls": ["双星系统两星周期相同、角速度相同，轨道半径与质量成反比，距离是两半径之和。"]
+  },
+  {
+    "id": "physics-0198",
+    "name": "弹性碰撞速度（动碰静）",
+    "nameEn": "Elastic Collision with Stationary Target",
+    "aliases": ["弹性碰撞速度（动碰静）", "Elastic Collision with Stationary Target", "一维弹性碰撞公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "v_1'=\\frac{m_1-m_2}{m_1+m_2}v_1,\\quad v_2'=\\frac{2m_1}{m_1+m_2}v_1",
+    "displayMode": "block",
+    "description": "一维弹性碰撞中，质量为 m₁、速度为 v₁ 的小球碰撞静止的 m₂ 小球后的速度。",
+    "status": "published",
+    "order": 78,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m₂ 初速度为零，碰撞为一维弹性碰撞。"],
+    "variables": [
+      {
+        "symbol": "v_1, v_1'",
+        "meaning": "入射球碰撞前后的速度"
+      },
+      {
+        "symbol": "v_2'",
+        "meaning": "被碰球碰撞后的速度"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两球的质量"
+      }
+    ],
+    "examples": [
+      "质量均为 2 kg 的小球，一个以 6 m/s 运动与静止小球弹性正碰，碰后交换速度：v₁′ = 0、v₂′ = 6 m/s。"
+    ],
+    "pitfalls": ["弹性碰撞动碰静公式只适用于一维弹性碰撞；质量相等时交换速度，别与完全非弹性混淆。"]
+  },
+  {
+    "id": "physics-0199",
+    "name": "完全非弹性碰撞共同速度",
+    "nameEn": "Common Velocity in a Perfectly Inelastic Collision",
+    "aliases": [
+      "完全非弹性碰撞共同速度",
+      "Common Velocity in a Perfectly Inelastic Collision",
+      "完全非弹性碰撞公式"
+    ],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "v=\\frac{m_1v_1+m_2v_2}{m_1+m_2}",
+    "displayMode": "block",
+    "description": "两物体碰撞后粘在一起运动，由动量守恒可得共同速度。",
+    "status": "published",
+    "order": 79,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["碰撞后两物体速度相同。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "碰撞后的共同速度"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两物体质量"
+      },
+      {
+        "symbol": "v_1, v_2",
+        "meaning": "碰前速度"
+      }
+    ],
+    "examples": ["取 m₁ = 10、v₁ = 3、m₂ = 10、v₂ = 4，由「完全非弹性碰撞共同速度」得 v = 3.5。"],
+    "pitfalls": ["完全非弹性碰撞碰后共速，动量守恒但动能不守恒；不能用动能守恒列式。"]
+  },
+  {
+    "id": "physics-0200",
+    "name": "反冲速度关系",
+    "nameEn": "Recoil Velocity Relation",
+    "aliases": ["反冲速度关系", "Recoil Velocity Relation", "反冲公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\frac{v_1}{v_2}=\\frac{m_2}{m_1}",
+    "displayMode": "block",
+    "description": "系统初动量为零时，反冲两部分的速度大小与质量成反比。",
+    "status": "published",
+    "order": 80,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["系统所受合外力为零，初动量为零。"],
+    "variables": [
+      {
+        "symbol": "v_1, v_2",
+        "meaning": "两部分的反冲速度"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两部分的质量"
+      }
+    ],
+    "examples": [
+      "静止的火箭喷出质量 m 的气体，气体速度 v，剩余质量 M 的火箭反冲速度 V = mv/M，方向与气体相反。"
+    ],
+    "pitfalls": ["反冲速度关系由动量守恒得到，注意两物体速度方向相反、符号不能都取正。"]
+  },
+  {
+    "id": "physics-0201",
+    "name": "视重公式",
+    "nameEn": "Apparent Weight in Vertical Acceleration",
+    "aliases": ["视重公式", "Apparent Weight in Vertical Acceleration", "超重失重公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "N=m(g+a)",
+    "displayMode": "block",
+    "description": "物体具有竖直向上加速度时处于超重状态，支持力为 m(g + a)；加速度向下时 N = m(g − a)。",
+    "status": "published",
+    "order": 81,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a 为竖直方向加速度大小；a = g 时完全失重。"],
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "支持力（视重）"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物体质量"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "a",
+        "meaning": "竖直加速度"
+      }
+    ],
+    "examples": ["取 m = 10、g = 9.8、a = 2，由「视重公式」得 N = 118。"],
+    "pitfalls": ["视重是支持力或拉力传感器示数，不是重力；超重失重时重力本身不变。"]
+  },
+  {
+    "id": "physics-0202",
+    "name": "弹簧弹性势能",
+    "nameEn": "Elastic Potential Energy of a Spring",
+    "aliases": ["弹簧弹性势能", "Elastic Potential Energy of a Spring", "弹性势能公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "E_p=\\frac{1}{2}kx^2",
+    "displayMode": "block",
+    "description": "劲度系数为 k 的弹簧形变量为 x 时具有的弹性势能。",
+    "status": "published",
+    "order": 82,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["弹簧在弹性限度内，x 为形变量（伸长或压缩量）。"],
+    "variables": [
+      {
+        "symbol": "E_p",
+        "meaning": "弹簧弹性势能"
+      },
+      {
+        "symbol": "k",
+        "meaning": "劲度系数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "弹簧形变量"
+      }
+    ],
+    "examples": ["取 k = 2、x = 2，由「弹簧弹性势能」得 Eₚ = 4。"],
+    "pitfalls": ["弹簧弹性势能 Ep=½kx² 中 x 是形变量且要平方；不要漏 ½。"]
+  },
+  {
+    "id": "physics-0203",
+    "name": "弹簧串联劲度系数",
+    "nameEn": "Equivalent Spring Constant in Series",
+    "aliases": ["弹簧串联劲度系数", "Equivalent Spring Constant in Series", "弹簧串联公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\frac{1}{k}=\\frac{1}{k_1}+\\frac{1}{k_2}",
+    "displayMode": "block",
+    "description": "两根弹簧串联时，等效劲度系数的倒数等于两弹簧劲度系数倒数之和。",
+    "status": "published",
+    "order": 83,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "串联后的等效劲度系数"
+      },
+      {
+        "symbol": "k_1, k_2",
+        "meaning": "两弹簧各自的劲度系数"
+      }
+    ],
+    "conditions": ["适用于轻质弹簧串联；各弹簧受力相同，等效劲度系数 k 的倒数等于各弹簧劲度系数倒数之和。"],
+    "examples": ["两根劲度系数均为 k = 200 N/m 的弹簧串联，等效劲度系数 k_eq = k/2 = 100 N/m。"],
+    "pitfalls": ["弹簧串联劲度系数满足 1/k=1/k₁+1/k₂，等效劲度系数变小，别按相加处理。"]
+  },
+  {
+    "id": "physics-0204",
+    "name": "弹簧并联劲度系数",
+    "nameEn": "Equivalent Spring Constant in Parallel",
+    "aliases": ["弹簧并联劲度系数", "Equivalent Spring Constant in Parallel", "弹簧并联公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "k=k_1+k_2",
+    "displayMode": "block",
+    "description": "两根弹簧并联时，等效劲度系数等于两弹簧劲度系数之和。",
+    "status": "published",
+    "order": 84,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "并联后的等效劲度系数"
+      },
+      {
+        "symbol": "k_1, k_2",
+        "meaning": "两弹簧各自的劲度系数"
+      }
+    ],
+    "conditions": ["适用于轻质弹簧并联；各弹簧伸长量相同，等效劲度系数等于各弹簧劲度系数之和。"],
+    "examples": ["取 k₁ = 2、k₂ = 3，由「弹簧并联劲度系数」得 k = 5。"],
+    "pitfalls": ["弹簧并联劲度系数相加 k=k₁+k₂，不要把串联、并联规律弄反。"]
+  },
+  {
+    "id": "physics-0205",
+    "name": "竖直圆周最高点临界速度",
+    "nameEn": "Minimum Speed at the Top of a Vertical Circle",
+    "aliases": [
+      "竖直圆周最高点临界速度",
+      "Minimum Speed at the Top of a Vertical Circle",
+      "竖直圆周临界速度"
+    ],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "v=\\sqrt{gr}",
+    "displayMode": "block",
+    "description": "绳模型小球在竖直平面内做圆周运动，通过最高点的最小速度由重力提供向心力。",
+    "status": "published",
+    "order": 85,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["轻绳或内轨模型；v ≥ √(gr) 才能通过最高点。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "竖直圆周运动最高点的临界速度"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆周半径"
+      }
+    ],
+    "examples": ["取 g = 9.8、r = 3，由「竖直圆周最高点临界速度」得 v = 5.422。"],
+    "pitfalls": ["竖直圆周最高点临界条件绳子/内轨道为重力提供向心力，v≥√(gr)；杆模型临界速度可为 0。"]
+  },
+  {
+    "id": "physics-0206",
+    "name": "连接体共同加速度",
+    "nameEn": "Acceleration of Connected Bodies",
+    "aliases": ["连接体共同加速度", "Acceleration of Connected Bodies", "连接体加速度"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "a=\\frac{F}{m_1+m_2}",
+    "displayMode": "block",
+    "description": "光滑水平面上用外力 F 拉动由轻绳连接的 m₁、m₂ 整体，共同加速度等于合外力除以总质量。",
+    "status": "published",
+    "order": 86,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["水平面光滑，轻绳不可伸长，两物体一起运动。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "连接体的共同加速度"
+      },
+      {
+        "symbol": "F",
+        "meaning": "外力"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两物体质量"
+      }
+    ],
+    "examples": ["取 F = 10、m₁ = 10、m₂ = 10，由「连接体共同加速度」得 a = 0.5。"],
+    "pitfalls": ["连接体共同加速度用整体法求外力，再用隔离法求内力，别漏系统内力的处理。"]
+  },
+  {
+    "id": "physics-0207",
+    "name": "最大静摩擦力",
+    "nameEn": "Maximum Static Friction",
+    "aliases": ["最大静摩擦力", "Maximum Static Friction", "静摩擦力公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "mechanics",
+    "tags": ["力学", "中学", "物理"],
+    "latex": "f_{\\max}=\\mu_s N",
+    "displayMode": "block",
+    "description": "物体即将滑动时受到的静摩擦力达到最大值，近似等于静摩擦因数与正压力的乘积。",
+    "status": "published",
+    "order": 87,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["0 ≤ f ≤ f_max；μ_s 为静摩擦因数。"],
+    "variables": [
+      {
+        "symbol": "f_{\\max}",
+        "meaning": "最大静摩擦力"
+      },
+      {
+        "symbol": "\\mu_s",
+        "meaning": "静摩擦因数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "正压力"
+      }
+    ],
+    "examples": ["取 μₛ = 0.3、N = 10，由「最大静摩擦力」得 fₘₐₓ = 3。"],
+    "pitfalls": ["最大静摩擦力通常略大于滑动摩擦力，公式 f_max≈μ_sN 中 N 是正压力不是重力。"]
+  },
+  {
+    "id": "physics-0208",
+    "name": "常见刚体转动惯量",
+    "nameEn": "Moments of Inertia of Common Rigid Bodies",
+    "aliases": ["常见刚体转动惯量", "Moments of Inertia of Common Rigid Bodies", "转动惯量表"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "I_{\\mathrm{rod}}=\\frac{1}{12}mL^2,\\quad I_{\\mathrm{disk}}=\\frac{1}{2}mR^2,\\quad I_{\\mathrm{ring}}=mR^2",
+    "displayMode": "block",
+    "description": "细杆绕中心轴为 mL²/12，圆盘绕中心轴为 mR²/2，圆环绕中心轴为 mR²；实心球为 2mR²/5，空心球为 2mR²/3。",
+    "status": "published",
+    "order": 88,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["均为绕通过质心且垂直于几何轴的转动惯量。"],
+    "variables": [
+      {
+        "symbol": "I_rod",
+        "meaning": "细杆绕一端转动的转动惯量"
+      },
+      {
+        "symbol": "I_disk",
+        "meaning": "圆盘绕中心轴的转动惯量"
+      },
+      {
+        "symbol": "I_ring",
+        "meaning": "圆环绕中心轴的转动惯量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "刚体质量"
+      },
+      {
+        "symbol": "L",
+        "meaning": "细杆长度"
+      },
+      {
+        "symbol": "R",
+        "meaning": "圆盘或圆环半径"
+      }
+    ],
+    "examples": ["质量 2 kg、半径 0.5 m 的实心圆盘绕中心轴转动，I = 1/2 mR² = 0.25 kg·m²。"],
+    "pitfalls": ["常见刚体转动惯量要对应具体转轴，圆盘绕中心与绕边缘的转动惯量不同。"]
+  },
+  {
+    "id": "physics-0209",
+    "name": "平行轴定理",
+    "nameEn": "Parallel Axis Theorem",
+    "aliases": ["平行轴定理", "Parallel Axis Theorem", "平行轴公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "I=I_C+md^2",
+    "displayMode": "block",
+    "description": "刚体绕平行于质心轴的任意轴转动时，转动惯量等于质心轴转动惯量加上 md²。",
+    "status": "published",
+    "order": 89,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["d 为两平行轴间距离，I_C 为过质心轴的转动惯量。"],
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "绕新轴的转动惯量"
+      },
+      {
+        "symbol": "I_C",
+        "meaning": "绕质心轴的转动惯量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "d",
+        "meaning": "两平行轴间的距离"
+      }
+    ],
+    "examples": ["取 IC = 2、m = 10、d = 5，由「平行轴定理」得 I = 252。"],
+    "pitfalls": ["平行轴定理 I=I_C+md² 中 d 是两平行轴间距，必须过质心轴；别把 I_C 与 I 对调。"]
+  },
+  {
+    "id": "physics-0210",
+    "name": "角加速度定义",
+    "nameEn": "Definition of Angular Acceleration",
+    "aliases": ["角加速度定义", "Definition of Angular Acceleration", "角加速度公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\alpha=\\frac{\\omega-\\omega_0}{t}",
+    "displayMode": "block",
+    "description": "角加速度等于角速度变化量除以所用时间，描述角速度变化的快慢。",
+    "status": "published",
+    "order": 90,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀变速转动或取平均角加速度。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角加速度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "末角速度"
+      },
+      {
+        "symbol": "\\omega_0",
+        "meaning": "初角速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": ["取 ω = 4、ω₀ = 2、t = 2，由「角加速度定义」得 α = 1。"],
+    "pitfalls": ["角加速度 α=(ω−ω₀)/t 中 ω 用弧度每秒，方向与角速度变化方向一致。"]
+  },
+  {
+    "id": "physics-0211",
+    "name": "力矩公式",
+    "nameEn": "Torque Formula",
+    "aliases": ["力矩公式", "Torque Formula", "力矩定义"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "M=rF\\sin\\theta",
+    "displayMode": "block",
+    "description": "力对某点的力矩大小等于力臂 r、力 F 与两者夹角正弦的乘积，方向由右手螺旋定则确定。",
+    "status": "published",
+    "order": 91,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["r 为转轴到力的作用点的矢径，θ 为 r 与 F 的夹角。"],
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "力矩"
+      },
+      {
+        "symbol": "r",
+        "meaning": "力臂（力的作用点到转轴的距离）"
+      },
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "力与力臂的夹角"
+      }
+    ],
+    "examples": ["取 r = 3、F = 10、θ = 30°，由「力矩公式」得 M = 15。"],
+    "pitfalls": ["力矩 M=Fd=Frsinθ 中力臂是到转轴的垂直距离；θ 为力与矢径夹角。"]
+  },
+  {
+    "id": "physics-0212",
+    "name": "转动做功公式",
+    "nameEn": "Work Done by a Torque",
+    "aliases": ["转动做功公式", "Work Done by a Torque", "力矩做功"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "W=M\\theta",
+    "displayMode": "block",
+    "description": "恒力矩 M 作用下刚体转过角度 θ，力矩做的功等于力矩与转角的乘积。",
+    "status": "published",
+    "order": 92,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["M 为恒力矩，θ 为角位移（弧度）。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "转动做功"
+      },
+      {
+        "symbol": "M",
+        "meaning": "力矩"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "转过的角度"
+      }
+    ],
+    "examples": [
+      "力矩 M = 5 N·m 作用在刚体上，转过角度 θ = 60° = π/3 rad，则转动做功 W = Mθ = 5π/3 ≈ 5.24 J。"
+    ],
+    "pitfalls": ["转动做功 W=Mθ 中 θ 必须用弧度，用角度代入会差 π/180 倍。"]
+  },
+  {
+    "id": "physics-0213",
+    "name": "转动功率公式",
+    "nameEn": "Rotational Power",
+    "aliases": ["转动功率公式", "Rotational Power", "力矩功率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "P=M\\omega",
+    "displayMode": "block",
+    "description": "力矩的瞬时功率等于力矩与角速度的乘积。",
+    "status": "published",
+    "order": 93,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["M 与 ω 为同一时刻的值。"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "转动功率"
+      },
+      {
+        "symbol": "M",
+        "meaning": "力矩"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      }
+    ],
+    "examples": ["取 M = 5、ω = 2，由「转动功率公式」得 P = 10。"],
+    "pitfalls": ["转动功率 P=Mω 中 ω 用 rad/s；M 与 ω 要绕同一轴。"]
+  },
+  {
+    "id": "physics-0214",
+    "name": "刚体平衡条件",
+    "nameEn": "Equilibrium Conditions for a Rigid Body",
+    "aliases": ["刚体平衡条件", "Equilibrium Conditions for a Rigid Body", "刚体静平衡条件"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\sum F_i=0,\\quad \\sum M_i=0",
+    "displayMode": "block",
+    "description": "刚体处于静力平衡时，所受合外力为零且对任意点的合力矩为零。",
+    "status": "published",
+    "order": 94,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["合力与合力矩均为矢量零。"],
+    "variables": [
+      {
+        "symbol": "F_i",
+        "meaning": "第 i 个外力"
+      },
+      {
+        "symbol": "M_i",
+        "meaning": "第 i 个外力对转轴的力矩"
+      }
+    ],
+    "examples": ["刚体受两个大小相等、方向相反且作用线重合的力时，合力与合力矩均为零，处于平衡。"],
+    "pitfalls": ["刚体平衡需同时满足合外力为零和合外力矩为零，不能只检查受力平衡。"]
+  },
+  {
+    "id": "physics-0215",
+    "name": "约化质量",
+    "nameEn": "Reduced Mass",
+    "aliases": ["约化质量", "Reduced Mass", "折合质量"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "mechanics",
+    "tags": ["力学", "大学", "物理"],
+    "latex": "\\mu=\\frac{m_1m_2}{m_1+m_2}",
+    "displayMode": "block",
+    "description": "二体问题中可将相对运动化为一个质量为约化质量 μ 的单体问题。",
+    "status": "published",
+    "order": 95,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m₁ + m₂ ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "\\mu",
+        "meaning": "约化质量"
+      },
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "两物体质量"
+      }
+    ],
+    "examples": ["取 m₁ = 10、m₂ = 10，由「约化质量」得 μ = 5。"],
+    "pitfalls": ["约化质量 μ=m₁m₂/(m₁+m₂) 小于任一分质量，不要写成总质量。"]
+  }
+]

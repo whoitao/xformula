@@ -1,0 +1,27 @@
+{
+  "name": "@xformula/extension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "XFormula Chrome extension (Manifest V3)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@xformula/core": "workspace:*",
+    "@xformula/formulas": "workspace:*",
+    "@xformula/i18n": "workspace:*",
+    "@xformula/ui": "workspace:*",
+    "katex": "^0.16.22",
+    "lucide-react": "^0.468.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "vite": "^7.3.8"
+  }
+}

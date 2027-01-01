@@ -1,0 +1,1372 @@
+[
+  {
+    "id": "math-0069",
+    "name": "正弦定理",
+    "nameEn": "Law of Sines",
+    "aliases": ["正弦定理", "law of sines", "正弦"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["解三角形", "正弦", "外接圆"],
+    "latex": "\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R",
+    "displayMode": "block",
+    "description": "在任意三角形中，各边与它所对角的正弦之比相等，且等于外接圆直径。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b, c",
+        "meaning": "三角形的三条边"
+      },
+      {
+        "symbol": "A, B, C",
+        "meaning": "边 a、b、c 所对的角"
+      },
+      {
+        "symbol": "R",
+        "meaning": "三角形外接圆半径"
+      }
+    ],
+    "conditions": ["适用于任意三角形；角度与三角函数值需使用同一角度单位。"],
+    "pitfalls": ["边与角必须一一对应；已知两边及其中一边的对角时可能有两解，需要讨论。"],
+    "examples": ["△ABC 中 A = 30°，B = 45°，a = 2，则 b = a·sin B / sin A = 2 × (√2/2) / (1/2) = 2√2。"],
+    "references": ["普通高中数学必修第二册《平面向量及其应用》。"]
+  },
+  {
+    "id": "math-0070",
+    "name": "余弦定理",
+    "nameEn": "Law of Cosines",
+    "aliases": ["余弦定理", "law of cosines", "余弦"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["解三角形", "余弦", "边长"],
+    "latex": "c^2 = a^2 + b^2 - 2ab\\cos C",
+    "displayMode": "block",
+    "description": "三角形任意一边的平方等于其他两边的平方和减去这两边与它们夹角余弦的积的两倍。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b, c",
+        "meaning": "三角形的三条边"
+      },
+      {
+        "symbol": "C",
+        "meaning": "边 c 所对的角，即 a 与 b 的夹角"
+      }
+    ],
+    "conditions": ["适用于任意三角形；当 C = 90° 时退化为勾股定理。"],
+    "pitfalls": ["角 C 必须是边 a 与边 b 的夹角；不要用错夹角。"],
+    "examples": ["a = 3，b = 5，C = 60° 时，c² = 9 + 25 - 2 × 3 × 5 × 1/2 = 19，c = √19。"],
+    "references": ["普通高中数学必修第二册《平面向量及其应用》。"]
+  },
+  {
+    "id": "math-0071",
+    "name": "任意角三角函数定义",
+    "nameEn": "Trigonometric Functions of Any Angle",
+    "aliases": ["任意角三角函数定义", "Trigonometric Functions of Any Angle"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin\\alpha = \\frac{y}{r}",
+    "displayMode": "block",
+    "description": "任意角三角函数定义是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "任意角"
+      },
+      {
+        "symbol": "y",
+        "meaning": "角 α 终边上点的纵坐标"
+      },
+      {
+        "symbol": "r",
+        "meaning": "角 α 终边上点到原点的距离"
+      }
+    ],
+    "conditions": [
+      "角 α 的终边上任取一点 P(x, y)，P 不与原点重合；r = √(x² + y²) > 0，需考虑 α 所在象限的符号。"
+    ],
+    "examples": ["直角三角形中 θ = 30°、对边 1、斜边 2、邻边 √3，则 sinθ = 1/2、cosθ = √3/2、tanθ = √3/3。"],
+    "pitfalls": ["r=√(x²+y²)>0，sinα=y/r、cosα=x/r、tanα=y/x；符号由终边所在象限决定。"]
+  },
+  {
+    "id": "math-0072",
+    "name": "同角三角函数平方关系",
+    "nameEn": "Pythagorean Identity",
+    "aliases": ["同角三角函数平方关系", "Pythagorean Identity"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin^2\\alpha + \\cos^2\\alpha = 1",
+    "displayMode": "inline",
+    "description": "同角三角函数平方关系是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["对任意角 α 恒成立；sin²α + cos²α = 1，且 sin α、cos α 均有定义。"],
+    "examples": ["取 θ = 30°，sin²θ + cos²θ = (1/2)² + (√3/2)² = 1。"],
+    "pitfalls": [
+      "针对「同角三角函数平方关系」：sin²α+cos²α=1 对任意角成立，注意 sin²α 表示 (sinα)²，不是 sin(α²)。"
+    ]
+  },
+  {
+    "id": "math-0073",
+    "name": "同角三角函数商数关系",
+    "nameEn": "Tangent Quotient Identity",
+    "aliases": ["同角三角函数商数关系", "Tangent Quotient Identity"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\tan\\alpha = \\frac{\\sin\\alpha}{\\cos\\alpha}",
+    "displayMode": "block",
+    "description": "同角三角函数商数关系是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["cos α ≠ 0；tan α = sin α / cos α，角度单位需统一。"],
+    "examples": ["取 θ = 30°，tan θ = sin θ / cos θ = (1/2)/(√3/2) = √3/3。"],
+    "pitfalls": ["注意 sin²α+cos²α=1 对任意角成立；tan、sec 要求 cosα≠0，cot、csc 要求 sinα≠0。"]
+  },
+  {
+    "id": "math-0074",
+    "name": "两角和正弦公式",
+    "nameEn": "Sine of a Sum",
+    "aliases": ["两角和正弦公式", "Sine of a Sum"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin(\\alpha + \\beta) = \\sin\\alpha\\cos\\beta + \\cos\\alpha\\sin\\beta",
+    "displayMode": "inline",
+    "description": "两角和正弦公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角（角度或弧度制需统一）；对角的正弦值均有定义。"],
+    "examples": ["sin(30°+45°) = sin30°cos45° + cos30°sin45° = (√2+√6)/4 ≈ 0.966。"],
+    "pitfalls": [
+      "针对「两角和正弦公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0075",
+    "name": "两角和余弦公式",
+    "nameEn": "Cosine of a Sum",
+    "aliases": ["两角和余弦公式", "Cosine of a Sum"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos(\\alpha + \\beta) = \\cos\\alpha\\cos\\beta - \\sin\\alpha\\sin\\beta",
+    "displayMode": "inline",
+    "description": "两角和余弦公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；注意余弦公式中间项为负号。"],
+    "examples": ["cos(30°+45°) = cos30°cos45° − sin30°sin45° = (√6−√2)/4 ≈ 0.259。"],
+    "pitfalls": [
+      "针对「两角和余弦公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0076",
+    "name": "两角差正切公式",
+    "nameEn": "Tangent of a Difference",
+    "aliases": ["两角差正切公式", "Tangent of a Difference"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\tan(\\alpha - \\beta) = \\frac{\\tan\\alpha - \\tan\\beta}{1 + \\tan\\alpha\\tan\\beta}",
+    "displayMode": "block",
+    "description": "两角差正切公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": [
+      "tan α、tan β 及 tan(α − β) 均有定义；需满足 cos α ≠ 0、cos β ≠ 0 且 1 + tan α tan β ≠ 0。"
+    ],
+    "examples": ["tan(45°−30°) = (tan45°−tan30°)/(1+tan45°tan30°) = (1−√3/3)/(1+√3/3) = 2−√3 ≈ 0.268。"],
+    "pitfalls": [
+      "针对「两角差正切公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0077",
+    "name": "二倍角正弦公式",
+    "nameEn": "Double-Angle Formula for Sine",
+    "aliases": ["二倍角正弦公式", "Double-Angle Formula for Sine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin 2\\alpha = 2\\sin\\alpha\\cos\\alpha",
+    "displayMode": "inline",
+    "description": "二倍角正弦公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；sin 2α = 2 sin α cos α。"],
+    "examples": ["θ = 30° 时 sin2θ = 2sinθcosθ = 2×(1/2)×(√3/2) = √3/2。"],
+    "pitfalls": [
+      "针对「二倍角正弦公式」：sin2α=2sinαcosα，cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α，别漏 2 或写错符号。"
+    ]
+  },
+  {
+    "id": "math-0078",
+    "name": "二倍角余弦公式",
+    "nameEn": "Double-Angle Formula for Cosine",
+    "aliases": ["二倍角余弦公式", "Double-Angle Formula for Cosine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos 2\\alpha = \\cos^2\\alpha - \\sin^2\\alpha = 1 - 2\\sin^2\\alpha",
+    "displayMode": "inline",
+    "description": "二倍角余弦公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；三种等价形式可按题目需要选用。"],
+    "examples": ["θ = 30° 时 cos 2θ = cos²θ − sin²θ = 3/4 − 1/4 = 1/2。"],
+    "pitfalls": [
+      "针对「二倍角余弦公式」：sin2α=2sinαcosα，cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α，别漏 2 或写错符号。"
+    ]
+  },
+  {
+    "id": "math-0079",
+    "name": "二倍角正切公式",
+    "nameEn": "Double-Angle Formula for Tangent",
+    "aliases": ["二倍角正切公式", "Double-Angle Formula for Tangent"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\tan 2\\alpha = \\frac{2\\tan\\alpha}{1 - \\tan^2\\alpha}",
+    "displayMode": "block",
+    "description": "二倍角正切公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["tan α 与 tan 2α 均有定义；需 cos α ≠ 0 且 1 − tan²α ≠ 0。"],
+    "examples": ["θ = 30° 时 tan 2θ = 2tanθ/(1−tan²θ) = (2√3/3)/(2/3) = √3。"],
+    "pitfalls": [
+      "针对「二倍角正切公式」：sin2α=2sinαcosα，cos2α=cos²α−sin²α=2cos²α−1=1−2sin²α，别漏 2 或写错符号。"
+    ]
+  },
+  {
+    "id": "math-0080",
+    "name": "降幂公式",
+    "nameEn": "Power Reduction Formula",
+    "aliases": ["降幂公式", "Power Reduction Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin^2\\alpha = \\frac{1 - \\cos 2\\alpha}{2}",
+    "displayMode": "block",
+    "description": "降幂公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；用于将三角函数的二次幂降为一次幂。"],
+    "examples": ["cos²θ = (1+cos2θ)/2；取 θ = 30° 得 cos²30° = (1+cos60°)/2 = 3/4。"],
+    "pitfalls": ["sin²α=(1−cos2α)/2、cos²α=(1+cos2α)/2，分子正负号不要写反。"]
+  },
+  {
+    "id": "math-0081",
+    "name": "辅助角公式",
+    "nameEn": "Auxiliary Angle Formula",
+    "aliases": ["辅助角公式", "Auxiliary Angle Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "a\\sin x + b\\cos x = \\sqrt{a^2 + b^2}\\sin(x + \\varphi)",
+    "displayMode": "inline",
+    "description": "辅助角公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "合并前的两个系数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量（角）"
+      },
+      {
+        "symbol": "\\varphi",
+        "meaning": "辅助角"
+      }
+    ],
+    "conditions": ["a、b 不同时为 0；辅助角 φ 满足 tan φ = b/a，且需根据 a、b 符号确定 φ 所在象限。"],
+    "examples": ["y = sin x + cos x = √2 sin(x + 45°)，最大值为 √2。"],
+    "pitfalls": ["a sinx+b cosx=√(a²+b²)sin(x+φ)，其中 tanφ=b/a，φ 的象限由 (a,b) 决定。"]
+  },
+  {
+    "id": "math-0082",
+    "name": "诱导公式",
+    "nameEn": "Reduction Formula for Sine",
+    "aliases": ["诱导公式", "Reduction Formula for Sine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin(\\pi - \\alpha) = \\sin\\alpha",
+    "displayMode": "inline",
+    "description": "诱导公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率（π 弧度）"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "任意角"
+      }
+    ],
+    "conditions": ["α 为任意角；公式对任意角都成立，使用弧度或角度制需统一。"],
+    "examples": ["取 α = 30°，则 sin(180° − 30°) = sin150° = 0.5 = sin30°。"],
+    "pitfalls": ["诱导公式按“奇变偶不变，符号看象限”判断，先把角化到 kπ/2±α 再决定函数名与符号。"]
+  },
+  {
+    "id": "math-0083",
+    "name": "正弦函数周期",
+    "nameEn": "Period of a Sine Function",
+    "aliases": ["正弦函数周期", "Period of a Sine Function"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "T = \\frac{2\\pi}{\\omega}",
+    "displayMode": "block",
+    "description": "正弦函数周期是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "正弦函数的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率（ω>0）"
+      }
+    ],
+    "conditions": ["ω ≠ 0；T 为正弦型函数 y = A sin(ωx + φ) 的最小正周期。"],
+    "examples": ["正弦函数 y = sin2x 的角频率 ω = 2 rad/s，周期 T = 2π/2 = π ≈ 3.14 s。"],
+    "pitfalls": ["正弦函数周期 T=2π/|ω|，ω 要取绝对值，别漏 2π。"]
+  },
+  {
+    "id": "math-0084",
+    "name": "反正弦导数",
+    "nameEn": "Derivative of Arcsine",
+    "aliases": ["反正弦导数", "Derivative of Arcsine"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\frac{d}{dx}\\arcsin x = \\frac{1}{\\sqrt{1 - x^2}}",
+    "displayMode": "block",
+    "description": "反正弦导数是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["x ∈ (−1, 1)；arcsin x 在定义域内可导，端点处导数不存在（趋于无穷）。"],
+    "examples": ["d/dx arcsin x = 1/√(1−x²)；x = 1/2 时导数为 2/√3 ≈ 1.155。"],
+    "pitfalls": ["(arcsin x)′=1/√(1−x²)，定义域 |x|<1，别漏根号或加负号。"]
+  },
+  {
+    "id": "math-0085",
+    "name": "欧拉公式",
+    "nameEn": "Euler's Formula",
+    "aliases": ["欧拉公式", "Euler's Formula"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "e^{i\\theta} = \\cos\\theta + i\\sin\\theta",
+    "displayMode": "inline",
+    "description": "欧拉公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "实数角"
+      }
+    ],
+    "conditions": ["θ 为任意实数；e^(iθ) = cos θ + i sin θ，角度使用弧度制。"],
+    "examples": ["e^{iθ} = cosθ + i sinθ；取 θ = π 得 e^{iπ} = −1。"],
+    "pitfalls": ["e^{iθ}=cosθ+isinθ，θ 用弧度，i²=−1，共轭时虚部变号。"]
+  },
+  {
+    "id": "math-0086",
+    "name": "半角正弦公式",
+    "nameEn": "Half-Angle Formula for Sine",
+    "aliases": ["半角正弦公式", "Half-Angle Formula for Sine"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\sin\\frac{\\alpha}{2} = \\pm\\sqrt{\\frac{1 - \\cos\\alpha}{2}}",
+    "displayMode": "block",
+    "description": "半角正弦公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；正负号由 α/2 所在象限决定。"],
+    "examples": ["θ = 60° 时 sin30° = √((1−cos60°)/2) = √((1−1/2)/2) = 1/2。"],
+    "pitfalls": [
+      "针对「半角正弦公式」：半角公式开方前有 ±，符号由半角所在象限决定，注意 sin² 与 cos² 的转换。"
+    ]
+  },
+  {
+    "id": "math-0087",
+    "name": "积化和差公式",
+    "nameEn": "Product-to-Sum Formula",
+    "aliases": ["积化和差公式", "Product-to-Sum Formula"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\sin\\alpha\\sin\\beta = \\frac{1}{2}[\\cos(\\alpha - \\beta) - \\cos(\\alpha + \\beta)]",
+    "displayMode": "block",
+    "description": "积化和差公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；等式两边角度单位需一致。"],
+    "examples": ["sin60°cos30° = 1/2[sin90° + sin30°] = 3/4。"],
+    "pitfalls": ["针对「积化和差公式」：积化和差公式系数为 ½，函数名和正负号要按公式对应，别漏 ½。"]
+  },
+  {
+    "id": "math-0088",
+    "name": "和差化积公式",
+    "nameEn": "Sum-to-Product Formula",
+    "aliases": ["和差化积公式", "Sum-to-Product Formula"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\sin\\alpha + \\sin\\beta = 2\\sin\\frac{\\alpha + \\beta}{2}\\cos\\frac{\\alpha - \\beta}{2}",
+    "displayMode": "block",
+    "description": "和差化积公式是三角中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；用于将和差化为乘积，角度单位需一致。"],
+    "examples": ["取 A = 60°、B = 30°，sin60° + sin30° = 2sin45°cos15° = (√3+1)/2 ≈ 1.366。"],
+    "pitfalls": [
+      "针对「和差化积公式」：和差化积后出现半角的和差，系数 2 不要漏；sin 差与 cos 差的符号最容易写反。"
+    ]
+  },
+  {
+    "id": "math-0397",
+    "name": "两角差正弦公式",
+    "nameEn": "Sine of a Difference",
+    "aliases": ["两角差正弦公式", "Sine of a Difference", "正弦差角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin(\\alpha-\\beta)=\\sin\\alpha\\cos\\beta-\\cos\\alpha\\sin\\beta",
+    "displayMode": "block",
+    "description": "两个角之差的正弦等于第一个角的正弦乘第二个角的余弦减去第一个角的余弦乘第二个角的正弦。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；sin(α − β) = sin α cos β − cos α sin β。"],
+    "examples": ["sin(45°−30°) = sin45°cos30° − cos45°sin30° = (√6−√2)/4 ≈ 0.259。"],
+    "pitfalls": [
+      "针对「两角差正弦公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0398",
+    "name": "两角差余弦公式",
+    "nameEn": "Cosine of a Difference",
+    "aliases": ["两角差余弦公式", "Cosine of a Difference", "余弦差角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos(\\alpha-\\beta)=\\cos\\alpha\\cos\\beta+\\sin\\alpha\\sin\\beta",
+    "displayMode": "block",
+    "description": "两个角之差的余弦等于两角余弦之积加上两角正弦之积。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；cos(α − β) = cos α cos β + sin α sin β。"],
+    "examples": ["cos(45°−30°) = cos45°cos30° + sin45°sin30° = (√6+√2)/4 ≈ 0.966。"],
+    "pitfalls": [
+      "针对「两角差余弦公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0399",
+    "name": "两角和正切公式",
+    "nameEn": "Tangent of a Sum",
+    "aliases": ["两角和正切公式", "Tangent of a Sum", "正切和角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\tan(\\alpha+\\beta)=\\frac{\\tan\\alpha+\\tan\\beta}{1-\\tan\\alpha\\tan\\beta}",
+    "displayMode": "block",
+    "description": "两个角之和的正切等于两角正切之和除以 1 减去两角正切之积。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["tan α、tan β、tan(α+β) 均有意义。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "examples": ["tan(45°+30°) = (tan45°+tan30°)/(1−tan45°tan30°) = 2+√3 ≈ 3.732。"],
+    "pitfalls": [
+      "针对「两角和正切公式」：sin(α±β)=sinαcosβ±cosαsinβ，cos(α±β)=cosαcosβ∓sinαsinβ，cos 的符号与中间符号相反。"
+    ]
+  },
+  {
+    "id": "math-0400",
+    "name": "三倍角正弦公式",
+    "nameEn": "Triple-Angle Formula for Sine",
+    "aliases": ["三倍角正弦公式", "Triple-Angle Formula for Sine", "正弦三倍角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin 3\\alpha=3\\sin\\alpha-4\\sin^3\\alpha",
+    "displayMode": "block",
+    "description": "角 α 的三倍正弦可用 sin α 的三次多项式表示。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；sin 3α = 3 sin α − 4 sin³α。"],
+    "examples": ["θ = 30° 时 sin 3θ = 3sinθ − 4sin³θ = 3/2 − 1/2 = 1。"],
+    "pitfalls": ["针对「三倍角正弦公式」：sin3α=3sinα−4sin³α，cos3α=4cos³α−3cosα，系数 3、4 和符号不要混。"]
+  },
+  {
+    "id": "math-0401",
+    "name": "三倍角余弦公式",
+    "nameEn": "Triple-Angle Formula for Cosine",
+    "aliases": ["三倍角余弦公式", "Triple-Angle Formula for Cosine", "余弦三倍角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos 3\\alpha=4\\cos^3\\alpha-3\\cos\\alpha",
+    "displayMode": "block",
+    "description": "角 α 的三倍余弦可用 cos α 的三次多项式表示。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；cos 3α = 4 cos³α − 3 cos α。"],
+    "examples": ["θ = 30° 时 cos 3θ = 4cos³θ − 3cosθ = 4×(3√3/8) − 3√3/2 = 0。"],
+    "pitfalls": ["针对「三倍角余弦公式」：sin3α=3sinα−4sin³α，cos3α=4cos³α−3cosα，系数 3、4 和符号不要混。"]
+  },
+  {
+    "id": "math-0402",
+    "name": "万能公式（正弦）",
+    "nameEn": "Weierstrass Substitution for Sine",
+    "aliases": ["万能公式（正弦）", "Weierstrass Substitution for Sine", "万能代换正弦公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin\\alpha=\\frac{2\\tan\\frac{\\alpha}{2}}{1+\\tan^2\\frac{\\alpha}{2}}",
+    "displayMode": "block",
+    "description": "用半角正切表示正弦，可实现三角有理式的万能代换。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["α ≠ (2k+1)π，k 为整数。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "examples": ["θ = 60° 时 tan(θ/2) = √3/3，sinθ = 2tan(θ/2)/(1+tan²(θ/2)) = √3/2。"],
+    "pitfalls": [
+      "针对「万能公式（正弦）」：和差角与倍角公式的正负号容易记混，半角开方时符号由半角所在象限决定；辅助角注意 φ 的象限。"
+    ]
+  },
+  {
+    "id": "math-0403",
+    "name": "万能公式（余弦）",
+    "nameEn": "Weierstrass Substitution for Cosine",
+    "aliases": ["万能公式（余弦）", "Weierstrass Substitution for Cosine", "万能代换余弦公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos\\alpha=\\frac{1-\\tan^2\\frac{\\alpha}{2}}{1+\\tan^2\\frac{\\alpha}{2}}",
+    "displayMode": "block",
+    "description": "用半角正切表示余弦，与正弦万能公式配合使用。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["α ≠ (2k+1)π，k 为整数。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "examples": ["θ = 60° 时 tan(θ/2) = √3/3，cosθ = (1−tan²(θ/2))/(1+tan²(θ/2)) = 1/2。"],
+    "pitfalls": [
+      "针对「万能公式（余弦）」：和差角与倍角公式的正负号容易记混，半角开方时符号由半角所在象限决定；辅助角注意 φ 的象限。"
+    ]
+  },
+  {
+    "id": "math-0404",
+    "name": "半角余弦公式",
+    "nameEn": "Half-Angle Formula for Cosine",
+    "aliases": ["半角余弦公式", "Half-Angle Formula for Cosine", "余弦半角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos\\frac{\\alpha}{2}=\\pm\\sqrt{\\frac{1+\\cos\\alpha}{2}}",
+    "displayMode": "block",
+    "description": "半角的余弦由角 α 的余弦决定，符号取决于半角所在象限。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；正负号由 α/2 所在象限决定。"],
+    "examples": ["取 θ = 60°，cos30° = √((1+cos60°)/2) = √((1+1/2)/2) = √3/2。"],
+    "pitfalls": [
+      "针对「半角余弦公式」：半角公式开方前有 ±，符号由半角所在象限决定，注意 sin² 与 cos² 的转换。"
+    ]
+  },
+  {
+    "id": "math-0405",
+    "name": "半角正切公式",
+    "nameEn": "Half-Angle Formula for Tangent",
+    "aliases": ["半角正切公式", "Half-Angle Formula for Tangent", "正切半角公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\tan\\frac{\\alpha}{2}=\\frac{\\sin\\alpha}{1+\\cos\\alpha}=\\frac{1-\\cos\\alpha}{\\sin\\alpha}",
+    "displayMode": "block",
+    "description": "半角正切可用 sin α 与 cos α 表示，不必讨论符号。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["分母不为零；tan(α/2) 有意义。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "examples": ["取 θ = 60°，tan30° = sin60°/(1+cos60°) = (√3/2)/(3/2) = √3/3。"],
+    "pitfalls": [
+      "针对「半角正切公式」：半角公式开方前有 ±，符号由半角所在象限决定，注意 sin² 与 cos² 的转换。"
+    ]
+  },
+  {
+    "id": "math-0406",
+    "name": "正割平方关系",
+    "nameEn": "Pythagorean Identity for Tangent and Secant",
+    "aliases": ["正割平方关系", "Pythagorean Identity for Tangent and Secant", "正割恒等式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "1+\\tan^2\\alpha=\\sec^2\\alpha",
+    "displayMode": "block",
+    "description": "同一个角的正切平方加 1 等于正割平方。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cos α ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "examples": ["sec²θ = 1 + tan²θ；取 θ = 45° 得 sec²45° = 1 + 1 = 2。"],
+    "pitfalls": ["针对「正割平方关系」：sin²α+cos²α=1 对任意角成立，注意 sin²α 表示 (sinα)²，不是 sin(α²)。"]
+  },
+  {
+    "id": "math-0407",
+    "name": "余割平方关系",
+    "nameEn": "Pythagorean Identity for Cotangent and Cosecant",
+    "aliases": ["余割平方关系", "Pythagorean Identity for Cotangent and Cosecant", "余割恒等式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "1+\\cot^2\\alpha=\\csc^2\\alpha",
+    "displayMode": "block",
+    "description": "同一个角的余切平方加 1 等于余割平方。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["sin α ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "examples": ["csc²θ = 1 + cot²θ；取 θ = 45° 得 csc²45° = 1 + 1 = 2。"],
+    "pitfalls": ["针对「余割平方关系」：sin²α+cos²α=1 对任意角成立，注意 sin²α 表示 (sinα)²，不是 sin(α²)。"]
+  },
+  {
+    "id": "math-0408",
+    "name": "诱导公式（π±α 的余弦）",
+    "nameEn": "Reduction Formulas for Cosine of π ± α",
+    "aliases": ["诱导公式（π±α 的余弦）", "Reduction Formulas for Cosine of π ± α", "π加减余弦诱导公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos(\\pi-\\alpha)=-\\cos\\alpha,\\quad \\cos(\\pi+\\alpha)=-\\cos\\alpha",
+    "displayMode": "block",
+    "description": "π − α 与 π + α 的余弦都等于 −cos α，符号规律为“一全正、二正弦、三正切、四余弦”的余弦部分。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；cos(π − α) = −cos α，cos(π + α) = −cos α。"],
+    "examples": ["cos(π − θ) = −cosθ；取 θ = 60° 得 cos120° = −1/2。"],
+    "pitfalls": [
+      "针对「诱导公式（π±α 的余弦）」：诱导公式记住“奇变偶不变，符号看象限”；先按原角所在象限判断符号，再决定函数名是否改变。"
+    ]
+  },
+  {
+    "id": "math-0409",
+    "name": "诱导公式（π/2±α）",
+    "nameEn": "Reduction Formulas for π/2 ± α",
+    "aliases": ["诱导公式（π/2±α）", "Reduction Formulas for π/2 ± α", "二分之π诱导公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\sin\\left(\\frac{\\pi}{2}+\\alpha\\right)=\\cos\\alpha,\\quad \\cos\\left(\\frac{\\pi}{2}+\\alpha\\right)=-\\sin\\alpha",
+    "displayMode": "block",
+    "description": "π/2 ± α 的正弦与余弦在 sin α、cos α 之间互换，符号由象限决定。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      }
+    ],
+    "conditions": ["α 为任意角；注意 sin 与 cos 互换并判断符号。"],
+    "examples": ["sin(π/2 − θ) = cosθ；取 θ = 30° 得 sin60° = cos30° = √3/2。"],
+    "pitfalls": [
+      "针对「诱导公式（π/2±α）」：诱导公式记住“奇变偶不变，符号看象限”；先按原角所在象限判断符号，再决定函数名是否改变。"
+    ]
+  },
+  {
+    "id": "math-0410",
+    "name": "正弦型函数",
+    "nameEn": "General Sinusoidal Function",
+    "aliases": ["正弦型函数", "General Sinusoidal Function", "正弦型函数解析式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "y=A\\sin(\\omega x+\\varphi)+k",
+    "displayMode": "block",
+    "description": "振幅为 |A|、角频率为 |ω|、初相为 φ 的正弦型函数，竖直方向平移 k。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A ≠ 0，ω ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "函数值"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "\\varphi",
+        "meaning": "初相"
+      },
+      {
+        "symbol": "k",
+        "meaning": "纵向平移量"
+      }
+    ],
+    "examples": ["取 A = 2、ω = 2 rad/s、φ = π/6、k = 1、x = 0，则 y = 2sin(π/6) + 1 = 2。"],
+    "pitfalls": ["y=A sin(ωx+φ) 的周期为 2π/ω，平移量是 φ/ω；先提出 ω 再判断平移。"]
+  },
+  {
+    "id": "math-0411",
+    "name": "正切型函数周期",
+    "nameEn": "Period of a Tangent Function",
+    "aliases": ["正切型函数周期", "Period of a Tangent Function", "正切函数周期"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "T=\\frac{\\pi}{|\\omega|}",
+    "displayMode": "block",
+    "description": "函数 y = A tan(ωx + φ) 的最小正周期是 π 除以 |ω|。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ω ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "正切型函数的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率（ω≠0）"
+      }
+    ],
+    "examples": ["正切函数 y = tan2x 的 ω = 2，周期 T = π/|ω| = π/2 ≈ 1.57。"],
+    "pitfalls": ["正切型周期 T=π/|ω|（不是 2π/|ω|），ω 取绝对值，注意定义域排除渐近线。"]
+  },
+  {
+    "id": "math-0412",
+    "name": "三角形面积正弦公式",
+    "nameEn": "Triangle Area Formula Using Sine",
+    "aliases": ["三角形面积正弦公式", "Triangle Area Formula Using Sine", "三角形面积公式", "两边夹角求面积"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "S=\\frac{1}{2}ab\\sin C",
+    "displayMode": "block",
+    "description": "已知三角形两边及其夹角，面积等于两边乘积与夹角正弦乘积的一半。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "三角形面积"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "三角形的两条边长"
+      },
+      {
+        "symbol": "C",
+        "meaning": "两边 a、b 的夹角"
+      }
+    ],
+    "conditions": ["a、b 为三角形两边长，C 为它们的夹角；S 为三角形面积。"],
+    "examples": ["三角形两边 a = 5、b = 6，夹角 C = 30°，面积 S = 1/2×5×6×sin30° = 7.5。"],
+    "pitfalls": ["S=½ab sinC，a、b 必须是夹角 C 的两条边，½ 不要漏。"]
+  },
+  {
+    "id": "math-0413",
+    "name": "余弦定理求角",
+    "nameEn": "Law of Cosines for an Angle",
+    "aliases": ["余弦定理求角", "Law of Cosines for an Angle", "余弦定理变形"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "trigonometry",
+    "tags": ["三角", "中学", "数学"],
+    "latex": "\\cos A=\\frac{b^2+c^2-a^2}{2bc}",
+    "displayMode": "block",
+    "description": "由余弦定理变形，可用三边表示任意内角的余弦值。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["b、c 为夹 A 角的两边，均大于 0。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "三角形的角 A"
+      },
+      {
+        "symbol": "a, b, c",
+        "meaning": "三角形三边长"
+      }
+    ],
+    "examples": ["△ABC 中 a=3、b=5、c=7，cos C = (a²+b²−c²)/(2ab) = (9+25−49)/30 = −1/2，故 C = 120°。"],
+    "pitfalls": ["cosC=(a²+b²−c²)/(2ab)，结果在 [−1,1]，符号决定锐钝角，别漏分母 2ab。"]
+  },
+  {
+    "id": "math-0414",
+    "name": "反余弦导数",
+    "nameEn": "Derivative of Arccosine",
+    "aliases": ["反余弦导数", "Derivative of Arccosine", "arccos导数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\frac{d}{dx}\\arccos x=-\\frac{1}{\\sqrt{1-x^2}}",
+    "displayMode": "block",
+    "description": "反余弦函数的导数等于负的根号下 1 − x² 分之一。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["−1 < x < 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["d/dx arccos x = −1/√(1−x²)；x = 1/2 时导数为 −2/√3 ≈ −1.155。"],
+    "pitfalls": ["(arccos x)′=−1/√(1−x²)，负号不要漏，定义域 |x|<1。"]
+  },
+  {
+    "id": "math-0415",
+    "name": "反正切导数",
+    "nameEn": "Derivative of Arctangent",
+    "aliases": ["反正切导数", "Derivative of Arctangent", "arctan导数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\frac{d}{dx}\\arctan x=\\frac{1}{1+x^2}",
+    "displayMode": "block",
+    "description": "反正切函数的导数等于 1 加 x 平方分之一。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x ∈ ℝ。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["d/dx arctan x = 1/(1+x²)；x = 1 时导数为 1/2。"],
+    "pitfalls": ["(arctan x)′=1/(1+x²)，分母是加号不是减号。"]
+  },
+  {
+    "id": "math-0416",
+    "name": "反三角恒等式",
+    "nameEn": "Inverse Sine and Cosine Identity",
+    "aliases": ["反三角恒等式", "Inverse Sine and Cosine Identity", "反正弦反余弦关系"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\arcsin x+\\arccos x=\\frac{\\pi}{2}",
+    "displayMode": "block",
+    "description": "同一自变量 x 的反正弦与反余弦之和恒为 π/2。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["−1 ≤ x ≤ 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "取值范围为 [-1,1] 的自变量"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      }
+    ],
+    "examples": ["arcsin x + arccos x = π/2；取 x = 1/2 得 π/6 + π/3 = π/2。"],
+    "pitfalls": ["注意各反三角函数的定义域与主值范围，arcsin x+arccos x=π/2（x∈[−1,1]），别随意拆到主值外。"]
+  },
+  {
+    "id": "math-0417",
+    "name": "积化和差（正弦乘余弦）",
+    "nameEn": "Product-to-Sum for Sine Times Cosine",
+    "aliases": ["积化和差（正弦乘余弦）", "Product-to-Sum for Sine Times Cosine", "积化和差公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\sin\\alpha\\cos\\beta=\\frac{1}{2}\\left[\\sin(\\alpha+\\beta)+\\sin(\\alpha-\\beta)\\right]",
+    "displayMode": "block",
+    "description": "正弦与余弦之积可化为两个正弦之和的二分之一。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；sin α cos β = ½[sin(α+β) + sin(α−β)]。"],
+    "examples": ["sin60°cos30° = 1/2[sin90° + sin30°] = 3/4。"],
+    "pitfalls": ["针对「积化和差（正弦乘余弦）」：积化和差公式系数为 ½，函数名和正负号要按公式对应，别漏 ½。"]
+  },
+  {
+    "id": "math-0418",
+    "name": "积化和差（余弦乘余弦）",
+    "nameEn": "Product-to-Sum for Cosine Times Cosine",
+    "aliases": ["积化和差（余弦乘余弦）", "Product-to-Sum for Cosine Times Cosine", "积化和差公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\cos\\alpha\\cos\\beta=\\frac{1}{2}\\left[\\cos(\\alpha-\\beta)+\\cos(\\alpha+\\beta)\\right]",
+    "displayMode": "block",
+    "description": "两个余弦之积可化为两个余弦之和的二分之一。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；cos α cos β = ½[cos(α−β) + cos(α+β)]。"],
+    "examples": ["cos60°cos30° = 1/2[cos90° + cos30°] = √3/4。"],
+    "pitfalls": ["针对「积化和差（余弦乘余弦）」：积化和差公式系数为 ½，函数名和正负号要按公式对应，别漏 ½。"]
+  },
+  {
+    "id": "math-0419",
+    "name": "和差化积（正弦之差）",
+    "nameEn": "Sum-to-Product for Sine Difference",
+    "aliases": ["和差化积（正弦之差）", "Sum-to-Product for Sine Difference", "和差化积公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\sin\\alpha-\\sin\\beta=2\\cos\\frac{\\alpha+\\beta}{2}\\sin\\frac{\\alpha-\\beta}{2}",
+    "displayMode": "block",
+    "description": "两个正弦之差可化为半和余弦与半差正弦乘积的二倍。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；sin α − sin β = 2 cos((α+β)/2) sin((α−β)/2)。"],
+    "examples": ["取 A = 60°、B = 30°，sin60° − sin30° = 2cos45°sin15° = (√3−1)/2 ≈ 0.366。"],
+    "pitfalls": [
+      "针对「和差化积（正弦之差）」：和差化积后出现半角的和差，系数 2 不要漏；sin 差与 cos 差的符号最容易写反。"
+    ]
+  },
+  {
+    "id": "math-0420",
+    "name": "和差化积（余弦之和）",
+    "nameEn": "Sum-to-Product for Cosine Sum",
+    "aliases": ["和差化积（余弦之和）", "Sum-to-Product for Cosine Sum", "和差化积公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\cos\\alpha+\\cos\\beta=2\\cos\\frac{\\alpha+\\beta}{2}\\cos\\frac{\\alpha-\\beta}{2}",
+    "displayMode": "block",
+    "description": "两个余弦之和可化为半和余弦与半差余弦乘积的二倍。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；cos α + cos β = 2 cos((α+β)/2) cos((α−β)/2)。"],
+    "examples": ["取 A = 60°、B = 30°，cos60° + cos30° = 2cos45°cos15° = (1+√3)/2 ≈ 1.366。"],
+    "pitfalls": [
+      "针对「和差化积（余弦之和）」：和差化积后出现半角的和差，系数 2 不要漏；sin 差与 cos 差的符号最容易写反。"
+    ]
+  },
+  {
+    "id": "math-0421",
+    "name": "和差化积（余弦之差）",
+    "nameEn": "Sum-to-Product for Cosine Difference",
+    "aliases": ["和差化积（余弦之差）", "Sum-to-Product for Cosine Difference", "和差化积公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "trigonometry",
+    "tags": ["三角", "大学", "数学"],
+    "latex": "\\cos\\alpha-\\cos\\beta=-2\\sin\\frac{\\alpha+\\beta}{2}\\sin\\frac{\\alpha-\\beta}{2}",
+    "displayMode": "block",
+    "description": "两个余弦之差可化为负二倍半和正弦与半差正弦的乘积。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "角 α"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "角 β"
+      }
+    ],
+    "conditions": ["α、β 为任意角；cos α − cos β = −2 sin((α+β)/2) sin((α−β)/2)。"],
+    "examples": ["取 A = 60°、B = 30°，cos60° − cos30° = −2sin45°sin15° = (1−√3)/2 ≈ −0.366。"],
+    "pitfalls": [
+      "针对「和差化积（余弦之差）」：和差化积后出现半角的和差，系数 2 不要漏；sin 差与 cos 差的符号最容易写反。"
+    ]
+  }
+]

@@ -1,0 +1,1211 @@
+[
+  {
+    "id": "biology-0001",
+    "name": "哈迪-温伯格定律",
+    "nameEn": "Hardy–Weinberg Equilibrium",
+    "aliases": ["哈迪-温伯格定律", "Hardy-Weinberg equilibrium", "遗传平衡定律"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["群体遗传学", "基因频率", "遗传平衡"],
+    "latex": "p^2 + 2pq + q^2 = 1",
+    "displayMode": "block",
+    "description": "在理想群体中，若一对等位基因 A、a 的频率分别为 p、q，则基因型频率在世代间保持不变，AA、Aa、aa 的频率分别为 p²、2pq、q²。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "显性等位基因 A 的基因频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "隐性等位基因 a 的基因频率",
+        "note": "p + q = 1"
+      },
+      {
+        "symbol": "p^2, 2pq, q^2",
+        "meaning": "基因型 AA、Aa、aa 的频率"
+      }
+    ],
+    "conditions": ["适用于满足以下条件的理想群体：种群足够大、随机交配、无突变、无迁移、无自然选择。"],
+    "pitfalls": ["p + q = 1 而不是 p + q = 2；2pq 是杂合子频率，不要写成 p·q。"],
+    "examples": ["某群体中 A 基因频率 p = 0.8，则 aa 的频率 q² = 0.2² = 0.04，Aa 的频率 2pq = 0.32。"],
+    "references": ["普通高中生物学必修2《遗传与进化》第6章；大学《遗传学》群体遗传章节。"],
+    "translations": {
+      "en": {
+        "description": "In an ideal population, if alleles A and a have frequencies p and q, genotype frequencies remain constant across generations: AA, Aa, and aa have frequencies p², 2pq, and q².",
+        "variables": [
+          {
+            "symbol": "p",
+            "meaning": "Frequency of the dominant allele A"
+          },
+          {
+            "symbol": "q",
+            "meaning": "Frequency of the recessive allele a",
+            "note": "p + q = 1"
+          },
+          {
+            "symbol": "p^2, 2pq, q^2",
+            "meaning": "Frequencies of genotypes AA, Aa, and aa"
+          }
+        ],
+        "conditions": [
+          "Applies to ideal populations: sufficiently large, random mating, no mutation, no migration, and no natural selection."
+        ],
+        "pitfalls": ["p + q = 1, not 2; 2pq is the heterozygote frequency — do not write p·q."],
+        "examples": [
+          "If p = 0.8 for allele A, then aa has frequency q² = 0.2² = 0.04 and Aa has frequency 2pq = 0.32."
+        ],
+        "references": [
+          "PEP High School Biology Compulsory Volume 2, 'Genetics and Evolution', Chapter 6; university Genetics, population genetics chapters."
+        ]
+      }
+    }
+  },
+  {
+    "id": "biology-0002",
+    "name": "基因频率关系",
+    "nameEn": "Allele Frequency",
+    "aliases": ["基因频率关系", "allele frequency", "基因频率"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["基因频率", "等位基因", "遗传平衡"],
+    "latex": "p + q = 1",
+    "displayMode": "inline",
+    "description": "对于一对等位基因，显性基因频率 p 与隐性基因频率 q 之和恒等于 1。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "显性基因频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "隐性基因频率"
+      }
+    ],
+    "conditions": ["适用于种群中一对等位基因的基因频率计算；基因频率变化反映生物进化。"],
+    "pitfalls": ["基因频率针对种群而言，个体不存在基因频率；不要与基因型频率混淆。"],
+    "examples": ["若种群中 AA 占 30%、Aa 占 60%、aa 占 10%，则 A 的基因频率 p = 30% + 60%/2 = 60%。"],
+    "references": ["普通高中生物学必修2《遗传与进化》第6章。"],
+    "translations": {
+      "en": {
+        "description": "For a pair of alleles, the frequency p of the dominant allele and the frequency q of the recessive allele always sum to 1.",
+        "variables": [
+          {
+            "symbol": "p",
+            "meaning": "Frequency of the dominant allele"
+          },
+          {
+            "symbol": "q",
+            "meaning": "Frequency of the recessive allele"
+          }
+        ],
+        "conditions": [
+          "Applies to allele frequency calculations for one pair of alleles in a population; changes in allele frequency reflect evolution."
+        ],
+        "pitfalls": [
+          "Allele frequencies describe populations, not individuals; do not confuse them with genotype frequencies."
+        ],
+        "examples": [
+          "If a population is 30% AA, 60% Aa, and 10% aa, the frequency of A is p = 30% + 60%/2 = 60%."
+        ],
+        "references": ["PEP High School Biology Compulsory Volume 2, 'Genetics and Evolution', Chapter 6."]
+      }
+    }
+  },
+  {
+    "id": "biology-0003",
+    "name": "查加夫法则",
+    "nameEn": "Chargaff’s Rules",
+    "aliases": ["查加夫法则", "Chargaff rules", "碱基互补配对"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["DNA", "碱基", "碱基互补配对"],
+    "latex": "A + G = T + C",
+    "displayMode": "inline",
+    "description": "双链 DNA 中，腺嘌呤 A 与胸腺嘧啶 T 的数量相等，鸟嘌呤 G 与胞嘧啶 C 的数量相等，因此嘌呤总数等于嘧啶总数。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A, T, G, C",
+        "meaning": "双链 DNA 中对应碱基的数目"
+      }
+    ],
+    "conditions": ["适用于双链 DNA；单链 DNA 中嘌呤与嘧啶数目不一定相等。"],
+    "pitfalls": ["A = T、G = C 适用于双链 DNA；嘌呤总数 A + G 与嘧啶总数 T + C 相等。"],
+    "examples": ["若双链 DNA 中 A 占 30%，则 T 占 30%，G 与 C 各占 20%。"],
+    "references": ["普通高中生物学必修2《遗传与进化》第3章。"],
+    "translations": {
+      "en": {
+        "description": "In double-stranded DNA, adenine A equals thymine T and guanine G equals cytosine C, so total purines equal total pyrimidines.",
+        "variables": [
+          {
+            "symbol": "A, T, G, C",
+            "meaning": "Numbers of the corresponding bases in double-stranded DNA"
+          }
+        ],
+        "conditions": [
+          "Applies to double-stranded DNA; in single-stranded DNA purines and pyrimidines are not necessarily equal."
+        ],
+        "pitfalls": [
+          "A = T and G = C apply to double-stranded DNA; total purines A + G equal total pyrimidines T + C."
+        ],
+        "examples": ["If A makes up 30% of double-stranded DNA, then T is 30% and G and C are 20% each."],
+        "references": ["PEP High School Biology Compulsory Volume 2, 'Genetics and Evolution', Chapter 3."]
+      }
+    }
+  },
+  {
+    "id": "biology-0004",
+    "name": "碱基总数公式",
+    "nameEn": "Total Base Count in DNA",
+    "aliases": ["碱基总数公式", "Total Base Count in DNA"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "N = A + T + G + C",
+    "displayMode": "inline",
+    "description": "碱基总数公式是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "碱基总数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "腺嘌呤（A）的数目"
+      },
+      {
+        "symbol": "T",
+        "meaning": "胸腺嘧啶（T）的数目"
+      },
+      {
+        "symbol": "G",
+        "meaning": "鸟嘌呤（G）的数目"
+      },
+      {
+        "symbol": "C",
+        "meaning": "胞嘧啶（C）的数目"
+      }
+    ],
+    "conditions": ["适用于双链 DNA 或 RNA 的碱基总数统计；各碱基数目为非负整数。"],
+    "examples": ["取 A = 3、T = 300、G = 5、C = 4，由「碱基总数公式」得 N = 312。"],
+    "pitfalls": ["碱基总数 A+T+G+C 中双链 DNA 的 A=T、G=C；单链比例不能直接当双链比例使用。"]
+  },
+  {
+    "id": "biology-0005",
+    "name": "碱基互补配对关系",
+    "nameEn": "Complementary Base Pairing",
+    "aliases": ["碱基互补配对关系", "Complementary Base Pairing"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "A = T,\\quad G \\equiv C",
+    "displayMode": "inline",
+    "description": "碱基互补配对关系是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "translations": {
+      "en": {
+        "description": "Complementary base pairing is a foundational rule in genetics used in related calculations and derivations: adenine pairs with thymine, and guanine pairs with cytosine.",
+        "variables": [
+          {
+            "symbol": "A, T, G, C",
+            "meaning": "Numbers of the corresponding bases in double-stranded DNA"
+          }
+        ],
+        "conditions": ["Applies to double-stranded DNA; base pairing follows A–T and G–C."],
+        "pitfalls": ["Do not pair A with C or G with T; A pairs with T and G pairs with C."],
+        "examples": ["If one strand has the sequence ATCG, the complementary strand is TAGC."],
+        "references": ["PEP High School Biology Compulsory Volume 2, 'Genetics and Evolution', Chapter 3."]
+      }
+    },
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "腺嘌呤（A）的数目"
+      },
+      {
+        "symbol": "T",
+        "meaning": "胸腺嘧啶（T）的数目"
+      },
+      {
+        "symbol": "G",
+        "meaning": "鸟嘌呤（G）的数目"
+      },
+      {
+        "symbol": "C",
+        "meaning": "胞嘧啶（C）的数目"
+      }
+    ],
+    "conditions": ["适用于双链 DNA 分子；A 与 T 配对、G 与 C 配对。"],
+    "examples": [
+      "双链 DNA 中 A 占 30%，则 T 占 30%，G 与 C 各占 20%；若一条链 A:T:G:C = 1:2:3:4，互补链相应比例为 2:1:4:3。"
+    ],
+    "pitfalls": ["碱基互补配对 A—T、G—C；一条链的 A 等于互补链的 T，比例方向别写反。"]
+  },
+  {
+    "id": "biology-0006",
+    "name": "双链DNA碱基比例",
+    "nameEn": "Base Ratio in Double-Stranded DNA",
+    "aliases": ["双链DNA碱基比例", "Base Ratio in Double-Stranded DNA"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "\\frac{A + G}{T + C} = 1",
+    "displayMode": "block",
+    "description": "双链DNA碱基比例是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "腺嘌呤（A）的数目"
+      },
+      {
+        "symbol": "G",
+        "meaning": "鸟嘌呤（G）的数目"
+      },
+      {
+        "symbol": "T",
+        "meaning": "胸腺嘧啶（T）的数目"
+      },
+      {
+        "symbol": "C",
+        "meaning": "胞嘧啶（C）的数目"
+      }
+    ],
+    "conditions": ["适用于双链 DNA；由碱基互补配对可得 (A+G)/(T+C) = 1。"],
+    "examples": [
+      "双链 DNA 中 A 占 30%，则 T 占 30%，G 与 C 各占 20%；若一条链 A:T:G:C = 1:2:3:4，互补链相应比例为 2:1:4:3。"
+    ],
+    "pitfalls": ["双链 DNA 中 A=T、G=C，但 A 与 T 各占比例不一定相等；注意题目给的是单链还是双链。"]
+  },
+  {
+    "id": "biology-0007",
+    "name": "互补链碱基关系",
+    "nameEn": "Bases on Complementary Strands",
+    "aliases": ["互补链碱基关系", "Bases on Complementary Strands"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "A_1 = T_2,\\quad G_1 \\equiv C_2",
+    "displayMode": "inline",
+    "description": "互补链碱基关系是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A_1",
+        "meaning": "第一条链中腺嘌呤的数目"
+      },
+      {
+        "symbol": "T_2",
+        "meaning": "第二条链中胸腺嘧啶的数目"
+      },
+      {
+        "symbol": "G_1",
+        "meaning": "第一条链中鸟嘌呤的数目"
+      },
+      {
+        "symbol": "C_2",
+        "meaning": "第二条链中胞嘧啶的数目"
+      }
+    ],
+    "conditions": ["适用于双链 DNA 的两条互补链；A₁ = T₂、G₁ = C₂。"],
+    "examples": ["一条链中 A+G = 50%，则互补链中 T+C = 50%，故互补链中 A+G 也等于 50%。"],
+    "pitfalls": ["互补链碱基比例与模板链对应配对，A↔T、G↔C，比例排列顺序要按互补关系转换。"]
+  },
+  {
+    "id": "biology-0008",
+    "name": "杂合子自交n代杂合子比例",
+    "nameEn": "Heterozygote Ratio After n Selfing Generations",
+    "aliases": ["杂合子自交n代杂合子比例", "Heterozygote Ratio After n Selfing Generations"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "\\frac{1}{2^n}",
+    "displayMode": "block",
+    "description": "杂合子自交n代杂合子比例是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "自交代数"
+      }
+    ],
+    "conditions": ["杂合子连续自交，每代只自交不进行选择；n 为正整数。"],
+    "examples": ["Aa 连续自交 n 代，杂合子比例为 (1/2)ⁿ；n = 3 时 Aa 占 1/8，纯合子占 7/8。"],
+    "pitfalls": ["杂合子连续自交 n 代杂合子比例为 (1/2)ⁿ，第 n 代是从 P 代开始计算，别把代数数错。"]
+  },
+  {
+    "id": "biology-0009",
+    "name": "杂合子自交n代纯合子比例",
+    "nameEn": "Homozygote Ratio After n Selfing Generations",
+    "aliases": ["杂合子自交n代纯合子比例", "Homozygote Ratio After n Selfing Generations"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "1 - \\frac{1}{2^n}",
+    "displayMode": "block",
+    "description": "杂合子自交n代纯合子比例是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "自交代数"
+      }
+    ],
+    "conditions": ["杂合子连续自交，每代只自交不进行选择；n 为正整数。"],
+    "examples": ["Aa 连续自交 n 代，纯合子比例为 1 − (1/2)ⁿ；n = 2 时为 3/4。"],
+    "pitfalls": ["连续自交纯合子比例 1−(1/2)ⁿ 包含显性纯合与隐性纯合，注意 n 从 0 还是 1 开始。"]
+  },
+  {
+    "id": "biology-0010",
+    "name": "测交后代表型分离比",
+    "nameEn": "Testcross Phenotypic Ratio",
+    "aliases": ["测交后代表型分离比", "Testcross Phenotypic Ratio"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "1:1",
+    "displayMode": "inline",
+    "description": "测交后代表型分离比是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "1 : 1",
+        "meaning": "显性表型与隐性表型的后代数量比",
+        "note": "测交后代数量足够多且存活率相同"
+      }
+    ],
+    "conditions": ["杂合子与隐性纯合子测交；一对等位基因完全显性且配子活力相同。"],
+    "examples": ["Aa 与 aa 测交，后代 Aa:aa = 1:1，表现型显性:隐性 = 1:1。"],
+    "pitfalls": ["测交是 F₁ 与隐性纯合子杂交，后代比例反映配子比例；显隐性状不能颠倒。"]
+  },
+  {
+    "id": "biology-0011",
+    "name": "自由组合后代表型比",
+    "nameEn": "Dihybrid Phenotypic Ratio",
+    "aliases": ["自由组合后代表型比", "Dihybrid Phenotypic Ratio"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "9:3:3:1",
+    "displayMode": "inline",
+    "description": "自由组合后代表型比是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "9 : 3 : 3 : 1",
+        "meaning": "双杂合子自交后代表型数量比",
+        "note": "两对等位基因独立遗传、完全显性"
+      }
+    ],
+    "conditions": ["两对独立遗传的等位基因，完全显性，配子组合均等且后代存活率相同。"],
+    "examples": ["AaBb × AaBb 自交，后代双显:单显:双隐 = 9:3:3:1。"],
+    "pitfalls": ["自由组合比 9:3:3:1 要求两对等位基因独立遗传且完全显性；注意基因连锁时不适用。"]
+  },
+  {
+    "id": "biology-0012",
+    "name": "密码子总数",
+    "nameEn": "Total Number of Codons",
+    "aliases": ["密码子总数", "Total Number of Codons"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "4^3 = 64",
+    "displayMode": "inline",
+    "description": "密码子总数是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "4^3",
+        "meaning": "由 4 种碱基组成的三联体密码子总数",
+        "note": "64 种密码子中有 3 种终止密码子"
+      }
+    ],
+    "conditions": ["mRNA 上 3 个相邻碱基组成一个密码子，4 种碱基自由组合。"],
+    "examples": ["由「密码子总数」得 4³ = 64。"],
+    "pitfalls": ["密码子由 mRNA 上 3 个相邻碱基组成，共 4³=64 种；不要与 DNA 碱基或反密码子混淆。"]
+  },
+  {
+    "id": "biology-0013",
+    "name": "碱基与氨基酸比例",
+    "nameEn": "Base to Amino Acid Ratio",
+    "aliases": ["碱基与氨基酸比例", "Base to Amino Acid Ratio"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "3\\ \\mathrm{bases} : 1\\ \\mathrm{amino\\ acid}",
+    "displayMode": "inline",
+    "description": "碱基与氨基酸比例是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "3 : 1",
+        "meaning": "mRNA 碱基数与氨基酸数之比",
+        "note": "每 3 个相邻碱基决定 1 个氨基酸（不计终止密码子）"
+      }
+    ],
+    "conditions": ["mRNA 上每 3 个相邻碱基编码 1 个氨基酸（不考虑终止密码子等特殊情况）。"],
+    "examples": ["mRNA 上 30 个碱基组成 10 个密码子，其中终止密码子不编码氨基酸，最多编码 9 个氨基酸。"],
+    "pitfalls": ["mRNA 上每 3 个碱基决定 1 个氨基酸，终止密码子不编码氨基酸；注意起始密码子也编码。"]
+  },
+  {
+    "id": "biology-0014",
+    "name": "DNA复制n次后的DNA总数",
+    "nameEn": "Total DNA Molecules After n Rounds of Replication",
+    "aliases": ["DNA复制n次后的DNA总数", "Total DNA Molecules After n Rounds of Replication"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "2^n",
+    "displayMode": "inline",
+    "description": "DNA复制n次后的DNA总数是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "DNA 复制次数"
+      }
+    ],
+    "conditions": ["亲代 DNA 为 1 个双链分子，半保留复制 n 次；n 为正整数。"],
+    "examples": [
+      "1 个 DNA 分子复制 n 次得到 2ⁿ 个 DNA 分子；复制 3 次得到 8 个，其中含原来母链的 DNA 有 2 个。"
+    ],
+    "pitfalls": [
+      "DNA 半保留复制 n 次后总数为 2ⁿ，含亲代母链的 DNA 分子始终是 2 个；注意“含母链”与“全新链”区别。"
+    ]
+  },
+  {
+    "id": "biology-0015",
+    "name": "第n次复制所需脱氧核苷酸数",
+    "nameEn": "Free Deoxynucleotides Needed in the n-th Round",
+    "aliases": ["第n次复制所需脱氧核苷酸数", "Free Deoxynucleotides Needed in the n-th Round"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "2^{n-1}m",
+    "displayMode": "inline",
+    "description": "第n次复制所需脱氧核苷酸数是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "第 n 次复制",
+        "note": "正整数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "每个 DNA 分子中该脱氧核苷酸的数量"
+      }
+    ],
+    "conditions": ["双链 DNA 含 m 个某种脱氧核苷酸，半保留复制；n 为正整数。"],
+    "examples": ["取 n = 3、m = 30，代入「第n次复制所需脱氧核苷酸数」计算得 120。"],
+    "pitfalls": ["第 n 次复制所需脱氧核苷酸数=2ⁿ⁻¹×m，易与复制 n 次总需要量 (2ⁿ−1)m 混淆。"]
+  },
+  {
+    "id": "biology-0016",
+    "name": "等位基因频率公式",
+    "nameEn": "Allele Frequency Formula",
+    "aliases": ["等位基因频率公式", "Allele Frequency Formula"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "p = \\frac{2N_{AA} + N_{Aa}}{2N}",
+    "displayMode": "block",
+    "description": "等位基因频率公式是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "等位基因 A 的频率"
+      },
+      {
+        "symbol": "N_AA",
+        "meaning": "基因型为 AA 的个体数"
+      },
+      {
+        "symbol": "N_Aa",
+        "meaning": "基因型为 Aa 的个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "群体个体总数"
+      }
+    ],
+    "conditions": ["适用于二倍体群体一对等位基因；N_AA、N_Aa、aa 为各基因型个体数，N 为个体总数。"],
+    "examples": ["AA:Aa:aa = 1:2:1 的群体中，A 基因频率 p = (2×1 + 2)/(2×4) = 0.5。"],
+    "pitfalls": ["等位基因频率=(2×纯合子数+杂合子数)/(2×个体总数)，杂合子不要乘 2；注意分母。"]
+  },
+  {
+    "id": "biology-0017",
+    "name": "基因型频率公式",
+    "nameEn": "Genotype Frequency Formula",
+    "aliases": ["基因型频率公式", "Genotype Frequency Formula"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "f(AA) = \\frac{N_{AA}}{N}",
+    "displayMode": "block",
+    "description": "基因型频率公式是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f(AA)",
+        "meaning": "基因型 AA 的频率"
+      },
+      {
+        "symbol": "N_AA",
+        "meaning": "基因型为 AA 的个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "群体个体总数"
+      }
+    ],
+    "conditions": ["适用于二倍体群体；N_AA、N_Aa、aa 为各基因型个体数，N 为个体总数。"],
+    "examples": ["A 基因频率 p = 0.6、a 频率 q = 0.4，随机交配后 AA = 0.36、Aa = 0.48、aa = 0.16。"],
+    "pitfalls": ["基因型频率是各基因型个体数除以总个体数，三者之和为 1；与基因频率换算时别混。"]
+  },
+  {
+    "id": "biology-0018",
+    "name": "重组率公式",
+    "nameEn": "Recombination Frequency",
+    "aliases": ["重组率公式", "Recombination Frequency"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "R = \\frac{N_r}{N} \\times 100\\%",
+    "displayMode": "block",
+    "description": "重组率公式是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "重组率",
+        "unit": "%"
+      },
+      {
+        "symbol": "N_r",
+        "meaning": "重组型个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "后代个体总数"
+      }
+    ],
+    "conditions": ["N_r 为重组型个体数，N 为后代总数；通常用于真核生物基因连锁与交换分析。"],
+    "examples": ["取 Nᵣ = 10、N = 100，由「重组率公式」得 R = 10 %。"],
+    "pitfalls": ["重组率=重组型个体数/总个体数×100%，注意测交后代才能直接反映配子比例。"]
+  },
+  {
+    "id": "biology-0019",
+    "name": "遗传力公式",
+    "nameEn": "Heritability Formula",
+    "aliases": ["遗传力公式", "Heritability Formula"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "H^2 = \\frac{V_G}{V_P}",
+    "displayMode": "block",
+    "description": "遗传力公式是遗传学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "H^2",
+        "meaning": "广义遗传力"
+      },
+      {
+        "symbol": "V_G",
+        "meaning": "遗传方差"
+      },
+      {
+        "symbol": "V_P",
+        "meaning": "表型方差"
+      }
+    ],
+    "conditions": ["V_G 为遗传方差，V_P 为表型方差；适用于特定群体和环境下的数量性状估算。"],
+    "examples": ["取 VG = 4、VP = 10，由「遗传力公式」得 H² = 0.4。"],
+    "pitfalls": ["遗传力 H²=V_G/V_P 是群体层面的比例，不能用于单个个体；V_P=V_G+V_E。"]
+  },
+  {
+    "id": "biology-0127",
+    "name": "DNA 双链长度估算",
+    "nameEn": "Estimating DNA Double Helix Length",
+    "aliases": ["DNA 双链长度估算", "Estimating DNA Double Helix Length", "DNA长度公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "L=0.34\\ \\mathrm{nm}\\times n",
+    "displayMode": "block",
+    "description": "B 型 DNA 双螺旋中相邻碱基对沿轴距离约为 0.34 nm，碱基对数为 n 的 DNA 分子长度约为 0.34n nm。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["B 型 DNA，n 为碱基对数。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "DNA 双链长度",
+        "unit": "nm"
+      },
+      {
+        "symbol": "n",
+        "meaning": "碱基对数",
+        "note": "B 型 DNA 相邻碱基对间距约 0.34 nm"
+      }
+    ],
+    "examples": [
+      "DNA 有 1000 个碱基对（2000 个碱基），相邻碱基对间距约 0.34 nm，长度约 1000×0.34 = 340 nm。"
+    ],
+    "pitfalls": ["DNA 双链长度按碱基对数×0.34 nm 计算，不要按碱基数再乘一次；注意单位 nm 与 μm。"]
+  },
+  {
+    "id": "biology-0128",
+    "name": "自由组合配子种类数",
+    "nameEn": "Number of Gamete Types from Independent Assortment",
+    "aliases": ["自由组合配子种类数", "Number of Gamete Types from Independent Assortment", "配子种类公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "N_{\\mathrm{gamete}}=2^n",
+    "displayMode": "block",
+    "description": "含 n 对独立遗传等位基因的杂合子可产生 2ⁿ 种配子，且各种配子比例相等。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 对等位基因位于非同源染色体上，彼此独立。"],
+    "variables": [
+      {
+        "symbol": "N_gamete",
+        "meaning": "产生的配子种类数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "独立遗传的等位基因对数"
+      }
+    ],
+    "examples": ["基因型 AaBbCc 的个体可产生 2³ = 8 种配子。"],
+    "pitfalls": ["配子种类数为 2ⁿ（n 对独立杂合基因），纯合基因不增加种类；注意是否考虑连锁。"]
+  },
+  {
+    "id": "biology-0129",
+    "name": "一对相对性状杂交 F2 基因型比",
+    "nameEn": "F2 Genotype Ratio of a Monohybrid Cross",
+    "aliases": [
+      "一对相对性状杂交 F2 基因型比",
+      "F2 Genotype Ratio of a Monohybrid Cross",
+      "单基因杂交基因型比"
+    ],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "1:2:1",
+    "displayMode": "block",
+    "description": "一对等位基因的杂合子自交，F2 基因型比例为显性纯合 : 杂合 : 隐性纯合 = 1 : 2 : 1。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["完全显性、配子随机结合且存活率相同。"],
+    "variables": [
+      {
+        "symbol": "1 : 2 : 1",
+        "meaning": "F2 代显性纯合 : 杂合 : 隐性纯合的基因型数量比",
+        "note": "一对等位基因、完全显性"
+      }
+    ],
+    "examples": ["Aa 自交，F2 基因型比 AA:Aa:aa = 1:2:1。"],
+    "pitfalls": ["Aa 自交 F₂ 基因型比 AA:Aa:aa=1:2:1，是基因型比不是表型比。"]
+  },
+  {
+    "id": "biology-0130",
+    "name": "一对相对性状杂交 F2 表型比",
+    "nameEn": "F2 Phenotype Ratio of a Monohybrid Cross",
+    "aliases": ["一对相对性状杂交 F2 表型比", "F2 Phenotype Ratio of a Monohybrid Cross", "单基因杂交表型比"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "3:1",
+    "displayMode": "block",
+    "description": "一对等位基因的杂合子自交，F2 显性表型与隐性表型之比为 3 : 1。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["完全显性且两种表型个体存活率相同。"],
+    "variables": [
+      {
+        "symbol": "3 : 1",
+        "meaning": "F2 代显性表型与隐性表型的数量比",
+        "note": "一对等位基因、完全显性且存活率相同"
+      }
+    ],
+    "examples": ["Aa 自交，F2 表现型比 显性:隐性 = 3:1。"],
+    "pitfalls": ["Aa 自交 F₂ 表型比显性:隐性=3:1，前提是完全显性且无致死；注意与基因型比区分。"]
+  },
+  {
+    "id": "biology-0131",
+    "name": "复等位基因频率之和",
+    "nameEn": "Sum of Allele Frequencies for Multiple Alleles",
+    "aliases": ["复等位基因频率之和", "Sum of Allele Frequencies for Multiple Alleles", "多等位基因频率关系"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "\\sum_{i=1}^{k}p_i=1",
+    "displayMode": "block",
+    "description": "同一基因座有 k 个等位基因时，各等位基因频率之和恒等于 1。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["pᵢ 为第 i 个等位基因的频率。"],
+    "variables": [
+      {
+        "symbol": "p_i",
+        "meaning": "第 i 个等位基因的频率"
+      },
+      {
+        "symbol": "k",
+        "meaning": "复等位基因的数目"
+      },
+      {
+        "symbol": "i",
+        "meaning": "等位基因编号（1…k）"
+      }
+    ],
+    "examples": ["ABO 血型中 I^A、I^B、i 三个等位基因频率之和 p + q + r = 1。"],
+    "pitfalls": ["复等位基因频率之和仍为 1，各等位基因频率需按实际等位基因数计算，不要漏项。"]
+  },
+  {
+    "id": "biology-0132",
+    "name": "复等位基因基因型种类",
+    "nameEn": "Number of Genotypes with Multiple Alleles",
+    "aliases": ["复等位基因基因型种类", "Number of Genotypes with Multiple Alleles", "复等位基因基因型数"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "\\frac{k(k+1)}{2}",
+    "displayMode": "block",
+    "description": "k 个复等位基因在二倍体群体中可组成 k(k+1)/2 种基因型，包括 k 种纯合子与 k(k−1)/2 种杂合子。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["二倍体常染色体基因座，不考虑性别连锁。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "复等位基因的数目"
+      }
+    ],
+    "examples": ["人类 ABO 血型有 3 个复等位基因（I^A、I^B、i），可能的基因型共有 3×4/2 = 6 种。"],
+    "pitfalls": ["复等位基因基因型种类= k(k+1)/2 包含纯合子；若有致死基因型需另行扣除。"]
+  },
+  {
+    "id": "biology-0133",
+    "name": "DNA 转录 mRNA 碱基关系",
+    "nameEn": "Bases in mRNA Transcribed from DNA",
+    "aliases": ["DNA 转录 mRNA 碱基关系", "Bases in mRNA Transcribed from DNA", "转录碱基数"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "N_{\\mathrm{mRNA}}=N_{\\mathrm{template}}",
+    "displayMode": "block",
+    "description": "转录时以 DNA 模板链为模板，mRNA 的碱基数与模板链碱基数相等（不含内含子时）。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真核生物需去除内含子对应序列，成熟 mRNA 会更短。"],
+    "variables": [
+      {
+        "symbol": "N_mRNA",
+        "meaning": "mRNA 的碱基数"
+      },
+      {
+        "symbol": "N_template",
+        "meaning": "DNA 模板链的碱基数"
+      }
+    ],
+    "examples": ["DNA 模板链碱基 A:T:G:C = 1:2:3:4，转录出的 mRNA 碱基 U:A:C:G = 1:2:3:4。"],
+    "pitfalls": ["转录以 DNA 模板链为模板，mRNA 中 U 对应 A、A 对应 T；注意模板链与编码链不要混。"]
+  },
+  {
+    "id": "biology-0134",
+    "name": "PCR 扩增产物数量",
+    "nameEn": "Number of PCR Product Molecules",
+    "aliases": ["PCR 扩增产物数量", "Number of PCR Product Molecules", "PCR扩增公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "N=N_0\\times 2^n",
+    "displayMode": "block",
+    "description": "理想条件下每轮 PCR 使模板 DNA 数量翻倍，n 轮循环后产物分子数为初始数量的 2ⁿ 倍。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想扩增效率 100%，忽略酶、引物耗竭与平台期。"],
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "扩增后 DNA 分子总数"
+      },
+      {
+        "symbol": "N_0",
+        "meaning": "初始 DNA 模板分子数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "PCR 循环次数"
+      }
+    ],
+    "examples": ["起始 1 个 DNA 分子经 5 轮 PCR 扩增后，产物约为 2⁵ = 32 个 DNA 分子。"],
+    "pitfalls": ["PCR 扩增 n 轮产物为 2ⁿ 个 DNA 分子，起始若为多个模板要乘起始数；指数不要写成 2n。"]
+  },
+  {
+    "id": "biology-0135",
+    "name": "密码子与氨基酸数量关系",
+    "nameEn": "Relation Between Codons and Amino Acids",
+    "aliases": ["密码子与氨基酸数量关系", "Relation Between Codons and Amino Acids", "密码子氨基酸关系"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "N_{\\mathrm{aa}}=N_{\\mathrm{codon}}-1",
+    "displayMode": "block",
+    "description": "不考虑终止密码子时，mRNA 上编码区的密码子数与多肽链氨基酸数相等；包含终止密码子时总密码子数比氨基酸数多 1。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["按编码区连续密码子计，不含起始密码子特殊计数。"],
+    "variables": [
+      {
+        "symbol": "N_aa",
+        "meaning": "多肽链的氨基酸数"
+      },
+      {
+        "symbol": "N_codon",
+        "meaning": "编码区密码子总数"
+      }
+    ],
+    "examples": ["mRNA 上 30 个碱基组成 10 个密码子，其中终止密码子不编码氨基酸，最多编码 9 个氨基酸。"],
+    "pitfalls": ["密码子与氨基酸关系要考虑终止密码子不编码氨基酸，题干是否含终止密码子需判断。"]
+  },
+  {
+    "id": "biology-0136",
+    "name": "伴 X 隐性遗传男性发病率",
+    "nameEn": "Male Incidence of X-Linked Recessive Trait",
+    "aliases": ["伴 X 隐性遗传男性发病率", "Male Incidence of X-Linked Recessive Trait", "X连锁隐性发病率"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "q_{\\mathrm{male}}=q",
+    "displayMode": "block",
+    "description": "伴 X 染色体隐性遗传病中，男性只有一个 X 染色体，其发病率直接等于致病等位基因频率 q。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["群体处于遗传平衡，q 为致病等位基因频率。"],
+    "variables": [
+      {
+        "symbol": "q_male",
+        "meaning": "男性发病率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "致病等位基因频率"
+      }
+    ],
+    "examples": ["某伴 X 隐性遗传病致病基因频率 q = 0.1，男性只有一条 X 染色体，发病率约为 q = 10%。"],
+    "pitfalls": ["伴 X 隐性遗传男性只有一条 X 染色体，发病率等于致病基因频率 q；女性需 q²。"]
+  },
+  {
+    "id": "biology-0137",
+    "name": "伴 X 隐性遗传女性发病率",
+    "nameEn": "Female Incidence of X-Linked Recessive Trait",
+    "aliases": [
+      "伴 X 隐性遗传女性发病率",
+      "Female Incidence of X-Linked Recessive Trait",
+      "X连锁隐性女性发病率"
+    ],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "q_{\\mathrm{female}}=q^2",
+    "displayMode": "block",
+    "description": "伴 X 染色体隐性遗传病中，女性需两条 X 染色体均携带致病等位基因才发病，发病率为 q²。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["随机婚配且群体处于遗传平衡。"],
+    "variables": [
+      {
+        "symbol": "q_female",
+        "meaning": "女性发病率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "致病等位基因频率"
+      }
+    ],
+    "examples": [
+      "某伴 X 隐性遗传病致病基因频率 q = 0.1，女性需两条 X 均带致病基因才患病，发病率约 q² = 1%。"
+    ],
+    "pitfalls": ["伴 X 隐性遗传女性发病率 q²，前提是随机婚配且平衡；不要与男性发病率 q 混用。"]
+  },
+  {
+    "id": "biology-0138",
+    "name": "基因图距与重组率换算",
+    "nameEn": "Centimorgan and Recombination Frequency",
+    "aliases": ["基因图距与重组率换算", "Centimorgan and Recombination Frequency", "图距公式", "厘摩换算"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "d\\ (\\mathrm{cM})=100\\times R",
+    "displayMode": "block",
+    "description": "遗传图谱上 1 厘摩（cM）对应 1% 的重组率，图距（cM）等于重组率乘以 100。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["适用于较小重组率；重组率较大时需用作图函数校正。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "基因图距",
+        "unit": "cM"
+      },
+      {
+        "symbol": "R",
+        "meaning": "重组率（小数）",
+        "note": "R = 0.01 对应 1 cM"
+      }
+    ],
+    "examples": ["重组率 R = 10%，则基因图距 d = 100×10% = 10 cM。"],
+    "pitfalls": ["基因图距 1 cM 对应 1% 重组率，换算时注意百分比与小数的区别；重组率最大值 50%。"]
+  },
+  {
+    "id": "biology-0139",
+    "name": "平均杂合度",
+    "nameEn": "Average Heterozygosity",
+    "aliases": ["平均杂合度", "Average Heterozygosity", "基因多样性", "杂合度公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "genetics",
+    "tags": ["遗传学", "大学", "生物"],
+    "latex": "H=1-\\sum_{i=1}^{k}p_i^2",
+    "displayMode": "block",
+    "description": "群体中随机抽取两个等位基因不同的概率，等于 1 减去各等位基因频率平方之和。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["pᵢ 为第 i 个等位基因频率；与辛普森多样性指数形式相同。"],
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "平均杂合度"
+      },
+      {
+        "symbol": "p_i",
+        "meaning": "第 i 个等位基因的频率"
+      },
+      {
+        "symbol": "k",
+        "meaning": "等位基因数目"
+      },
+      {
+        "symbol": "i",
+        "meaning": "等位基因编号"
+      }
+    ],
+    "examples": [
+      "某基因有 3 个等位基因，频率分别为 0.5、0.3、0.2，平均杂合度 H = 1 − (0.25+0.09+0.04) = 0.62。"
+    ],
+    "pitfalls": ["平均杂合度 H=1−Σpᵢ²，pᵢ 是等位基因频率；不要漏平方或把杂合子频率直接相加。"]
+  },
+  {
+    "id": "biology-0140",
+    "name": "子代某基因型概率",
+    "nameEn": "Probability of an Offspring Genotype",
+    "aliases": ["子代某基因型概率", "Probability of an Offspring Genotype", "基因型概率公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "P(AA)=p_A^2",
+    "displayMode": "block",
+    "description": "随机交配且处于遗传平衡的群体中，子代基因型 AA 的概率等于等位基因 A 频率的平方。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["遗传平衡、随机交配、无选择与突变。"],
+    "variables": [
+      {
+        "symbol": "P(AA)",
+        "meaning": "子代为基因型 AA 的概率"
+      },
+      {
+        "symbol": "p_A",
+        "meaning": "等位基因 A 的频率"
+      }
+    ],
+    "examples": ["取 pA = 0.6，由「子代某基因型概率」得 P(AA) = 0.36。"],
+    "pitfalls": ["子代基因型概率需按亲本配子概率相乘，注意父母双方配子贡献各一半，不要只算一方。"]
+  },
+  {
+    "id": "biology-0141",
+    "name": "多基因纯合子比例",
+    "nameEn": "Fraction of Homozygotes after Selfing n Generations",
+    "aliases": ["多基因纯合子比例", "Fraction of Homozygotes after Selfing n Generations"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "1-\\left(\\frac{1}{2}\\right)^n",
+    "displayMode": "block",
+    "description": "含一对等位基因的杂合子连续自交 n 代，纯合子所占比例为 1 减去 1/2 的 n 次方。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["每代均自交且无选择；纯合子包含显性与隐性纯合。"],
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "自交代数"
+      }
+    ],
+    "examples": ["n 对独立等位基因的杂合子自交，后代全纯合比例为 (1/2)ⁿ；n = 3 时为 1/8。"],
+    "pitfalls": ["多基因杂合子自交全纯合比例为 (1/2)ⁿ，这里的 n 是独立杂合基因对数，不是代数。"]
+  },
+  {
+    "id": "biology-0142",
+    "name": "多对独立等位基因全纯合比例",
+    "nameEn": "Fraction Fully Homozygous for Independent Genes",
+    "aliases": [
+      "多对独立等位基因全纯合比例",
+      "Fraction Fully Homozygous for Independent Genes",
+      "多基因纯合比例"
+    ],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "genetics",
+    "tags": ["遗传学", "中学", "生物"],
+    "latex": "\\left(1-\\frac{1}{2^n}\\right)^m",
+    "displayMode": "block",
+    "description": "m 对独立等位基因的杂合子连续自交 n 代后，所有基因座均为纯合子的个体比例为该式。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m 对基因独立遗传；n 为自交代数。"],
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "自交代数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "独立遗传的等位基因对数"
+      }
+    ],
+    "examples": ["n 对独立等位基因的杂合子自交，后代全纯合比例为 (1/2)ⁿ；n = 3 时为 1/8。"],
+    "pitfalls": ["多对独立等位基因全纯合比例同样为 (1/2)ⁿ，注意与单对基因自交公式区分。"]
+  }
+]

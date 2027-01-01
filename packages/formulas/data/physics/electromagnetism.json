@@ -1,0 +1,2775 @@
+[
+  {
+    "id": "physics-0065",
+    "name": "欧姆定律",
+    "nameEn": "Ohm's Law",
+    "aliases": ["欧姆定律", "Ohm's law", "I=U/R"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电流", "电压", "电阻"],
+    "latex": "I = \\frac{U}{R}",
+    "displayMode": "inline",
+    "description": "导体中的电流与导体两端的电压成正比，与导体的电阻成反比。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "导体中的电流",
+        "unit": "A"
+      },
+      {
+        "symbol": "U",
+        "meaning": "导体两端的电压",
+        "unit": "V"
+      },
+      {
+        "symbol": "R",
+        "meaning": "导体的电阻",
+        "unit": "Ω"
+      }
+    ],
+    "conditions": ["适用于温度不变时的线性电阻（纯电阻电路）；非纯电阻电路不直接适用。"],
+    "pitfalls": ["同一段电路中 I、U、R 必须对应同一导体或同一段电路。"],
+    "examples": ["电阻 10 Ω 的导体两端加 5 V 电压，电流 I = 5 / 10 = 0.5 A。"],
+    "references": ["人教版初中物理九年级全一册《欧姆定律》。"]
+  },
+  {
+    "id": "physics-0066",
+    "name": "电功率公式",
+    "nameEn": "Electric Power",
+    "aliases": ["电功率公式", "electric power", "P=UI"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电功率", "电能", "焦耳定律"],
+    "latex": "P = UI = I^2 R = \\frac{U^2}{R}",
+    "displayMode": "block",
+    "description": "电功率等于电压与电流的乘积；在纯电阻电路中还可写成 I²R 或 U²/R。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "电功率",
+        "unit": "W"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压",
+        "unit": "V"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流",
+        "unit": "A"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻",
+        "unit": "Ω"
+      }
+    ],
+    "conditions": ["P = UI 适用于任何电路；P = I²R 与 P = U²/R 仅适用于纯电阻电路。"],
+    "pitfalls": ["非纯电阻电路（如电动机）不能用 P = U²/R 计算总功率。"],
+    "examples": ["额定电压 220 V、电流 0.5 A 的用电器，电功率 P = 220 × 0.5 = 110 W。"],
+    "references": ["人教版初中物理九年级全一册《电功率》。"]
+  },
+  {
+    "id": "physics-0067",
+    "name": "电阻定律",
+    "nameEn": "Resistance Law",
+    "aliases": ["电阻定律", "Resistance Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "R = \\rho\\frac{L}{S}",
+    "displayMode": "block",
+    "description": "电阻定律是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "电阻或半径"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "电阻率"
+      },
+      {
+        "symbol": "L",
+        "meaning": "长度或电感"
+      },
+      {
+        "symbol": "S",
+        "meaning": "横截面积或极板面积"
+      }
+    ],
+    "conditions": [
+      "适用于温度不变、材料均匀的导体；ρ 为电阻率，L 为导体长度，S 为横截面积，且电流沿导体长度方向。"
+    ],
+    "examples": [
+      "铜导线电阻率 ρ = 1.7×10⁻⁸ Ω·m，长度 L = 2 m，横截面积 S = 1×10⁻⁶ m²，则 R = ρL/S = 0.034 Ω。"
+    ],
+    "pitfalls": ["R=ρL/S 中 S 是横截面积不是直径，L 与 S 必须对应同一段导体；ρ 由材料和温度决定。"]
+  },
+  {
+    "id": "physics-0068",
+    "name": "串联电路总电阻",
+    "nameEn": "Total Resistance in Series",
+    "aliases": ["串联电路总电阻", "Total Resistance in Series"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "R = R_1 + R_2",
+    "displayMode": "inline",
+    "description": "串联电路总电阻是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "电阻或半径"
+      },
+      {
+        "symbol": "R_{1}",
+        "meaning": "第一个电阻"
+      },
+      {
+        "symbol": "R_{2}",
+        "meaning": "第二个电阻"
+      }
+    ],
+    "conditions": ["适用于线性电阻串联；各电阻首尾相连，通过各电阻的电流相同。"],
+    "examples": ["两个电阻 R₁ = 10 Ω、R₂ = 20 Ω 串联，总电阻 R = 10 + 20 = 30 Ω。"],
+    "pitfalls": ["串联总电阻 R=R₁+R₂+…，电阻越串越大，别套用并联倒数公式。"]
+  },
+  {
+    "id": "physics-0069",
+    "name": "并联电路总电阻",
+    "nameEn": "Total Resistance in Parallel",
+    "aliases": ["并联电路总电阻", "Total Resistance in Parallel"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2}",
+    "displayMode": "block",
+    "description": "并联电路总电阻是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "电阻或半径"
+      },
+      {
+        "symbol": "R_{1}",
+        "meaning": "第一个电阻"
+      },
+      {
+        "symbol": "R_{2}",
+        "meaning": "第二个电阻"
+      }
+    ],
+    "conditions": ["适用于线性电阻并联；各电阻两端电压相同，总电流等于各支路电流之和。"],
+    "examples": ["R₁ = 10 Ω、R₂ = 20 Ω 并联，1/R = 1/10 + 1/20 = 3/20，R ≈ 6.67 Ω。"],
+    "pitfalls": ["1/R=1/R₁+1/R₂+…，等效电阻小于任一分电阻；两电阻并联可用 R₁R₂/(R₁+R₂)。"]
+  },
+  {
+    "id": "physics-0070",
+    "name": "串联分压公式",
+    "nameEn": "Voltage Divider Rule",
+    "aliases": ["串联分压公式", "Voltage Divider Rule"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "U_1 = \\frac{R_1}{R_1 + R_2}U",
+    "displayMode": "block",
+    "description": "串联分压公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U_{1}",
+        "meaning": "第一个电压"
+      },
+      {
+        "symbol": "R_{1}",
+        "meaning": "第一个电阻"
+      },
+      {
+        "symbol": "R_{2}",
+        "meaning": "第二个电阻"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      }
+    ],
+    "conditions": ["适用于串联纯电阻电路；各电阻电流相同，电压按电阻比例分配。"],
+    "examples": ["R₁ = 10 Ω、R₂ = 20 Ω 串联接 6 V 电压，U₁ = U·R₁/(R₁+R₂) = 2 V，U₂ = 4 V。"],
+    "pitfalls": ["串联电压按电阻正比分配 U₁/U₂=R₁/R₂，各分压之和等于总电压。"]
+  },
+  {
+    "id": "physics-0071",
+    "name": "并联分流公式",
+    "nameEn": "Current Divider Rule",
+    "aliases": ["并联分流公式", "Current Divider Rule"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "I_1 = \\frac{R_2}{R_1 + R_2}I",
+    "displayMode": "block",
+    "description": "并联分流公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I_{1}",
+        "meaning": "第一个电流"
+      },
+      {
+        "symbol": "R_{2}",
+        "meaning": "第二个电阻"
+      },
+      {
+        "symbol": "R_{1}",
+        "meaning": "第一个电阻"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      }
+    ],
+    "conditions": ["适用于并联纯电阻电路；各支路电压相同，电流按电阻反比分配。"],
+    "examples": ["R₁ = 10 Ω、R₂ = 20 Ω 并联总电流 3 A，I₁ = I·R₂/(R₁+R₂) = 2 A，I₂ = 1 A。"],
+    "pitfalls": ["并联电流按电阻反比分配 I₁/I₂=R₂/R₁，别按正比分配。"]
+  },
+  {
+    "id": "physics-0072",
+    "name": "焦耳定律",
+    "nameEn": "Joule's Law",
+    "aliases": ["焦耳定律", "Joule's Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "Q = I^2 Rt",
+    "displayMode": "inline",
+    "description": "焦耳定律是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "电流产生的热量"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻"
+      },
+      {
+        "symbol": "t",
+        "meaning": "通电时间"
+      }
+    ],
+    "conditions": [
+      "适用于任何电路中的电阻发热；纯电阻电路中电能全部转化为内能，非纯电阻电路只计算电阻发热部分。"
+    ],
+    "examples": ["取 I = 2、R = 4、t = 2，由「焦耳定律」得 Q = 32。"],
+    "pitfalls": ["Q=I²Rt 中必须用电流的平方，纯电阻电路才可换用 U²t/R；t 用秒、Q 用焦耳。"]
+  },
+  {
+    "id": "physics-0073",
+    "name": "库仑定律",
+    "nameEn": "Coulomb's Law",
+    "aliases": ["库仑定律", "Coulomb's Law"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "F = k\\frac{q_1 q_2}{r^2}",
+    "displayMode": "block",
+    "description": "库仑定律是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "k",
+        "meaning": "静电力常量或比例常量"
+      },
+      {
+        "symbol": "q_{1}",
+        "meaning": "第一个点电荷的电荷量"
+      },
+      {
+        "symbol": "q_{2}",
+        "meaning": "第二个点电荷的电荷量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径或内阻"
+      }
+    ],
+    "conditions": ["适用于真空中静止点电荷；q₁、q₂ 为电荷量，r 为点电荷间距离，k 为静电力常量。"],
+    "examples": [
+      "两个电荷量均为 1×10⁻⁶ C 的点电荷相距 0.1 m，库仑力 F = kq₁q₂/r² = 9×10⁹×(10⁻⁶)²/0.1² = 0.9 N。"
+    ],
+    "pitfalls": ["F=kq₁q₂/r² 中 r 是两点电荷距离且要平方，电荷带符号只决定方向/正负。"]
+  },
+  {
+    "id": "physics-0074",
+    "name": "电场强度定义",
+    "nameEn": "Electric Field Strength",
+    "aliases": ["电场强度定义", "Electric Field Strength"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "E = \\frac{F}{q}",
+    "displayMode": "block",
+    "description": "电场强度定义是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      }
+    ],
+    "conditions": ["适用于任意电场；q 为检验电荷的电荷量，F 为检验电荷所受电场力，E 与 q 无关。"],
+    "examples": ["取 F = 10、q = 2，由「电场强度定义」得 E = 5。"],
+    "pitfalls": ["E=F/q 是比值定义式，E 与试探电荷无关；q 带正负号决定受力方向。"]
+  },
+  {
+    "id": "physics-0075",
+    "name": "电势差定义",
+    "nameEn": "Electric Potential Difference",
+    "aliases": ["电势差定义", "Electric Potential Difference"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "U_{AB} = \\frac{W_{AB}}{q}",
+    "displayMode": "block",
+    "description": "电势差定义是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U_{AB}",
+        "meaning": "A、B 两点间的电势差"
+      },
+      {
+        "symbol": "W_{AB}",
+        "meaning": "电场力把电荷从 A 移到 B 所做的功"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      }
+    ],
+    "conditions": ["适用于静电场；W_AB 为电荷 q 从 A 移到 B 时电场力做的功，U_AB = φ_A − φ_B。"],
+    "examples": ["取 WAB = 30、q = 2，由「电势差定义」得 UAB = 15。"],
+    "pitfalls": ["U_AB=W_AB/q，W_AB 是电场力做功，A、B 顺序不能反，U_AB=−U_BA。"]
+  },
+  {
+    "id": "physics-0076",
+    "name": "电容定义式",
+    "nameEn": "Definition of Capacitance",
+    "aliases": ["电容定义式", "Definition of Capacitance"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "C = \\frac{Q}{U}",
+    "displayMode": "block",
+    "description": "电容定义式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      }
+    ],
+    "conditions": [
+      "适用于任意电容器；Q 为电容器一个极板所带电荷量的绝对值，U 为两极板间电压；C 与 Q、U 无关。"
+    ],
+    "examples": ["取 Q = 5、U = 6，由「电容定义式」得 C = 0.8333。"],
+    "pitfalls": ["C=Q/U 中 Q 是一个极板电荷量绝对值；C 由电容器本身决定，与所加 Q、U 无关。"]
+  },
+  {
+    "id": "physics-0077",
+    "name": "磁感应强度定义",
+    "nameEn": "Magnetic Flux Density",
+    "aliases": ["磁感应强度定义", "Magnetic Flux Density"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "B = \\frac{F}{IL}",
+    "displayMode": "block",
+    "description": "磁感应强度定义是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "L",
+        "meaning": "长度或电感"
+      }
+    ],
+    "conditions": [
+      "适用于匀强磁场；IL 为垂直于磁场方向放置的通电导线所受安培力为零的检验条件，B = F/(IL)（导线与 B 垂直）。"
+    ],
+    "examples": ["取 F = 10、I = 2、L = 4，由「磁感应强度定义」得 B = 1.25。"],
+    "pitfalls": ["B=F/(IL) 要求导线垂直于磁场，L 是有效长度；B 由磁场本身决定，与试探电流无关。"]
+  },
+  {
+    "id": "physics-0078",
+    "name": "安培力公式",
+    "nameEn": "Ampere Force Formula",
+    "aliases": ["安培力公式", "Ampere Force Formula"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "F = BIL\\sin\\theta",
+    "displayMode": "inline",
+    "description": "安培力公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "L",
+        "meaning": "长度或电感"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "夹角"
+      }
+    ],
+    "conditions": [
+      "适用于匀强磁场中的直导线；θ 为电流方向与磁感应强度方向的夹角，L 为导线在磁场中的有效长度。"
+    ],
+    "examples": ["取 B = 2、I = 2、L = 4、θ = 30°，由「安培力公式」得 F = 8。"],
+    "pitfalls": ["F=BIL sinθ，θ 是电流与磁场夹角；方向垂直于 I 和 B 决定的平面，用左手定则判断。"]
+  },
+  {
+    "id": "physics-0079",
+    "name": "洛伦兹力公式",
+    "nameEn": "Lorentz Force Formula",
+    "aliases": ["洛伦兹力公式", "Lorentz Force Formula"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "f = qvB\\sin\\theta",
+    "displayMode": "inline",
+    "description": "洛伦兹力公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "洛伦兹力或频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "夹角"
+      }
+    ],
+    "conditions": [
+      "适用于匀强磁场中的运动电荷；θ 为速度方向与磁场方向的夹角，v 为电荷速度，q 为电荷量绝对值。"
+    ],
+    "examples": ["取 q = 2、v = 3、B = 2、θ = 30°，由「洛伦兹力公式」得 f = 6。"],
+    "pitfalls": ["F=qvB sinθ，θ 是速度与磁场夹角；洛伦兹力不做功，方向注意电荷正负。"]
+  },
+  {
+    "id": "physics-0080",
+    "name": "法拉第电磁感应定律",
+    "nameEn": "Faraday's Law of Induction",
+    "aliases": ["法拉第电磁感应定律", "Faraday's Law of Induction"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\mathcal{E} = -n\\frac{d\\Phi}{dt}",
+    "displayMode": "block",
+    "description": "法拉第电磁感应定律是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\mathcal{E}",
+        "meaning": "感应电动势"
+      },
+      {
+        "symbol": "n",
+        "meaning": "线圈匝数"
+      },
+      {
+        "symbol": "\\Delta\\Phi",
+        "meaning": "磁通量的变化量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "所用时间"
+      }
+    ],
+    "conditions": ["n 为线圈匝数，ΔΦ/Δt 为磁通量变化率；负号表示感应电动势方向遵循楞次定律。"],
+    "examples": [
+      "0.2 m² 的线圈处在 0.5 T 的匀强磁场中，磁通量 Φ = BS = 0.1 Wb；若 0.1 s 内减为 0，感应电动势 E = ΔΦ/Δt = 1 V。"
+    ],
+    "pitfalls": ["E=n|ΔΦ/Δt|，n 是匝数、Δt 对应磁通量变化时间，别漏 n，负号只表示方向。"]
+  },
+  {
+    "id": "physics-0081",
+    "name": "动生电动势公式",
+    "nameEn": "Motional EMF",
+    "aliases": ["动生电动势公式", "Motional EMF"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\mathcal{E} = BLv",
+    "displayMode": "inline",
+    "description": "动生电动势公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\mathcal{E}",
+        "meaning": "动生电动势"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "L",
+        "meaning": "导体棒的有效长度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "运动速度"
+      }
+    ],
+    "conditions": [
+      "适用于导体棒在匀强磁场中垂直磁场、垂直棒方向切割磁感线；B、L、v 两两垂直且 v 为棒的有效速度。"
+    ],
+    "examples": ["取 B = 2、L = 4、v = 3，由「动生电动势公式」得 E = 24。"],
+    "pitfalls": ["E=BLv sinθ 中 L 是有效切割长度，v 与 B、L 的方向关系决定 sinθ，别漏角度。"]
+  },
+  {
+    "id": "physics-0082",
+    "name": "通电直导线磁场公式",
+    "nameEn": "Magnetic Field of a Straight Wire",
+    "aliases": ["通电直导线磁场公式", "Magnetic Field of a Straight Wire"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "B = \\frac{\\mu_0 I}{2\\pi r}",
+    "displayMode": "block",
+    "description": "通电直导线磁场公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "\\mu_{0}",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径或内阻"
+      }
+    ],
+    "conditions": ["适用于无限长直导线周围真空或空气中的磁场；r 为到导线的垂直距离，μ₀ 为真空磁导率。"],
+    "examples": ["电流 5 A 的长直导线，距导线 0.1 m 处磁感应强度 B = μ₀I/(2πr) = 1×10⁻⁵ T。"],
+    "pitfalls": ["B=μ₀I/(2πr)，r 是到导线的垂直距离，方向用右手螺旋定则，别漏 2π。"]
+  },
+  {
+    "id": "physics-0083",
+    "name": "磁通量公式",
+    "nameEn": "Magnetic Flux",
+    "aliases": ["磁通量公式", "Magnetic Flux"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\Phi = BS\\cos\\theta",
+    "displayMode": "inline",
+    "description": "磁通量公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Phi",
+        "meaning": "磁通量"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "S",
+        "meaning": "横截面积或极板面积"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "夹角"
+      }
+    ],
+    "conditions": ["适用于匀强磁场中的平面线圈；θ 为磁场方向与线圈平面法线方向的夹角，S 为有效面积。"],
+    "examples": ["取 B = 2、S = 10、θ = 30°，由「磁通量公式」得 Φ = 17.32。"],
+    "pitfalls": ["Φ=BS cosθ 中 θ 是磁感应强度与平面法线的夹角，不是与平面的夹角；S 取有效面积。"]
+  },
+  {
+    "id": "physics-0084",
+    "name": "平行板电容器电容",
+    "nameEn": "Parallel-Plate Capacitance",
+    "aliases": ["平行板电容器电容", "Parallel-Plate Capacitance"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "C = \\frac{\\varepsilon_r S}{4\\pi kd}",
+    "displayMode": "block",
+    "description": "平行板电容器电容是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "平行板电容器的电容"
+      },
+      {
+        "symbol": "\\varepsilon_r",
+        "meaning": "电介质的相对介电常数"
+      },
+      {
+        "symbol": "S",
+        "meaning": "两极板的正对面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "k",
+        "meaning": "静电力常量"
+      },
+      {
+        "symbol": "d",
+        "meaning": "两极板间的距离"
+      }
+    ],
+    "conditions": [
+      "适用于平行板电容器，板间为真空或相对介电常数为 ε_r 的电介质；S 为极板正对面积，d 为板间距离，ε_r 与 k 为常数。"
+    ],
+    "examples": ["取 εᵣ = 2、S = 10、k = 9.000×10⁹、d = 5，由「平行板电容器电容」得 C = 3.537×10⁻¹¹。"],
+    "pitfalls": ["C=εS/(4πkd)（或 ε₀S/d），S 是正对面积、d 是板间距；插入介质改变 ε。"]
+  },
+  {
+    "id": "physics-0085",
+    "name": "电场能量密度",
+    "nameEn": "Electric Energy Density",
+    "aliases": ["电场能量密度", "Electric Energy Density"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "u_e = \\frac{1}{2}\\varepsilon_0 E^2",
+    "displayMode": "block",
+    "description": "电场能量密度是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "u_e",
+        "meaning": "电场能量密度"
+      },
+      {
+        "symbol": "\\varepsilon_0",
+        "meaning": "真空介电常数"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      }
+    ],
+    "conditions": ["适用于真空中电场或均匀电介质中的电场；ε₀ 为真空介电常数，E 为该点电场强度。"],
+    "examples": ["匀强电场 E = 1×10⁴ V/m，能量密度 w = 1/2 ε₀E² ≈ 4.43×10⁻⁴ J/m³。"],
+    "pitfalls": ["电场能量密度 u=½εE² 中 ε 对应介质，真空中用 ε₀；½ 和电场平方不要漏，u 是单位体积能量。"]
+  },
+  {
+    "id": "physics-0086",
+    "name": "磁场能量密度",
+    "nameEn": "Magnetic Energy Density",
+    "aliases": ["磁场能量密度", "Magnetic Energy Density"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "u_m = \\frac{B^2}{2\\mu_0}",
+    "displayMode": "block",
+    "description": "磁场能量密度是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "u_m",
+        "meaning": "磁场能量密度"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      }
+    ],
+    "conditions": ["适用于磁场；μ₀ 为真空磁导率，B 为该点磁感应强度；电介质/磁介质中需用相应磁导率。"],
+    "examples": ["取 B = 2、μ₀ = 1.257×10⁻⁶，由「磁场能量密度」得 uₘ = 1.592×10⁶。"],
+    "pitfalls": ["u=B²/(2μ)，分母 2μ 不要漏，μ 对应介质磁导率，B 是该点磁感应强度。"]
+  },
+  {
+    "id": "physics-0087",
+    "name": "自感电动势公式",
+    "nameEn": "Self-Induced EMF",
+    "aliases": ["自感电动势公式", "Self-Induced EMF"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\mathcal{E} = -L\\frac{di}{dt}",
+    "displayMode": "block",
+    "description": "自感电动势公式是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\mathcal{E}",
+        "meaning": "自感电动势"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      },
+      {
+        "symbol": "\\Delta i",
+        "meaning": "电流的变化量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "所用时间"
+      }
+    ],
+    "conditions": ["适用于自感线圈；L 为自感系数，di/dt 为电流变化率，负号表示阻碍电流变化。"],
+    "examples": ["线圈自感系数 L = 0.2 H，电流在 0.1 s 内变化 2 A，自感电动势 E = L·ΔI/Δt = 4 V。"],
+    "pitfalls": ["E=−L ΔI/Δt，L 是自感系数，ΔI/Δt 是电流变化率，负号表示阻碍电流变化。"]
+  },
+  {
+    "id": "physics-0088",
+    "name": "交流电有效值",
+    "nameEn": "RMS Value of Alternating Current",
+    "aliases": ["交流电有效值", "RMS Value of Alternating Current"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "U = \\frac{U_m}{\\sqrt{2}}",
+    "displayMode": "block",
+    "description": "交流电有效值是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "交流电压的有效值"
+      },
+      {
+        "symbol": "U_m",
+        "meaning": "交流电压的最大值"
+      }
+    ],
+    "conditions": ["适用于正弦式交变电流（电压）；U_m 为电压最大值（峰值），有效值按热效应定义。"],
+    "examples": ["取 Uₘ = 6，由「交流电有效值」得 U = 4.243。"],
+    "pitfalls": ["I=I_m/√2、U=U_m/√2 仅适用于正弦交流电，别把峰值当有效值或用于非正弦交流。"]
+  },
+  {
+    "id": "physics-0089",
+    "name": "交流电路阻抗",
+    "nameEn": "AC Circuit Impedance",
+    "aliases": ["交流电路阻抗", "AC Circuit Impedance"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "Z = \\sqrt{R^2 + (X_L - X_C)^2}",
+    "displayMode": "inline",
+    "description": "交流电路阻抗是电磁学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Z",
+        "meaning": "交流电路的总阻抗"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻"
+      },
+      {
+        "symbol": "X_L",
+        "meaning": "感抗"
+      },
+      {
+        "symbol": "X_C",
+        "meaning": "容抗"
+      }
+    ],
+    "conditions": ["适用于 RLC 串联正弦交流电路；X_L 为感抗、X_C 为容抗，阻抗为复数形式时的模。"],
+    "examples": ["取 R = 4、XL = 2、XC = 2，由「交流电路阻抗」得 Z = 4。"],
+    "pitfalls": ["Z=√(R²+(XL−XC)²)，感抗与容抗相减且平方，别漏平方；功率因数 cosφ=R/Z。"]
+  },
+  {
+    "id": "physics-0128",
+    "name": "电流定义式",
+    "nameEn": "Definition of Electric Current",
+    "aliases": ["电流定义式", "Definition of Electric Current", "电流公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "I=\\frac{Q}{t}",
+    "displayMode": "block",
+    "description": "电流强度等于通过导体横截面的电荷量与所用时间之比。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t 为时间，Q 为通过横截面的电荷量。"],
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": ["取 Q = 5、t = 2，由「电流定义式」得 I = 2.5。"],
+    "pitfalls": ["I=q/t，q 是通过导体截面的电荷量，方向规定为正电荷定向移动方向，t 用秒。"]
+  },
+  {
+    "id": "physics-0129",
+    "name": "电功公式",
+    "nameEn": "Electric Work",
+    "aliases": ["电功公式", "Electric Work", "电功计算"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "W=UIt",
+    "displayMode": "block",
+    "description": "电流在一段电路上所做的功等于电压、电流与通电时间的乘积。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["适用于恒定电流；纯电阻电路还可写为 W = I²Rt = U²t/R。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "电功或功"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": ["取 U = 6、I = 2、t = 2，由「电功公式」得 W = 24。"],
+    "pitfalls": ["W=UIt 中 U、I、t 必须对应同一段电路、同一过程；纯电阻才可换用 I²Rt 或 U²t/R。"]
+  },
+  {
+    "id": "physics-0130",
+    "name": "串联电路电压规律",
+    "nameEn": "Voltage Rule for Series Circuits",
+    "aliases": ["串联电路电压规律", "Voltage Rule for Series Circuits", "串联电压关系"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "U=U_1+U_2",
+    "displayMode": "block",
+    "description": "串联电路中，总电压等于各用电器两端电压之和。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      },
+      {
+        "symbol": "U_{1}",
+        "meaning": "第一个电压"
+      },
+      {
+        "symbol": "U_{2}",
+        "meaning": "第二个电压"
+      }
+    ],
+    "conditions": ["适用于串联电路；各元件两端电压之和等于电源电压（忽略导线电阻）。"],
+    "examples": ["串联电路中 U = U₁ + U₂；如 U₁ = 2 V、U₂ = 4 V，则总电压 U = 6 V。"],
+    "pitfalls": ["串联总电压等于各用电器电压之和，电压按电阻正比分配；别漏分电压。"]
+  },
+  {
+    "id": "physics-0131",
+    "name": "串联电路电流规律",
+    "nameEn": "Current Rule for Series Circuits",
+    "aliases": ["串联电路电流规律", "Current Rule for Series Circuits", "串联电流关系"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "I=I_1=I_2",
+    "displayMode": "block",
+    "description": "串联电路中各处电流处处相等。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "I_{1}",
+        "meaning": "第一个电流"
+      },
+      {
+        "symbol": "I_{2}",
+        "meaning": "第二个电流"
+      }
+    ],
+    "conditions": ["适用于串联电路；各元件电流处处相等。"],
+    "examples": ["串联电路电流处处相等；若电流表示数 0.5 A，则通过各电阻的电流均为 0.5 A。"],
+    "pitfalls": ["串联电路电流处处相等，别按电阻分流；总电压才按电阻分压。"]
+  },
+  {
+    "id": "physics-0132",
+    "name": "并联电路电压规律",
+    "nameEn": "Voltage Rule for Parallel Circuits",
+    "aliases": ["并联电路电压规律", "Voltage Rule for Parallel Circuits", "并联电压关系"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "U=U_1=U_2",
+    "displayMode": "block",
+    "description": "并联电路中各支路两端电压都等于总电压。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      },
+      {
+        "symbol": "U_{1}",
+        "meaning": "第一个电压"
+      },
+      {
+        "symbol": "U_{2}",
+        "meaning": "第二个电压"
+      }
+    ],
+    "conditions": ["适用于并联电路；各支路两端电压相等。"],
+    "examples": ["并联电路各支路两端电压相等，均为电源电压 6 V。"],
+    "pitfalls": ["并联各支路电压相等且等于总电压，别按电阻分配电压。"]
+  },
+  {
+    "id": "physics-0133",
+    "name": "并联电路电流规律",
+    "nameEn": "Current Rule for Parallel Circuits",
+    "aliases": ["并联电路电流规律", "Current Rule for Parallel Circuits", "并联电流关系"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "I=I_1+I_2",
+    "displayMode": "block",
+    "description": "并联电路中干路电流等于各支路电流之和。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "I_{1}",
+        "meaning": "第一个电流"
+      },
+      {
+        "symbol": "I_{2}",
+        "meaning": "第二个电流"
+      }
+    ],
+    "conditions": ["适用于并联电路；干路电流等于各支路电流之和。"],
+    "examples": ["并联电路中干路电流等于各支路电流之和；I₁ = 2 A、I₂ = 1 A，则干路 I = 3 A。"],
+    "pitfalls": ["并联总电流等于各支路电流之和，各支路电流与电阻成反比。"]
+  },
+  {
+    "id": "physics-0134",
+    "name": "电场力公式",
+    "nameEn": "Electric Force on a Charge",
+    "aliases": ["电场力公式", "Electric Force on a Charge", "电场力计算"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "F=qE",
+    "displayMode": "block",
+    "description": "电荷量为 q 的点电荷在电场强度为 E 的电场中所受电场力等于二者乘积，方向与电荷正负有关。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "力"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      }
+    ],
+    "conditions": ["适用于匀强电场；q 为电荷量，E 为电场强度，F 与电场方向的关系取决于电荷正负。"],
+    "examples": ["取 q = 2、E = 10，由「电场力公式」得 F = 20。"],
+    "pitfalls": ["F=qE 中 q 带符号决定方向：正电荷受力与 E 同向、负电荷反向；E 是所在处场强。"]
+  },
+  {
+    "id": "physics-0135",
+    "name": "点电荷电场强度",
+    "nameEn": "Electric Field of a Point Charge",
+    "aliases": ["点电荷电场强度", "Electric Field of a Point Charge", "点电荷场强公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "E=k\\frac{Q}{r^2}",
+    "displayMode": "block",
+    "description": "真空中点电荷 Q 在距其 r 处产生的电场强度大小与 Q 成正比、与 r² 成反比。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真空中静止点电荷；方向沿连线，正电荷向外、负电荷向内。"],
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "k",
+        "meaning": "静电力常量或比例常量"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径或内阻"
+      }
+    ],
+    "examples": [
+      "取静电力常量 k = 9×10⁹ N·m²/C²、点电荷 Q = 1×10⁻⁹ C，距其 r = 0.1 m 处的电场强度 E = kQ/r² = 900 N/C。"
+    ],
+    "pitfalls": ["E=kQ/r² 中 Q 是场源电荷，r 是到该点的距离且要平方；方向由 Q 的正负决定。"]
+  },
+  {
+    "id": "physics-0136",
+    "name": "匀强电场电势差与场强关系",
+    "nameEn": "Voltage and Field in a Uniform Electric Field",
+    "aliases": [
+      "匀强电场电势差与场强关系",
+      "Voltage and Field in a Uniform Electric Field",
+      "场强与电势差关系"
+    ],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "U=Ed",
+    "displayMode": "block",
+    "description": "匀强电场中沿电场线方向相距 d 的两点电势差等于场强与距离的乘积。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀强电场，d 为沿电场线方向的距离。"],
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "匀强电场中两点间的电势差"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "d",
+        "meaning": "沿电场方向的距离"
+      }
+    ],
+    "examples": ["取 E = 10、d = 5，由「匀强电场电势差与场强关系」得 U = 50。"],
+    "pitfalls": ["U=Ed 中 d 是沿电场方向的距离；不沿场强方向时要取有效距离（乘 cosθ）。"]
+  },
+  {
+    "id": "physics-0137",
+    "name": "点电荷电势公式",
+    "nameEn": "Electric Potential of a Point Charge",
+    "aliases": ["点电荷电势公式", "Electric Potential of a Point Charge", "点电荷电势"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\varphi=k\\frac{Q}{r}",
+    "displayMode": "block",
+    "description": "取无穷远处电势为零时，真空中点电荷 Q 在距其 r 处的电势由该式给出。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["取无穷远处电势为零；Q 可正可负。"],
+    "variables": [
+      {
+        "symbol": "\\varphi",
+        "meaning": "电势"
+      },
+      {
+        "symbol": "k",
+        "meaning": "静电力常量或比例常量"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径或内阻"
+      }
+    ],
+    "examples": [
+      "取静电力常量 k = 9×10⁹ N·m²/C²、点电荷 Q = 1×10⁻⁹ C，距其 r = 0.1 m 处的电势 φ = kQ/r = 90 V。"
+    ],
+    "pitfalls": ["点电荷电势 φ=kQ/r 取无穷远为零电势，Q 可正可负；r 是到点电荷距离，不能为 0。"]
+  },
+  {
+    "id": "physics-0138",
+    "name": "电场力做功",
+    "nameEn": "Work Done by an Electric Force",
+    "aliases": ["电场力做功", "Work Done by an Electric Force", "电场力做功公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "W=qU",
+    "displayMode": "block",
+    "description": "电荷 q 在电场中从一点移动到另一点，电场力做功等于电荷量与两点电势差的乘积。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "电功或功"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      }
+    ],
+    "conditions": ["适用于匀强电场或任意静电场；W = qU，U 为两点间电势差，W 与路径无关。"],
+    "examples": ["取 q = 2、U = 6，由「电场力做功」得 W = 12。"],
+    "pitfalls": ["W_AB=qU_AB，q、U 带符号；电场力做功与路径无关，做正功时电势能减少。"]
+  },
+  {
+    "id": "physics-0139",
+    "name": "电势能公式",
+    "nameEn": "Electric Potential Energy",
+    "aliases": ["电势能公式", "Electric Potential Energy", "电荷电势能"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "E_p=q\\varphi",
+    "displayMode": "block",
+    "description": "电荷 q 在电势为 φ 的位置具有的电势能等于二者乘积。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["电势能零点与电势零点相同。"],
+    "variables": [
+      {
+        "symbol": "E_{p}",
+        "meaning": "电势能"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "\\varphi",
+        "meaning": "电势"
+      }
+    ],
+    "examples": ["电荷量 q = 2×10⁻⁶ C 在电势 φ = 100 V 处，电势能 E_p = qφ = 2×10⁻⁴ J。"],
+    "pitfalls": ["Ep=qφ，q、φ 带符号，电势能是标量；负电荷在电势高处电势能反而更小。"]
+  },
+  {
+    "id": "physics-0140",
+    "name": "电容器串联等效电容",
+    "nameEn": "Equivalent Capacitance in Series",
+    "aliases": ["电容器串联等效电容", "Equivalent Capacitance in Series", "电容串联公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "\\frac{1}{C}=\\frac{1}{C_1}+\\frac{1}{C_2}",
+    "displayMode": "block",
+    "description": "电容器串联时，等效电容的倒数等于各电容倒数之和，总电容小于任一分电容。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "串联后的等效电容"
+      },
+      {
+        "symbol": "C_1, C_2",
+        "meaning": "两个串联电容器的电容"
+      }
+    ],
+    "conditions": ["适用于电容器串联；各电容器所带电荷量相等，等效电容的倒数等于各电容倒数之和。"],
+    "examples": ["C₁ = 4 μF、C₂ = 12 μF 串联，1/C = 1/4 + 1/12 = 1/3，等效电容 C = 3 μF。"],
+    "pitfalls": ["1/C=1/C₁+1/C₂+…，串联等效电容小于任一分电容，且各电容器电荷量相等。"]
+  },
+  {
+    "id": "physics-0141",
+    "name": "电容器并联等效电容",
+    "nameEn": "Equivalent Capacitance in Parallel",
+    "aliases": ["电容器并联等效电容", "Equivalent Capacitance in Parallel", "电容并联公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "C=C_1+C_2",
+    "displayMode": "block",
+    "description": "电容器并联时，等效电容等于各电容之和。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "并联后的等效电容"
+      },
+      {
+        "symbol": "C_1, C_2",
+        "meaning": "两个并联电容器的电容"
+      }
+    ],
+    "conditions": ["适用于电容器并联；各电容器两端电压相等，等效电容等于各电容之和。"],
+    "examples": ["取 C₁ = 4、C₂ = 5，由「电容器并联等效电容」得 C = 9。"],
+    "pitfalls": ["C=C₁+C₂+…，并联等效电容等于各电容之和，各电容器电压相等。"]
+  },
+  {
+    "id": "physics-0142",
+    "name": "带电粒子加速公式",
+    "nameEn": "Acceleration of a Charged Particle",
+    "aliases": ["带电粒子加速公式", "Acceleration of a Charged Particle", "粒子加速公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "qU=\\frac{1}{2}mv^2",
+    "displayMode": "block",
+    "description": "初速度为零的带电粒子经电压 U 加速后，电场力做功转化为动能。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["粒子初速度为零，忽略重力。"],
+    "variables": [
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      },
+      {
+        "symbol": "m",
+        "meaning": "质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      }
+    ],
+    "examples": ["电荷量 q = 1.6×10⁻¹⁹ C 的电子经 U = 100 V 加速，获得动能 1.6×10⁻¹⁷ J。"],
+    "pitfalls": ["qU=½mv²，U 是加速电压，q 取绝对值/带符号判断；仅适用于初速度为零的直线加速。"]
+  },
+  {
+    "id": "physics-0143",
+    "name": "带电粒子偏转位移",
+    "nameEn": "Deflection of a Charged Particle in an Electric Field",
+    "aliases": [
+      "带电粒子偏转位移",
+      "Deflection of a Charged Particle in an Electric Field",
+      "带电粒子偏转公式"
+    ],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "y=\\frac{qUL^2}{2mdv_0^2}",
+    "displayMode": "block",
+    "description": "带电粒子垂直进入偏转电场后做类平抛运动，射出电场时的侧向位移由该式给出。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀强偏转电场，板长为 L、板间距为 d，初速度 v₀ 垂直于电场。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "带电粒子的侧向偏转位移"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "偏转电压"
+      },
+      {
+        "symbol": "L",
+        "meaning": "极板长度"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      },
+      {
+        "symbol": "d",
+        "meaning": "极板间距"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      }
+    ],
+    "examples": ["取 q = 2、U = 6、L = 4、m = 10、d = 5、v₀ = 2，由「带电粒子偏转位移」得 y = 0.48。"],
+    "pitfalls": ["y=½at²，a=qE/m=qU/(md)，t 由水平方向 v₀ 决定；别漏 ½、平方或把 t 算错。"]
+  },
+  {
+    "id": "physics-0144",
+    "name": "带电粒子偏转角",
+    "nameEn": "Deflection Angle of a Charged Particle",
+    "aliases": ["带电粒子偏转角", "Deflection Angle of a Charged Particle", "粒子偏转角公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "中学", "物理"],
+    "latex": "\\tan\\theta=\\frac{qUL}{mdv_0^2}",
+    "displayMode": "block",
+    "description": "带电粒子垂直进入偏转电场后射出时，速度方向与初速度方向的夹角正切由该式给出。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀强偏转电场，板长 L、板间距 d。"],
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "带电粒子的偏转角"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "U",
+        "meaning": "偏转电压"
+      },
+      {
+        "symbol": "L",
+        "meaning": "极板长度"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      },
+      {
+        "symbol": "d",
+        "meaning": "极板间距"
+      },
+      {
+        "symbol": "v_0",
+        "meaning": "初速度"
+      }
+    ],
+    "examples": [
+      "电子垂直进入偏转电场，tanθ = qUL/(mdv₀²)；代入 q=1.6×10⁻¹⁹ C、U=100 V、L=0.05 m、d=0.01 m、v₀=1×10⁷ m/s、m=9.1×10⁻³¹ kg 得 tanθ ≈ 0.88。"
+    ],
+    "pitfalls": ["tanθ=v_y/v₀=at/v₀，v_y 由竖直方向加速求，别把偏转角与偏转位移混。"]
+  },
+  {
+    "id": "physics-0145",
+    "name": "带电粒子圆周运动半径",
+    "nameEn": "Radius of a Charged Particle in a Magnetic Field",
+    "aliases": ["带电粒子圆周运动半径", "Radius of a Charged Particle in a Magnetic Field", "磁场圆周半径"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "r=\\frac{mv}{qB}",
+    "displayMode": "block",
+    "description": "带电粒子在匀强磁场中做匀速圆周运动时，洛伦兹力提供向心力，轨道半径等于 mv/(qB)。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["速度垂直于磁场，粒子带电量 q、质量 m。"],
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "圆周运动的半径"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "速度"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      }
+    ],
+    "examples": ["取 m = 10、v = 3、q = 2、B = 2，由「带电粒子圆周运动半径」得 r = 7.5。"],
+    "pitfalls": ["r=mv/(qB)，要求 v 与 B 垂直；q 取绝对值，单位统一。"]
+  },
+  {
+    "id": "physics-0146",
+    "name": "带电粒子回旋周期",
+    "nameEn": "Period of a Charged Particle in a Magnetic Field",
+    "aliases": ["带电粒子回旋周期", "Period of a Charged Particle in a Magnetic Field", "磁场回旋周期"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "T=\\frac{2\\pi m}{qB}",
+    "displayMode": "block",
+    "description": "带电粒子在匀强磁场中做圆周运动的周期与速度和半径无关，只由比荷和磁感应强度决定。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["速度垂直于磁场。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "粒子做圆周运动的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      },
+      {
+        "symbol": "q",
+        "meaning": "电荷量"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      }
+    ],
+    "examples": ["取 m = 10、q = 2、B = 2，由「带电粒子回旋周期」得 T = 15.71。"],
+    "pitfalls": ["T=2πm/(qB)，周期与速度无关；q 用绝对值，m、q 对应同一粒子。"]
+  },
+  {
+    "id": "physics-0147",
+    "name": "速度选择器条件",
+    "nameEn": "Velocity Selector Condition",
+    "aliases": ["速度选择器条件", "Velocity Selector Condition", "速度选择器"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "v=\\frac{E}{B}",
+    "displayMode": "block",
+    "description": "电场与磁场正交时，电场力与洛伦兹力平衡的带电粒子可沿直线通过，其速度等于 E/B。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["电场力与洛伦兹力方向相反且大小相等。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "速度选择器选出的速度"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      }
+    ],
+    "examples": ["取 E = 10、B = 2，由「速度选择器条件」得 v = 5。"],
+    "pitfalls": ["qE=qvB ⇒ v=E/B，要求电场力与洛伦兹力平衡且方向相反；与粒子电量、质量无关。"]
+  },
+  {
+    "id": "physics-0148",
+    "name": "霍尔效应电势差",
+    "nameEn": "Hall Voltage",
+    "aliases": ["霍尔效应电势差", "Hall Voltage", "霍尔电压公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "U_H=\\frac{IB}{nqd}",
+    "displayMode": "block",
+    "description": "导体或半导体通电流并置于磁场中时，横向两侧产生的霍尔电势差由电流、磁感应强度、载流子浓度和厚度决定。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为载流子数密度，d 为沿磁场方向的厚度。"],
+    "variables": [
+      {
+        "symbol": "U_H",
+        "meaning": "霍尔电势差"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "n",
+        "meaning": "载流子数密度"
+      },
+      {
+        "symbol": "q",
+        "meaning": "载流子电荷量"
+      },
+      {
+        "symbol": "d",
+        "meaning": "导体沿磁场方向的厚度"
+      }
+    ],
+    "examples": ["取 I = 2、B = 2、n = 3、q = 2、d = 5，由「霍尔效应电势差」得 UH = 0.1333。"],
+    "pitfalls": ["U_H=IB/(nqd)，d 是沿磁场方向的厚度，q 为载流子电荷；载流子类型影响电势高低。"]
+  },
+  {
+    "id": "physics-0149",
+    "name": "回旋加速器最大动能",
+    "nameEn": "Maximum Kinetic Energy in a Cyclotron",
+    "aliases": ["回旋加速器最大动能", "Maximum Kinetic Energy in a Cyclotron", "回旋加速器能量"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "E_k=\\frac{q^2B^2R^2}{2m}",
+    "displayMode": "block",
+    "description": "回旋加速器中粒子从 D 形盒边缘引出时的最大动能由磁感应强度、盒半径和粒子参数决定。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R 为 D 形盒半径，忽略相对论效应。"],
+    "variables": [
+      {
+        "symbol": "E_k",
+        "meaning": "回旋加速器的最大动能"
+      },
+      {
+        "symbol": "q",
+        "meaning": "粒子电荷量"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "R",
+        "meaning": "D 形盒半径"
+      },
+      {
+        "symbol": "m",
+        "meaning": "粒子质量"
+      }
+    ],
+    "examples": ["取 q = 2、B = 2、R = 4、m = 10，由「回旋加速器最大动能」得 Eₖ = 12.8。"],
+    "pitfalls": ["E_k=q²B²R²/(2m)，最大动能由 D 形盒半径 R 和磁场 B 决定，与加速电压无关。"]
+  },
+  {
+    "id": "physics-0150",
+    "name": "感应电荷量公式",
+    "nameEn": "Induced Charge in a Circuit",
+    "aliases": ["感应电荷量公式", "Induced Charge in a Circuit", "感应电量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "q=n\\frac{\\Delta\\Phi}{R}",
+    "displayMode": "block",
+    "description": "闭合回路中磁通量变化 ΔΦ 时，通过回路横截面的感应电荷量等于匝数乘磁通量变化除以总电阻。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["回路总电阻 R 恒定；结果与磁通量变化快慢无关。"],
+    "variables": [
+      {
+        "symbol": "q",
+        "meaning": "感应电荷量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "线圈匝数"
+      },
+      {
+        "symbol": "\\Delta\\Phi",
+        "meaning": "磁通量的变化量"
+      },
+      {
+        "symbol": "R",
+        "meaning": "回路总电阻"
+      }
+    ],
+    "examples": ["取 n = 3、ΔΦ = 2、R = 4，由「感应电荷量公式」得 q = 1.5。"],
+    "pitfalls": ["q=nΔΦ/R，n 是线圈匝数、R 是回路总电阻；电荷量与时间无关，别漏 n。"]
+  },
+  {
+    "id": "physics-0151",
+    "name": "正弦交流电瞬时值",
+    "nameEn": "Instantaneous Value of Sinusoidal AC",
+    "aliases": ["正弦交流电瞬时值", "Instantaneous Value of Sinusoidal AC", "正弦交流电电动势"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "e=E_m\\sin\\omega t",
+    "displayMode": "block",
+    "description": "线圈从与磁场垂直的中性面开始计时，产生的感应电动势按正弦规律变化。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["从中性面开始计时；ω 为角频率。"],
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "交流电动势的瞬时值"
+      },
+      {
+        "symbol": "E_m",
+        "meaning": "交流电动势的最大值"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": [
+      "取交流电动势最大值 Eₘ = 10 V、角频率 ω = 100π rad/s、t = 0.005 s，瞬时值 e = 10sin(100π×0.005) = 10sin(π/2) = 10 V。"
+    ],
+    "pitfalls": ["e=E_m sin(ωt+φ)，ω 与初相对应；从不同位置开始计时表达式可能是余弦形式。"]
+  },
+  {
+    "id": "physics-0152",
+    "name": "交流发电机峰值电动势",
+    "nameEn": "Peak EMF of an AC Generator",
+    "aliases": ["交流发电机峰值电动势", "Peak EMF of an AC Generator", "发电机电动势最大值"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "E_m=nBS\\omega",
+    "displayMode": "block",
+    "description": "n 匝面积为 S 的线圈在磁感应强度为 B 的匀强磁场中以角速度 ω 匀速转动，产生的电动势峰值为 nBSω。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["匀强磁场，线圈绕垂直于磁场的轴匀速转动。"],
+    "variables": [
+      {
+        "symbol": "E_m",
+        "meaning": "交流电动势的最大值"
+      },
+      {
+        "symbol": "n",
+        "meaning": "线圈匝数"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "S",
+        "meaning": "线圈面积"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      }
+    ],
+    "examples": ["取 n = 3、B = 2、S = 10、ω = 2，由「交流发电机峰值电动势」得 Eₘ = 120。"],
+    "pitfalls": ["E_m=nBSω，n 是匝数、S 是线圈面积、ω 是角速度；从中性面开始计时才是正弦。"]
+  },
+  {
+    "id": "physics-0153",
+    "name": "感抗公式",
+    "nameEn": "Inductive Reactance",
+    "aliases": ["感抗公式", "Inductive Reactance", "电感感抗"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "X_L=\\omega L",
+    "displayMode": "block",
+    "description": "电感对交变电流的阻碍作用称为感抗，等于角频率与自感系数的乘积。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想电感，忽略电阻。"],
+    "variables": [
+      {
+        "symbol": "X_L",
+        "meaning": "感抗"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      }
+    ],
+    "examples": ["取 ω = 2、L = 4，由「感抗公式」得 XL = 8。"],
+    "pitfalls": ["X_L=ωL=2πfL，频率越高感抗越大，别漏 L 或把 ω 与 f 混。"]
+  },
+  {
+    "id": "physics-0154",
+    "name": "容抗公式",
+    "nameEn": "Capacitive Reactance",
+    "aliases": ["容抗公式", "Capacitive Reactance", "电容容抗"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "X_C=\\frac{1}{\\omega C}",
+    "displayMode": "block",
+    "description": "电容对交变电流的阻碍作用称为容抗，等于角频率与电容乘积的倒数。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想电容。"],
+    "variables": [
+      {
+        "symbol": "X_C",
+        "meaning": "容抗"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角速度"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      }
+    ],
+    "examples": ["取 ω = 2、C = 4，由「容抗公式」得 XC = 0.125。"],
+    "pitfalls": ["X_C=1/(ωC)=1/(2πfC)，频率越高容抗越小，分母别漏 C 或 2π。"]
+  },
+  {
+    "id": "physics-0155",
+    "name": "LC 振荡电路固有频率",
+    "nameEn": "Resonant Frequency of an LC Circuit",
+    "aliases": ["LC 振荡电路固有频率", "Resonant Frequency of an LC Circuit", "LC谐振频率", "LC振荡频率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "f_0=\\frac{1}{2\\pi\\sqrt{LC}}",
+    "displayMode": "block",
+    "description": "理想 LC 回路自由振荡的固有频率由电感 L 与电容 C 决定，也是回路的谐振频率。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略电阻和电磁辐射损耗。"],
+    "variables": [
+      {
+        "symbol": "f_0",
+        "meaning": "LC 振荡电路的固有频率"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      }
+    ],
+    "examples": ["取 L = 4、C = 4，由「LC 振荡电路固有频率」得 f₀ = 0.03979。"],
+    "pitfalls": ["f=1/(2π√(LC))，根号和 2π 不要漏，L、C 用国际单位。"]
+  },
+  {
+    "id": "physics-0156",
+    "name": "LC 振荡周期",
+    "nameEn": "Period of an LC Oscillation",
+    "aliases": ["LC 振荡周期", "Period of an LC Oscillation", "LC振荡周期"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "T=2\\pi\\sqrt{LC}",
+    "displayMode": "block",
+    "description": "理想 LC 回路中电磁振荡的周期等于 2π 乘电感与电容乘积的平方根。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略能量损耗。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "LC 振荡电路的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      }
+    ],
+    "examples": ["取 L = 4、C = 4，由「LC 振荡周期」得 T = 25.13。"],
+    "pitfalls": ["T=2π√(LC)，别漏根号或写成 1/(2π√(LC))；L 是自感系数、C 是电容。"]
+  },
+  {
+    "id": "physics-0157",
+    "name": "电感储能公式",
+    "nameEn": "Energy Stored in an Inductor",
+    "aliases": ["电感储能公式", "Energy Stored in an Inductor", "磁场能量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "W=\\frac{1}{2}LI^2",
+    "displayMode": "block",
+    "description": "自感系数为 L 的电感中通有电流 I 时储存的磁场能量。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["电流为 I 时的稳定磁场能量。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "电感储存的磁场能"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      }
+    ],
+    "examples": ["取 L = 4、I = 2，由「电感储能公式」得 W = 8。"],
+    "pitfalls": ["电感储能 W=½LI² 中 I 是稳定电流，½ 与平方不要漏；L 与电流对应同一电感线圈。"]
+  },
+  {
+    "id": "physics-0158",
+    "name": "电容储能公式",
+    "nameEn": "Energy Stored in a Capacitor",
+    "aliases": ["电容储能公式", "Energy Stored in a Capacitor", "电场能量公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "W=\\frac{1}{2}CU^2",
+    "displayMode": "block",
+    "description": "电容为 C 的电容器两端电压为 U 时储存的电场能量。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["U 为电容器两极板间电压。"],
+    "variables": [
+      {
+        "symbol": "W",
+        "meaning": "电容储存的电场能"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      },
+      {
+        "symbol": "U",
+        "meaning": "电压"
+      }
+    ],
+    "examples": ["取 C = 4、U = 6，由「电容储能公式」得 W = 72。"],
+    "pitfalls": ["W=½CU²=Q²/(2C)，½ 与平方不要漏；按已知量选公式并统一单位。"]
+  },
+  {
+    "id": "physics-0159",
+    "name": "理想变压器关系",
+    "nameEn": "Ideal Transformer Relations",
+    "aliases": ["理想变压器关系", "Ideal Transformer Relations", "变压器电压比", "变压器电流比"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\frac{U_1}{U_2}=\\frac{n_1}{n_2},\\quad \\frac{I_1}{I_2}=\\frac{n_2}{n_1}",
+    "displayMode": "block",
+    "description": "理想变压器原副线圈电压比等于匝数比，电流比等于匝数反比，输入功率等于输出功率。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想变压器无漏磁、无损耗；仅有一个副线圈时成立。"],
+    "variables": [
+      {
+        "symbol": "U_1, U_2",
+        "meaning": "原、副线圈的电压"
+      },
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "原、副线圈的匝数"
+      },
+      {
+        "symbol": "I_1, I_2",
+        "meaning": "原、副线圈的电流"
+      }
+    ],
+    "examples": ["理想变压器原、副线圈匝数比 n₁:n₂ = 10:1，原线圈接 220 V 交流电，则副线圈电压为 22 V。"],
+    "pitfalls": ["U₁/U₂=n₁/n₂，电流比 I₁/I₂=n₂/n₁ 与匝数成反比；输入功率等于输出功率。"]
+  },
+  {
+    "id": "physics-0160",
+    "name": "远距离输电损耗",
+    "nameEn": "Power Loss in Transmission Lines",
+    "aliases": ["远距离输电损耗", "Power Loss in Transmission Lines", "输电损耗公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "P_{\\text{损}}=I^2R_{\\text{线}}",
+    "displayMode": "block",
+    "description": "输电线上损失的功率等于输电电流平方与输电线电阻的乘积，故高压输电可减小损耗。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["I 为输电线中的电流，R线 为输电线总电阻。"],
+    "variables": [
+      {
+        "symbol": "P_损",
+        "meaning": "输电线损耗的功率"
+      },
+      {
+        "symbol": "I",
+        "meaning": "输电线电流"
+      },
+      {
+        "symbol": "R_线",
+        "meaning": "输电线总电阻"
+      }
+    ],
+    "examples": [
+      "输送功率 P = 100 kW、输电线总电阻 R = 5 Ω、电压 U = 10 kV，电流 I = P/U = 10 A，线损 P_损 = I²R = 500 W。"
+    ],
+    "pitfalls": ["P损=I²R线=(P/U)²R线，I 是输电线电流；升压后电流减小、线路损耗减小。"]
+  },
+  {
+    "id": "physics-0161",
+    "name": "高斯定理",
+    "nameEn": "Gauss's Law for Electric Fields",
+    "aliases": ["高斯定理", "Gauss's Law for Electric Fields", "静电场高斯定理"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\oint_S \\vec{E}\\cdot d\\vec{S}=\\frac{q_{\\text{内}}}{\\varepsilon_0}",
+    "displayMode": "block",
+    "description": "穿过任意闭合曲面的电通量等于曲面内包围的净电荷量除以真空介电常数。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["S 为闭合曲面，q内 为曲面内净电荷代数和。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "闭合高斯面"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "q_内",
+        "meaning": "高斯面内包围的净电荷"
+      },
+      {
+        "symbol": "\\varepsilon_0",
+        "meaning": "真空介电常数"
+      }
+    ],
+    "examples": ["真空中半径 r 的球面包围点电荷 q = 1×10⁻⁹ C，电通量 Φ = q/ε₀ ≈ 113 N·m²/C。"],
+    "pitfalls": ["Φ=∮E·dS=q内/ε₀，只与封闭面内净电荷有关，q内 取电荷代数和；面外电荷通量为零。"]
+  },
+  {
+    "id": "physics-0162",
+    "name": "静电场环路定理",
+    "nameEn": "Circulation Theorem of Electrostatic Field",
+    "aliases": ["静电场环路定理", "Circulation Theorem of Electrostatic Field"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\oint_L \\vec{E}\\cdot d\\vec{l}=0",
+    "displayMode": "block",
+    "description": "静电场沿任意闭合路径的环积分等于零，表明静电场是保守场。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["静电场（非感生电场）。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "闭合路径"
+      },
+      {
+        "symbol": "E",
+        "meaning": "静电场电场强度"
+      }
+    ],
+    "examples": ["静电场中沿任意闭合路径移动电荷一周，电场力做功为零，即 ∮E·dl = 0。"],
+    "pitfalls": ["∮E·dl=0，静电场是保守场，电场力做功与路径无关，可引入电势。"]
+  },
+  {
+    "id": "physics-0163",
+    "name": "毕奥-萨伐尔定律",
+    "nameEn": "Biot-Savart Law",
+    "aliases": ["毕奥-萨伐尔定律", "Biot-Savart Law", "毕奥萨伐尔定律"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "d\\vec{B}=\\frac{\\mu_0}{4\\pi}\\frac{I\\,d\\vec{l}\\times\\vec{r}}{r^3}",
+    "displayMode": "block",
+    "description": "电流元 Idl 在空间某点产生的磁感应强度与电流元、距离和夹角有关，方向由叉积确定。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真空中恒定电流；r 为电流元到场点的矢径。"],
+    "variables": [
+      {
+        "symbol": "d\\vec{B}",
+        "meaning": "电流元产生的磁感应强度微元"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "d\\vec{l}",
+        "meaning": "电流元"
+      },
+      {
+        "symbol": "\\vec{r}",
+        "meaning": "从电流元指向场点的位置矢量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "场点到电流元的距离"
+      }
+    ],
+    "examples": ["电流元 I dl = 1 A·m，在距离 r = 0.1 m 处产生的磁场 dB = μ₀I dl/(4πr²) = 1×10⁻⁵ T。"],
+    "pitfalls": ["dB=μ₀I dl×r̂/(4πr²)，方向由电流元叉乘决定，r 是到场点距离且分母有 r²。"]
+  },
+  {
+    "id": "physics-0164",
+    "name": "圆电流圆心磁场",
+    "nameEn": "Magnetic Field at the Center of a Circular Current Loop",
+    "aliases": [
+      "圆电流圆心磁场",
+      "Magnetic Field at the Center of a Circular Current Loop",
+      "圆线圈中心磁场"
+    ],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "B=\\frac{\\mu_0 I}{2R}",
+    "displayMode": "block",
+    "description": "半径为 R 的圆形载流线圈在圆心处产生的磁感应强度由该式给出，方向沿线圈轴线。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真空中，电流为 I。"],
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "圆心处的磁感应强度"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "R",
+        "meaning": "圆环半径"
+      }
+    ],
+    "examples": ["取 μ₀ = 1.257×10⁻⁶、I = 2、R = 4，由「圆电流圆心磁场」得 B = 3.142×10⁻⁷。"],
+    "pitfalls": ["B=μ₀I/(2R)，R 是圆环半径，圆心处适用；分母是 2R 不是 R²。"]
+  },
+  {
+    "id": "physics-0165",
+    "name": "通电螺线管内部磁场",
+    "nameEn": "Magnetic Field Inside a Solenoid",
+    "aliases": ["通电螺线管内部磁场", "Magnetic Field Inside a Solenoid", "螺线管磁场公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "B=\\mu_0 nI",
+    "displayMode": "block",
+    "description": "长直通电螺线管内部轴线附近的磁场近似均匀，等于真空磁导率乘以单位长度匝数与电流。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["无限长或长直密绕螺线管内部；n 为单位长度匝数。"],
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "螺线管内部的磁感应强度"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "n",
+        "meaning": "单位长度的匝数"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      }
+    ],
+    "examples": ["取 μ₀ = 1.257×10⁻⁶、n = 3、I = 2，由「通电螺线管内部磁场」得 B = 7.540×10⁻⁶。"],
+    "pitfalls": ["B=μ₀nI，n 是单位长度匝数不是总匝数；理想长螺线管内部近似匀强。"]
+  },
+  {
+    "id": "physics-0166",
+    "name": "安培环路定理",
+    "nameEn": "Ampère's Circuital Law",
+    "aliases": ["安培环路定理", "Ampère's Circuital Law"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\oint_L \\vec{B}\\cdot d\\vec{l}=\\mu_0\\sum I_{\\text{内}}",
+    "displayMode": "block",
+    "description": "磁感应强度沿任意闭合路径的环积分等于真空磁导率乘以路径包围的净电流。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["恒定电流磁场；电流的正负由绕行方向与右手螺旋关系确定。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "闭合安培环路"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "I_内",
+        "meaning": "环路内包围的电流代数和"
+      }
+    ],
+    "examples": [
+      "长直导线电流 I = 10 A，取半径 r = 0.05 m 的圆形安培环路，由 ∮B·dl = μ₀I 得 B = μ₀I/(2πr) = 4×10⁻⁵ T。"
+    ],
+    "pitfalls": ["∮B·dl=μ₀ΣI内，只计穿过环路所围曲面的净电流，电流正负由右手螺旋与绕行方向对应。"]
+  },
+  {
+    "id": "physics-0167",
+    "name": "互感电动势",
+    "nameEn": "Mutual Induction EMF",
+    "aliases": ["互感电动势", "Mutual Induction EMF", "互感公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\mathcal{E}_2=-M\\frac{di_1}{dt}",
+    "displayMode": "block",
+    "description": "线圈 1 中电流变化在线圈 2 中产生的互感电动势等于互感系数乘以电流变化率的负值。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["M 为互感系数，两线圈相对位置固定。"],
+    "variables": [
+      {
+        "symbol": "\\mathcal{E}_2",
+        "meaning": "线圈 2 中的互感电动势"
+      },
+      {
+        "symbol": "M",
+        "meaning": "两线圈的互感系数"
+      },
+      {
+        "symbol": "\\Delta i_1",
+        "meaning": "线圈 1 中电流的变化量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "所用时间"
+      }
+    ],
+    "examples": ["两线圈互感系数 M = 0.1 H，线圈 2 电流在 0.1 s 内变化 2 A，互感电动势 E₂ = M·ΔI/Δt = 2 V。"],
+    "pitfalls": ["E₂=−M ΔI₁/Δt，M 是互感系数，变化率属于原线圈电流 I₁，别把两个线圈写反。"]
+  },
+  {
+    "id": "physics-0168",
+    "name": "RC 电路充电公式",
+    "nameEn": "Charging of an RC Circuit",
+    "aliases": ["RC 电路充电公式", "Charging of an RC Circuit", "RC充电"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "q=C\\mathcal{E}\\left(1-e^{-\\frac{t}{RC}}\\right)",
+    "displayMode": "block",
+    "description": "电容器通过电阻充电时，电荷量随时间按指数规律趋于最大值 Cℰ。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t = 0 时 q = 0，时间常数 τ = RC。"],
+    "variables": [
+      {
+        "symbol": "q",
+        "meaning": "t 时刻电容器上的电荷量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      },
+      {
+        "symbol": "\\mathcal{E}",
+        "meaning": "电源电动势"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "充电时间"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻"
+      }
+    ],
+    "examples": ["取 C = 4、E = 0.5、t = 2、R = 4，由「RC 电路充电公式」得 q = 0.235。"],
+    "pitfalls": ["q=Cε(1−e^{−t/RC})，时间常数 τ=RC，指数 t/τ 不要写反；t→∞ 趋于 Cε。"]
+  },
+  {
+    "id": "physics-0169",
+    "name": "RC 电路放电公式",
+    "nameEn": "Discharging of an RC Circuit",
+    "aliases": ["RC 电路放电公式", "Discharging of an RC Circuit", "RC放电"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "q=q_0e^{-\\frac{t}{RC}}",
+    "displayMode": "block",
+    "description": "已充电电容器通过电阻放电时，电荷量随时间按指数规律衰减。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t = 0 时 q = q₀，时间常数 τ = RC。"],
+    "variables": [
+      {
+        "symbol": "q",
+        "meaning": "t 时刻电容器上的电荷量"
+      },
+      {
+        "symbol": "q_0",
+        "meaning": "初始电荷量"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "放电时间"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻"
+      },
+      {
+        "symbol": "C",
+        "meaning": "电容"
+      }
+    ],
+    "examples": ["取 q₀ = 1、t = 2、R = 4、C = 4，由「RC 电路放电公式」得 q = 0.8825。"],
+    "pitfalls": ["q=q₀e^{−t/RC}，时间常数 τ=RC，初始电荷 q₀ 和指数负号不要漏。"]
+  },
+  {
+    "id": "physics-0170",
+    "name": "RL 电路电流增长",
+    "nameEn": "Current Growth in an RL Circuit",
+    "aliases": ["RL 电路电流增长", "Current Growth in an RL Circuit", "RL电路电流"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "i=\\frac{\\mathcal{E}}{R}\\left(1-e^{-\\frac{Rt}{L}}\\right)",
+    "displayMode": "block",
+    "description": "含电感和电阻的电路接通直流电源后，电流按指数规律趋于稳定值 ℰ/R。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t = 0 时 i = 0，时间常数 τ = L/R。"],
+    "variables": [
+      {
+        "symbol": "i",
+        "meaning": "t 时刻电路中的电流"
+      },
+      {
+        "symbol": "\\mathcal{E}",
+        "meaning": "电源电动势"
+      },
+      {
+        "symbol": "R",
+        "meaning": "电阻"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "通电时间"
+      },
+      {
+        "symbol": "L",
+        "meaning": "自感系数"
+      }
+    ],
+    "examples": ["取 E = 0.5、R = 4、t = 2、L = 4，由「RL 电路电流增长」得 i = 0.1081。"],
+    "pitfalls": ["I=I₀(1−e^{−Rt/L})，时间常数 τ=L/R 不是 RC；稳态电流由外电路电阻决定。"]
+  },
+  {
+    "id": "physics-0171",
+    "name": "电磁波传播速度",
+    "nameEn": "Speed of Electromagnetic Waves",
+    "aliases": ["电磁波传播速度", "Speed of Electromagnetic Waves", "光速与电磁常量关系"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "c=\\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}}",
+    "displayMode": "block",
+    "description": "真空中电磁波的传播速度由真空介电常数和真空磁导率决定，等于真空光速。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真空或近似真空。"],
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      },
+      {
+        "symbol": "\\mu_0",
+        "meaning": "真空磁导率"
+      },
+      {
+        "symbol": "\\varepsilon_0",
+        "meaning": "真空介电常数"
+      }
+    ],
+    "examples": ["真空中电磁波传播速度 c = 1/√(μ₀ε₀) ≈ 3×10⁸ m/s。"],
+    "pitfalls": ["真空中 c=1/√(μ₀ε₀)，介质中 v=c/n 且频率不变；真空中所有电磁波速度相同。"]
+  },
+  {
+    "id": "physics-0172",
+    "name": "位移电流",
+    "nameEn": "Displacement Current",
+    "aliases": ["位移电流", "Displacement Current", "位移电流公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "I_d=\\varepsilon_0\\frac{d\\Phi_E}{dt}",
+    "displayMode": "block",
+    "description": "变化的电场等效于一种电流，称为位移电流，其大小等于真空介电常数乘电通量变化率。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["真空中；介质中需乘以相对介电常数。"],
+    "variables": [
+      {
+        "symbol": "I_d",
+        "meaning": "位移电流"
+      },
+      {
+        "symbol": "\\varepsilon_0",
+        "meaning": "真空介电常数"
+      },
+      {
+        "symbol": "\\Delta\\Phi_E",
+        "meaning": "电通量的变化量"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "所用时间"
+      }
+    ],
+    "examples": [
+      "平行板电容器极板面积 S = 0.01 m²，电场变化率 dE/dt = 1×10⁹ V/(m·s)，位移电流 I_d = ε₀S dE/dt ≈ 8.85×10⁻⁵ A。"
+    ],
+    "pitfalls": ["I_d=ε₀ dΦ_E/dt（真空中），由电场变化产生，不是电荷定向移动；别漏 ε₀。"]
+  },
+  {
+    "id": "physics-0173",
+    "name": "坡印廷矢量",
+    "nameEn": "Poynting Vector",
+    "aliases": ["坡印廷矢量", "Poynting Vector", "能流密度矢量"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "\\vec{S}=\\vec{E}\\times\\vec{H}",
+    "displayMode": "block",
+    "description": "电磁波的能量流密度由电场强度与磁场强度的叉积给出，方向为能量传播方向。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["S 的方向为能量传播方向，大小为单位时间通过单位垂直面积的能量。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "坡印廷矢量"
+      },
+      {
+        "symbol": "E",
+        "meaning": "电场强度"
+      },
+      {
+        "symbol": "H",
+        "meaning": "磁场强度"
+      }
+    ],
+    "examples": ["电磁波中 E = 100 V/m、H = 0.265 A/m，坡印廷矢量大小 S = EH ≈ 26.5 W/m²。"],
+    "pitfalls": ["S=E×B/μ₀，方向为 E×B 表示能量传播方向，大小为单位面积功率；别漏 μ₀ 或写反顺序。"]
+  },
+  {
+    "id": "physics-0174",
+    "name": "磁力矩公式",
+    "nameEn": "Magnetic Torque on a Current Loop",
+    "aliases": ["磁力矩公式", "Magnetic Torque on a Current Loop", "线圈磁力矩"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "electromagnetism",
+    "tags": ["电磁学", "大学", "物理"],
+    "latex": "M=NBIS\\sin\\theta",
+    "displayMode": "block",
+    "description": "面积为 S、匝数为 N、电流为 I 的线圈在匀强磁场中受到的磁力矩由该式给出。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["θ 为线圈法线与磁场方向夹角。"],
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "磁力矩"
+      },
+      {
+        "symbol": "N",
+        "meaning": "线圈匝数"
+      },
+      {
+        "symbol": "B",
+        "meaning": "磁感应强度"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流"
+      },
+      {
+        "symbol": "S",
+        "meaning": "线圈面积"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "线圈法线与磁场方向的夹角"
+      }
+    ],
+    "examples": ["取 N = 10、B = 2、I = 2、S = 10、θ = 30°，由「磁力矩公式」得 M = 200。"],
+    "pitfalls": ["M=NISB sinθ，θ 是线圈法线与磁场夹角，N 是匝数、S 是线圈面积，别漏 N 或 sinθ。"]
+  }
+]

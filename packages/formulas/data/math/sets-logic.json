@@ -1,0 +1,1048 @@
+[
+  {
+    "id": "math-0170",
+    "name": "并集定义",
+    "nameEn": "Definition of Union",
+    "aliases": ["并集定义", "Definition of Union"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "小学", "数学"],
+    "latex": "A\\cup B = \\{x \\mid x\\in A\\ \\text{或}\\ x\\in B\\}",
+    "displayMode": "inline",
+    "description": "并集定义是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "x",
+        "meaning": "任意元素 x"
+      }
+    ],
+    "conditions": ["A、B 为给定全集 U 的子集；并集中的元素属于 A 或属于 B。"],
+    "examples": ["设 A = {1, 2, 3}、B = {2, 3, 4}，则 A∪B = {1, 2, 3, 4}。"],
+    "pitfalls": ["并集取属于 A 或 B 的全部元素，重复元素只写一次；注意与交集的“且”区别。"]
+  },
+  {
+    "id": "math-0171",
+    "name": "交集定义",
+    "nameEn": "Definition of Intersection",
+    "aliases": ["交集定义", "Definition of Intersection"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "小学", "数学"],
+    "latex": "A\\cap B = \\{x \\mid x\\in A\\ \\text{且}\\ x\\in B\\}",
+    "displayMode": "inline",
+    "description": "交集定义是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "x",
+        "meaning": "任意元素 x"
+      }
+    ],
+    "conditions": ["A、B 为给定全集 U 的子集；交集中的元素同时属于 A 和 B。"],
+    "examples": ["设 A = {1, 2, 3}、B = {2, 3, 4}，则 A∩B = {2, 3}。"],
+    "pitfalls": ["交集取同时属于 A 且属于 B 的公共元素；为空集时写 ∅，不要漏空集情况。"]
+  },
+  {
+    "id": "math-0172",
+    "name": "补集定义",
+    "nameEn": "Definition of Complement",
+    "aliases": ["补集定义", "Definition of Complement"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\complement_U A = \\{x \\mid x\\in U,\\ x\\notin A\\}",
+    "displayMode": "inline",
+    "description": "补集定义是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "全集 U"
+      },
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "x",
+        "meaning": "任意元素 x"
+      }
+    ],
+    "conditions": ["A 为全集 U 的子集；补集包含 U 中所有不属于 A 的元素。"],
+    "examples": ["设 U = {1, 2, 3, 4}、A = {1, 2}，则 ∁U A = {3, 4}。"],
+    "pitfalls": ["针对「补集定义」：补集必须相对全集 U 定义，∁_U A 是不属于 A 的元素，别忘全集前提。"]
+  },
+  {
+    "id": "math-0173",
+    "name": "两集合容斥原理",
+    "nameEn": "Inclusion-Exclusion for Two Sets",
+    "aliases": ["两集合容斥原理", "Inclusion-Exclusion for Two Sets"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\lvert A\\cup B\\rvert = \\lvert A\\rvert + \\lvert B\\rvert - \\lvert A\\cap B\\rvert",
+    "displayMode": "inline",
+    "description": "两个集合并集的元素个数等于各自元素个数之和减去交集元素个数。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "conditions": ["A、B 为有限集合；用于计算并集元素个数，需减去重复计数的交集。"],
+    "examples": ["|A| = 5、|B| = 4、|A∩B| = 2，则 |A∪B| = 5 + 4 − 2 = 7。"],
+    "pitfalls": [
+      "针对「两集合容斥原理」：容斥原理加减交替：两集合并集要减去交集；三集合注意两两交集加一次、三者交集按符号处理。"
+    ]
+  },
+  {
+    "id": "math-0174",
+    "name": "三集合容斥原理",
+    "nameEn": "Inclusion-Exclusion for Three Sets",
+    "aliases": ["三集合容斥原理", "Inclusion-Exclusion for Three Sets"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\lvert A\\cup B\\cup C\\rvert = \\lvert A\\rvert + \\lvert B\\rvert + \\lvert C\\rvert - \\lvert A\\cap B\\rvert - \\lvert A\\cap C\\rvert - \\lvert B\\cap C\\rvert + \\lvert A\\cap B\\cap C\\rvert",
+    "displayMode": "inline",
+    "description": "三个集合并集的元素个数按容斥原理展开。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "C",
+        "meaning": "集合 C"
+      }
+    ],
+    "conditions": ["A、B、C 为有限集合；按元素被重复计数的次数加减各交集，最后加回三集合交集。"],
+    "examples": [
+      "|A|=20、|B|=15、|C|=10，|AB|=5、|AC|=4、|BC|=3，|ABC|=1，则 |A∪B∪C| = 20+15+10−5−4−3+1 = 34。"
+    ],
+    "pitfalls": [
+      "针对「三集合容斥原理」：容斥原理加减交替：两集合并集要减去交集；三集合注意两两交集加一次、三者交集按符号处理。"
+    ]
+  },
+  {
+    "id": "math-0175",
+    "name": "子集个数公式",
+    "nameEn": "Number of Subsets",
+    "aliases": ["子集个数公式", "Number of Subsets"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "2^n",
+    "displayMode": "inline",
+    "description": "子集个数公式是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "集合中元素的个数"
+      }
+    ],
+    "conditions": ["A 为含 n 个元素的有限集合；n 为非负整数，子集总数为 2ⁿ。"],
+    "examples": ["A = {1, 2} 的子集有 ∅、{1}、{2}、{1, 2} 共 4 个，真子集有 3 个。"],
+    "pitfalls": ["含 n 个元素的集合有 2ⁿ 个子集、2ⁿ−1 个真子集，别漏空集或忘记减 1。"]
+  },
+  {
+    "id": "math-0176",
+    "name": "真子集个数公式",
+    "nameEn": "Number of Proper Subsets",
+    "aliases": ["真子集个数公式", "Number of Proper Subsets"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "2^n - 1",
+    "displayMode": "inline",
+    "description": "真子集个数公式是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "集合中元素的个数"
+      }
+    ],
+    "conditions": ["A 为含 n 个元素的有限集合；真子集不包括集合本身，总数为 2ⁿ − 1。"],
+    "examples": ["A = {1, 2} 的子集有 ∅、{1}、{2}、{1, 2} 共 4 个，真子集有 3 个。"],
+    "pitfalls": ["真子集个数为 2ⁿ−1（去掉集合本身），非空真子集再减空集为 2ⁿ−2。"]
+  },
+  {
+    "id": "math-0177",
+    "name": "德摩根定律",
+    "nameEn": "De Morgan's Laws",
+    "aliases": ["德摩根定律", "De Morgan's Laws"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\overline{A\\cup B} = \\overline{A}\\cap\\overline{B}",
+    "displayMode": "inline",
+    "description": "德摩根定律是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "conditions": ["A、B 为全集 U 的子集；补集符号均相对于同一全集 U。"],
+    "examples": ["U = {1, 2, 3, 4}、A = {1, 2}、B = {2, 3}，则 ∁(A∪B) = {4} = ∁A ∩ ∁B。"],
+    "pitfalls": ["补集德摩根律：∁(A∪B)=∁A∩∁B、∁(A∩B)=∁A∪∁B，交并要互换。"]
+  },
+  {
+    "id": "math-0178",
+    "name": "命题德摩根律",
+    "nameEn": "De Morgan's Law for Propositions",
+    "aliases": ["命题德摩根律", "De Morgan's Law for Propositions"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "\\neg(p\\land q) = \\neg p\\lor\\neg q",
+    "displayMode": "inline",
+    "description": "命题德摩根律是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "命题 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "命题 q"
+      }
+    ],
+    "conditions": ["p、q 为命题；否定“且”变为“或”，否定“或”变为“且”。"],
+    "examples": ["¬(p ∧ q) 等价于 ¬p ∨ ¬q；当 p 真、q 假时，两边均为真。"],
+    "pitfalls": ["命题的否定要同时否定结论：¬(p∧q)=¬p∨¬q、¬(p∨q)=¬p∧¬q。"]
+  },
+  {
+    "id": "math-0179",
+    "name": "蕴含等价式",
+    "nameEn": "Implication Equivalence",
+    "aliases": ["蕴含等价式", "Implication Equivalence"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "p\\to q \\iff \\neg p\\lor q",
+    "displayMode": "inline",
+    "description": "蕴含等价式是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "命题 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "命题 q"
+      }
+    ],
+    "conditions": ["p、q 为命题；p → q 等价于 ¬p ∨ q。"],
+    "examples": ["p → q 等价于 ¬p ∨ q；p 假、q 假时，p→q 为真，¬p∨q 也为真。"],
+    "pitfalls": ["p→q 等价于 ¬p∨q；p⇒q 时 p 是 q 的充分条件、q 是 p 的必要条件。"]
+  },
+  {
+    "id": "math-0180",
+    "name": "充分必要条件",
+    "nameEn": "Sufficient and Necessary Condition",
+    "aliases": ["充分必要条件", "Sufficient and Necessary Condition"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "p \\iff q",
+    "displayMode": "inline",
+    "description": "充分必要条件是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "命题 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "命题 q"
+      }
+    ],
+    "conditions": ["p、q 为命题；p ↔ q 表示 p 与 q 互为充要条件。"],
+    "examples": ["“x > 2”是“x² > 4”的充分不必要条件；反之“x > 2”是“x > 1”的充分必要条件。"],
+    "pitfalls": ["p⇒q 时 p 是 q 的充分条件、q 是 p 的必要条件；小范围推出大范围。"]
+  },
+  {
+    "id": "math-0181",
+    "name": "映射个数公式",
+    "nameEn": "Number of Mappings",
+    "aliases": ["映射个数公式", "Number of Mappings"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "\\lvert B\\rvert^{\\lvert A\\rvert}",
+    "displayMode": "inline",
+    "description": "从有限集合 A 到有限集合 B 的映射总数为 |B| 的 |A| 次方。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "映射的到达集合 B"
+      },
+      {
+        "symbol": "A",
+        "meaning": "映射的定义域集合 A"
+      }
+    ],
+    "conditions": ["A、B 为有限集合；|A|、|B| 分别表示集合元素个数，每个 A 中元素都必须有唯一像。"],
+    "examples": ["集合 A 有 3 个元素、B 有 2 个元素，从 A 到 B 的映射个数为 2³ = 8。"],
+    "pitfalls": [
+      "针对「映射个数公式」：映射要求每个原像有唯一像；单射不重复、满射覆盖陪域；笛卡尔积元素个数为 m×n，有序对顺序要区分。"
+    ]
+  },
+  {
+    "id": "math-0182",
+    "name": "组合对称恒等式",
+    "nameEn": "Symmetry of Combinations",
+    "aliases": ["组合对称恒等式", "Symmetry of Combinations"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\binom{n}{k} = \\binom{n}{n-k}",
+    "displayMode": "block",
+    "description": "组合对称恒等式是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "元素总数"
+      },
+      {
+        "symbol": "k",
+        "meaning": "选取的元素个数"
+      }
+    ],
+    "conditions": ["n、k 为非负整数且 0 ≤ k ≤ n。"],
+    "examples": ["C(n, k) = C(n, n−k)；如 C(5, 2) = 10 = C(5, 3)。"],
+    "pitfalls": ["C(n,k)=C(n,n−k)，下标 n 与 k 范围要满足 0≤k≤n。"]
+  },
+  {
+    "id": "math-0183",
+    "name": "帕斯卡恒等式",
+    "nameEn": "Pascal's Identity",
+    "aliases": ["帕斯卡恒等式", "Pascal's Identity"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\binom{n}{k} = \\binom{n-1}{k} + \\binom{n-1}{k-1}",
+    "displayMode": "block",
+    "description": "帕斯卡恒等式是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "元素总数"
+      },
+      {
+        "symbol": "k",
+        "meaning": "选取的元素个数"
+      }
+    ],
+    "conditions": ["n、k 为正整数且 1 ≤ k ≤ n − 1。"],
+    "examples": ["C(5, 2) = C(4, 1) + C(4, 2) = 4 + 6 = 10。"],
+    "pitfalls": ["C(n,k)=C(n−1,k−1)+C(n−1,k)，右端缺少的项按 0 处理，边界要写对。"]
+  },
+  {
+    "id": "math-0184",
+    "name": "数学归纳法",
+    "nameEn": "Mathematical Induction",
+    "aliases": ["数学归纳法", "Mathematical Induction"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "P(1)\\land\\forall k(P(k)\\to P(k+1)) \\Rightarrow \\forall n\\,P(n)",
+    "displayMode": "inline",
+    "description": "数学归纳法是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "关于正整数 n 的命题"
+      },
+      {
+        "symbol": "k",
+        "meaning": "归纳假设中的正整数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "任意正整数"
+      }
+    ],
+    "conditions": ["适用于与正整数 n 有关的命题；需先验证基础情形 P(1)，再证明递推步骤。"],
+    "examples": ["证明 1+2+…+n = n(n+1)/2：n=1 成立；假设 n=k 成立，n=k+1 时两边同加 k+1 仍成立。"],
+    "pitfalls": ["数学归纳法必须验证奠基 n=n₀ 并完成 n=k 到 n=k+1 的递推，不能只验证前几项。"]
+  },
+  {
+    "id": "math-0185",
+    "name": "抽屉原理",
+    "nameEn": "Pigeonhole Principle",
+    "aliases": ["抽屉原理", "Pigeonhole Principle"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "n + 1\\ \\text{个物体放入}\\ n\\ \\text{个抽屉}",
+    "displayMode": "inline",
+    "description": "抽屉原理是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "抽屉个数（物体数为 n+1）"
+      }
+    ],
+    "conditions": ["将 n + 1 个或更多物体放入 n 个抽屉，至少有一个抽屉中有不少于 2 个物体。"],
+    "examples": ["把 5 个苹果放进 4 个抽屉，至少有一个抽屉放不少于 2 个苹果。"],
+    "pitfalls": ["n 个物体放入 m 个抽屉，至少一个抽屉有 ⌈n/m⌉ 个；注意构造抽屉和物体。"]
+  },
+  {
+    "id": "math-0186",
+    "name": "空集与全集",
+    "nameEn": "Empty Set and Universal Set",
+    "aliases": ["空集与全集", "Empty Set and Universal Set"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\varnothing \\subseteq A \\subseteq U",
+    "displayMode": "inline",
+    "description": "空集与全集是集合与逻辑中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "U",
+        "meaning": "全集 U"
+      }
+    ],
+    "conditions": ["A 为全集 U 的子集；空集是任意集合的子集，任何集合都是全集 U 的子集。"],
+    "examples": ["空集 ∅ 是任何集合的子集，A∩∅ = ∅，A∪∅ = A；在全集 U 中 A∪U = U。"],
+    "pitfalls": ["空集是任意集合的子集，但不是任意集合的元素；∅⊆A 恒成立，注意 ∅∈{∅}。"]
+  },
+  {
+    "id": "math-0381",
+    "name": "差集定义",
+    "nameEn": "Definition of Set Difference",
+    "aliases": ["差集定义", "Definition of Set Difference", "集合的差"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\setminus B=A\\cap\\complement_U B",
+    "displayMode": "block",
+    "description": "集合 A 与 B 的差集由属于 A 且不属于 B 的元素组成，等于 A 与 B 补集的交集。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A、B 为全集 U 的子集。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "U",
+        "meaning": "全集 U"
+      }
+    ],
+    "examples": ["A = {1, 2, 3}、B = {2, 3, 4}，则 A\\B = {1}，B\\A = {4}。"],
+    "pitfalls": ["差集 A\\B 是去掉属于 B 的元素后属于 A 的部分，顺序写反结果不同。"]
+  },
+  {
+    "id": "math-0382",
+    "name": "对称差定义",
+    "nameEn": "Symmetric Difference of Sets",
+    "aliases": ["对称差定义", "Symmetric Difference of Sets", "对称差集"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\triangle B=(A\\setminus B)\\cup(B\\setminus A)",
+    "displayMode": "block",
+    "description": "两个集合的对称差由只属于其中一个集合的元素组成，也等于并集减去交集。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A △ B = (A ∪ B) \\ (A ∩ B)。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "examples": ["A = {1, 2, 3}、B = {2, 3, 4}，A△B = (A\\B)∪(B\\A) = {1, 4}。"],
+    "pitfalls": ["对称差 A△B 只属于其中一个集合，等于 (A\\B)∪(B\\A)，别把公共部分算进去。"]
+  },
+  {
+    "id": "math-0383",
+    "name": "补集的补集",
+    "nameEn": "Complement of a Complement",
+    "aliases": ["补集的补集", "Complement of a Complement", "双重补集律"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\complement_U(\\complement_U A)=A",
+    "displayMode": "block",
+    "description": "一个集合补集的补集仍是原集合本身。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A ⊆ U。"],
+    "variables": [
+      {
+        "symbol": "U",
+        "meaning": "全集 U"
+      },
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      }
+    ],
+    "examples": ["U = {1, 2, 3, 4}、A = {1, 2}，∁U A = {3, 4}，∁U(∁U A) = {1, 2} = A。"],
+    "pitfalls": ["针对「补集的补集」：补集必须相对全集 U 定义，∁_U A 是不属于 A 的元素，别忘全集前提。"]
+  },
+  {
+    "id": "math-0384",
+    "name": "集合交对并的分配律",
+    "nameEn": "Distributive Law for Set Intersection",
+    "aliases": ["集合交对并的分配律", "Distributive Law for Set Intersection"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\cap(B\\cup C)=(A\\cap B)\\cup(A\\cap C)",
+    "displayMode": "block",
+    "description": "交集对并集满足分配律，与实数乘法对加法的分配律类似。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "C",
+        "meaning": "集合 C"
+      }
+    ],
+    "conditions": ["A、B、C 为同一全集 U 的子集；可借助韦恩图或元素归属验证。"],
+    "examples": ["A∩(B∪C) = (A∩B)∪(A∩C)；取 A={1,2}、B={2,3}、C={2,4}，两边都等于 {2}。"],
+    "pitfalls": [
+      "针对「集合交对并的分配律」：分配律中交集与并集互换，注意两边都要与第三个集合取运算，别漏写。"
+    ]
+  },
+  {
+    "id": "math-0385",
+    "name": "集合并对交的分配律",
+    "nameEn": "Distributive Law for Set Union",
+    "aliases": ["集合并对交的分配律", "Distributive Law for Set Union"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\cup(B\\cap C)=(A\\cup B)\\cap(A\\cup C)",
+    "displayMode": "block",
+    "description": "并集对交集也满足分配律。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      },
+      {
+        "symbol": "C",
+        "meaning": "集合 C"
+      }
+    ],
+    "conditions": ["A、B、C 为同一全集 U 的子集；可借助韦恩图或元素归属验证。"],
+    "examples": ["A∪(B∩C) = (A∪B)∩(A∪C)；取 A={1}、B={1,2}、C={1,3}，两边均为 {1}。"],
+    "pitfalls": [
+      "针对「集合并对交的分配律」：分配律中交集与并集互换，注意两边都要与第三个集合取运算，别漏写。"
+    ]
+  },
+  {
+    "id": "math-0386",
+    "name": "集合吸收律",
+    "nameEn": "Absorption Law for Sets",
+    "aliases": ["集合吸收律", "Absorption Law for Sets", "吸收律"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "A\\cup(A\\cap B)=A",
+    "displayMode": "block",
+    "description": "A 与 A、B 交集的并集仍是 A；同理 A ∩ (A ∪ B) = A。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "conditions": ["A、B 为同一全集 U 的子集；交、并运算满足吸收律。"],
+    "examples": ["A∪(A∩B) = A，A∩(A∪B) = A；取 A={1,2}、B={2,3} 验证均成立。"],
+    "pitfalls": [
+      "针对「集合吸收律」：集合运算注意交集取公共、并集取全部且元素不重复；补集必须相对全集，差集 A\\B 是去掉属于 B 的元素。"
+    ]
+  },
+  {
+    "id": "math-0387",
+    "name": "集合幂等律",
+    "nameEn": "Idempotent Law for Sets",
+    "aliases": ["集合幂等律", "Idempotent Law for Sets", "并集交集幂等律"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\cup A=A,\\quad A\\cap A=A",
+    "displayMode": "block",
+    "description": "集合与自身的并集或交集都等于它本身。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      }
+    ],
+    "conditions": ["A 为全集 U 的子集；集合与自身作交、并运算结果不变。"],
+    "examples": ["A∪A = A，A∩A = A；取 A={1,2} 结果均为 {1,2}。"],
+    "pitfalls": [
+      "针对「集合幂等律」：集合运算注意交集取公共、并集取全部且元素不重复；补集必须相对全集，差集 A\\B 是去掉属于 B 的元素。"
+    ]
+  },
+  {
+    "id": "math-0388",
+    "name": "子集关系的等价刻画",
+    "nameEn": "Equivalent Characterizations of Subset",
+    "aliases": ["子集关系的等价刻画", "Equivalent Characterizations of Subset"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "A\\subseteq B\\iff A\\cap B=A\\iff A\\cup B=B",
+    "displayMode": "block",
+    "description": "A 是 B 的子集，当且仅当两者交集为 A，也当且仅当两者并集为 B。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "conditions": ["A、B 为同一全集 U 的子集；三个命题等价。"],
+    "examples": ["A ⊆ B 等价于 A∩B = A 且 A∪B = B；例如 A = {1}、B = {1, 2} 满足。"],
+    "pitfalls": ["A⊆B 等价于任意 x∈A 都有 x∈B；真子集还要求 A≠B，别漏等号。"]
+  },
+  {
+    "id": "math-0389",
+    "name": "非空真子集个数",
+    "nameEn": "Number of Nonempty Proper Subsets",
+    "aliases": ["非空真子集个数", "Number of Nonempty Proper Subsets", "非空真子集公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "2^n-2",
+    "displayMode": "block",
+    "description": "含 n 个元素的集合，除去空集与集合本身，非空真子集共有 2ⁿ − 2 个。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["集合元素个数为 n。"],
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "集合中元素的个数"
+      }
+    ],
+    "examples": ["A = {1, 2, 3} 的非空真子集个数为 2³ − 2 = 6。"],
+    "pitfalls": ["非空真子集个数为 2ⁿ−2，既去掉全集又去掉空集，别漏减 2。"]
+  },
+  {
+    "id": "math-0390",
+    "name": "逆否命题等价",
+    "nameEn": "Contrapositive Equivalence",
+    "aliases": ["逆否命题等价", "Contrapositive Equivalence", "逆否命题"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "p\\to q\\iff \\neg q\\to\\neg p",
+    "displayMode": "inline",
+    "description": "原命题与其逆否命题逻辑等价，可用于反证或转化证明。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "命题 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "命题 q"
+      }
+    ],
+    "conditions": ["p、q 为命题；原命题与其逆否命题同真同假。"],
+    "examples": ["命题“若 x > 2，则 x² > 4”为真，其逆否命题“若 x² ≤ 4，则 x ≤ 2”也为真。"],
+    "pitfalls": ["原命题与逆否命题等价，逆命题不一定成立，别把逆命题当等价命题。"]
+  },
+  {
+    "id": "math-0391",
+    "name": "全称命题的否定",
+    "nameEn": "Negation of a Universal Statement",
+    "aliases": ["全称命题的否定", "Negation of a Universal Statement", "全称命题否定"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\neg(\\forall x\\in M,\\ P(x))\\iff \\exists x\\in M,\\ \\neg P(x)",
+    "displayMode": "block",
+    "description": "全称命题的否定是存在命题：存在至少一个元素使命题不成立。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["M 为非空集合。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "集合 M 中的元素"
+      },
+      {
+        "symbol": "M",
+        "meaning": "给定的集合"
+      },
+      {
+        "symbol": "P",
+        "meaning": "关于 x 的命题"
+      }
+    ],
+    "examples": ["命题“∀x ∈ R，x² ≥ 0”的否定是“∃x ∈ R，x² < 0”。"],
+    "pitfalls": ["全称命题否定为存在命题并否定结论；存在命题否定为全称命题，量词不能遗漏。"]
+  },
+  {
+    "id": "math-0392",
+    "name": "存在命题的否定",
+    "nameEn": "Negation of an Existential Statement",
+    "aliases": ["存在命题的否定", "Negation of an Existential Statement", "存在命题否定"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "\\neg(\\exists x\\in M,\\ P(x))\\iff \\forall x\\in M,\\ \\neg P(x)",
+    "displayMode": "block",
+    "description": "存在命题的否定是全称命题：对所有元素命题都不成立。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["M 为非空集合。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "集合 M 中的元素"
+      },
+      {
+        "symbol": "M",
+        "meaning": "给定的集合"
+      },
+      {
+        "symbol": "P",
+        "meaning": "关于 x 的命题"
+      }
+    ],
+    "examples": ["命题“∃x ∈ R，x > 1”的否定是“∀x ∈ R，x ≤ 1”。"],
+    "pitfalls": ["存在命题否定为全称命题并否定结论；注意“存在”与“任意”的否定对应。"]
+  },
+  {
+    "id": "math-0393",
+    "name": "等价命题定义",
+    "nameEn": "Logical Equivalence",
+    "aliases": ["等价命题定义", "Logical Equivalence", "双条件命题"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "p\\leftrightarrow q=(p\\to q)\\wedge(q\\to p)",
+    "displayMode": "inline",
+    "description": "p 与 q 等价当且仅当 p 推出 q 且 q 推出 p 同时成立。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "命题 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "命题 q"
+      }
+    ],
+    "conditions": ["p、q 为命题；p ↔ q 成立当且仅当 p → q 与 q → p 同时成立。"],
+    "examples": ["“x > 2”与“x − 2 > 0”真值相同，是等价命题。"],
+    "pitfalls": ["等价命题要求互相推出 p⇔q，单向推出只是充分或必要条件，别混淆。"]
+  },
+  {
+    "id": "math-0394",
+    "name": "笛卡尔积元素个数",
+    "nameEn": "Cardinality of a Cartesian Product",
+    "aliases": ["笛卡尔积元素个数", "Cardinality of a Cartesian Product", "直积元素个数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "中学", "数学"],
+    "latex": "|A\\times B|=|A|\\cdot|B|",
+    "displayMode": "block",
+    "description": "有限集合 A 与 B 的笛卡尔积所含有序对个数等于两集合元素个数之积。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A、B 为有限集。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "集合 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "集合 B"
+      }
+    ],
+    "examples": ["A={1,2}、B={a,b,c}，A×B 有 2×3 = 6 个元素。"],
+    "pitfalls": ["A×B 是有序对集合，元素个数 |A||B|，交换 A、B 后元素顺序不同，一般 A×B≠B×A。"]
+  },
+  {
+    "id": "math-0395",
+    "name": "单射个数公式",
+    "nameEn": "Number of Injective Mappings",
+    "aliases": ["单射个数公式", "Number of Injective Mappings", "单射计数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "N=P(n,m)=\\frac{n!}{(n-m)!}",
+    "displayMode": "block",
+    "description": "从含 m 个元素的集合到含 n 个元素的集合的单射个数为 n 的 m 次排列数。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n ≥ m，两集合有限。"],
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "从 n 元集合到 m 元集合的单射个数"
+      },
+      {
+        "symbol": "P(n,m)",
+        "meaning": "排列数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "原集合元素个数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "目标集合元素个数"
+      }
+    ],
+    "examples": ["A 有 3 个元素、B 有 5 个元素，单射个数为 5×4×3 = 60。"],
+    "pitfalls": [
+      "针对「单射个数公式」：映射要求每个原像有唯一像；单射不重复、满射覆盖陪域；笛卡尔积元素个数为 m×n，有序对顺序要区分。"
+    ]
+  },
+  {
+    "id": "math-0396",
+    "name": "满射个数公式",
+    "nameEn": "Number of Surjective Mappings",
+    "aliases": ["满射个数公式", "Number of Surjective Mappings", "满射计数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "sets-logic",
+    "tags": ["集合与逻辑", "大学", "数学"],
+    "latex": "N=\\sum_{k=0}^{n}(-1)^k\\binom{n}{k}(n-k)^m",
+    "displayMode": "block",
+    "description": "从含 m 个元素的集合到含 n 个元素的集合的满射个数由容斥原理给出。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m ≥ n，两集合有限。"],
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "满射的个数"
+      },
+      {
+        "symbol": "k",
+        "meaning": "求和指标"
+      },
+      {
+        "symbol": "n",
+        "meaning": "原集合元素个数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "目标集合元素个数"
+      }
+    ],
+    "examples": ["A 有 3 个元素、B 有 2 个元素，满射个数为 2³ − 2 = 6。"],
+    "pitfalls": [
+      "针对「满射个数公式」：映射要求每个原像有唯一像；单射不重复、满射覆盖陪域；笛卡尔积元素个数为 m×n，有序对顺序要区分。"
+    ]
+  }
+]

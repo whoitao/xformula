@@ -1,0 +1,2744 @@
+[
+  {
+    "id": "math-0036",
+    "name": "长方形面积",
+    "nameEn": "Area of a Rectangle",
+    "aliases": ["长方形面积", "area of a rectangle", "矩形面积"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["面积", "长方形", "小学"],
+    "latex": "S = ab",
+    "displayMode": "inline",
+    "description": "长方形的面积等于长与宽的乘积。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "宽"
+      }
+    ],
+    "conditions": ["长方形的长与宽使用相同长度单位，面积单位为对应长度单位的平方。"],
+    "pitfalls": ["长和宽单位不一致时，要先统一单位再相乘。"],
+    "examples": ["长 6 cm、宽 4 cm 的长方形，面积 S = 6 × 4 = 24 cm²。"],
+    "references": ["人教版小学数学三年级下册《面积》。"]
+  },
+  {
+    "id": "math-0037",
+    "name": "圆的面积",
+    "nameEn": "Area of a Circle",
+    "aliases": ["圆的面积", "圆面积公式", "area of a circle"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["面积", "圆", "小学"],
+    "latex": "S = \\pi r^2",
+    "displayMode": "inline",
+    "description": "圆的面积等于圆周率与半径平方的乘积。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "圆的面积"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆的半径"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率",
+        "note": "约 3.14"
+      }
+    ],
+    "conditions": ["r 为半径；若已知直径 d，先用 r = d / 2 换算。"],
+    "pitfalls": ["不要把半径的平方算成 2r；已知直径时不要直接代入公式。"],
+    "examples": ["半径 3 cm 的圆，面积 S = π × 3² = 9π ≈ 28.26 cm²。"],
+    "references": ["人教版小学数学六年级上册《圆》。"],
+    "translations": {
+      "en": {
+        "description": "The area of a circle equals pi times the square of its radius.",
+        "variables": [
+          {
+            "symbol": "S",
+            "meaning": "Area of the circle"
+          },
+          {
+            "symbol": "r",
+            "meaning": "Radius of the circle"
+          },
+          {
+            "symbol": "\\pi",
+            "meaning": "Pi",
+            "note": "≈ 3.14"
+          }
+        ],
+        "conditions": ["r is the radius; if the diameter d is given, first convert with r = d / 2."],
+        "pitfalls": [
+          "Do not compute the square of the radius as 2r, and do not substitute the diameter directly when it is given."
+        ],
+        "examples": ["For a circle of radius 3 cm, S = π × 3² = 9π ≈ 28.26 cm²."],
+        "references": ["PEP Grade 6 Mathematics, Volume 1, 'Circles'."]
+      }
+    }
+  },
+  {
+    "id": "math-0038",
+    "name": "圆的周长",
+    "nameEn": "Circumference of a Circle",
+    "aliases": ["圆的周长", "circumference of a circle", "圆周率"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["周长", "圆", "小学"],
+    "latex": "C = 2\\pi r = \\pi d",
+    "displayMode": "inline",
+    "description": "圆的周长等于圆周率与直径的乘积，也等于 2π 与半径的乘积。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "圆的周长"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "d",
+        "meaning": "直径",
+        "note": "d = 2r"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      }
+    ],
+    "conditions": ["d 与 r 需对应同一圆，且长度单位一致。"],
+    "pitfalls": ["使用 C = πd 时不要再用 2πr 重复乘 2。"],
+    "examples": ["半径 5 cm 的圆，周长 C = 2π × 5 = 10π ≈ 31.4 cm。"],
+    "references": ["人教版小学数学六年级上册《圆》。"]
+  },
+  {
+    "id": "math-0039",
+    "name": "勾股定理",
+    "nameEn": "Pythagorean Theorem",
+    "aliases": ["勾股定理", "毕达哥拉斯定理", "pythagorean theorem", "勾股"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["直角三角形", "边长", "几何"],
+    "latex": "a^2 + b^2 = c^2",
+    "displayMode": "block",
+    "description": "在直角三角形中，两条直角边长度的平方和等于斜边长度的平方。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "一条直角边的长度"
+      },
+      {
+        "symbol": "b",
+        "meaning": "另一条直角边的长度"
+      },
+      {
+        "symbol": "c",
+        "meaning": "斜边的长度",
+        "note": "直角所对的边"
+      }
+    ],
+    "conditions": ["仅适用于直角三角形，c 必须是斜边。"],
+    "pitfalls": ["必须确认 c 是斜边；锐角或钝角三角形不适用。", "开平方时只取正根作为边长。"],
+    "examples": ["直角边分别为 3 和 4 时，斜边 c = √(3² + 4²) = 5。"],
+    "references": ["人教版初中数学八年级下册《勾股定理》。"],
+    "translations": {
+      "en": {
+        "description": "In a right triangle, the sum of the squares of the two legs equals the square of the hypotenuse.",
+        "variables": [
+          {
+            "symbol": "a",
+            "meaning": "Length of one leg"
+          },
+          {
+            "symbol": "b",
+            "meaning": "Length of the other leg"
+          },
+          {
+            "symbol": "c",
+            "meaning": "Length of the hypotenuse",
+            "note": "The side opposite the right angle"
+          }
+        ],
+        "conditions": ["Applies only to right triangles; c must be the hypotenuse."],
+        "pitfalls": [
+          "Make sure c is the hypotenuse; it does not apply to acute or obtuse triangles.",
+          "When taking the square root, use only the positive root for a side length."
+        ],
+        "examples": ["For legs 3 and 4, the hypotenuse is c = √(3² + 4²) = 5."],
+        "references": ["PEP Grade 8 Mathematics, Volume 2, 'Pythagorean Theorem'."]
+      }
+    }
+  },
+  {
+    "id": "math-0040",
+    "name": "正方形周长",
+    "nameEn": "Perimeter of a Square",
+    "aliases": ["正方形周长", "Perimeter of a Square"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "C = 4a",
+    "displayMode": "inline",
+    "description": "正方形周长是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "周长"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      }
+    ],
+    "conditions": ["a 为正方形边长，a > 0；长度单位统一，周长单位为长度单位。"],
+    "examples": ["取 a = 2，由「正方形周长」得 C = 8。"],
+    "pitfalls": ["正方形周长 C=4a，不要漏乘 4，也不要与面积 a² 混淆。"]
+  },
+  {
+    "id": "math-0041",
+    "name": "正方形面积",
+    "nameEn": "Area of a Square",
+    "aliases": ["正方形面积", "Area of a Square"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = a^2",
+    "displayMode": "inline",
+    "description": "正方形面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      }
+    ],
+    "conditions": ["a 为正方形边长，a > 0；面积单位为长度单位的平方。"],
+    "examples": ["取 a = 2，由「正方形面积」得 S = 4。"],
+    "pitfalls": ["正方形面积 S=a²，边长要平方，别与周长 4a 混淆。"]
+  },
+  {
+    "id": "math-0042",
+    "name": "平行四边形面积",
+    "nameEn": "Area of a Parallelogram",
+    "aliases": ["平行四边形面积", "Area of a Parallelogram"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = ah",
+    "displayMode": "inline",
+    "description": "平行四边形面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["a 为底边长，h 为对应底边上的高，均取正值；a 与 h 必须互相垂直对应。"],
+    "examples": ["取 a = 2、h = 4，由「平行四边形面积」得 S = 8。"],
+    "pitfalls": ["平行四边形面积 S=底×高，高必须是对应底边上的垂直高，不能用斜边代替。"]
+  },
+  {
+    "id": "math-0043",
+    "name": "三角形面积",
+    "nameEn": "Area of a Triangle",
+    "aliases": ["三角形面积", "Area of a Triangle"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = \\frac{1}{2}ah",
+    "displayMode": "block",
+    "description": "三角形面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["a 为底边长，h 为该底边上的高；适用于任意非退化三角形。"],
+    "examples": ["取 a = 2、h = 4，由「三角形面积」得 S = 4。"],
+    "pitfalls": ["三角形面积 S=½×底×高，½ 和对应底边上的垂直高不要漏。"]
+  },
+  {
+    "id": "math-0044",
+    "name": "梯形面积",
+    "nameEn": "Area of a Trapezoid",
+    "aliases": ["梯形面积", "Area of a Trapezoid"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = \\frac{1}{2}(a + b)h",
+    "displayMode": "block",
+    "description": "梯形面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["a、b 为上、下底边长，h 为两底间的高；a、b > 0，h > 0。"],
+    "examples": ["取 a = 2、b = 3、h = 4，由「梯形面积」得 S = 10。"],
+    "pitfalls": ["梯形面积 S=½(a+b)h，先上底加下底再乘高并乘 ½，别把腰当成高。"]
+  },
+  {
+    "id": "math-0045",
+    "name": "长方体表面积",
+    "nameEn": "Surface Area of a Cuboid",
+    "aliases": ["长方体表面积", "Surface Area of a Cuboid"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = 2(ab + bc + ac)",
+    "displayMode": "inline",
+    "description": "长方体表面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "图形中的线段长度 c"
+      }
+    ],
+    "conditions": ["a、b、c 分别为长方体的长、宽、高，均大于 0；计算时单位统一。"],
+    "examples": ["取 a = 2、b = 3、c = 4，由「长方体表面积」得 S = 52。"],
+    "pitfalls": ["长方体表面积 S=2(ab+bc+ac)，三组相对面的面积都要加并乘 2，别漏某个面。"]
+  },
+  {
+    "id": "math-0046",
+    "name": "长方体体积",
+    "nameEn": "Volume of a Cuboid",
+    "aliases": ["长方体体积", "Volume of a Cuboid"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "V = abc",
+    "displayMode": "inline",
+    "description": "长方体体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "图形中的线段长度 c"
+      }
+    ],
+    "conditions": ["a、b、c 分别为长方体的长、宽、高，均大于 0；长度单位统一。"],
+    "examples": ["取 a = 2、b = 3、c = 4，由「长方体体积」得 V = 24。"],
+    "pitfalls": ["长方体体积 V=abc，长、宽、高相乘且单位统一，别与表面积公式混。"]
+  },
+  {
+    "id": "math-0047",
+    "name": "正方体体积",
+    "nameEn": "Volume of a Cube",
+    "aliases": ["正方体体积", "Volume of a Cube"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "V = a^3",
+    "displayMode": "inline",
+    "description": "正方体体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      }
+    ],
+    "conditions": ["a 为正方体棱长，a > 0；长度单位统一。"],
+    "examples": ["取 a = 2，由「正方体体积」得 V = 8。"],
+    "pitfalls": ["正方体体积 V=a³，棱长用三次方不是平方，注意棱长单位统一。"]
+  },
+  {
+    "id": "math-0048",
+    "name": "正方体表面积",
+    "nameEn": "Surface Area of a Cube",
+    "aliases": ["正方体表面积", "Surface Area of a Cube"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = 6a^2",
+    "displayMode": "inline",
+    "description": "正方体表面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      }
+    ],
+    "conditions": ["a 为正方体棱长，a > 0；正方体有 6 个全等正方形面。"],
+    "examples": ["取 a = 2，由「正方体表面积」得 S = 24。"],
+    "pitfalls": ["正方体表面积 S=6a²，六个面且棱长要平方，别漏乘 6。"]
+  },
+  {
+    "id": "math-0049",
+    "name": "圆柱体积",
+    "nameEn": "Volume of a Cylinder",
+    "aliases": ["圆柱体积", "Volume of a Cylinder"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "V = \\pi r^2 h",
+    "displayMode": "inline",
+    "description": "圆柱体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，h 为圆柱的高；r > 0，h > 0，底面为垂直于高的圆。"],
+    "examples": ["取 r = 3、h = 4，由「圆柱体积」得 V = 113.1。"],
+    "pitfalls": ["圆柱体积 V=πr²h，底面积乘高且半径要平方；给直径时先除以 2。"]
+  },
+  {
+    "id": "math-0050",
+    "name": "圆柱侧面积",
+    "nameEn": "Lateral Surface Area of a Cylinder",
+    "aliases": ["圆柱侧面积", "Lateral Surface Area of a Cylinder"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S = 2\\pi rh",
+    "displayMode": "inline",
+    "description": "圆柱侧面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，h 为圆柱的高；侧面展开图为矩形，长为底面周长、宽为高。"],
+    "examples": ["取 r = 3、h = 4，由「圆柱侧面积」得 S = 75.4。"],
+    "pitfalls": ["圆柱侧面积 S侧=2πrh，侧面展开是矩形，别漏 2πr 或把侧面积当表面积。"]
+  },
+  {
+    "id": "math-0051",
+    "name": "圆锥体积",
+    "nameEn": "Volume of a Cone",
+    "aliases": ["圆锥体积", "Volume of a Cone"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "V = \\frac{1}{3}\\pi r^2 h",
+    "displayMode": "block",
+    "description": "圆锥体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，h 为圆锥的高；h 是顶点到底面圆心的垂直距离。"],
+    "examples": ["取 r = 3、h = 4，由「圆锥体积」得 V = 37.7。"],
+    "pitfalls": ["圆锥体积 V=⅓πr²h，⅓ 和半径平方不要漏；h 是高不是母线长。"]
+  },
+  {
+    "id": "math-0052",
+    "name": "三角形内角和",
+    "nameEn": "Angle Sum of a Triangle",
+    "aliases": ["三角形内角和", "Angle Sum of a Triangle"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "A + B + C = 180^\\circ",
+    "displayMode": "inline",
+    "description": "三角形内角和是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "图形中的角 A 或点 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "图形中的角 B 或点 B"
+      },
+      {
+        "symbol": "C",
+        "meaning": "周长"
+      }
+    ],
+    "conditions": ["适用于平面欧氏几何中的任意三角形；A、B、C 为三个内角。"],
+    "examples": ["△ABC 中若 A = 50°、B = 60°，则 C = 180° − 50° − 60° = 70°。"],
+    "pitfalls": ["三角形内角和恒为 180°，与三角形大小无关；外角等于不相邻两内角之和。"]
+  },
+  {
+    "id": "math-0053",
+    "name": "多边形内角和",
+    "nameEn": "Interior Angle Sum of a Polygon",
+    "aliases": ["多边形内角和", "Interior Angle Sum of a Polygon"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "(n - 2) \\times 180^\\circ",
+    "displayMode": "inline",
+    "description": "多边形内角和是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "边数或圆心角（度）"
+      }
+    ],
+    "conditions": ["适用于 n 边形（n ≥ 3，n 为正整数）；凸多边形和凹多边形均适用。"],
+    "examples": ["五边形的内角和为 (5 − 2) × 180° = 540°。"],
+    "pitfalls": ["n 边形内角和为 (n−2)×180°，别写成 (n−1)×180°；n 是边数。"]
+  },
+  {
+    "id": "math-0054",
+    "name": "三角形中位线定理",
+    "nameEn": "Triangle Midsegment Theorem",
+    "aliases": ["三角形中位线定理", "Triangle Midsegment Theorem"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "DE = \\frac{1}{2}BC",
+    "displayMode": "block",
+    "description": "三角形中位线定理是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "D, E",
+        "meaning": "三角形两边的中点"
+      },
+      {
+        "symbol": "B, C",
+        "meaning": "三角形的两个顶点"
+      }
+    ],
+    "conditions": ["D、E 分别为三角形 AB、AC 边的中点；DE 平行于 BC 且 DE = BC/2。"],
+    "examples": ["△ABC 中 D、E 分别是 AB、AC 的中点，若 BC = 8，则中位线 DE = 8/2 = 4。"],
+    "pitfalls": ["中位线平行于第三边且长度等于第三边的一半，对应关系不要找错或漏 ½。"]
+  },
+  {
+    "id": "math-0055",
+    "name": "相似三角形面积比",
+    "nameEn": "Area Ratio of Similar Triangles",
+    "aliases": ["相似三角形面积比", "Area Ratio of Similar Triangles"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\frac{S_1}{S_2} = \\left(\\frac{a_1}{a_2}\\right)^2",
+    "displayMode": "block",
+    "description": "相似三角形面积比是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S_1, S_2",
+        "meaning": "两个相似三角形的面积"
+      },
+      {
+        "symbol": "a_1, a_2",
+        "meaning": "两个相似三角形的对应边长"
+      }
+    ],
+    "conditions": ["两个三角形相似，a₁、a₂ 为对应边长；面积比等于相似比的平方。"],
+    "examples": ["两个相似三角形的相似比 a₁:a₂ = 2:3，则面积比 S₁:S₂ = 2²:3² = 4:9。"],
+    "pitfalls": ["面积比等于相似比的平方，不是相似比本身；周长比才等于相似比。"]
+  },
+  {
+    "id": "math-0056",
+    "name": "扇形面积",
+    "nameEn": "Area of a Sector",
+    "aliases": ["扇形面积", "Area of a Sector"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "S = \\frac{n}{360}\\pi r^2",
+    "displayMode": "block",
+    "description": "扇形面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "n",
+        "meaning": "边数或圆心角（度）"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["n 为圆心角的度数，r 为半径；公式中圆心角使用角度制（0° < n ≤ 360°）。"],
+    "examples": ["半径为 3 cm、圆心角为 60° 的扇形，面积 S = 60/360 × π × 3² ≈ 4.71 cm²。"],
+    "pitfalls": [
+      "针对「扇形面积」：扇形面积与弧长公式中圆心角必须用弧度制，比例关系中分母是 2π 或 360° 要统一。"
+    ]
+  },
+  {
+    "id": "math-0057",
+    "name": "弧长公式",
+    "nameEn": "Arc Length Formula",
+    "aliases": ["弧长公式", "Arc Length Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "l = \\frac{n\\pi r}{180}",
+    "displayMode": "block",
+    "description": "弧长公式是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "l",
+        "meaning": "弧长、母线或对应线段长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "边数或圆心角（度）"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["n 为圆心角的度数，r 为半径；圆心角使用角度制（0° < n ≤ 360°）。"],
+    "examples": ["半径为 3 cm、圆心角为 60° 的扇形，弧长 l = 60/360 × 2π × 3 = π ≈ 3.14 cm。"],
+    "pitfalls": [
+      "针对「弧长公式」：扇形面积与弧长公式中圆心角必须用弧度制，比例关系中分母是 2π 或 360° 要统一。"
+    ]
+  },
+  {
+    "id": "math-0058",
+    "name": "球的表面积",
+    "nameEn": "Surface Area of a Sphere",
+    "aliases": ["球的表面积", "Surface Area of a Sphere"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "S = 4\\pi r^2",
+    "displayMode": "inline",
+    "description": "球的表面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["r 为球的半径，r > 0；适用于三维空间中的球面。"],
+    "examples": ["取 r = 3，由「球的表面积」得 S = 113.1。"],
+    "pitfalls": ["球的表面积 S=4πr²，4 和半径平方不要漏；给直径时先除以 2。"]
+  },
+  {
+    "id": "math-0059",
+    "name": "球的体积",
+    "nameEn": "Volume of a Sphere",
+    "aliases": ["球的体积", "Volume of a Sphere"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "V = \\frac{4}{3}\\pi r^3",
+    "displayMode": "block",
+    "description": "球的体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["r 为球的半径，r > 0；适用于三维空间中的实心球。"],
+    "examples": ["取 r = 3，由「球的体积」得 V = 113.1。"],
+    "pitfalls": ["球的体积 V=4/3πr³，半径三次方和系数 4/3 不要漏，别把直径直接代入。"]
+  },
+  {
+    "id": "math-0060",
+    "name": "三角形外接圆半径",
+    "nameEn": "Circumradius of a Triangle",
+    "aliases": ["三角形外接圆半径", "Circumradius of a Triangle"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "R = \\frac{abc}{4\\Delta}",
+    "displayMode": "block",
+    "description": "三角形外接圆半径是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "三角形外接圆半径"
+      },
+      {
+        "symbol": "a, b, c",
+        "meaning": "三角形三边长"
+      },
+      {
+        "symbol": "\\Delta",
+        "meaning": "三角形面积"
+      }
+    ],
+    "conditions": ["a、b、c 为三角形三边长，Δ 为三角形面积；三角形非退化。"],
+    "examples": ["三角形的三边长为 3、4、5，面积为 6，则外接圆半径 R = (3×4×5)/(4×6) = 2.5。"],
+    "pitfalls": ["R=abc/(4Δ)，Δ 是三角形面积；钝角三角形外心在形外，别与内切圆半径混。"]
+  },
+  {
+    "id": "math-0061",
+    "name": "海伦公式",
+    "nameEn": "Heron's Formula",
+    "aliases": ["海伦公式", "Heron's Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\Delta = \\sqrt{p(p-a)(p-b)(p-c)}",
+    "displayMode": "inline",
+    "description": "海伦公式是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta",
+        "meaning": "三角形面积"
+      },
+      {
+        "symbol": "p",
+        "meaning": "半周长"
+      },
+      {
+        "symbol": "a, b, c",
+        "meaning": "三角形三边长"
+      }
+    ],
+    "conditions": ["a、b、c 为三角形三边长，满足三角形不等式；p = (a + b + c)/2 为半周长。"],
+    "examples": ["△ABC 三边 a = 3、b = 4、c = 5，半周长 p = 6，由海伦公式得面积 Δ = √(6×3×2×1) = 6。"],
+    "pitfalls": ["s 是半周长 (a+b+c)/2，先检验三边能否构成三角形；根号内各因式不要漏。"]
+  },
+  {
+    "id": "math-0062",
+    "name": "点到直线距离",
+    "nameEn": "Distance from a Point to a Line",
+    "aliases": ["点到直线距离", "Distance from a Point to a Line"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "d = \\frac{\\lvert Ax_0 + By_0 + C\\rvert}{\\sqrt{A^2 + B^2}}",
+    "displayMode": "block",
+    "description": "点到直线距离的数学表达式。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "点到直线的距离"
+      },
+      {
+        "symbol": "A, B, C",
+        "meaning": "直线一般式方程 Ax+By+C=0 的系数"
+      },
+      {
+        "symbol": "x_0, y_0",
+        "meaning": "给定点的坐标"
+      }
+    ],
+    "conditions": ["点 (x₀, y₀) 与直线 Ax + By + C = 0；A、B 不同时为 0，适用于平面直角坐标系。"],
+    "examples": ["取 A = 3、x₀ = 1、B = 2、y₀ = 2、C = 4，由「点到直线距离」得 d = 3.051。"],
+    "pitfalls": ["d=|Ax₀+By₀+C|/√(A²+B²)，分子取绝对值、分母 A²+B² 要开方，且 A、B 不同时为 0。"]
+  },
+  {
+    "id": "math-0063",
+    "name": "两点间距离公式",
+    "nameEn": "Distance Between Two Points",
+    "aliases": ["两点间距离公式", "Distance Between Two Points"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "d = \\sqrt{(x_2 - x_1)^2 + (y_2 - y_1)^2}",
+    "displayMode": "inline",
+    "description": "两点间距离公式是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "两点间的距离"
+      },
+      {
+        "symbol": "x_1, y_1",
+        "meaning": "第一个点的坐标"
+      },
+      {
+        "symbol": "x_2, y_2",
+        "meaning": "第二个点的坐标"
+      }
+    ],
+    "conditions": ["在平面直角坐标系中，两点坐标已知；公式给出两点间直线距离。"],
+    "examples": ["取 x₂ = 3、x₁ = 2、y₂ = 4、y₁ = 3，由「两点间距离公式」得 d = 1.414。"],
+    "pitfalls": ["d=√[(x₂−x₁)²+(y₂−y₁)²]，先求坐标差、平方求和再开方，别把坐标直接相加。"]
+  },
+  {
+    "id": "math-0064",
+    "name": "圆锥侧面积",
+    "nameEn": "Lateral Surface Area of a Cone",
+    "aliases": ["圆锥侧面积", "Lateral Surface Area of a Cone"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "S = \\pi rl",
+    "displayMode": "inline",
+    "description": "圆锥侧面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "l",
+        "meaning": "弧长、母线或对应线段长"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，l 为圆锥母线长；l = √(r² + h²)，适用于直圆锥。"],
+    "examples": ["圆锥底面半径 r = 3、母线长 l = 5，侧面积 S = πrl = π×3×5 ≈ 47.12。"],
+    "pitfalls": ["圆锥侧面积 S侧=πrl，l 是母线长不是高；母线 l=√(r²+h²) 不要与半径混淆。"]
+  },
+  {
+    "id": "math-0065",
+    "name": "棱锥体积",
+    "nameEn": "Volume of a Pyramid",
+    "aliases": ["棱锥体积", "Volume of a Pyramid"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "V = \\frac{1}{3}Sh",
+    "displayMode": "block",
+    "description": "棱锥体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["S 为棱锥底面积，h 为顶点到底面的高；底面与高垂直。"],
+    "examples": ["取 S = 10、h = 4，由「棱锥体积」得 V = 13.33。"],
+    "pitfalls": ["棱锥体积 V=⅓Sh，⅓ 不要漏；S 是底面积，h 是顶点到底面的垂直高。"]
+  },
+  {
+    "id": "math-0066",
+    "name": "椭圆面积",
+    "nameEn": "Area of an Ellipse",
+    "aliases": ["椭圆面积", "Area of an Ellipse"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "S = \\pi ab",
+    "displayMode": "inline",
+    "description": "椭圆面积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      }
+    ],
+    "conditions": ["a、b 分别为椭圆的长半轴和短半轴，a > 0、b > 0；适用于标准椭圆。"],
+    "examples": ["取 a = 2、b = 3，由「椭圆面积」得 S = 18.85。"],
+    "pitfalls": ["椭圆面积 S=πab，a、b 是半长轴和半短轴，别用长轴、短轴全长代入。"]
+  },
+  {
+    "id": "math-0067",
+    "name": "圆台体积",
+    "nameEn": "Volume of a Frustum of a Cone",
+    "aliases": ["圆台体积", "Volume of a Frustum of a Cone"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "V = \\frac{1}{3}\\pi h(R^2 + Rr + r^2)",
+    "displayMode": "block",
+    "description": "圆台体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      },
+      {
+        "symbol": "R",
+        "meaning": "半径（外接圆半径或较大半径）"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["R、r 分别为上、下底面圆半径，h 为圆台的高；R ≥ r > 0，h > 0。"],
+    "examples": ["取 h = 4、R = 4、r = 3，由「圆台体积」得 V = 155。"],
+    "pitfalls": ["圆台体积 V=⅓πh(R²+Rr+r²)，三个半径项都要有，别当圆柱或圆锥套公式。"]
+  },
+  {
+    "id": "math-0068",
+    "name": "棱柱体积",
+    "nameEn": "Volume of a Prism",
+    "aliases": ["棱柱体积", "Volume of a Prism"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "V = Sh",
+    "displayMode": "inline",
+    "description": "棱柱体积是几何中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "体积"
+      },
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["S 为棱柱底面积，h 为棱柱的高；适用于直棱柱或斜棱柱（h 为两底面间距离）。"],
+    "examples": ["取 S = 10、h = 4，由「棱柱体积」得 V = 40。"],
+    "pitfalls": ["棱柱体积 V=Sh，h 是两底面间的垂直距离，S 要与底面形状对应，别误乘 ⅓。"]
+  },
+  {
+    "id": "math-0266",
+    "name": "长方形周长",
+    "nameEn": "Perimeter of a Rectangle",
+    "aliases": ["长方形周长", "Perimeter of a Rectangle", "矩形周长"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "C=2(a+b)",
+    "displayMode": "block",
+    "description": "长方形周长等于长与宽之和的两倍。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "周长"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      }
+    ],
+    "conditions": ["a、b 为长方形的长和宽，均大于 0；长度单位统一。"],
+    "examples": ["取 a = 2、b = 3，由「长方形周长」得 C = 10。"],
+    "pitfalls": ["长方形周长 C=2(a+b)，先把长和宽相加再乘 2，别漏乘或只算一边。"]
+  },
+  {
+    "id": "math-0267",
+    "name": "三角形周长",
+    "nameEn": "Perimeter of a Triangle",
+    "aliases": ["三角形周长", "Perimeter of a Triangle", "三角形周长公式"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "C=a+b+c",
+    "displayMode": "block",
+    "description": "三角形周长等于三条边长之和。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "周长"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "图形中的线段长度 c"
+      }
+    ],
+    "conditions": ["a、b、c 为三角形三边长，满足三角形不等式；长度单位统一。"],
+    "examples": ["取 a = 2、b = 3、c = 4，由「三角形周长」得 C = 9。"],
+    "pitfalls": ["三角形周长是三边之和，计算前先确认三边满足任意两边之和大于第三边。"]
+  },
+  {
+    "id": "math-0268",
+    "name": "圆环面积",
+    "nameEn": "Area of an Annulus",
+    "aliases": ["圆环面积", "Area of an Annulus", "圆环面积公式"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S=\\pi(R^2-r^2)",
+    "displayMode": "block",
+    "description": "大圆半径为 R、小圆半径为 r 的圆环面积等于两圆面积之差。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "半径（外接圆半径或较大半径）"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["R 为外圆半径，r 为内圆半径，R ≥ r > 0；两圆同心。"],
+    "examples": ["取 R = 4、r = 3，由「圆环面积」得 S = 21.99。"],
+    "pitfalls": ["圆环面积 S=π(R²−r²)，是外圆面积减内圆面积，平方差不要写成 (R−r)²。"]
+  },
+  {
+    "id": "math-0269",
+    "name": "正方体棱长总和",
+    "nameEn": "Total Edge Length of a Cube",
+    "aliases": ["正方体棱长总和", "Total Edge Length of a Cube", "正方体棱长和"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "L=12a",
+    "displayMode": "block",
+    "description": "正方体有 12 条相等的棱，棱长总和为棱长的 12 倍。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "棱长总和或长度"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      }
+    ],
+    "conditions": ["a 为正方体棱长，a > 0；正方体共有 12 条棱，长度均相等。"],
+    "examples": ["取 a = 2，由「正方体棱长总和」得 L = 24。"],
+    "pitfalls": ["正方体有 12 条相等的棱，棱长总和 L=12a，别漏乘 12。"]
+  },
+  {
+    "id": "math-0270",
+    "name": "长方体棱长总和",
+    "nameEn": "Total Edge Length of a Cuboid",
+    "aliases": ["长方体棱长总和", "Total Edge Length of a Cuboid", "长方体棱长和"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "L=4(a+b+h)",
+    "displayMode": "block",
+    "description": "长方体长、宽、高各出现 4 次，棱长总和为三者之和的 4 倍。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "棱长总和或长度"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["a、b、h 为长方体的长、宽、高，均大于 0；长方体共有 12 条棱。"],
+    "examples": ["取 a = 2、b = 3、h = 4，由「长方体棱长总和」得 L = 36。"],
+    "pitfalls": ["长方体长、宽、高各 4 条，棱长总和 L=4(a+b+c)，别漏乘 4。"]
+  },
+  {
+    "id": "math-0271",
+    "name": "圆柱表面积",
+    "nameEn": "Surface Area of a Cylinder",
+    "aliases": ["圆柱表面积", "Surface Area of a Cylinder", "圆柱全面积"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S=2\\pi r^2+2\\pi rh",
+    "displayMode": "block",
+    "description": "圆柱表面积等于上下两个底圆面积加上侧面积。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，h 为圆柱的高；r > 0，h > 0，包括两个底面和侧面。"],
+    "examples": ["取 r = 3、h = 4，由「圆柱表面积」得 S = 131.9。"],
+    "pitfalls": ["圆柱表面积 S=2πr²+2πrh，两个底面都要算，别漏乘 2 或只算侧面积。"]
+  },
+  {
+    "id": "math-0272",
+    "name": "圆锥母线公式",
+    "nameEn": "Slant Height of a Cone",
+    "aliases": ["圆锥母线公式", "Slant Height of a Cone", "圆锥母线长"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "l=\\sqrt{r^2+h^2}",
+    "displayMode": "block",
+    "description": "圆锥的母线、底面半径和高构成直角三角形，母线长由勾股定理求得。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "l",
+        "meaning": "弧长、母线或对应线段长"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "conditions": ["r 为圆锥底面半径，h 为圆锥的高；适用于直圆锥，l = √(r² + h²)。"],
+    "examples": ["取 r = 3、h = 4，由「圆锥母线公式」得 l = 5。"],
+    "pitfalls": ["圆锥母线 l=√(r²+h²)，r 和高 h 是两条直角边，别漏根号或把 h 当斜边。"]
+  },
+  {
+    "id": "math-0273",
+    "name": "圆锥表面积",
+    "nameEn": "Surface Area of a Cone",
+    "aliases": ["圆锥表面积", "Surface Area of a Cone", "圆锥全面积"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "geometry",
+    "tags": ["几何", "小学", "数学"],
+    "latex": "S=\\pi r(r+l)",
+    "displayMode": "block",
+    "description": "圆锥表面积等于底面积 πr² 与侧面积 πrl 之和，l 为母线长。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "l",
+        "meaning": "弧长、母线或对应线段长"
+      }
+    ],
+    "conditions": ["r 为底面圆半径，l 为母线长；r > 0，l > 0，包括底面和侧面。"],
+    "examples": ["圆锥底面半径 r = 3、母线长 l = 5，表面积 S = πr(r + l) = π×3×8 ≈ 75.40。"],
+    "pitfalls": ["圆锥表面积 S表=πr²+πrl，底面积和侧面积都要算，l 是母线不是高。"]
+  },
+  {
+    "id": "math-0274",
+    "name": "多边形外角和",
+    "nameEn": "Sum of Exterior Angles of a Polygon",
+    "aliases": ["多边形外角和", "Sum of Exterior Angles of a Polygon", "外角和定理"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\sum \\theta_{\\text{外}}=360^\\circ",
+    "displayMode": "block",
+    "description": "任意凸多边形的外角和都等于 360°，与边数无关。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "角"
+      }
+    ],
+    "conditions": ["适用于任意凸多边形；从一个顶点沿各边绕行一周，外角和为 360°。"],
+    "examples": ["任意五边形的外角和为 360°；正五边形每个外角为 360°/5 = 72°。"],
+    "pitfalls": ["任意凸多边形外角和恒为 360°，与边数无关，别套用内角和公式。"]
+  },
+  {
+    "id": "math-0275",
+    "name": "正多边形每个内角",
+    "nameEn": "Interior Angle of a Regular Polygon",
+    "aliases": ["正多边形每个内角", "Interior Angle of a Regular Polygon", "正多边形内角"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\alpha=\\frac{(n-2)\\cdot 180^\\circ}{n}",
+    "displayMode": "block",
+    "description": "正 n 边形的每个内角等于内角和 (n − 2)·180° 除以边数 n。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n ≥ 3 且 n 为整数。"],
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "正多边形的内角"
+      },
+      {
+        "symbol": "n",
+        "meaning": "边数或圆心角（度）"
+      }
+    ],
+    "examples": ["正五边形每个内角 α = (5 − 2)×180°/5 = 108°。"],
+    "pitfalls": ["正多边形每个内角为 (n−2)×180°/n，先求内角和再除以 n，别忘减 2。"]
+  },
+  {
+    "id": "math-0276",
+    "name": "正多边形每个外角",
+    "nameEn": "Exterior Angle of a Regular Polygon",
+    "aliases": ["正多边形每个外角", "Exterior Angle of a Regular Polygon"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\beta=\\frac{360^\\circ}{n}",
+    "displayMode": "block",
+    "description": "正 n 边形外角和为 360°，每个外角都等于 360° 除以 n。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n ≥ 3 且 n 为整数。"],
+    "variables": [
+      {
+        "symbol": "\\beta",
+        "meaning": "正多边形的外角"
+      },
+      {
+        "symbol": "n",
+        "meaning": "边数或圆心角（度）"
+      }
+    ],
+    "examples": ["正五边形每个外角 β = 360°/5 = 72°。"],
+    "pitfalls": ["正多边形每个外角为 360°/n，直接用 360° 除以边数，别与内角公式混。"]
+  },
+  {
+    "id": "math-0277",
+    "name": "正多边形面积",
+    "nameEn": "Area of a Regular Polygon",
+    "aliases": ["正多边形面积", "Area of a Regular Polygon", "正多边形面积公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "S=\\frac{1}{2}Pr",
+    "displayMode": "block",
+    "description": "正多边形面积等于周长 P 与边心距 r 乘积的一半，可分成 n 个全等三角形得到。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "P",
+        "meaning": "正多边形的周长"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      }
+    ],
+    "conditions": ["P 为正多边形周长，r 为边心距（内切圆半径）；适用于正多边形。"],
+    "examples": ["取 P = 10、r = 3，由「正多边形面积」得 S = 15。"],
+    "pitfalls": [
+      "针对「正多边形面积」：正多边形面积要按边数和边心距/外接圆半径套对应公式，别漏 ½ 或把边长当半径。"
+    ]
+  },
+  {
+    "id": "math-0278",
+    "name": "正多边形面积（边长）",
+    "nameEn": "Area of a Regular Polygon from Side Length",
+    "aliases": ["正多边形面积（边长）", "Area of a Regular Polygon from Side Length"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "S=\\frac{n s^2}{4\\tan\\frac{\\pi}{n}}",
+    "displayMode": "block",
+    "description": "已知正 n 边形边长 s 时，面积可由边数与边长的平方表示。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n ≥ 3，s > 0，角度以弧度计。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "正多边形面积"
+      },
+      {
+        "symbol": "n",
+        "meaning": "边数"
+      },
+      {
+        "symbol": "s",
+        "meaning": "边长"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      }
+    ],
+    "examples": ["取 n = 3、s = 4，由「正多边形面积（边长）」得 S = 6.928。"],
+    "pitfalls": [
+      "针对「正多边形面积（边长）」：正多边形面积要按边数和边心距/外接圆半径套对应公式，别漏 ½ 或把边长当半径。"
+    ]
+  },
+  {
+    "id": "math-0279",
+    "name": "相似三角形周长比",
+    "nameEn": "Perimeter Ratio of Similar Triangles",
+    "aliases": ["相似三角形周长比", "Perimeter Ratio of Similar Triangles"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\frac{C_1}{C_2}=k",
+    "displayMode": "block",
+    "description": "相似三角形的周长比等于相似比 k。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两三角形相似，对应边之比为 k。"],
+    "variables": [
+      {
+        "symbol": "C_{1}",
+        "meaning": "第一个图形的周长"
+      },
+      {
+        "symbol": "C_{2}",
+        "meaning": "第二个图形的周长"
+      },
+      {
+        "symbol": "k",
+        "meaning": "相似比"
+      }
+    ],
+    "examples": ["两个相似三角形相似比 k = 2，则周长比 C₁/C₂ = 2。"],
+    "pitfalls": ["周长比等于相似比，面积比才是相似比的平方，别混用。"]
+  },
+  {
+    "id": "math-0280",
+    "name": "相似三角形对应线段比",
+    "nameEn": "Corresponding Segments Ratio of Similar Triangles",
+    "aliases": [
+      "相似三角形对应线段比",
+      "Corresponding Segments Ratio of Similar Triangles",
+      "相似三角形对应高之比"
+    ],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\frac{h_1}{h_2}=\\frac{m_1}{m_2}=\\frac{l_1}{l_2}=k",
+    "displayMode": "block",
+    "description": "相似三角形对应高、中线、角平分线的比都等于相似比。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两三角形相似，对应边之比为 k。"],
+    "variables": [
+      {
+        "symbol": "h_{1}",
+        "meaning": "第一个相似图形中的高"
+      },
+      {
+        "symbol": "h_{2}",
+        "meaning": "第二个相似图形中的高"
+      },
+      {
+        "symbol": "m_{1}",
+        "meaning": "第一个相似图形中的中线或对应线段长"
+      },
+      {
+        "symbol": "m_{2}",
+        "meaning": "第二个相似图形中的中线或对应线段长"
+      },
+      {
+        "symbol": "l_{1}",
+        "meaning": "第一个相似图形中的对应线段长"
+      },
+      {
+        "symbol": "l_{2}",
+        "meaning": "第二个相似图形中的对应线段长"
+      },
+      {
+        "symbol": "k",
+        "meaning": "相似比"
+      }
+    ],
+    "examples": ["两个相似三角形相似比 k = 2，对应高、中线、角平分线之比都为 2:1。"],
+    "pitfalls": ["对应高、中线、角平分线之比都等于相似比，面积比是相似比的平方。"]
+  },
+  {
+    "id": "math-0281",
+    "name": "两点中点坐标",
+    "nameEn": "Midpoint of a Segment",
+    "aliases": ["两点中点坐标", "Midpoint of a Segment", "中点坐标公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "M\\left(\\frac{x_1+x_2}{2},\\ \\frac{y_1+y_2}{2}\\right)",
+    "displayMode": "block",
+    "description": "平面内两点连线的中点坐标是两点对应坐标的算术平均。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "中点"
+      },
+      {
+        "symbol": "x_{1}",
+        "meaning": "点 1 的横坐标"
+      },
+      {
+        "symbol": "x_{2}",
+        "meaning": "点 2 的横坐标"
+      },
+      {
+        "symbol": "y_{1}",
+        "meaning": "点 1 的纵坐标"
+      },
+      {
+        "symbol": "y_{2}",
+        "meaning": "点 2 的纵坐标"
+      }
+    ],
+    "conditions": ["在平面直角坐标系中，已知两点 (x₁, y₁)、(x₂, y₂)；中点坐标为两坐标平均值。"],
+    "examples": ["线段两端点 A(1, 2)、B(5, 6) 的中点坐标为 ((1+5)/2, (2+6)/2) = (3, 4)。"],
+    "pitfalls": ["中点坐标是两点坐标的平均值，即 (x₁+x₂)/2、(y₁+y₂)/2，别漏除以 2。"]
+  },
+  {
+    "id": "math-0282",
+    "name": "直线一般式方程",
+    "nameEn": "General Form of a Line",
+    "aliases": ["直线一般式方程", "General Form of a Line", "直线的一般式方程"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "Ax+By+C=0",
+    "displayMode": "block",
+    "description": "平面直线可以写成 Ax + By + C = 0 的一般式，A、B 不同时为零。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A、B 不同时为零。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "直线上点的坐标"
+      },
+      {
+        "symbol": "A, B",
+        "meaning": "直线方程的系数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "直线方程的常数项"
+      }
+    ],
+    "examples": ["过点 (1, 2) 且斜率为 3 的直线方程为 y − 2 = 3(x − 1)，即 3x − y − 1 = 0。"],
+    "pitfalls": ["直线一般式 Ax+By+C=0 要求 A、B 不同时为零；斜率不存在时 B=0，别直接写成斜截式。"]
+  },
+  {
+    "id": "math-0283",
+    "name": "两平行线间距离",
+    "nameEn": "Distance Between Parallel Lines",
+    "aliases": ["两平行线间距离", "Distance Between Parallel Lines", "平行线距离公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "d=\\frac{|C_1-C_2|}{\\sqrt{A^2+B^2}}",
+    "displayMode": "block",
+    "description": "两条平行直线 Ax + By + C₁ = 0 与 Ax + By + C₂ = 0 之间的距离由公式给出。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两直线平行，即 A、B 对应成比例。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "两平行线间的距离"
+      },
+      {
+        "symbol": "C_1, C_2",
+        "meaning": "两平行线方程的常数项"
+      },
+      {
+        "symbol": "A, B",
+        "meaning": "两平行线方程的系数"
+      }
+    ],
+    "examples": ["取 C₁ = 4、C₂ = 5、A = 3、B = 2，由「两平行线间距离」得 d = 0.2774。"],
+    "pitfalls": ["先把两条直线化为 A、B 对应相同，再用 |C₁−C₂|/√(A²+B²)；系数不一致不能直接相减。"]
+  },
+  {
+    "id": "math-0284",
+    "name": "圆的标准方程",
+    "nameEn": "Standard Equation of a Circle",
+    "aliases": ["圆的标准方程", "Standard Equation of a Circle"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "(x-a)^2+(y-b)^2=r^2",
+    "displayMode": "block",
+    "description": "圆心为 (a, b)、半径为 r 的圆，其上任意点到圆心的距离都等于 r。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["r > 0。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "圆上点的坐标"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "圆心的坐标"
+      },
+      {
+        "symbol": "r",
+        "meaning": "圆的半径"
+      }
+    ],
+    "examples": ["圆心为 (2, −1)、半径 r = 3 的圆的标准方程为 (x − 2)² + (y + 1)² = 9。"],
+    "pitfalls": ["(x−a)²+(y−b)²=r² 的圆心是 (a,b)，括号内是减号，半径 r>0，别漏平方。"]
+  },
+  {
+    "id": "math-0285",
+    "name": "圆的一般方程",
+    "nameEn": "General Equation of a Circle",
+    "aliases": ["圆的一般方程", "General Equation of a Circle", "圆的一般式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "x^2+y^2+Dx+Ey+F=0",
+    "displayMode": "block",
+    "description": "圆的一般方程中，圆心为 (−D/2, −E/2)，半径为二分之一根号下 D² + E² − 4F。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["D² + E² − 4F > 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "横坐标"
+      },
+      {
+        "symbol": "y",
+        "meaning": "纵坐标"
+      },
+      {
+        "symbol": "D",
+        "meaning": "点 D"
+      },
+      {
+        "symbol": "E",
+        "meaning": "点 E"
+      },
+      {
+        "symbol": "F",
+        "meaning": "常数项"
+      }
+    ],
+    "examples": ["圆心 (2, −1)、半径 3 的圆方程为 (x − 2)² + (y + 1)² = 9。"],
+    "pitfalls": ["配方得圆心 (−D/2,−E/2)、r=½√(D²+E²−4F)，需 D²+E²−4F>0 才是圆。"]
+  },
+  {
+    "id": "math-0286",
+    "name": "三角形内切圆半径",
+    "nameEn": "Inradius of a Triangle",
+    "aliases": ["三角形内切圆半径", "Inradius of a Triangle", "内切圆半径公式", "三角形面积与内切圆"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "r=\\frac{2S}{a+b+c}",
+    "displayMode": "block",
+    "description": "三角形内切圆半径等于面积的二倍除以周长，也即 S = rs（半周长乘半径）。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["S 为三角形面积，a、b、c 为三边长。"],
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "a",
+        "meaning": "图形中的线段长度 a（如边长、半径等）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "图形中的线段长度 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "图形中的线段长度 c"
+      }
+    ],
+    "examples": ["边长为 3、4、5 的直角三角形面积为 6，内切圆半径 r = 2×6/(3+4+5) = 1。"],
+    "pitfalls": ["r=Δ/s，s 是半周长不是周长；也可用 r=2Δ/(a+b+c) 核对。"]
+  },
+  {
+    "id": "math-0287",
+    "name": "三角形面积坐标公式",
+    "nameEn": "Area of a Triangle from Coordinates",
+    "aliases": ["三角形面积坐标公式", "Area of a Triangle from Coordinates", "坐标三角形面积"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "S=\\frac{1}{2}\\left|x_1(y_2-y_3)+x_2(y_3-y_1)+x_3(y_1-y_2)\\right|",
+    "displayMode": "block",
+    "description": "已知三角形三个顶点坐标时，可用坐标行列式求面积，取绝对值保证面积为正。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "x_{1}",
+        "meaning": "点 1 的横坐标"
+      },
+      {
+        "symbol": "y_{2}",
+        "meaning": "点 2 的纵坐标"
+      },
+      {
+        "symbol": "y_{3}",
+        "meaning": "点 3 的纵坐标"
+      },
+      {
+        "symbol": "x_{2}",
+        "meaning": "点 2 的横坐标"
+      },
+      {
+        "symbol": "y_{1}",
+        "meaning": "点 1 的纵坐标"
+      },
+      {
+        "symbol": "x_{3}",
+        "meaning": "点 3 的横坐标"
+      }
+    ],
+    "conditions": ["已知三角形三个顶点坐标，且三点不共线；公式取绝对值后为三角形面积。"],
+    "examples": ["三角形顶点为 (0,0)、(4,0)、(0,3)，面积 S = 1/2|0 + 4×(3−0) + 0| = 6。"],
+    "pitfalls": ["坐标行列式结果取绝对值再乘 ½，点的顺序写反会变号。"]
+  },
+  {
+    "id": "math-0288",
+    "name": "圆台侧面积",
+    "nameEn": "Lateral Surface Area of a Frustum",
+    "aliases": ["圆台侧面积", "Lateral Surface Area of a Frustum", "圆台侧面积公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "S_{\\text{侧}}=\\pi(R+r)l",
+    "displayMode": "block",
+    "description": "圆台侧面积等于上下底面半径之和、母线与 π 的乘积。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R、r 为上下底半径，l 为母线长。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "半径（外接圆半径或较大半径）"
+      },
+      {
+        "symbol": "r",
+        "meaning": "半径"
+      },
+      {
+        "symbol": "l",
+        "meaning": "弧长、母线或对应线段长"
+      }
+    ],
+    "examples": ["取 R = 4、r = 3、l = 3，由「圆台侧面积」得 S = 65.97。"],
+    "pitfalls": ["圆台侧面积 S侧=π(R+r)l，l 是母线长，l=√((R−r)²+h²)，别把母线当高。"]
+  },
+  {
+    "id": "math-0289",
+    "name": "三角形重心坐标",
+    "nameEn": "Centroid of a Triangle",
+    "aliases": ["三角形重心坐标", "Centroid of a Triangle", "重心坐标公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "G\\left(\\frac{x_1+x_2+x_3}{3},\\ \\frac{y_1+y_2+y_3}{3}\\right)",
+    "displayMode": "block",
+    "description": "三角形三条中线的交点（重心）坐标等于三个顶点坐标的算术平均。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "G",
+        "meaning": "重心"
+      },
+      {
+        "symbol": "x_{1}",
+        "meaning": "点 1 的横坐标"
+      },
+      {
+        "symbol": "x_{2}",
+        "meaning": "点 2 的横坐标"
+      },
+      {
+        "symbol": "x_{3}",
+        "meaning": "点 3 的横坐标"
+      },
+      {
+        "symbol": "y_{1}",
+        "meaning": "点 1 的纵坐标"
+      },
+      {
+        "symbol": "y_{2}",
+        "meaning": "点 2 的纵坐标"
+      },
+      {
+        "symbol": "y_{3}",
+        "meaning": "点 3 的纵坐标"
+      }
+    ],
+    "conditions": ["已知三角形三个顶点坐标；G 为三条中线的交点，坐标为顶点坐标的平均值。"],
+    "examples": ["△ABC 顶点为 A(0,0)、B(3,0)、C(0,3)，重心 G(1,1)。"],
+    "pitfalls": ["重心坐标是三个顶点坐标的算术平均，各除以 3，别漏除以 3 或与中点混淆。"]
+  },
+  {
+    "id": "math-0290",
+    "name": "三点共线判定",
+    "nameEn": "Collinearity of Three Points",
+    "aliases": ["三点共线判定", "Collinearity of Three Points", "三点共线条件"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\begin{vmatrix}x_1&y_1&1\\\\x_2&y_2&1\\\\x_3&y_3&1\\end{vmatrix}=0",
+    "displayMode": "block",
+    "description": "三个点共线当且仅当以它们坐标构成的行列式等于零。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x_1, y_1",
+        "meaning": "第一个点的坐标"
+      },
+      {
+        "symbol": "x_2, y_2",
+        "meaning": "第二个点的坐标"
+      },
+      {
+        "symbol": "x_3, y_3",
+        "meaning": "第三个点的坐标"
+      }
+    ],
+    "conditions": ["已知平面内三点坐标；行列式为 0 等价于三点共线，三点重合也满足。"],
+    "examples": ["A(0, 0)、B(1, 2)、C(2, 4)，斜率 k_AB = k_BC = 2，故三点共线。"],
+    "pitfalls": ["可用斜率相等（分母非零）或向量叉积为 0 判断，不能只用距离相等。"]
+  },
+  {
+    "id": "math-0291",
+    "name": "椭圆标准方程",
+    "nameEn": "Standard Equation of an Ellipse",
+    "aliases": ["椭圆标准方程", "Standard Equation of an Ellipse"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\frac{x^2}{a^2}+\\frac{y^2}{b^2}=1",
+    "displayMode": "block",
+    "description": "焦点在 x 轴上的椭圆标准方程，a 为长半轴、b 为短半轴，且 a > b > 0。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > b > 0；焦点在 y 轴时交换 a 与 b 的位置。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "椭圆上点的坐标"
+      },
+      {
+        "symbol": "a",
+        "meaning": "长半轴长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "短半轴长"
+      }
+    ],
+    "examples": ["椭圆 x²/25 + y²/9 = 1 中 a = 5、b = 3，c = 4，离心率 e = c/a = 0.8。"],
+    "pitfalls": ["椭圆标准方程中 a>b>0，c²=a²−b²，焦点在长轴上，别与双曲线公式混。"]
+  },
+  {
+    "id": "math-0292",
+    "name": "椭圆离心率",
+    "nameEn": "Eccentricity of an Ellipse",
+    "aliases": ["椭圆离心率", "Eccentricity of an Ellipse"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "e=\\frac{c}{a}",
+    "displayMode": "block",
+    "description": "椭圆离心率等于半焦距与长半轴之比，范围为 0 < e < 1。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c² = a² − b²，a > b > 0。"],
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "椭圆的离心率"
+      },
+      {
+        "symbol": "c",
+        "meaning": "半焦距"
+      },
+      {
+        "symbol": "a",
+        "meaning": "长半轴长"
+      }
+    ],
+    "examples": ["椭圆 x²/25 + y²/9 = 1 中 a = 5、b = 3，c = 4，离心率 e = c/a = 0.8。"],
+    "pitfalls": ["椭圆离心率 e=c/a 且 0<e<1，其中 c=√(a²−b²)，别漏根号或写成大于 1。"]
+  },
+  {
+    "id": "math-0293",
+    "name": "椭圆焦距关系",
+    "nameEn": "Focal Relation of an Ellipse",
+    "aliases": ["椭圆焦距关系", "Focal Relation of an Ellipse"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "c^2=a^2-b^2",
+    "displayMode": "block",
+    "description": "椭圆的半焦距 c、长半轴 a、短半轴 b 满足此关系。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > b > 0。"],
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "椭圆的半焦距"
+      },
+      {
+        "symbol": "a",
+        "meaning": "长半轴长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "短半轴长"
+      }
+    ],
+    "examples": ["椭圆 x²/25 + y²/9 = 1 中 a = 5、b = 3，则 c = √(25−9) = 4。"],
+    "pitfalls": ["椭圆满足 c²=a²−b²，与双曲线 c²=a²+b² 符号相反，a 是半长轴。"]
+  },
+  {
+    "id": "math-0294",
+    "name": "双曲线标准方程",
+    "nameEn": "Standard Equation of a Hyperbola",
+    "aliases": ["双曲线标准方程", "Standard Equation of a Hyperbola"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "\\frac{x^2}{a^2}-\\frac{y^2}{b^2}=1",
+    "displayMode": "block",
+    "description": "焦点在 x 轴上的双曲线标准方程，实半轴为 a、虚半轴为 b，且 a > 0、b > 0。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0，b > 0；焦点在 y 轴时两分母对调。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "双曲线上点的坐标"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实半轴长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "虚半轴长"
+      }
+    ],
+    "examples": ["双曲线 x²/16 − y²/9 = 1 中 a = 4、b = 3，c = 5，渐近线为 y = ±(3/4)x。"],
+    "pitfalls": ["双曲线 c²=a²+b²，焦点在正项对应的轴上，别与椭圆 a²−b² 混淆。"]
+  },
+  {
+    "id": "math-0295",
+    "name": "双曲线离心率",
+    "nameEn": "Eccentricity of a Hyperbola",
+    "aliases": ["双曲线离心率", "Eccentricity of a Hyperbola"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "e=\\frac{c}{a}",
+    "displayMode": "block",
+    "description": "双曲线离心率等于半焦距与实半轴之比，恒大于 1。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c² = a² + b²，a > 0。"],
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "双曲线的离心率"
+      },
+      {
+        "symbol": "c",
+        "meaning": "半焦距"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实半轴长"
+      }
+    ],
+    "examples": ["取 c = 10、a = 2，由「双曲线离心率」得 e = 5。"],
+    "pitfalls": ["双曲线离心率 e=c/a>1 且 c²=a²+b²，别写成小于 1。"]
+  },
+  {
+    "id": "math-0296",
+    "name": "双曲线焦距关系",
+    "nameEn": "Focal Relation of a Hyperbola",
+    "aliases": ["双曲线焦距关系", "Focal Relation of a Hyperbola"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "c^2=a^2+b^2",
+    "displayMode": "block",
+    "description": "双曲线的半焦距 c、实半轴 a、虚半轴 b 满足勾股式关系。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0，b > 0。"],
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "双曲线的半焦距"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实半轴长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "虚半轴长"
+      }
+    ],
+    "examples": ["双曲线 x²/16 − y²/9 = 1 中 a = 4、b = 3，则 c = √(16+9) = 5。"],
+    "pitfalls": ["双曲线满足 c²=a²+b²，与椭圆 a²−b² 不同，c 是半焦距。"]
+  },
+  {
+    "id": "math-0297",
+    "name": "双曲线渐近线",
+    "nameEn": "Asymptotes of a Hyperbola",
+    "aliases": ["双曲线渐近线", "Asymptotes of a Hyperbola", "双曲线渐近线方程"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "y=\\pm\\frac{b}{a}x",
+    "displayMode": "block",
+    "description": "焦点在 x 轴上的双曲线 x²/a² − y²/b² = 1 的两条渐近线为 y = ±(b/a)x。",
+    "status": "published",
+    "order": 73,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "渐近线上点的坐标"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实半轴长"
+      },
+      {
+        "symbol": "b",
+        "meaning": "虚半轴长"
+      }
+    ],
+    "conditions": ["适用于标准双曲线 x²/a² − y²/b² = 1（a > 0, b > 0）；焦点在 x 轴上。"],
+    "examples": ["双曲线 x²/16 − y²/9 = 1 的渐近线为 y = ±(3/4)x。"],
+    "pitfalls": ["焦点在 x 轴时渐近线 y=±(b/a)x，在 y 轴时为 y=±(a/b)x，别把斜率写反。"]
+  },
+  {
+    "id": "math-0298",
+    "name": "抛物线标准方程",
+    "nameEn": "Standard Equation of a Parabola",
+    "aliases": ["抛物线标准方程", "Standard Equation of a Parabola"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "y^2=2px",
+    "displayMode": "block",
+    "description": "顶点在原点、开口向右的抛物线标准方程，p 为焦点到准线的距离。",
+    "status": "published",
+    "order": 74,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["p > 0；开口向左、向上、向下时形式相应变化。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "抛物线上点的坐标"
+      },
+      {
+        "symbol": "p",
+        "meaning": "焦点到准线的距离（焦参数）"
+      }
+    ],
+    "examples": ["抛物线 y² = 8x 中 2p = 8，p = 4，焦点为 (2, 0)，准线为 x = −2。"],
+    "pitfalls": ["y²=2px 的焦点为 (p/2,0)，p 的符号决定开口方向，别漏系数 2。"]
+  },
+  {
+    "id": "math-0299",
+    "name": "抛物线准线方程",
+    "nameEn": "Directrix of a Parabola",
+    "aliases": ["抛物线准线方程", "Directrix of a Parabola"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "geometry",
+    "tags": ["几何", "中学", "数学"],
+    "latex": "x=-\\frac{p}{2}",
+    "displayMode": "block",
+    "description": "开口向右的抛物线 y² = 2px 的准线为 x = −p/2，焦点为 (p/2, 0)。",
+    "status": "published",
+    "order": 75,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["p > 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "准线的横坐标"
+      },
+      {
+        "symbol": "p",
+        "meaning": "焦点到准线的距离（焦参数）"
+      }
+    ],
+    "examples": ["取 p = 3，由「抛物线准线方程」得 x = -1.5。"],
+    "pitfalls": ["y²=2px 的准线为 x=−p/2，符号不要写反，p/2 不要漏。"]
+  },
+  {
+    "id": "math-0300",
+    "name": "点到平面距离",
+    "nameEn": "Distance from a Point to a Plane",
+    "aliases": ["点到平面距离", "Distance from a Point to a Plane"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "d=\\frac{|Ax_0+By_0+Cz_0+D|}{\\sqrt{A^2+B^2+C^2}}",
+    "displayMode": "block",
+    "description": "空间中点 (x₀, y₀, z₀) 到平面 Ax + By + Cz + D = 0 的距离由公式给出。",
+    "status": "published",
+    "order": 76,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A、B、C 不全为零。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "点到平面的距离"
+      },
+      {
+        "symbol": "A, B, C, D",
+        "meaning": "平面一般式方程的系数"
+      },
+      {
+        "symbol": "x_0, y_0, z_0",
+        "meaning": "给定点的坐标"
+      }
+    ],
+    "examples": ["取 A = 3、x₀ = 1、B = 2、y₀ = 2、C = 4、z₀ = 3、D = 5，由「点到平面距离」得 d = 4.457。"],
+    "pitfalls": ["d=|Ax₀+By₀+Cz₀+D|/√(A²+B²+C²)，分子取绝对值、分母为法向量模长，别漏 D。"]
+  },
+  {
+    "id": "math-0301",
+    "name": "两平面夹角",
+    "nameEn": "Angle Between Two Planes",
+    "aliases": ["两平面夹角", "Angle Between Two Planes", "平面夹角公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "\\cos\\theta=\\frac{|\\vec{n}_1\\cdot\\vec{n}_2|}{|\\vec{n}_1||\\vec{n}_2|}",
+    "displayMode": "block",
+    "description": "两平面夹角等于它们法向量夹角的锐角或直角，取点积绝对值。",
+    "status": "published",
+    "order": 77,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "两平面的夹角"
+      },
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "两个平面的法向量"
+      }
+    ],
+    "conditions": ["两平面的法向量 n₁、n₂ 均非零；θ 为两平面所成的锐角或直角（0 ≤ θ ≤ π/2）。"],
+    "examples": [
+      "平面 x + y + z − 1 = 0 与 x − y = 0 的法向量 n₁=(1,1,1)、n₂=(1,−1,0)，cosθ = |n₁·n₂|/(|n₁||n₂|) = 0，故 θ = 90°。"
+    ],
+    "pitfalls": ["两平面夹角用两法向量夹角余弦 cosθ=|n₁·n₂|/(|n₁||n₂|)，别用正弦。"]
+  },
+  {
+    "id": "math-0302",
+    "name": "直线与平面夹角",
+    "nameEn": "Angle Between a Line and a Plane",
+    "aliases": ["直线与平面夹角", "Angle Between a Line and a Plane", "线面角公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "\\sin\\theta=\\frac{|\\vec{s}\\cdot\\vec{n}|}{|\\vec{s}||\\vec{n}|}",
+    "displayMode": "block",
+    "description": "直线与平面所成角 θ 的正弦等于直线方向向量与平面法向量夹角余弦的绝对值。",
+    "status": "published",
+    "order": 78,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "直线与平面的夹角"
+      },
+      {
+        "symbol": "s",
+        "meaning": "直线的方向向量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "平面的法向量"
+      }
+    ],
+    "conditions": ["直线方向向量 s 与平面法向量 n 均非零；θ 为直线与平面所成的角（0 ≤ θ ≤ π/2）。"],
+    "examples": [
+      "直线方向向量 s=(1,1,1)、平面法向量 n=(0,0,1)，sinθ = |s·n|/(|s||n|) = 1/√3，故 θ ≈ 35.3°。"
+    ],
+    "pitfalls": ["线面角 sinθ=|s·n|/(|s||n|)，范围 [0,π/2]，别套二面角的余弦公式。"]
+  },
+  {
+    "id": "math-0303",
+    "name": "平面点法式方程",
+    "nameEn": "Point-Normal Equation of a Plane",
+    "aliases": ["平面点法式方程", "Point-Normal Equation of a Plane", "平面方程"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "A(x-x_0)+B(y-y_0)+C(z-z_0)=0",
+    "displayMode": "block",
+    "description": "过点 (x₀, y₀, z₀) 且法向量为 (A, B, C) 的平面方程。",
+    "status": "published",
+    "order": 79,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x, y, z",
+        "meaning": "平面上点的坐标"
+      },
+      {
+        "symbol": "x_0, y_0, z_0",
+        "meaning": "平面上已知点的坐标"
+      },
+      {
+        "symbol": "A, B, C",
+        "meaning": "平面法向量的坐标"
+      }
+    ],
+    "conditions": ["点 (x₀, y₀, z₀) 在平面上，法向量 n = (A, B, C) 且 n ≠ 0。"],
+    "examples": [
+      "过点 (1, 2, 3) 且法向量 n = (2, −1, 1) 的平面方程为 2(x−1) − (y−2) + (z−3) = 0，即 2x − y + z − 3 = 0。"
+    ],
+    "pitfalls": ["平面点法式 A(x−x₀)+B(y−y₀)+C(z−z₀)=0，法向量与平面垂直，别漏括号。"]
+  },
+  {
+    "id": "math-0304",
+    "name": "球面方程",
+    "nameEn": "Equation of a Sphere",
+    "aliases": ["球面方程", "Equation of a Sphere", "球的标准方程"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "(x-a)^2+(y-b)^2+(z-c)^2=R^2",
+    "displayMode": "block",
+    "description": "球心为 (a, b, c)、半径为 R 的球面方程。",
+    "status": "published",
+    "order": 80,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R > 0。"],
+    "variables": [
+      {
+        "symbol": "x, y, z",
+        "meaning": "球面上点的坐标"
+      },
+      {
+        "symbol": "a, b, c",
+        "meaning": "球心的坐标"
+      },
+      {
+        "symbol": "R",
+        "meaning": "球的半径"
+      }
+    ],
+    "examples": ["球心为 (1, −2, 3)、半径 r = 4 的球面方程为 (x−1)² + (y+2)² + (z−3)² = 16。"],
+    "pitfalls": ["球面标准式 (x−a)²+(y−b)²+(z−c)²=R²，一般式需配方，半径是 R 不是 R²。"]
+  },
+  {
+    "id": "math-0305",
+    "name": "空间两点距离",
+    "nameEn": "Distance Between Two Points in Space",
+    "aliases": ["空间两点距离", "Distance Between Two Points in Space", "空间距离公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "d=\\sqrt{(x_2-x_1)^2+(y_2-y_1)^2+(z_2-z_1)^2}",
+    "displayMode": "block",
+    "description": "空间中两点的距离等于两点坐标差平方和的算术平方根。",
+    "status": "published",
+    "order": 81,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "距离或直径"
+      },
+      {
+        "symbol": "x_{2}",
+        "meaning": "点 2 的横坐标"
+      },
+      {
+        "symbol": "x_{1}",
+        "meaning": "点 1 的横坐标"
+      },
+      {
+        "symbol": "y_{2}",
+        "meaning": "点 2 的纵坐标"
+      },
+      {
+        "symbol": "y_{1}",
+        "meaning": "点 1 的纵坐标"
+      },
+      {
+        "symbol": "z_{2}",
+        "meaning": "点 2 的竖坐标"
+      },
+      {
+        "symbol": "z_{1}",
+        "meaning": "点 1 的竖坐标"
+      }
+    ],
+    "conditions": ["在空间直角坐标系中，两点坐标已知；公式给出两点间直线距离。"],
+    "examples": ["A(1,2,3)、B(4,6,3) 两点间距离 d = √((4−1)²+(6−2)²+(3−3)²) = 5。"],
+    "pitfalls": ["d=√[(x₂−x₁)²+(y₂−y₁)²+(z₂−z₁)²]，三个坐标差都要平方求和再开方。"]
+  },
+  {
+    "id": "math-0306",
+    "name": "婆罗摩笈多公式",
+    "nameEn": "Brahmagupta's Formula",
+    "aliases": ["婆罗摩笈多公式", "Brahmagupta's Formula", "圆内接四边形面积"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "S=\\sqrt{(s-a)(s-b)(s-c)(s-d)}",
+    "displayMode": "block",
+    "description": "圆内接四边形的面积可由四条边长与半周长 s 表示。",
+    "status": "published",
+    "order": 82,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["四边形内接于圆，s 为半周长。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "圆内接四边形的面积"
+      },
+      {
+        "symbol": "s",
+        "meaning": "半周长"
+      },
+      {
+        "symbol": "a, b, c, d",
+        "meaning": "四边形的四条边长"
+      }
+    ],
+    "examples": [
+      "圆内接四边形边长 a=3、b=4、c=5、d=6，半周长 s = 9，由婆罗摩笈多公式得面积 S = √((9−3)(9−4)(9−5)(9−6)) = √360 ≈ 18.97。"
+    ],
+    "pitfalls": ["仅适用于圆内接四边形，s 是半周长，四边都参与乘积，不能当一般四边形面积公式。"]
+  },
+  {
+    "id": "math-0307",
+    "name": "球冠表面积",
+    "nameEn": "Surface Area of a Spherical Cap",
+    "aliases": ["球冠表面积", "Surface Area of a Spherical Cap", "球冠面积公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "geometry",
+    "tags": ["几何", "大学", "数学"],
+    "latex": "S=2\\pi Rh",
+    "displayMode": "block",
+    "description": "球冠的表面积等于 2π 乘球的半径 R 与球冠高度 h。",
+    "status": "published",
+    "order": 83,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["0 ≤ h ≤ 2R。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "面积或表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "半径（外接圆半径或较大半径）"
+      },
+      {
+        "symbol": "h",
+        "meaning": "高"
+      }
+    ],
+    "examples": ["取 R = 4、h = 4，由「球冠表面积」得 S = 100.5。"],
+    "pitfalls": ["球冠表面积 S=2πRh 中使用的是球半径 R（不是底面半径）和球冠高 h，注意 h≤2R。"]
+  }
+]

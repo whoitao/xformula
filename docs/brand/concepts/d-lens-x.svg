@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="XFormula 标志方案 D：镜中 x">
+  <rect width="64" height="64" rx="15" fill="#c1462b"/>
+  <g fill="none" stroke="#fffaf0" stroke-linecap="round">
+    <circle cx="27" cy="27" r="13.5" stroke-width="6"/>
+    <path d="M37 37 L50 50" stroke-width="6.5"/>
+    <g stroke-width="4.5">
+      <path d="M22 22 L32 32"/>
+      <path d="M32 22 L22 32"/>
+    </g>
+  </g>
+</svg>

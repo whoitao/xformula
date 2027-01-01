@@ -1,0 +1,2742 @@
+[
+  {
+    "id": "chemistry-0001",
+    "name": "水的合成反应",
+    "nameEn": "Synthesis of Water",
+    "aliases": ["水的合成反应", "synthesis of water", "氢气燃烧", "化合反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["化合反应", "燃烧", "水"],
+    "latex": "\\ce{2H2 + O2 -> 2H2O}",
+    "displayMode": "block",
+    "description": "氢气在氧气（或空气）中燃烧生成水，属于化合反应，反应放出大量热。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需要点燃条件；氢气与氧气的混合气体遇明火可能发生爆炸，点燃前必须验纯。"],
+    "pitfalls": ["注意化学计量数 2 与 2，配平后氢、氧原子个数守恒。"],
+    "examples": ["纯净的氢气在空气中安静燃烧，火焰呈淡蓝色，烧杯内壁出现水雾。"],
+    "references": ["人教版初中化学九年级上册《自然界的水》。"],
+    "katexExtensions": ["mhchem"],
+    "translations": {
+      "en": {
+        "description": "Hydrogen burns in oxygen (or air) to form water. This is a combination reaction and releases a large amount of heat.",
+        "conditions": [
+          "Requires ignition; a hydrogen–oxygen mixture can explode in the presence of a flame, so purity must be tested before ignition."
+        ],
+        "pitfalls": ["Check the coefficients 2 and 2 so hydrogen and oxygen atoms are balanced."],
+        "examples": [
+          "Pure hydrogen burns quietly in air with a pale blue flame, and mist appears on the inner wall of a beaker."
+        ],
+        "references": ["PEP Grade 9 Chemistry, Volume 1, 'Water in Nature'."]
+      }
+    },
+    "variables": [
+      {
+        "symbol": "H2",
+        "meaning": "氢气（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-0002",
+    "name": "水的电解",
+    "nameEn": "Electrolysis of Water",
+    "aliases": ["水的电解", "electrolysis of water", "分解反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["分解反应", "电解", "水"],
+    "latex": "\\ce{2H2O -> 2H2 + O2}",
+    "displayMode": "block",
+    "description": "水在直流电作用下分解生成氢气和氧气，属于分解反应。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需要直流电；通常加入少量硫酸钠或氢氧化钠以增强导电性。"],
+    "pitfalls": ["电解水时正极产生氧气、负极产生氢气，氢气与氧气的体积比约为 2 : 1。"],
+    "examples": ["通电一段时间后，负极收集到 20 mL 氢气，则正极约收集到 10 mL 氧气。"],
+    "references": ["人教版初中化学九年级上册《自然界的水》。"],
+    "katexExtensions": ["mhchem"],
+    "translations": {
+      "en": {
+        "description": "Water decomposes into hydrogen and oxygen under direct current, a decomposition reaction.",
+        "conditions": [
+          "Requires direct current; a small amount of sodium sulfate or sodium hydroxide is usually added to improve conductivity."
+        ],
+        "pitfalls": [
+          "In water electrolysis oxygen forms at the positive electrode and hydrogen at the negative electrode, with a hydrogen-to-oxygen volume ratio of about 2 : 1."
+        ],
+        "examples": [
+          "After some time, 20 mL of hydrogen collected at the negative electrode corresponds to about 10 mL of oxygen at the positive electrode."
+        ],
+        "references": ["PEP Grade 9 Chemistry, Volume 1, 'Water in Nature'."]
+      }
+    },
+    "variables": [
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（生成物）"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-0003",
+    "name": "甲烷燃烧",
+    "nameEn": "Combustion of Methane",
+    "aliases": ["甲烷燃烧", "combustion of methane", "天然气燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["燃烧", "甲烷", "有机反应"],
+    "latex": "\\ce{CH4 + 2O2 -> CO2 + 2H2O}",
+    "displayMode": "block",
+    "description": "甲烷在氧气中充分燃烧生成二氧化碳和水，同时放出大量热。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["氧气充足时充分燃烧；氧气不足时会生成一氧化碳等不完全燃烧产物。"],
+    "pitfalls": ["不要漏写生成物中的水；注意配平后为 CH₄ + 2O₂ → CO₂ + 2H₂O。"],
+    "examples": ["天然气的主要成分是甲烷，燃烧时火焰呈明亮的蓝色。"],
+    "references": ["人教版初中化学九年级上册《燃料及其利用》。"],
+    "katexExtensions": ["mhchem"],
+    "translations": {
+      "en": {
+        "description": "Methane burns completely in oxygen to produce carbon dioxide and water, releasing a large amount of heat.",
+        "conditions": [
+          "Complete combustion requires sufficient oxygen; with insufficient oxygen, incomplete products such as carbon monoxide form."
+        ],
+        "pitfalls": ["Do not omit water from the products; the balanced equation is CH₄ + 2O₂ → CO₂ + 2H₂O."],
+        "examples": ["Methane is the main component of natural gas and burns with a bright blue flame."],
+        "references": ["PEP Grade 9 Chemistry, Volume 1, 'Fuels and Their Utilization'."]
+      }
+    },
+    "variables": [
+      {
+        "symbol": "CH4",
+        "meaning": "甲烷（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-0004",
+    "name": "酸碱中和反应",
+    "nameEn": "Acid-Base Neutralization",
+    "aliases": ["酸碱中和反应", "acid-base neutralization", "复分解反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["中和反应", "酸", "碱"],
+    "latex": "\\ce{HCl + NaOH -> NaCl + H2O}",
+    "displayMode": "block",
+    "description": "盐酸与氢氧化钠反应生成氯化钠和水，属于复分解反应，实质是 H⁺ 与 OH⁻ 结合生成水。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["中和反应一般放出热量；酸碱恰好完全反应时溶液呈中性。"],
+    "pitfalls": ["中和反应的实质是 H⁺ + OH⁻ → H₂O，不是所有生成盐和水的反应都是中和反应。"],
+    "examples": ["向滴有酚酞的氢氧化钠溶液中逐滴加入稀盐酸，红色恰好褪去时两者恰好完全反应。"],
+    "references": ["人教版初中化学九年级下册《酸和碱》。"],
+    "katexExtensions": ["mhchem"],
+    "translations": {
+      "en": {
+        "description": "Hydrochloric acid reacts with sodium hydroxide to form sodium chloride and water. This is a double displacement reaction whose essence is H⁺ combining with OH⁻ to form water.",
+        "conditions": [
+          "Neutralization generally releases heat; when acid and base react exactly, the solution is neutral."
+        ],
+        "pitfalls": [
+          "The essence is H⁺ + OH⁻ → H₂O; not every reaction producing a salt and water is a neutralization reaction."
+        ],
+        "examples": [
+          "Adding dilute hydrochloric acid dropwise to sodium hydroxide solution with phenolphthalein, the red color just disappears when the two react exactly."
+        ],
+        "references": ["PEP Grade 9 Chemistry, Volume 2, 'Acids and Bases'."]
+      }
+    },
+    "variables": [
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-0005",
+    "name": "碳的燃烧反应",
+    "nameEn": "Combustion of Carbon",
+    "aliases": ["碳的燃烧反应", "Combustion of Carbon"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C + O2 -> CO2}",
+    "displayMode": "inline",
+    "description": "碳的燃烧反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "碳（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需要点燃并保证氧气（或空气）充足；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol C（约 12 g）理论上可生成 1 mol CO₂（约 44 g）。"],
+    "pitfalls": [
+      "碳充分燃烧生成 CO₂、氧气不足生成 CO；注意条件（点燃）与配平，不要把两种产物混在同一方程式。"
+    ]
+  },
+  {
+    "id": "chemistry-0006",
+    "name": "硫的燃烧反应",
+    "nameEn": "Combustion of Sulfur",
+    "aliases": ["硫的燃烧反应", "Combustion of Sulfur"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{S + O2 -> SO2}",
+    "displayMode": "inline",
+    "description": "硫的燃烧反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "硫（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "SO2",
+        "meaning": "二氧化硫（生成物）"
+      }
+    ],
+    "conditions": ["需要点燃并保证氧气（或空气）充足；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol S（约 32.1 g）理论上可生成 1 mol SO₂（约 64.1 g）。"],
+    "pitfalls": ["硫在氧气中燃烧生成 SO₂ 而非 SO₃，条件为点燃；注意不要与 SO₂ 催化氧化混淆。"]
+  },
+  {
+    "id": "chemistry-0007",
+    "name": "铁的燃烧反应",
+    "nameEn": "Combustion of Iron",
+    "aliases": ["铁的燃烧反应", "Combustion of Iron"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{3Fe + 2O2 -> Fe3O4}",
+    "displayMode": "inline",
+    "description": "铁的燃烧反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe",
+        "meaning": "铁（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "Fe3O4",
+        "meaning": "四氧化三铁（生成物）"
+      }
+    ],
+    "conditions": ["需要点燃并保证氧气（或空气）充足；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，3 mol Fe（约 167.5 g）理论上可生成 1 mol Fe₃O₄（约 231.5 g）。"],
+    "pitfalls": ["铁在氧气中燃烧生成 Fe₃O₄ 而不是 Fe₂O₃，条件为点燃；注意 Fe₃O₄ 的系数配平。"]
+  },
+  {
+    "id": "chemistry-0008",
+    "name": "镁的燃烧反应",
+    "nameEn": "Combustion of Magnesium",
+    "aliases": ["镁的燃烧反应", "Combustion of Magnesium"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2Mg + O2 -> 2MgO}",
+    "displayMode": "inline",
+    "description": "镁的燃烧反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Mg",
+        "meaning": "镁（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "MgO",
+        "meaning": "氧化镁（生成物）"
+      }
+    ],
+    "conditions": ["需要点燃并保证氧气（或空气）充足；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol Mg（约 48.6 g）理论上可生成 2 mol MgO（约 80.6 g）。"],
+    "pitfalls": ["镁在空气中燃烧主要生成 MgO，条件为点燃；注意 2Mg + O₂ → 2MgO 的配平，不要漏写条件。"]
+  },
+  {
+    "id": "chemistry-0009",
+    "name": "锌与稀硫酸反应",
+    "nameEn": "Zinc with Dilute Sulfuric Acid",
+    "aliases": ["锌与稀硫酸反应", "Zinc with Dilute Sulfuric Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Zn + H2SO4 -> ZnSO4 + H2 ^}",
+    "displayMode": "inline",
+    "description": "锌与稀硫酸反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Zn",
+        "meaning": "锌（反应物）"
+      },
+      {
+        "symbol": "H2SO4",
+        "meaning": "硫酸（反应物）"
+      },
+      {
+        "symbol": "ZnSO4",
+        "meaning": "硫酸锌（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol Zn（约 65.4 g）理论上可生成 1 mol ZnSO₄（约 161.4 g）。"],
+    "pitfalls": ["锌与稀硫酸发生置换反应生成 ZnSO₄ 和 H₂，不是复分解；注意 Zn 显 +2 价和 H₂ 气体符号。"]
+  },
+  {
+    "id": "chemistry-0010",
+    "name": "碳酸钙高温分解",
+    "nameEn": "Thermal Decomposition of Calcium Carbonate",
+    "aliases": ["碳酸钙高温分解", "Thermal Decomposition of Calcium Carbonate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CaCO3 ->[\\Delta] CaO + CO2 ^}",
+    "displayMode": "inline",
+    "description": "碳酸钙高温分解是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CaCO3",
+        "meaning": "碳酸钙（反应物）"
+      },
+      {
+        "symbol": "CaO",
+        "meaning": "氧化钙（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需高温煅烧；生成氧化钙和二氧化碳。"],
+    "examples": ["按反应方程式的计量关系，1 mol CaCO₃（约 100.1 g）理论上可生成 1 mol CaO（约 56.1 g）。"],
+    "pitfalls": ["碳酸钙高温分解生成 CaO 和 CO₂，条件是高温不是加热；注意气体符号与配平。"]
+  },
+  {
+    "id": "chemistry-0011",
+    "name": "过氧化氢分解",
+    "nameEn": "Decomposition of Hydrogen Peroxide",
+    "aliases": ["过氧化氢分解", "Decomposition of Hydrogen Peroxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2H2O2 ->[\\mathrm{MnO2}] 2H2O + O2 ^}",
+    "displayMode": "inline",
+    "description": "过氧化氢分解是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H2O2",
+        "meaning": "过氧化氢（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（生成物）"
+      }
+    ],
+    "conditions": ["以二氧化锰为催化剂，常温下即可分解放出氧气。"],
+    "examples": ["按反应方程式的计量关系，2 mol H₂O₂（约 68 g）理论上可生成 2 mol H₂O（约 36 g）。"],
+    "pitfalls": ["H₂O₂ 分解可用 MnO₂ 作催化剂生成 H₂O 和 O₂，MnO₂ 写在条件上而非反应物；注意 2H₂O₂ 的系数。"]
+  },
+  {
+    "id": "chemistry-0012",
+    "name": "高锰酸钾分解",
+    "nameEn": "Decomposition of Potassium Permanganate",
+    "aliases": ["高锰酸钾分解", "Decomposition of Potassium Permanganate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2KMnO4 ->[\\Delta] K2MnO4 + MnO2 + O2 ^}",
+    "displayMode": "inline",
+    "description": "高锰酸钾分解是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KMnO4",
+        "meaning": "高锰酸钾（反应物）"
+      },
+      {
+        "symbol": "K2MnO4",
+        "meaning": "锰酸钾（生成物）"
+      },
+      {
+        "symbol": "MnO2",
+        "meaning": "二氧化锰（生成物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（生成物）"
+      }
+    ],
+    "conditions": ["需加热；生成锰酸钾、二氧化锰和氧气。"],
+    "examples": [
+      "按反应方程式的计量关系，2 mol KMnO₄（约 316.1 g）理论上可生成 1 mol K₂MnO₄（约 197.1 g）。"
+    ],
+    "pitfalls": ["KMnO₄ 受热分解生成 K₂MnO₄、MnO₂ 和 O₂，Mn 的价态部分降低；注意 2KMnO₄ 配平与加热条件。"]
+  },
+  {
+    "id": "chemistry-0013",
+    "name": "氯酸钾分解",
+    "nameEn": "Decomposition of Potassium Chlorate",
+    "aliases": ["氯酸钾分解", "Decomposition of Potassium Chlorate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2KClO3 ->[\\mathrm{MnO2}][\\Delta] 2KCl + 3O2 ^}",
+    "displayMode": "inline",
+    "description": "氯酸钾分解是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "KClO3",
+        "meaning": "氯酸钾（反应物）"
+      },
+      {
+        "symbol": "KCl",
+        "meaning": "氯化钾（生成物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（生成物）"
+      }
+    ],
+    "conditions": ["以二氧化锰为催化剂并加热；生成氯化钾和氧气。"],
+    "examples": ["按反应方程式的计量关系，2 mol KClO₃（约 245.1 g）理论上可生成 2 mol KCl（约 149.1 g）。"],
+    "pitfalls": ["KClO₃ 在 MnO₂ 催化、加热下分解生成 KCl 和 O₂，MnO₂ 是催化剂不是反应物；注意 2KClO₃ 配平。"]
+  },
+  {
+    "id": "chemistry-0014",
+    "name": "二氧化碳与石灰水反应",
+    "nameEn": "Carbon Dioxide with Limewater",
+    "aliases": ["二氧化碳与石灰水反应", "Carbon Dioxide with Limewater"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CO2 + Ca(OH)2 -> CaCO3 v + H2O}",
+    "displayMode": "inline",
+    "description": "二氧化碳与石灰水反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（反应物）"
+      },
+      {
+        "symbol": "Ca(OH)2",
+        "meaning": "氢氧化钙（反应物）"
+      },
+      {
+        "symbol": "CaCO3",
+        "meaning": "碳酸钙（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol CO₂（约 44 g）理论上可生成 1 mol CaCO₃（约 100.1 g）。"],
+    "pitfalls": ["CO₂ 使澄清石灰水变浑浊生成 CaCO₃ 沉淀和水；CO₂ 过量时沉淀会溶解成 Ca(HCO₃)₂，注意用量。"]
+  },
+  {
+    "id": "chemistry-0015",
+    "name": "铁与硫酸铜反应",
+    "nameEn": "Iron with Copper Sulfate",
+    "aliases": ["铁与硫酸铜反应", "Iron with Copper Sulfate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Fe + CuSO4 -> FeSO4 + Cu}",
+    "displayMode": "inline",
+    "description": "铁与硫酸铜反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe",
+        "meaning": "铁（反应物）"
+      },
+      {
+        "symbol": "CuSO4",
+        "meaning": "硫酸铜（反应物）"
+      },
+      {
+        "symbol": "FeSO4",
+        "meaning": "硫酸亚铁（生成物）"
+      },
+      {
+        "symbol": "Cu",
+        "meaning": "铜（生成物）"
+      }
+    ],
+    "conditions": ["常温下铁置换硫酸铜中的铜；铁表面析出红色铜。"],
+    "examples": ["按反应方程式的计量关系，1 mol Fe（约 55.8 g）理论上可生成 1 mol FeSO₄（约 151.9 g）。"],
+    "pitfalls": ["Fe 置换 CuSO₄ 生成 FeSO₄（Fe 显 +2 价）和 Cu，不是 Fe₂(SO₄)₃；注意离子方程式中 Fe 不拆。"]
+  },
+  {
+    "id": "chemistry-0016",
+    "name": "一氧化碳还原氧化铁",
+    "nameEn": "Reduction of Iron Oxide by Carbon Monoxide",
+    "aliases": ["一氧化碳还原氧化铁", "Reduction of Iron Oxide by Carbon Monoxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Fe2O3 + 3CO ->[\\Delta] 2Fe + 3CO2}",
+    "displayMode": "inline",
+    "description": "一氧化碳还原氧化铁是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe2O3",
+        "meaning": "氧化铁（反应物）"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "一氧化碳（反应物）"
+      },
+      {
+        "symbol": "Fe",
+        "meaning": "铁（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需高温；尾气需处理，防止未反应 CO 污染空气。"],
+    "examples": ["按反应方程式的计量关系，1 mol Fe₂O₃（约 159.7 g）理论上可生成 2 mol Fe（约 111.7 g）。"],
+    "pitfalls": ["CO 还原 Fe₂O₃ 生成 Fe 和 CO₂，条件为高温；注意 CO 得氧被氧化，尾气需处理，配平系数为 3CO。"]
+  },
+  {
+    "id": "chemistry-0017",
+    "name": "生石灰与水反应",
+    "nameEn": "Calcium Oxide with Water",
+    "aliases": ["生石灰与水反应", "Calcium Oxide with Water"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CaO + H2O -> Ca(OH)2}",
+    "displayMode": "inline",
+    "description": "生石灰与水反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CaO",
+        "meaning": "氧化钙（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "Ca(OH)2",
+        "meaning": "氢氧化钙（生成物）"
+      }
+    ],
+    "conditions": ["常温下剧烈反应并放出大量热；生成氢氧化钙。"],
+    "examples": ["按反应方程式的计量关系，1 mol CaO（约 56.1 g）理论上可生成 1 mol Ca(OH)₂（约 74.1 g）。"],
+    "pitfalls": ["CaO 与水反应生成 Ca(OH)₂ 并放热，是化合反应；注意不要写成 CaCO₃ 或漏写放热现象。"]
+  },
+  {
+    "id": "chemistry-0018",
+    "name": "氢氧化钠与硫酸铜反应",
+    "nameEn": "Sodium Hydroxide with Copper Sulfate",
+    "aliases": ["氢氧化钠与硫酸铜反应", "Sodium Hydroxide with Copper Sulfate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2NaOH + CuSO4 -> Cu(OH)2 v + Na2SO4}",
+    "displayMode": "inline",
+    "description": "氢氧化钠与硫酸铜反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "CuSO4",
+        "meaning": "硫酸铜（反应物）"
+      },
+      {
+        "symbol": "Cu(OH)2",
+        "meaning": "氢氧化铜（生成物）"
+      },
+      {
+        "symbol": "Na2SO4",
+        "meaning": "硫酸钠（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol NaOH（约 80 g）理论上可生成 1 mol Cu(OH)₂（约 97.6 g）。"],
+    "pitfalls": [
+      "生成 Cu(OH)₂ 蓝色沉淀和 Na₂SO₄；注意 Cu(OH)₂ 的化学式与沉淀符号，NaOH 与 CuSO₄ 计量比为 2:1。"
+    ]
+  },
+  {
+    "id": "chemistry-0019",
+    "name": "碳酸钠与盐酸反应",
+    "nameEn": "Sodium Carbonate with Hydrochloric Acid",
+    "aliases": ["碳酸钠与盐酸反应", "Sodium Carbonate with Hydrochloric Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Na2CO3 + 2HCl -> 2NaCl + H2O + CO2 ^}",
+    "displayMode": "inline",
+    "description": "碳酸钠与盐酸反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na2CO3",
+        "meaning": "碳酸钠（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol Na₂CO₃（约 106 g）理论上可生成 2 mol NaCl（约 116.9 g）。"],
+    "pitfalls": [
+      "Na₂CO₃ 与盐酸生成 NaCl、H₂O 和 CO₂；注意 Na₂CO₃ 含两个 Na，盐酸不足生成 NaHCO₃，CO₂ 气体符号不要漏。"
+    ]
+  },
+  {
+    "id": "chemistry-0020",
+    "name": "氯化钡与硫酸钠反应",
+    "nameEn": "Barium Chloride with Sodium Sulfate",
+    "aliases": ["氯化钡与硫酸钠反应", "Barium Chloride with Sodium Sulfate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{BaCl2 + Na2SO4 -> BaSO4 v + 2NaCl}",
+    "displayMode": "inline",
+    "description": "氯化钡与硫酸钠反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "BaCl2",
+        "meaning": "氯化钡（反应物）"
+      },
+      {
+        "symbol": "Na2SO4",
+        "meaning": "硫酸钠（反应物）"
+      },
+      {
+        "symbol": "BaSO4",
+        "meaning": "硫酸钡（生成物）"
+      },
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol BaCl₂（约 208.2 g）理论上可生成 1 mol BaSO₄（约 233.4 g）。"],
+    "pitfalls": ["生成 BaSO₄ 白色沉淀和 NaCl；注意 BaSO₄ 不溶于酸，离子方程式只保留 Ba²⁺ 与 SO₄²⁻。"]
+  },
+  {
+    "id": "chemistry-0021",
+    "name": "氨的催化氧化",
+    "nameEn": "Catalytic Oxidation of Ammonia",
+    "aliases": ["氨的催化氧化", "Catalytic Oxidation of Ammonia"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{4NH3 + 5O2 ->[\\mathrm{cat.}][\\Delta] 4NO + 6H2O}",
+    "displayMode": "inline",
+    "description": "氨的催化氧化是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH3",
+        "meaning": "氨（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "NO",
+        "meaning": "一氧化氮（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["需铂等催化剂并加热，氨被氧气氧化为一氧化氮和水。"],
+    "examples": ["按反应方程式的计量关系，4 mol NH₃（约 68.1 g）理论上可生成 4 mol NO（约 120 g）。"],
+    "pitfalls": ["NH₃ 催化氧化生成 NO 和 H₂O（不是 NO₂），条件为催化剂、加热；注意 4NH₃ + 5O₂ 配平。"]
+  },
+  {
+    "id": "chemistry-0022",
+    "name": "铝热反应",
+    "nameEn": "Thermite Reaction",
+    "aliases": ["铝热反应", "Thermite Reaction"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{2Al + Fe2O3 ->[\\Delta] Al2O3 + 2Fe}",
+    "displayMode": "inline",
+    "description": "铝热反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al",
+        "meaning": "铝（反应物）"
+      },
+      {
+        "symbol": "Fe2O3",
+        "meaning": "氧化铁（反应物）"
+      },
+      {
+        "symbol": "Al2O3",
+        "meaning": "氧化铝（生成物）"
+      },
+      {
+        "symbol": "Fe",
+        "meaning": "铁（生成物）"
+      }
+    ],
+    "conditions": ["需点燃镁条引燃，铝与氧化铁在高温下剧烈反应并放出大量热。"],
+    "examples": ["按反应方程式的计量关系，2 mol Al（约 54 g）理论上可生成 1 mol Al₂O₃（约 102 g）。"],
+    "pitfalls": [
+      "Al 与金属氧化物（如 Fe₂O₃）在高温下置换出金属并生成 Al₂O₃，Al 显 +3 价；注意是放热反应但需引燃，配平 Al 与 O 的系数。"
+    ]
+  },
+  {
+    "id": "chemistry-0023",
+    "name": "酯化反应",
+    "nameEn": "Esterification",
+    "aliases": ["酯化反应", "Esterification"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CH3COOH + C2H5OH <=>[\\mathrm{H2SO4}][\\Delta] CH3COOC2H5 + H2O}",
+    "displayMode": "inline",
+    "description": "酯化反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸（反应物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（反应物）"
+      },
+      {
+        "symbol": "CH3COOC2H5",
+        "meaning": "乙酸乙酯（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["浓硫酸作催化剂和吸水剂，需加热；反应可逆，生成的乙酸乙酯需及时分离以提高产率。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₃COOH（约 60.1 g）理论上可生成 1 mol CH₃COOC₂H₅（约 88.1 g）。"
+    ],
+    "pitfalls": [
+      "羧酸与醇在浓硫酸、加热下可逆生成酯和水，酸脱羟基醇脱氢；注意可逆符号、浓硫酸催化和吸水作用，不要漏写 H₂O。"
+    ]
+  },
+  {
+    "id": "chemistry-0024",
+    "name": "苯的硝化反应",
+    "nameEn": "Nitration of Benzene",
+    "aliases": ["苯的硝化反应", "Nitration of Benzene"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{C6H6 + HNO3 ->[\\mathrm{H2SO4}][\\Delta] C6H5NO2 + H2O}",
+    "displayMode": "inline",
+    "description": "苯的硝化反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H6",
+        "meaning": "苯（反应物）"
+      },
+      {
+        "symbol": "HNO3",
+        "meaning": "硝酸（反应物）"
+      },
+      {
+        "symbol": "C6H5NO2",
+        "meaning": "硝基苯（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["浓硫酸作催化剂和吸水剂，水浴加热（约 50～60 ℃）；硝基取代苯环上的氢。"],
+    "examples": ["按反应方程式的计量关系，1 mol C₆H₆（约 78.1 g）理论上可生成 1 mol C₆H₅NO₂（约 123.1 g）。"],
+    "pitfalls": [
+      "苯与浓硝酸在浓硫酸催化、加热下取代生成硝基苯和水；注意温度控制、硝基 —NO₂ 写法，不要把硝基苯误写成苯胺。"
+    ]
+  },
+  {
+    "id": "chemistry-0025",
+    "name": "乙烯加聚反应",
+    "nameEn": "Polymerization of Ethylene",
+    "aliases": ["乙烯加聚反应", "Polymerization of Ethylene"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{n CH2=CH2 ->[-CH2-CH2-]_n}",
+    "displayMode": "inline",
+    "description": "乙烯加聚反应是反应方程式中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH2=CH2",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "[-CH2-CH2-]_n",
+        "meaning": "聚乙烯（生成物）"
+      }
+    ],
+    "conditions": ["需引发剂或催化剂；n 表示聚合度，生成高分子聚乙烯。"],
+    "examples": [
+      "n 个乙烯分子 CH₂=CH₂ 发生加聚反应，生成聚乙烯 —[CH₂—CH₂]ₙ—；重复单元 —CH₂—CH₂— 的摩尔质量为 28 g/mol，聚合物摩尔质量为 28n g/mol。"
+    ],
+    "pitfalls": ["乙烯加聚生成聚乙烯时双键打开，重复单元为 —CH₂—CH₂—；聚合物摩尔质量应为 28n g/mol。"]
+  },
+  {
+    "id": "chemistry-0256",
+    "name": "红磷燃烧",
+    "nameEn": "Combustion of Red Phosphorus",
+    "aliases": ["红磷燃烧", "Combustion of Red Phosphorus", "磷燃烧反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{4P + 5O2 ->[\\Delta] 2P2O5}",
+    "displayMode": "block",
+    "description": "红磷在氧气中燃烧生成五氧化二磷，产生大量白烟。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "磷（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "P2O5",
+        "meaning": "五氧化二磷（生成物）"
+      }
+    ],
+    "conditions": [
+      "需要点燃并保证氧气（或空气）充足；需加热；反应遵守质量守恒定律，实际反应需满足相应条件。"
+    ],
+    "examples": ["按反应方程式的计量关系，4 mol P（约 123.9 g）理论上可生成 2 mol P₂O₅（约 283.9 g）。"],
+    "pitfalls": ["红磷燃烧生成 P₂O₅（白烟），条件为点燃；注意磷单质写 P 或 P₄ 时系数对应，产物不是 P₂O₃。"]
+  },
+  {
+    "id": "chemistry-0257",
+    "name": "铝与氧气反应",
+    "nameEn": "Aluminum Reacting with Oxygen",
+    "aliases": ["铝与氧气反应", "Aluminum Reacting with Oxygen", "铝的氧化"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{4Al + 3O2 -> 2Al2O3}",
+    "displayMode": "block",
+    "description": "铝在常温下表面即生成致密氧化膜，点燃时剧烈燃烧生成氧化铝。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al",
+        "meaning": "铝（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "Al2O3",
+        "meaning": "氧化铝（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，4 mol Al（约 107.9 g）理论上可生成 2 mol Al₂O₃（约 203.9 g）。"],
+    "pitfalls": [
+      "铝常温即在表面生成致密 Al₂O₃ 氧化膜，点燃生成 Al₂O₃；注意常温氧化与点燃条件及 4Al + 3O₂ 配平。"
+    ]
+  },
+  {
+    "id": "chemistry-0258",
+    "name": "铜与氧气反应",
+    "nameEn": "Copper Reacting with Oxygen",
+    "aliases": ["铜与氧气反应", "Copper Reacting with Oxygen", "铜的氧化"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2Cu + O2 ->[\\Delta] 2CuO}",
+    "displayMode": "block",
+    "description": "铜在加热条件下与氧气反应生成黑色氧化铜。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Cu",
+        "meaning": "铜（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CuO",
+        "meaning": "氧化铜（生成物）"
+      }
+    ],
+    "conditions": ["需加热；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol Cu（约 127.1 g）理论上可生成 2 mol CuO（约 159.1 g）。"],
+    "pitfalls": ["铜加热生成 CuO（黑色），铜绿是碱式碳酸铜不是 CuO；注意条件为加热和 2Cu + O₂ 配平。"]
+  },
+  {
+    "id": "chemistry-0259",
+    "name": "一氧化碳燃烧",
+    "nameEn": "Combustion of Carbon Monoxide",
+    "aliases": ["一氧化碳燃烧", "Combustion of Carbon Monoxide", "CO燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2CO + O2 ->[\\Delta] 2CO2}",
+    "displayMode": "block",
+    "description": "一氧化碳在氧气中燃烧发出蓝色火焰，生成二氧化碳。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CO",
+        "meaning": "一氧化碳（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": [
+      "需要点燃并保证氧气（或空气）充足；需加热；反应遵守质量守恒定律，实际反应需满足相应条件。"
+    ],
+    "examples": ["按反应方程式的计量关系，2 mol CO（约 56 g）理论上可生成 2 mol CO₂（约 88 g）。"],
+    "pitfalls": ["CO 燃烧生成 CO₂，火焰呈蓝色，条件为点燃；注意 2CO + O₂ 配平及 CO 有毒性。"]
+  },
+  {
+    "id": "chemistry-0260",
+    "name": "钠与水反应",
+    "nameEn": "Sodium Reacting with Water",
+    "aliases": ["钠与水反应", "Sodium Reacting with Water", "钠和水反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2Na + 2H2O -> 2NaOH + H2 ^}",
+    "displayMode": "block",
+    "description": "钠与水剧烈反应生成氢氧化钠和氢气，放出的热使钠熔成小球。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Na",
+        "meaning": "钠（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "conditions": ["常温下反应剧烈；钠浮在水面、熔成小球、四处游动并发出响声。"],
+    "examples": ["按反应方程式的计量关系，2 mol Na（约 46 g）理论上可生成 2 mol NaOH（约 80 g）。"],
+    "pitfalls": [
+      "Na 与水剧烈反应生成 NaOH 和 H₂，不是置换出 Na 的氧化物；注意 2Na + 2H₂O 配平和 Na 浮熔游响红现象。"
+    ]
+  },
+  {
+    "id": "chemistry-0261",
+    "name": "铁与稀盐酸反应",
+    "nameEn": "Iron with Dilute Hydrochloric Acid",
+    "aliases": ["铁与稀盐酸反应", "Iron with Dilute Hydrochloric Acid", "铁与盐酸反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Fe + 2HCl -> FeCl2 + H2 ^}",
+    "displayMode": "block",
+    "description": "铁与稀盐酸反应生成氯化亚铁和氢气，溶液变为浅绿色。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["稀盐酸，铁过量时生成 Fe²⁺。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe",
+        "meaning": "铁（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "FeCl2",
+        "meaning": "氯化亚铁（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol Fe（约 55.8 g）理论上可生成 1 mol FeCl₂（约 126.7 g）。"],
+    "pitfalls": ["Fe 与稀盐酸生成 FeCl₂ 和 H₂（Fe 显 +2 价，不是 FeCl₃）；注意离子方程式 Fe + 2H⁺ 配平。"]
+  },
+  {
+    "id": "chemistry-0262",
+    "name": "镁与稀盐酸反应",
+    "nameEn": "Magnesium with Dilute Hydrochloric Acid",
+    "aliases": ["镁与稀盐酸反应", "Magnesium with Dilute Hydrochloric Acid", "镁与盐酸反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Mg + 2HCl -> MgCl2 + H2 ^}",
+    "displayMode": "block",
+    "description": "镁与稀盐酸反应生成氯化镁和氢气。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Mg",
+        "meaning": "镁（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "MgCl2",
+        "meaning": "氯化镁（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol Mg（约 24.3 g）理论上可生成 1 mol MgCl₂（约 95.2 g）。"],
+    "pitfalls": ["Mg 与稀盐酸生成 MgCl₂ 和 H₂，Mg 显 +2 价；注意 Mg + 2HCl 配平和气体符号。"]
+  },
+  {
+    "id": "chemistry-0263",
+    "name": "铝与氢氧化钠溶液反应",
+    "nameEn": "Aluminum with Sodium Hydroxide Solution",
+    "aliases": ["铝与氢氧化钠溶液反应", "Aluminum with Sodium Hydroxide Solution", "铝与强碱反应"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{2Al + 2NaOH + 2H2O -> 2NaAlO2 + 3H2 ^}",
+    "displayMode": "block",
+    "description": "铝既能与酸反应也能与强碱溶液反应，生成偏铝酸钠和氢气。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Al",
+        "meaning": "铝（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "NaAlO2",
+        "meaning": "偏铝酸钠（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "conditions": ["需氢氧化钠溶液；铝既表现金属性又表现非金属性，生成偏铝酸钠和氢气。"],
+    "examples": ["按反应方程式的计量关系，2 mol Al（约 54 g）理论上可生成 2 mol NaAlO₂（约 163.9 g）。"],
+    "pitfalls": [
+      "Al 与 NaOH 溶液反应生成 NaAlO₂（或 Na[Al(OH)₄]）和 H₂，不是复分解；注意水参与反应及 2Al + 2NaOH + 6H₂O 系数。"
+    ]
+  },
+  {
+    "id": "chemistry-0264",
+    "name": "氢氧化钠吸收少量二氧化碳",
+    "nameEn": "Sodium Hydroxide Absorbing Carbon Dioxide",
+    "aliases": ["氢氧化钠吸收少量二氧化碳", "Sodium Hydroxide Absorbing Carbon Dioxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2NaOH + CO2 -> Na2CO3 + H2O}",
+    "displayMode": "block",
+    "description": "二氧化碳少量时与氢氧化钠反应生成碳酸钠和水。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["CO₂ 少量或恰好完全反应。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（反应物）"
+      },
+      {
+        "symbol": "Na2CO3",
+        "meaning": "碳酸钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，2 mol NaOH（约 80 g）理论上可生成 1 mol Na₂CO₃（约 106 g）。"],
+    "pitfalls": ["NaOH 少量吸收 CO₂ 生成 Na₂CO₃ 和水；注意 CO₂ 与 NaOH 计量比 1:2，不要写成 NaHCO₃。"]
+  },
+  {
+    "id": "chemistry-0265",
+    "name": "氢氧化钠吸收过量二氧化碳",
+    "nameEn": "Sodium Hydroxide Absorbing Excess Carbon Dioxide",
+    "aliases": ["氢氧化钠吸收过量二氧化碳", "Sodium Hydroxide Absorbing Excess Carbon Dioxide"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{NaOH + CO2 -> NaHCO3}",
+    "displayMode": "block",
+    "description": "二氧化碳过量时与氢氧化钠反应生成碳酸氢钠。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["CO₂ 过量。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（反应物）"
+      },
+      {
+        "symbol": "NaHCO3",
+        "meaning": "碳酸氢钠（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol NaOH（约 40 g）理论上可生成 1 mol NaHCO₃（约 84 g）。"],
+    "pitfalls": ["CO₂ 过量时生成 NaHCO₃；注意先成 Na₂CO₃ 再转化为 NaHCO₃，产物与用量有关。"]
+  },
+  {
+    "id": "chemistry-0266",
+    "name": "碳酸氢钠受热分解",
+    "nameEn": "Thermal Decomposition of Sodium Bicarbonate",
+    "aliases": ["碳酸氢钠受热分解", "Thermal Decomposition of Sodium Bicarbonate", "小苏打受热分解"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2NaHCO3 ->[\\Delta] Na2CO3 + H2O + CO2 ^}",
+    "displayMode": "block",
+    "description": "碳酸氢钠受热分解生成碳酸钠、水和二氧化碳，是发酵粉与灭火器的原理之一。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NaHCO3",
+        "meaning": "碳酸氢钠（反应物）"
+      },
+      {
+        "symbol": "Na2CO3",
+        "meaning": "碳酸钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需加热；生成碳酸钠、水和二氧化碳。"],
+    "examples": ["按反应方程式的计量关系，2 mol NaHCO₃（约 168 g）理论上可生成 1 mol Na₂CO₃（约 106 g）。"],
+    "pitfalls": ["NaHCO₃ 受热分解生成 Na₂CO₃、H₂O 和 CO₂，条件为加热；注意 2NaHCO₃ 配平和 Na₂CO₃ 不是 NaOH。"]
+  },
+  {
+    "id": "chemistry-0267",
+    "name": "碳酸钙与稀盐酸反应",
+    "nameEn": "Calcium Carbonate with Dilute Hydrochloric Acid",
+    "aliases": ["碳酸钙与稀盐酸反应", "Calcium Carbonate with Dilute Hydrochloric Acid", "实验室制二氧化碳"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CaCO3 + 2HCl -> CaCl2 + H2O + CO2 ^}",
+    "displayMode": "block",
+    "description": "碳酸钙与稀盐酸反应生成氯化钙、水和二氧化碳，常用于实验室制取二氧化碳。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CaCO3",
+        "meaning": "碳酸钙（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "CaCl2",
+        "meaning": "氯化钙（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol CaCO₃（约 100.1 g）理论上可生成 1 mol CaCl₂（约 111 g）。"],
+    "pitfalls": ["CaCO₃ 与稀盐酸生成 CaCl₂、H₂O 和 CO₂；注意 CaCO₃ 难溶保留化学式，气体符号不要漏。"]
+  },
+  {
+    "id": "chemistry-0268",
+    "name": "氯化铁与氢氧化钠反应",
+    "nameEn": "Iron(III) Chloride with Sodium Hydroxide",
+    "aliases": ["氯化铁与氢氧化钠反应", "Iron(III) Chloride with Sodium Hydroxide", "氢氧化铁沉淀"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{FeCl3 + 3NaOH -> Fe(OH)3 v + 3NaCl}",
+    "displayMode": "block",
+    "description": "氯化铁溶液与氢氧化钠溶液反应生成红褐色氢氧化铁沉淀。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeCl3",
+        "meaning": "氯化铁（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "Fe(OH)3",
+        "meaning": "氢氧化铁（生成物）"
+      },
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol FeCl₃（约 162.2 g）理论上可生成 1 mol Fe(OH)₃（约 106.9 g）。"
+    ],
+    "pitfalls": [
+      "FeCl₃ 与 NaOH 生成 Fe(OH)₃ 红褐色沉淀和 NaCl，Fe 显 +3 价；注意不是 Fe(OH)₂ 或 Fe(OH)₃ 胶体，配平 3NaOH。"
+    ]
+  },
+  {
+    "id": "chemistry-0269",
+    "name": "氢氧化亚铁被氧化",
+    "nameEn": "Oxidation of Iron(II) Hydroxide",
+    "aliases": ["氢氧化亚铁被氧化", "Oxidation of Iron(II) Hydroxide", "氢氧化亚铁氧化"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{4Fe(OH)2 + O2 + 2H2O -> 4Fe(OH)3}",
+    "displayMode": "block",
+    "description": "白色氢氧化亚铁在空气中迅速被氧气氧化，颜色由白变灰绿最终变为红褐色。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe(OH)2",
+        "meaning": "氢氧化亚铁（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "Fe(OH)3",
+        "meaning": "氢氧化铁（生成物）"
+      }
+    ],
+    "conditions": ["在空气中氢氧化亚铁迅速被氧气氧化，白色沉淀迅速变为灰绿色，最终变为红褐色。"],
+    "examples": [
+      "按反应方程式的计量关系，4 mol Fe(OH)₂（约 359.4 g）理论上可生成 4 mol Fe(OH)₃（约 427.5 g）。"
+    ],
+    "pitfalls": [
+      "Fe(OH)₂ 白色沉淀被氧气氧化为 Fe(OH)₃ 红褐色，Fe 由 +2 升到 +3；注意 4Fe(OH)₂ + O₂ + 2H₂O → 4Fe(OH)₃ 配平与现象。"
+    ]
+  },
+  {
+    "id": "chemistry-0270",
+    "name": "二氧化硫与水反应",
+    "nameEn": "Sulfur Dioxide with Water",
+    "aliases": ["二氧化硫与水反应", "Sulfur Dioxide with Water", "亚硫酸生成"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{SO2 + H2O <=> H2SO3}",
+    "displayMode": "block",
+    "description": "二氧化硫溶于水生成弱酸亚硫酸，反应可逆。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "SO2",
+        "meaning": "二氧化硫（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "H2SO3",
+        "meaning": "亚硫酸（生成物）"
+      }
+    ],
+    "conditions": ["属于可逆反应；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol SO₂（约 64.1 g）理论上可生成 1 mol H₂SO₃（约 82.1 g）。"],
+    "pitfalls": ["SO₂ 与水可逆生成 H₂SO₃（弱酸），不是 H₂SO₄；注意可逆符号和亚硫酸的“亚”。"]
+  },
+  {
+    "id": "chemistry-0271",
+    "name": "三氧化硫与水反应",
+    "nameEn": "Sulfur Trioxide with Water",
+    "aliases": ["三氧化硫与水反应", "Sulfur Trioxide with Water", "硫酸生成反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{SO3 + H2O -> H2SO4}",
+    "displayMode": "block",
+    "description": "三氧化硫极易溶于水并剧烈反应生成硫酸。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "SO3",
+        "meaning": "三氧化硫（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "H2SO4",
+        "meaning": "硫酸（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol SO₃（约 80.1 g）理论上可生成 1 mol H₂SO₄（约 98.1 g）。"],
+    "pitfalls": ["SO₃ 与水生成 H₂SO₄ 并放热，不是 H₂SO₃；注意 SO₃ 中 S 为 +6 价。"]
+  },
+  {
+    "id": "chemistry-0272",
+    "name": "二氧化硫催化氧化",
+    "nameEn": "Catalytic Oxidation of Sulfur Dioxide",
+    "aliases": ["二氧化硫催化氧化", "Catalytic Oxidation of Sulfur Dioxide", "接触法制硫酸"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{2SO2 + O2 <=>[\\mathrm{cat.}][\\Delta] 2SO3}",
+    "displayMode": "block",
+    "description": "二氧化硫在催化剂和加热条件下被氧气氧化为三氧化硫，是工业制硫酸的关键一步。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "SO2",
+        "meaning": "二氧化硫（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "SO3",
+        "meaning": "三氧化硫（生成物）"
+      }
+    ],
+    "conditions": ["需催化剂、加热并加压；属于可逆反应。"],
+    "examples": ["按反应方程式的计量关系，2 mol SO₂（约 128.1 g）理论上可生成 2 mol SO₃（约 160.1 g）。"],
+    "pitfalls": [
+      "SO₂ 在催化剂、加热（V₂O₅，约 450 ℃）下可逆氧化为 SO₃；注意可逆符号、催化剂和配平 2SO₂ + O₂。"
+    ]
+  },
+  {
+    "id": "chemistry-0273",
+    "name": "合成氨反应",
+    "nameEn": "Haber-Bosch Ammonia Synthesis",
+    "aliases": ["合成氨反应", "Haber-Bosch Ammonia Synthesis", "哈伯法合成氨"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{N2 + 3H2 <=>[\\mathrm{cat.}][\\Delta] 2NH3}",
+    "displayMode": "block",
+    "description": "氮气与氢气在催化剂、高温高压条件下反应生成氨气，是可逆的放热反应。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["工业条件为高温、高压、铁触媒。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "N2",
+        "meaning": "氮气（反应物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（反应物）"
+      },
+      {
+        "symbol": "NH3",
+        "meaning": "氨（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol N₂（约 28 g）理论上可生成 2 mol NH₃（约 34.1 g）。"],
+    "pitfalls": ["N₂ + 3H₂ ⇌ 2NH₃ 是可逆放热反应，需高温高压和催化剂；注意可逆符号、系数 1:3:2 和条件。"]
+  },
+  {
+    "id": "chemistry-0274",
+    "name": "一氧化氮与氧气反应",
+    "nameEn": "Nitric Oxide Reacting with Oxygen",
+    "aliases": ["一氧化氮与氧气反应", "Nitric Oxide Reacting with Oxygen", "NO氧化"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2NO + O2 -> 2NO2}",
+    "displayMode": "block",
+    "description": "无色的一氧化氮遇氧气迅速氧化为红棕色二氧化氮。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NO",
+        "meaning": "一氧化氮（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "NO2",
+        "meaning": "二氧化氮（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol NO（约 60 g）理论上可生成 2 mol NO₂（约 92 g）。"],
+    "pitfalls": [
+      "NO 常温即与 O₂ 反应生成 NO₂（红棕色）：2NO + O₂ → 2NO₂；注意不是生成 N₂O₄ 或 NO 直接与水反应。"
+    ]
+  },
+  {
+    "id": "chemistry-0275",
+    "name": "二氧化氮与水反应",
+    "nameEn": "Nitrogen Dioxide with Water",
+    "aliases": ["二氧化氮与水反应", "Nitrogen Dioxide with Water", "NO2与水反应"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{3NO2 + H2O -> 2HNO3 + NO}",
+    "displayMode": "block",
+    "description": "二氧化氮溶于水发生歧化反应生成硝酸和一氧化氮。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NO2",
+        "meaning": "二氧化氮（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "HNO3",
+        "meaning": "硝酸（生成物）"
+      },
+      {
+        "symbol": "NO",
+        "meaning": "一氧化氮（生成物）"
+      }
+    ],
+    "conditions": ["常温下 NO₂ 与水反应生成硝酸和一氧化氮；工业制硝酸尾气需处理。"],
+    "examples": ["按反应方程式的计量关系，3 mol NO₂（约 138 g）理论上可生成 2 mol HNO₃（约 126 g）。"],
+    "pitfalls": ["NO₂ 与水反应生成 HNO₃ 和 NO（不是 O₂）：3NO₂ + H₂O → 2HNO₃ + NO；注意尾气 NO 需处理。"]
+  },
+  {
+    "id": "chemistry-0276",
+    "name": "氯化铁与铁反应",
+    "nameEn": "Iron(III) Chloride with Iron",
+    "aliases": ["氯化铁与铁反应", "Iron(III) Chloride with Iron", "三价铁转化为亚铁"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2FeCl3 + Fe -> 3FeCl2}",
+    "displayMode": "block",
+    "description": "铁粉可把氯化铁还原为氯化亚铁，溶液由棕黄色变为浅绿色。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "FeCl3",
+        "meaning": "氯化铁（反应物）"
+      },
+      {
+        "symbol": "Fe",
+        "meaning": "铁（反应物）"
+      },
+      {
+        "symbol": "FeCl2",
+        "meaning": "氯化亚铁（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol FeCl₃（约 324.4 g）理论上可生成 3 mol FeCl₂（约 380.2 g）。"],
+    "pitfalls": [
+      "Fe 与 FeCl₃ 反应生成 FeCl₂，Fe³⁺ 被还原为 Fe²⁺；注意 2FeCl₃ + Fe → 3FeCl₂，不要写成置换出 Fe。"
+    ]
+  },
+  {
+    "id": "chemistry-0277",
+    "name": "氯气与氢氧化钠反应",
+    "nameEn": "Chlorine with Sodium Hydroxide",
+    "aliases": ["氯气与氢氧化钠反应", "Chlorine with Sodium Hydroxide", "制漂白液"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{Cl2 + 2NaOH -> NaCl + NaClO + H2O}",
+    "displayMode": "block",
+    "description": "氯气与氢氧化钠溶液反应生成氯化钠、次氯酸钠和水，是制漂白液的原理。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Cl2",
+        "meaning": "氯气（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "NaCl",
+        "meaning": "氯化钠（生成物）"
+      },
+      {
+        "symbol": "NaClO",
+        "meaning": "次氯酸钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol Cl₂（约 70.9 g）理论上可生成 1 mol NaCl（约 58.4 g）。"],
+    "pitfalls": ["Cl₂ 与 NaOH 生成 NaCl、NaClO 和水，是歧化反应；注意 Cl 既升又降，离子方程式保留 Cl₂ 不拆。"]
+  },
+  {
+    "id": "chemistry-0278",
+    "name": "实验室制氯气",
+    "nameEn": "Laboratory Preparation of Chlorine",
+    "aliases": ["实验室制氯气", "Laboratory Preparation of Chlorine", "二氧化锰制氯气"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{MnO2 + 4HCl ->[\\Delta] MnCl2 + Cl2 ^ + 2H2O}",
+    "displayMode": "block",
+    "description": "二氧化锰与浓盐酸共热制取氯气，需用饱和食盐水除氯化氢、浓硫酸干燥。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["浓盐酸、加热条件。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "MnO2",
+        "meaning": "二氧化锰（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "MnCl2",
+        "meaning": "氯化锰（生成物）"
+      },
+      {
+        "symbol": "Cl2",
+        "meaning": "氯气（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol MnO₂（约 86.9 g）理论上可生成 1 mol MnCl₂（约 125.8 g）。"],
+    "pitfalls": [
+      "MnO₂ 与浓盐酸加热制 Cl₂，MnO₂ 是氧化剂；注意必须用浓盐酸并加热，4HCl 中只有 2HCl 被氧化，尾气用 NaOH 吸收。"
+    ]
+  },
+  {
+    "id": "chemistry-0279",
+    "name": "铁在氯气中燃烧",
+    "nameEn": "Iron Burning in Chlorine",
+    "aliases": ["铁在氯气中燃烧", "Iron Burning in Chlorine", "铁与氯气反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2Fe + 3Cl2 ->[\\Delta] 2FeCl3}",
+    "displayMode": "block",
+    "description": "铁在氯气中燃烧生成棕褐色烟状的氯化铁，无论铁是否过量都生成 Fe³⁺。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Fe",
+        "meaning": "铁（反应物）"
+      },
+      {
+        "symbol": "Cl2",
+        "meaning": "氯气（反应物）"
+      },
+      {
+        "symbol": "FeCl3",
+        "meaning": "氯化铁（生成物）"
+      }
+    ],
+    "conditions": ["需加热或点燃；铁在氯气中燃烧生成氯化铁（FeCl₃）。"],
+    "examples": ["按反应方程式的计量关系，2 mol Fe（约 111.7 g）理论上可生成 2 mol FeCl₃（约 324.4 g）。"],
+    "pitfalls": [
+      "Fe 在 Cl₂ 中燃烧生成 FeCl₃（Fe 显 +3 价），不是 FeCl₂；注意条件点燃、棕褐色烟和 2Fe + 3Cl₂ 配平。"
+    ]
+  },
+  {
+    "id": "chemistry-0280",
+    "name": "铜与浓硫酸反应",
+    "nameEn": "Copper with Concentrated Sulfuric Acid",
+    "aliases": ["铜与浓硫酸反应", "Copper with Concentrated Sulfuric Acid", "铜与浓硫酸"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{Cu + 2H2SO4 ->[\\Delta] CuSO4 + SO2 ^ + 2H2O}",
+    "displayMode": "block",
+    "description": "铜与浓硫酸共热发生氧化还原反应，生成硫酸铜、二氧化硫和水。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["浓硫酸、加热；稀硫酸不与铜反应。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Cu",
+        "meaning": "铜（反应物）"
+      },
+      {
+        "symbol": "H2SO4",
+        "meaning": "硫酸（反应物）"
+      },
+      {
+        "symbol": "CuSO4",
+        "meaning": "硫酸铜（生成物）"
+      },
+      {
+        "symbol": "SO2",
+        "meaning": "二氧化硫（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol Cu（约 63.5 g）理论上可生成 1 mol CuSO₄（约 159.6 g）。"],
+    "pitfalls": [
+      "Cu 与浓硫酸加热生成 CuSO₄、SO₂ 和 H₂O，不是置换出 H₂ 或复分解；注意浓硫酸表现强氧化性，2H₂SO₄ 中只有 1 分子被还原。"
+    ]
+  },
+  {
+    "id": "chemistry-0281",
+    "name": "铜与稀硝酸反应",
+    "nameEn": "Copper with Dilute Nitric Acid",
+    "aliases": ["铜与稀硝酸反应", "Copper with Dilute Nitric Acid", "铜与稀硝酸"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{3Cu + 8HNO3 -> 3Cu(NO3)2 + 2NO ^ + 4H2O}",
+    "displayMode": "block",
+    "description": "铜与稀硝酸反应生成硝酸铜、一氧化氮和水。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["稀硝酸；铜与浓硝酸反应生成 NO₂。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Cu",
+        "meaning": "铜（反应物）"
+      },
+      {
+        "symbol": "HNO3",
+        "meaning": "硝酸（反应物）"
+      },
+      {
+        "symbol": "Cu(NO3)2",
+        "meaning": "硝酸铜（生成物）"
+      },
+      {
+        "symbol": "NO",
+        "meaning": "一氧化氮（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，3 mol Cu（约 190.6 g）理论上可生成 3 mol Cu(NO₃)₂（约 562.7 g）。"],
+    "pitfalls": [
+      "Cu 与稀硝酸生成 Cu(NO₃)₂、NO 和 H₂O（不是 NO₂ 或 H₂）；注意 3Cu + 8HNO₃ 配平，稀硝酸表现氧化性。"
+    ]
+  },
+  {
+    "id": "chemistry-0282",
+    "name": "乙炔燃烧",
+    "nameEn": "Combustion of Acetylene",
+    "aliases": ["乙炔燃烧", "Combustion of Acetylene", "乙炔完全燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2C2H2 + 5O2 -> 4CO2 + 2H2O}",
+    "displayMode": "block",
+    "description": "乙炔在氧气中燃烧发出明亮火焰并放出大量热，氧炔焰可用于焊接和切割金属。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H2",
+        "meaning": "乙炔（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["需要点燃并保证氧气（或空气）充足；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，2 mol C₂H₂（约 52.1 g）理论上可生成 4 mol CO₂（约 176 g）。"],
+    "pitfalls": ["乙炔 C₂H₂ 燃烧：2C₂H₂ + 5O₂ → 4CO₂ + 2H₂O；注意氧炔焰温度高，氧气不足会生成 CO 和黑烟。"]
+  },
+  {
+    "id": "chemistry-0283",
+    "name": "乙烯与水加成",
+    "nameEn": "Hydration of Ethylene",
+    "aliases": ["乙烯与水加成", "Hydration of Ethylene", "乙烯水化制乙醇"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{CH2=CH2 + H2O ->[\\mathrm{cat.}][\\Delta] C2H5OH}",
+    "displayMode": "block",
+    "description": "乙烯在催化剂和加热加压条件下与水加成生成乙醇，是工业制乙醇的方法之一。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH2=CH2",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      }
+    ],
+    "conditions": ["需加热；需催化剂；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₂=CH₂（约 28.1 g）理论上可生成 1 mol C₂H₅OH（约 46.1 g）。"
+    ],
+    "pitfalls": [
+      "乙烯与 H₂O 在催化剂、加热加压下加成生成乙醇 CH₃CH₂OH；注意双键打开不是取代，不要写成 CH₃OCH₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0284",
+    "name": "乙烯与氢气加成",
+    "nameEn": "Hydrogenation of Ethylene",
+    "aliases": ["乙烯与氢气加成", "Hydrogenation of Ethylene", "乙烯加氢"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CH2=CH2 + H2 ->[\\mathrm{cat.}] C2H6}",
+    "displayMode": "block",
+    "description": "乙烯在催化剂作用下与氢气发生加成反应生成乙烷。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH2=CH2",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（反应物）"
+      },
+      {
+        "symbol": "C2H6",
+        "meaning": "乙烷（生成物）"
+      }
+    ],
+    "conditions": ["需催化剂；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol CH₂=CH₂（约 28.1 g）理论上可生成 1 mol C₂H₆（约 30.1 g）。"],
+    "pitfalls": ["乙烯与 H₂ 在 Ni 催化加热下加成生成乙烷 C₂H₆；注意双键打开、只加不取代和配平系数 1:1。"]
+  },
+  {
+    "id": "chemistry-0285",
+    "name": "乙醛银镜反应",
+    "nameEn": "Silver Mirror Reaction of Acetaldehyde",
+    "aliases": ["乙醛银镜反应", "Silver Mirror Reaction of Acetaldehyde", "银镜反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CH3CHO + 2Ag(NH3)2OH ->[\\Delta] CH3COONH4 + 2Ag v + 3NH3 + H2O}",
+    "displayMode": "block",
+    "description": "乙醛与银氨溶液水浴加热发生银镜反应，生成乙酸铵、银镜、氨气和水。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["碱性银氨溶液、水浴加热。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛（反应物）"
+      },
+      {
+        "symbol": "Ag(NH3)2OH",
+        "meaning": "银氨溶液（反应物）"
+      },
+      {
+        "symbol": "CH3COONH4",
+        "meaning": "乙酸铵（生成物）"
+      },
+      {
+        "symbol": "Ag",
+        "meaning": "银（生成物）"
+      },
+      {
+        "symbol": "NH3",
+        "meaning": "氨（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₃CHO（约 44.1 g）理论上可生成 1 mol CH₃COONH₄（约 77.1 g）。"
+    ],
+    "pitfalls": [
+      "乙醛与银氨溶液水浴加热生成乙酸铵、Ag 和 NH₃，1 mol —CHO 析出 2 mol Ag；注意碱性条件、产物是乙酸铵不是乙酸。"
+    ]
+  },
+  {
+    "id": "chemistry-0286",
+    "name": "乙醛与新制氢氧化铜反应",
+    "nameEn": "Acetaldehyde with Fresh Copper(II) Hydroxide",
+    "aliases": [
+      "乙醛与新制氢氧化铜反应",
+      "Acetaldehyde with Fresh Copper(II) Hydroxide",
+      "乙醛与氢氧化铜反应"
+    ],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CH3CHO + 2Cu(OH)2 + NaOH ->[\\Delta] CH3COONa + Cu2O v + 3H2O}",
+    "displayMode": "block",
+    "description": "乙醛在加热条件下使新制氢氧化铜悬浊液还原为砖红色氧化亚铜沉淀。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["新制 Cu(OH)₂ 悬浊液、碱性、加热。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛（反应物）"
+      },
+      {
+        "symbol": "Cu(OH)2",
+        "meaning": "氢氧化铜（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "CH3COONa",
+        "meaning": "乙酸钠（生成物）"
+      },
+      {
+        "symbol": "Cu2O",
+        "meaning": "氧化亚铜（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol CH₃CHO（约 44.1 g）理论上可生成 1 mol CH₃COONa（约 82 g）。"],
+    "pitfalls": [
+      "乙醛与新制 Cu(OH)₂ 加热生成乙酸钠、Cu₂O 砖红色沉淀和水，1 mol —CHO 对应 1 mol Cu₂O；注意必须新制且碱性环境。"
+    ]
+  },
+  {
+    "id": "chemistry-0287",
+    "name": "苯与氢气加成",
+    "nameEn": "Hydrogenation of Benzene",
+    "aliases": ["苯与氢气加成", "Hydrogenation of Benzene", "苯加氢"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C6H6 + 3H2 ->[\\mathrm{cat.}][\\Delta] C6H12}",
+    "displayMode": "block",
+    "description": "苯在镍催化剂和加热条件下与氢气加成生成环己烷。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H6",
+        "meaning": "苯（反应物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（反应物）"
+      },
+      {
+        "symbol": "C6H12",
+        "meaning": "环己烷（生成物）"
+      }
+    ],
+    "conditions": ["需加热；需催化剂；反应遵守质量守恒定律，实际反应需满足相应条件。"],
+    "examples": ["按反应方程式的计量关系，1 mol C₆H₆（约 78.1 g）理论上可生成 1 mol C₆H₁₂（约 84.2 g）。"],
+    "pitfalls": ["苯与 H₂ 在 Ni 催化加热下加成生成环己烷 C₆H₁₂，不是取代；注意 1 mol 苯消耗 3 mol H₂。"]
+  },
+  {
+    "id": "chemistry-0288",
+    "name": "甲苯硝化制 TNT",
+    "nameEn": "Nitration of Toluene to TNT",
+    "aliases": ["甲苯硝化制 TNT", "Nitration of Toluene to TNT", "TNT制备"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{C6H5CH3 + 3HNO3 ->[\\mathrm{H2SO4}][\\Delta] C6H2(NO2)3CH3 + 3H2O}",
+    "displayMode": "block",
+    "description": "甲苯与浓硝酸在浓硫酸催化下发生取代反应生成三硝基甲苯（TNT）和水。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["浓硝酸、浓硫酸、加热；需严格控制条件。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5CH3",
+        "meaning": "甲苯（反应物）"
+      },
+      {
+        "symbol": "HNO3",
+        "meaning": "硝酸（反应物）"
+      },
+      {
+        "symbol": "C6H2(NO2)3CH3",
+        "meaning": "2,4,6-三硝基甲苯（TNT）（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₅CH₃（约 92.1 g）理论上可生成 1 mol C₆H₂(NO₂)₃CH₃（约 227.1 g）。"
+    ],
+    "pitfalls": [
+      "甲苯与浓硝酸在浓硫酸、加热下取代生成 TNT（2,4,6-三硝基甲苯）和水；注意三个硝基取代苯环邻对位，不是甲基。"
+    ]
+  },
+  {
+    "id": "chemistry-0289",
+    "name": "溴乙烷水解",
+    "nameEn": "Hydrolysis of Bromoethane",
+    "aliases": ["溴乙烷水解", "Hydrolysis of Bromoethane", "溴乙烷取代反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C2H5Br + NaOH ->[\\mathrm{H2O}][\\Delta] C2H5OH + NaBr}",
+    "displayMode": "block",
+    "description": "溴乙烷在氢氧化钠水溶液中加热发生水解（取代）反应生成乙醇。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["NaOH 水溶液、加热。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5Br",
+        "meaning": "溴乙烷（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      },
+      {
+        "symbol": "NaBr",
+        "meaning": "溴化钠（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol C₂H₅Br（约 109 g）理论上可生成 1 mol C₂H₅OH（约 46.1 g）。"],
+    "pitfalls": [
+      "溴乙烷在 NaOH 水溶液中加热水解生成乙醇和 NaBr，是取代反应；注意条件是 NaOH 水溶液而非醇溶液。"
+    ]
+  },
+  {
+    "id": "chemistry-0290",
+    "name": "溴乙烷消去",
+    "nameEn": "Elimination of Bromoethane",
+    "aliases": ["溴乙烷消去", "Elimination of Bromoethane", "溴乙烷消去反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C2H5Br + NaOH ->[\\mathrm{ethanol}][\\Delta] C2H4 ^ + NaBr + H2O}",
+    "displayMode": "block",
+    "description": "溴乙烷在氢氧化钠乙醇溶液中加热发生消去反应生成乙烯。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["NaOH 乙醇溶液、加热。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5Br",
+        "meaning": "溴乙烷（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "C2H4",
+        "meaning": "乙烯（生成物）"
+      },
+      {
+        "symbol": "NaBr",
+        "meaning": "溴化钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol C₂H₅Br（约 109 g）理论上可生成 1 mol C₂H₄（约 28.1 g）。"],
+    "pitfalls": [
+      "溴乙烷在 NaOH 醇溶液中加热消去生成乙烯、NaBr 和 H₂O，是消去反应；注意条件 NaOH 醇溶液、邻碳要有 H。"
+    ]
+  },
+  {
+    "id": "chemistry-0291",
+    "name": "淀粉水解",
+    "nameEn": "Hydrolysis of Starch",
+    "aliases": ["淀粉水解", "Hydrolysis of Starch", "淀粉水解制葡萄糖"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{(C6H10O5)_n + nH2O ->[\\mathrm{cat.}] nC6H12O6}",
+    "displayMode": "block",
+    "description": "淀粉在酸或酶催化下最终水解为葡萄糖。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "(C6H10O5)_n",
+        "meaning": "淀粉（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "C6H12O6",
+        "meaning": "葡萄糖（生成物）"
+      }
+    ],
+    "conditions": ["需酸或淀粉酶催化并加热；最终产物为葡萄糖，n 表示聚合度。"],
+    "examples": [
+      "(C₆H₁₀O₅)ₙ + nH₂O → nC₆H₁₂O₆；1 mol 淀粉重复单元完全水解消耗 n mol H₂O，生成 n mol 葡萄糖（C₆H₁₂O₆ 摩尔质量 180 g/mol）。"
+    ],
+    "pitfalls": [
+      "淀粉 (C₆H₁₀O₅)ₙ 在酸或酶催化下水解最终生成葡萄糖 C₆H₁₂O₆；注意 n 个重复单元消耗 n 个 H₂O，中间产物是麦芽糖。"
+    ]
+  },
+  {
+    "id": "chemistry-0292",
+    "name": "蔗糖水解",
+    "nameEn": "Hydrolysis of Sucrose",
+    "aliases": ["蔗糖水解", "Hydrolysis of Sucrose", "蔗糖水解反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C12H22O11 + H2O ->[\\mathrm{cat.}] C6H12O6 + C6H12O6}",
+    "displayMode": "block",
+    "description": "蔗糖在酸或酶催化下发生水解，生成一分子葡萄糖和一分子果糖。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C12H22O11",
+        "meaning": "蔗糖（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "C6H12O6",
+        "meaning": "葡萄糖（生成物）"
+      }
+    ],
+    "conditions": ["需酸或蔗糖酶催化并加热；生成葡萄糖和果糖。"],
+    "examples": [
+      "C₁₂H₂₂O₁₁ + H₂O → C₆H₁₂O₆ + C₆H₁₂O₆；1 mol 蔗糖（约 342 g）水解生成 1 mol 葡萄糖和 1 mol 果糖（各约 180 g）。"
+    ],
+    "pitfalls": [
+      "蔗糖 C₁₂H₂₂O₁₁ 水解生成 1 mol 葡萄糖和 1 mol 果糖，不是两分子葡萄糖；注意酸性条件或蔗糖酶。"
+    ]
+  },
+  {
+    "id": "chemistry-0293",
+    "name": "乙醇催化氧化",
+    "nameEn": "Catalytic Oxidation of Ethanol",
+    "aliases": ["乙醇催化氧化", "Catalytic Oxidation of Ethanol", "乙醇氧化制乙醛"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{2C2H5OH + O2 ->[\\mathrm{Cu}][\\Delta] 2CH3CHO + 2H2O}",
+    "displayMode": "block",
+    "description": "乙醇在铜或银催化并加热的条件下被氧气氧化为乙醛。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["以铜或银为催化剂并加热；乙醇被氧化为乙醛。"],
+    "examples": ["按反应方程式的计量关系，2 mol C₂H₅OH（约 92.1 g）理论上可生成 2 mol CH₃CHO（约 88.1 g）。"],
+    "pitfalls": [
+      "乙醇在 Cu 或 Ag 催化加热下被 O₂ 氧化为乙醛 CH₃CHO 和水，不是乙酸；注意 2CH₃CH₂OH + O₂ → 2CH₃CHO + 2H₂O。"
+    ]
+  },
+  {
+    "id": "chemistry-0294",
+    "name": "乙醇分子内脱水",
+    "nameEn": "Intramolecular Dehydration of Ethanol",
+    "aliases": ["乙醇分子内脱水", "Intramolecular Dehydration of Ethanol", "乙醇制乙烯"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C2H5OH ->[\\mathrm{H2SO4}][\\Delta] C2H4 ^ + H2O}",
+    "displayMode": "block",
+    "description": "乙醇在浓硫酸催化、约 170 ℃ 条件下发生分子内脱水生成乙烯。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["浓硫酸、170 ℃；温度较低时主要生成乙醚。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（反应物）"
+      },
+      {
+        "symbol": "C2H4",
+        "meaning": "乙烯（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol C₂H₅OH（约 46.1 g）理论上可生成 1 mol C₂H₄（约 28.1 g）。"],
+    "pitfalls": ["乙醇在浓硫酸 170 ℃ 下分子内脱水生成乙烯，140 ℃ 主要生成乙醚；注意温度控制与浓硫酸催化。"]
+  },
+  {
+    "id": "chemistry-0295",
+    "name": "苯酚与氢氧化钠反应",
+    "nameEn": "Phenol with Sodium Hydroxide",
+    "aliases": ["苯酚与氢氧化钠反应", "Phenol with Sodium Hydroxide", "苯酚中和"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{C6H5OH + NaOH -> C6H5ONa + H2O}",
+    "displayMode": "block",
+    "description": "苯酚具有弱酸性，能与氢氧化钠反应生成苯酚钠和水。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5OH",
+        "meaning": "苯酚（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "C6H5ONa",
+        "meaning": "苯酚钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["苯酚具有弱酸性，常温下与 NaOH 反应生成苯酚钠和水。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₅OH（约 94.1 g）理论上可生成 1 mol C₆H₅ONa（约 116.1 g）。"
+    ],
+    "pitfalls": [
+      "苯酚与 NaOH 生成苯酚钠和水，体现苯酚弱酸性；注意苯酚酸性弱于碳酸，不能与 NaHCO₃ 反应放 CO₂。"
+    ]
+  },
+  {
+    "id": "chemistry-0296",
+    "name": "苯酚钠与二氧化碳反应",
+    "nameEn": "Sodium Phenoxide with Carbon Dioxide",
+    "aliases": ["苯酚钠与二氧化碳反应", "Sodium Phenoxide with Carbon Dioxide", "苯酚钠通二氧化碳"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "reactions",
+    "tags": ["反应方程式", "大学", "化学"],
+    "latex": "\\ce{C6H5ONa + CO2 + H2O -> C6H5OH + NaHCO3}",
+    "displayMode": "block",
+    "description": "苯酚钠溶液中通入二氧化碳，生成苯酚和碳酸氢钠，说明碳酸酸性强于苯酚。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5ONa",
+        "meaning": "苯酚钠（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "C6H5OH",
+        "meaning": "苯酚（生成物）"
+      },
+      {
+        "symbol": "NaHCO3",
+        "meaning": "碳酸氢钠（生成物）"
+      }
+    ],
+    "conditions": ["向苯酚钠溶液中通入 CO₂，生成苯酚和碳酸氢钠（不论 CO₂ 是否过量）。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₅ONa（约 116.1 g）理论上可生成 1 mol C₆H₅OH（约 94.1 g）。"
+    ],
+    "pitfalls": [
+      "苯酚钠通入 CO₂ 生成苯酚和 NaHCO₃（不是 Na₂CO₃），因苯酚酸性弱于碳酸但强于 HCO₃⁻；注意产物是 NaHCO₃。"
+    ]
+  },
+  {
+    "id": "chemistry-0297",
+    "name": "乙酸与碳酸氢钠反应",
+    "nameEn": "Acetic Acid with Sodium Bicarbonate",
+    "aliases": ["乙酸与碳酸氢钠反应", "Acetic Acid with Sodium Bicarbonate", "乙酸与苏打反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CH3COOH + NaHCO3 -> CH3COONa + H2O + CO2 ^}",
+    "displayMode": "block",
+    "description": "乙酸与碳酸氢钠反应放出二氧化碳，说明乙酸酸性强于碳酸。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸（反应物）"
+      },
+      {
+        "symbol": "NaHCO3",
+        "meaning": "碳酸氢钠（反应物）"
+      },
+      {
+        "symbol": "CH3COONa",
+        "meaning": "乙酸钠（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["乙酸酸性强于碳酸，常温下与 NaHCO₃ 反应放出 CO₂。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₃COOH（约 60.1 g）理论上可生成 1 mol CH₃COONa（约 82 g）。"
+    ],
+    "pitfalls": [
+      "乙酸与 NaHCO₃ 生成乙酸钠、H₂O 和 CO₂，说明乙酸酸性强于碳酸；注意不要只写 CO₂ 而漏写乙酸钠和配平。"
+    ]
+  },
+  {
+    "id": "chemistry-0298",
+    "name": "一氧化碳还原氧化铜",
+    "nameEn": "Reduction of Copper(II) Oxide by Carbon Monoxide",
+    "aliases": ["一氧化碳还原氧化铜", "Reduction of Copper(II) Oxide by Carbon Monoxide", "CO还原CuO"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "reactions",
+    "tags": ["反应方程式", "中学", "化学"],
+    "latex": "\\ce{CuO + CO ->[\\Delta] Cu + CO2}",
+    "displayMode": "block",
+    "description": "加热条件下，一氧化碳夺取氧化铜中的氧生成铜和二氧化碳。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CuO",
+        "meaning": "氧化铜（反应物）"
+      },
+      {
+        "symbol": "CO",
+        "meaning": "一氧化碳（反应物）"
+      },
+      {
+        "symbol": "Cu",
+        "meaning": "铜（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需加热；尾气需处理，防止未反应 CO 污染空气。"],
+    "examples": ["按反应方程式的计量关系，1 mol CuO（约 79.5 g）理论上可生成 1 mol Cu（约 63.5 g）。"],
+    "pitfalls": ["CO 还原 CuO 生成 Cu 和 CO₂，条件为加热；注意 CO 得氧被氧化、CuO 失氧被还原，系数配平 1:1。"]
+  }
+]

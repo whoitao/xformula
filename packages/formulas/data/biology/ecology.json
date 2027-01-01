@@ -1,0 +1,964 @@
+[
+  {
+    "id": "biology-0062",
+    "name": "Logistic 种群增长模型",
+    "nameEn": "Logistic Growth Model",
+    "aliases": ["Logistic种群增长模型", "logistic growth model", "逻辑斯谛增长", "S型增长"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["种群生态学", "种群增长", "环境容纳量"],
+    "latex": "\\frac{dN}{dt} = rN\\left(1 - \\frac{N}{K}\\right)",
+    "displayMode": "block",
+    "description": "Logistic 模型描述资源有限环境中种群的增长：增长速率随种群数量增加先增大后减小，种群数量趋于环境容纳量 K。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "种群数量"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "r",
+        "meaning": "内禀增长率",
+        "unit": "1/时间"
+      },
+      {
+        "symbol": "K",
+        "meaning": "环境容纳量"
+      }
+    ],
+    "conditions": ["适用于资源有限、密度制约的种群；假定环境容纳量 K 恒定。"],
+    "pitfalls": ["K 是环境容纳量而不是最大增长速率；当 N = K/2 时增长速率最大。"],
+    "examples": ["当种群数量 N = K/2 时，dN/dt 达到最大值 rK/4；当 N → K 时，增长速率趋于 0。"],
+    "references": ["牛翠娟等《基础生态学》种群生态学章节。"]
+  },
+  {
+    "id": "biology-0063",
+    "name": "标志重捕法",
+    "nameEn": "Mark–Recapture Method",
+    "aliases": ["标志重捕法", "mark-recapture method", "种群密度调查"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["种群密度", "标志重捕", "调查方法"],
+    "latex": "N = \\frac{M \\times n}{m}",
+    "displayMode": "inline",
+    "description": "标志重捕法通过第一次捕获并标记 M 个个体，再次捕获 n 个个体其中带标志 m 个，估算种群总数 N。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "种群总数估算值"
+      },
+      {
+        "symbol": "M",
+        "meaning": "第一次捕获并标记的个体数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "第二次捕获的个体数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "第二次捕获中带标志的个体数"
+      }
+    ],
+    "conditions": ["适用于活动能力强、活动范围大的动物；标记不能影响其正常生活和再次被捕的概率。"],
+    "pitfalls": ["标记物不能过于醒目、不能影响活动；标志重捕期间不能有大量迁入迁出。"],
+    "examples": ["第一次标记 40 只，第二次捕获 30 只，其中带标记 6 只，则 N = 40 × 30 / 6 = 200 只。"],
+    "references": ["人教版高中生物学选择性必修2《生物与环境》第1章。"]
+  },
+  {
+    "id": "biology-0064",
+    "name": "能量传递效率",
+    "nameEn": "Trophic Energy Transfer Efficiency",
+    "aliases": ["能量传递效率", "energy transfer efficiency", "营养级"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态系统", "能量流动", "营养级"],
+    "latex": "\\eta = \\frac{E_{n+1}}{E_n} \\times 100\\%",
+    "displayMode": "inline",
+    "description": "相邻两个营养级之间的能量传递效率等于下一营养级同化量与上一营养级同化量的比值，通常在 10%～20% 之间。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "能量传递效率"
+      },
+      {
+        "symbol": "E_{n+1}",
+        "meaning": "下一营养级同化量"
+      },
+      {
+        "symbol": "E_n",
+        "meaning": "上一营养级同化量"
+      }
+    ],
+    "conditions": ["能量传递效率按同化量计算，不是按摄入量或生物量计算；一般介于 10%～20%。"],
+    "pitfalls": ["同化量 = 摄入量 - 粪便量；不能用摄入量直接计算传递效率。"],
+    "examples": ["第一营养级同化量为 10000 kJ，第二营养级同化量为 1500 kJ，传递效率 η = 15%。"],
+    "references": ["人教版高中生物学选择性必修2《生物与环境》第2章。"]
+  },
+  {
+    "id": "biology-0065",
+    "name": "指数增长模型",
+    "nameEn": "Exponential Population Growth Model",
+    "aliases": ["指数增长模型", "Exponential Population Growth Model"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "N_t = N_0 e^{rt}",
+    "displayMode": "inline",
+    "description": "指数增长模型是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N_t",
+        "meaning": "t 时刻的种群数量"
+      },
+      {
+        "symbol": "N_0",
+        "meaning": "初始种群数量"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然对数的底"
+      },
+      {
+        "symbol": "r",
+        "meaning": "种群内禀增长率",
+        "unit": "1/时间"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "conditions": ["适用于资源无限、无环境阻力的种群增长；N₀ 为初始种群数量，r 为增长率，t 为时间。"],
+    "examples": [
+      "某种群 N₀ = 100、r = 0.05/年，指数增长模型 N_t = 100e^{0.05×2} ≈ 110.5，2 年后约 110 个个体。"
+    ],
+    "pitfalls": ["指数增长模型 N_t=N₀e^{rt} 只适用于资源无限、无环境阻力的情况；r 与时间单位对应。"]
+  },
+  {
+    "id": "biology-0066",
+    "name": "种群密度公式",
+    "nameEn": "Population Density",
+    "aliases": ["种群密度公式", "Population Density"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "D = \\frac{N}{S}",
+    "displayMode": "block",
+    "description": "种群密度公式是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "D",
+        "meaning": "种群密度",
+        "unit": "个体/面积"
+      },
+      {
+        "symbol": "N",
+        "meaning": "种群数量"
+      },
+      {
+        "symbol": "S",
+        "meaning": "分布面积"
+      }
+    ],
+    "conditions": ["N 为种群个体数，S 为分布面积或体积；适用于该种群分布区域的密度估算。"],
+    "examples": ["取 N = 100、S = 10，由「种群密度公式」得 D = 10 个体/面积。"],
+    "pitfalls": ["种群密度=种群数量/分布面积或体积，样方法取样要随机、面积单位与数量对应。"]
+  },
+  {
+    "id": "biology-0067",
+    "name": "出生率公式",
+    "nameEn": "Birth Rate",
+    "aliases": ["出生率公式", "Birth Rate"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "b = \\frac{N_b}{N} \\times 10^3",
+    "displayMode": "block",
+    "description": "出生率公式是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "b",
+        "meaning": "出生率",
+        "unit": "‰"
+      },
+      {
+        "symbol": "N_b",
+        "meaning": "出生个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "种群个体总数"
+      }
+    ],
+    "conditions": ["表示单位时间每千个体中的出生数；N_b 为出生个体数，N 为种群总数。"],
+    "examples": ["取 Nb = 2、N = 100，由「出生率公式」得 b = 20 ‰。"],
+    "pitfalls": ["出生率通常用单位时间内出生数除以种群总数，注意与出生数绝对值区分，常以‰表示。"]
+  },
+  {
+    "id": "biology-0068",
+    "name": "死亡率公式",
+    "nameEn": "Death Rate",
+    "aliases": ["死亡率公式", "Death Rate"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "d = \\frac{N_d}{N} \\times 10^3",
+    "displayMode": "block",
+    "description": "死亡率公式是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "死亡率",
+        "unit": "‰"
+      },
+      {
+        "symbol": "N_d",
+        "meaning": "死亡个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "种群个体总数"
+      }
+    ],
+    "conditions": ["表示单位时间每千个体中的死亡数；N_d 为死亡个体数，N 为种群总数。"],
+    "examples": ["取 Nd = 1、N = 100，由「死亡率公式」得 d = 10 ‰。"],
+    "pitfalls": ["死亡率计算与出生率对应，分母是同一时期种群总数；迁入迁出不计入自然死亡率。"]
+  },
+  {
+    "id": "biology-0069",
+    "name": "自然增长率公式",
+    "nameEn": "Natural Growth Rate",
+    "aliases": ["自然增长率公式", "Natural Growth Rate"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "r = b - d",
+    "displayMode": "inline",
+    "description": "自然增长率公式是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "自然增长率"
+      },
+      {
+        "symbol": "b",
+        "meaning": "出生率"
+      },
+      {
+        "symbol": "d",
+        "meaning": "死亡率"
+      }
+    ],
+    "conditions": ["r = b − d；忽略迁入和迁出，适用于封闭种群。"],
+    "examples": ["某地人口出生率 b = 18‰、死亡率 d = 8‰，则自然增长率 r = b − d = 10‰。"],
+    "pitfalls": ["自然增长率=出生率−死亡率，两率单位要一致；不要与种群增长率（含迁入迁出）混淆。"]
+  },
+  {
+    "id": "biology-0070",
+    "name": "辛普森多样性指数",
+    "nameEn": "Simpson's Diversity Index",
+    "aliases": ["辛普森多样性指数", "Simpson's Diversity Index"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "D = 1 - \\sum_{i=1}^{S}p_i^2",
+    "displayMode": "block",
+    "description": "辛普森多样性指数是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "D",
+        "meaning": "辛普森多样性指数"
+      },
+      {
+        "symbol": "i",
+        "meaning": "物种编号"
+      },
+      {
+        "symbol": "S",
+        "meaning": "物种数"
+      },
+      {
+        "symbol": "p_i",
+        "meaning": "第 i 个物种的个体数占群落总个体数的比例"
+      }
+    ],
+    "conditions": ["S 为物种数，p_i 为第 i 个物种个体数占群落总个体数的比例。"],
+    "examples": [
+      "群落中 A、B、C 三个物种个体比例分别为 0.5、0.3、0.2，辛普森多样性指数 D = 1 − (0.5²+0.3²+0.2²) = 0.62。"
+    ],
+    "pitfalls": ["辛普森多样性指数 D=1−Σpᵢ²，pᵢ 是相对多度（比例）不是个体数；比例之和为 1。"]
+  },
+  {
+    "id": "biology-0071",
+    "name": "香农多样性指数",
+    "nameEn": "Shannon Diversity Index",
+    "aliases": ["香农多样性指数", "Shannon Diversity Index"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "H = -\\sum_{i=1}^{S}p_i\\ln p_i",
+    "displayMode": "block",
+    "description": "香农多样性指数是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "香农多样性指数"
+      },
+      {
+        "symbol": "i",
+        "meaning": "物种编号"
+      },
+      {
+        "symbol": "S",
+        "meaning": "物种数"
+      },
+      {
+        "symbol": "p_i",
+        "meaning": "第 i 个物种的个体数占群落总个体数的比例"
+      }
+    ],
+    "conditions": ["H 为香农多样性指数；p_i 为物种 i 的相对多度，ln 为自然对数。"],
+    "examples": [
+      "群落中 A、B、C 三个物种个体比例分别为 0.5、0.3、0.2，Shannon 指数 H = −(0.5ln0.5 + 0.3ln0.3 + 0.2ln0.2) ≈ 1.03。"
+    ],
+    "pitfalls": ["香农多样性指数 H=−Σpᵢlnpᵢ 中 pᵢ 用比例，ln 的底数决定单位；不要用个体数直接代入。"]
+  },
+  {
+    "id": "biology-0072",
+    "name": "均匀度指数",
+    "nameEn": "Pielou's Evenness Index",
+    "aliases": ["均匀度指数", "Pielou's Evenness Index"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "E = \\frac{H}{H_{\\max}}",
+    "displayMode": "block",
+    "description": "均匀度指数是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "均匀度指数"
+      },
+      {
+        "symbol": "H",
+        "meaning": "香农多样性指数"
+      },
+      {
+        "symbol": "H_max",
+        "meaning": "同等物种数下的最大香农指数（ln S）"
+      }
+    ],
+    "conditions": ["Hmax 为相同物种数下均匀分布时的最大多样性指数。"],
+    "examples": ["取 H = 2，由「均匀度指数」得 E = 1。"],
+    "pitfalls": ["均匀度 E=H/Hmax，Hmax=lnS，S 为物种数；H 与 Hmax 的 ln 底数要一致。"]
+  },
+  {
+    "id": "biology-0073",
+    "name": "捕食模型方程",
+    "nameEn": "Lotka-Volterra Predator-Prey Model",
+    "aliases": ["捕食模型方程", "Lotka-Volterra Predator-Prey Model"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "\\frac{dN}{dt} = rN - aNP",
+    "displayMode": "block",
+    "description": "捕食模型方程是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "被捕食者种群数量"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "r",
+        "meaning": "被捕食者内禀增长率"
+      },
+      {
+        "symbol": "a",
+        "meaning": "捕食效率系数"
+      },
+      {
+        "symbol": "P",
+        "meaning": "捕食者种群数量"
+      }
+    ],
+    "conditions": ["Lotka-Volterra 捕食模型；N 为猎物数量，P 为捕食者数量，r、a 为相应参数。"],
+    "examples": [
+      "Lotka-Volterra 捕食模型中，若猎物增长率 α = 1.0、被捕食系数 β = 0.02，则猎物方程 dx/dt = x(1 − 0.02y)。"
+    ],
+    "pitfalls": ["Lotka-Volterra 捕食模型中捕食项与猎物、捕食者数量乘积有关，参数符号和单位要对应。"]
+  },
+  {
+    "id": "biology-0074",
+    "name": "群落相似性系数",
+    "nameEn": "Sørensen Similarity Coefficient",
+    "aliases": ["群落相似性系数", "Sørensen Similarity Coefficient"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "C_s = \\frac{2c}{a + b}",
+    "displayMode": "block",
+    "description": "群落相似性系数是生态学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C_s",
+        "meaning": "群落相似性系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "两个群落共有的物种数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "群落 A 的物种数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "群落 B 的物种数"
+      }
+    ],
+    "conditions": ["Cs = 2c / (a + b)；a、b 分别为两群落的物种数，c 为共有物种数。"],
+    "examples": ["取 c = 5、a = 10、b = 10，由「群落相似性系数」得 Cₛ = 0.5。"],
+    "pitfalls": ["群落相似性系数中共同种数与两群落总种数的关系要看清公式，系数范围通常 0~1。"]
+  },
+  {
+    "id": "biology-0099",
+    "name": "净初级生产力关系",
+    "nameEn": "Net Primary Productivity",
+    "aliases": ["净初级生产力关系", "Net Primary Productivity", "净初级生产力公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "NPP=GPP-R",
+    "displayMode": "block",
+    "description": "净初级生产力等于总初级生产力减去植物自身呼吸消耗，表示可用于生长和繁殖的有机物积累量。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["GPP 为总初级生产力，R 为自养呼吸消耗。"],
+    "variables": [
+      {
+        "symbol": "NPP",
+        "meaning": "净初级生产力"
+      },
+      {
+        "symbol": "GPP",
+        "meaning": "总初级生产力"
+      },
+      {
+        "symbol": "R",
+        "meaning": "自养呼吸消耗"
+      }
+    ],
+    "examples": ["取 GPP = 1000、R = 200，由「净初级生产力关系」得 NPP = 800。"],
+    "pitfalls": ["净初级生产力 NPP=总初级生产力 GPP−呼吸消耗 R，呼吸消耗包括植物自身呼吸，不要漏。"]
+  },
+  {
+    "id": "biology-0100",
+    "name": "最大持续产量",
+    "nameEn": "Maximum Sustainable Yield",
+    "aliases": ["最大持续产量", "Maximum Sustainable Yield", "MSY"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "MSY=\\frac{rK}{4}",
+    "displayMode": "block",
+    "description": "逻辑斯谛增长种群在 N = K/2 时增长速率最大，对应的最大持续产量为 rK/4。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["种群服从逻辑斯谛增长且可准确估算 r 与 K。"],
+    "variables": [
+      {
+        "symbol": "MSY",
+        "meaning": "最大持续产量"
+      },
+      {
+        "symbol": "r",
+        "meaning": "种群内禀增长率"
+      },
+      {
+        "symbol": "K",
+        "meaning": "环境容纳量"
+      }
+    ],
+    "examples": ["取 r = 0.05、K = 1000，由「最大持续产量」得 MSY = 12.5。"],
+    "pitfalls": [
+      "最大持续产量 MSY=rK/4 在种群数量为 K/2 时取得，模型前提是逻辑斯谛增长；不要把 K 当最大产量。"
+    ]
+  },
+  {
+    "id": "biology-0101",
+    "name": "种群内禀增长率估算",
+    "nameEn": "Estimate of Intrinsic Rate of Increase",
+    "aliases": ["种群内禀增长率估算", "Estimate of Intrinsic Rate of Increase", "内禀增长率公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "r\\approx\\frac{\\ln R_0}{T}",
+    "displayMode": "block",
+    "description": "由净生殖率 R₀ 与世代时间 T 可近似估算种群的内禀增长率 r。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["世代重叠较少时近似成立；精确值需解 Euler-Lotka 方程。"],
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "种群内禀增长率"
+      },
+      {
+        "symbol": "R_0",
+        "meaning": "净生殖率"
+      },
+      {
+        "symbol": "T",
+        "meaning": "世代时间"
+      }
+    ],
+    "examples": ["取 R₀ = 3、T = 20，由「种群内禀增长率估算」得 r ≈ 0.05493。"],
+    "pitfalls": ["内禀增长率 r≈lnR₀/T 中 R₀ 为净生殖率、T 为世代时间；ln 与时间单位要一致。"]
+  },
+  {
+    "id": "biology-0102",
+    "name": "净生殖率",
+    "nameEn": "Net Reproductive Rate",
+    "aliases": ["净生殖率", "Net Reproductive Rate", "R0公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "R_0=\\sum_x l_xm_x",
+    "displayMode": "block",
+    "description": "净生殖率等于各年龄组存活率与生育力乘积之和，表示一个雌体一生平均产生的雌性后代数。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["lₓ 为存活到年龄 x 的概率，mₓ 为该年龄平均产雌数。"],
+    "variables": [
+      {
+        "symbol": "R_0",
+        "meaning": "净生殖率"
+      },
+      {
+        "symbol": "x",
+        "meaning": "年龄组"
+      },
+      {
+        "symbol": "l_x",
+        "meaning": "存活到年龄 x 的概率"
+      },
+      {
+        "symbol": "m_x",
+        "meaning": "年龄 x 的平均产雌数"
+      }
+    ],
+    "examples": ["由生命表计算得净生殖率 R₀ = Σlₓmₓ = 1.2 > 1，种群呈增长趋势。"],
+    "pitfalls": ["净生殖率 R₀=Σlₓmₓ 需按生命表各年龄组求和；R₀>1 种群增长，R₀=1 稳定，R₀<1 下降。"]
+  },
+  {
+    "id": "biology-0103",
+    "name": "世代时间（生命表法）",
+    "nameEn": "Generation Time from Life Table",
+    "aliases": ["世代时间（生命表法）", "Generation Time from Life Table", "世代时间公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "T=\\frac{\\sum_x x l_xm_x}{\\sum_x l_xm_x}",
+    "displayMode": "block",
+    "description": "世代时间等于各年龄 x 与 lₓmₓ 乘积之和除以净生殖率，即后代出生的平均年龄。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["基于生命表 lₓmₓ 数据；x 为年龄组。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "世代时间"
+      },
+      {
+        "symbol": "x",
+        "meaning": "年龄组"
+      },
+      {
+        "symbol": "l_x",
+        "meaning": "存活到年龄 x 的概率"
+      },
+      {
+        "symbol": "m_x",
+        "meaning": "年龄 x 的平均产雌数"
+      }
+    ],
+    "examples": ["世代时间 T = Σxlₓmₓ / Σlₓmₓ；若 Σxlₓmₓ = 36、R₀ = 1.2，则 T = 30 天。"],
+    "pitfalls": ["世代时间 T=Σxlₓmₓ/Σlₓmₓ，分母是 R₀；x 用与生命表一致的时间单位。"]
+  },
+  {
+    "id": "biology-0104",
+    "name": "捕食者种群方程",
+    "nameEn": "Predator Population Equation",
+    "aliases": ["捕食者种群方程", "Predator Population Equation", "Lotka-Volterra捕食者方程"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "\\frac{dP}{dt}=-dP+bNP",
+    "displayMode": "block",
+    "description": "捕食者种群变化率等于自身死亡率引起的减少（−dP）加上捕食被捕食者带来的增长（bNP）。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["b 为捕食效率系数，d 为捕食者死亡率；与被捕食者方程联立。"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "捕食者种群数量"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "d",
+        "meaning": "捕食者死亡率"
+      },
+      {
+        "symbol": "b",
+        "meaning": "捕食效率系数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "被捕食者种群数量"
+      }
+    ],
+    "examples": [
+      "捕食者方程 dy/dt = y(δx − γ)；取猎物数量 x = 100、δ = 0.01、γ = 0.5，则 δx − γ = 0.5 > 0，捕食者数量增加。"
+    ],
+    "pitfalls": ["捕食者种群方程 dy/dt=y(δx−γ) 中 δx−γ 的符号决定捕食者增减，注意 x 是猎物数量不是密度单位。"]
+  },
+  {
+    "id": "biology-0105",
+    "name": "物种-面积关系",
+    "nameEn": "Species-Area Relationship",
+    "aliases": ["物种-面积关系", "Species-Area Relationship", "物种面积曲线"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "S=cA^z",
+    "displayMode": "block",
+    "description": "岛屿或生境斑块面积越大所含物种数越多，二者呈幂函数关系，z 值反映类群与尺度。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["S 为物种数，A 为面积，c、z 为拟合常数（z 常为 0.2–0.35）。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "物种数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "物种-面积关系常数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "岛屿或生境面积"
+      },
+      {
+        "symbol": "z",
+        "meaning": "拟合指数",
+        "note": "常为 0.2～0.35"
+      }
+    ],
+    "examples": ["S = cA^z；取 c = 10、z = 0.25，面积由 100 增至 10000 时，物种数由约 31.6 增至 100。"],
+    "pitfalls": ["物种-面积关系 S=cA^z 中 A 与 S 单位对应，z 通常小于 1；取对数后为线性关系。"]
+  },
+  {
+    "id": "biology-0106",
+    "name": "生态位宽度（Shannon）",
+    "nameEn": "Niche Breadth (Shannon Form)",
+    "aliases": ["生态位宽度（Shannon）", "Niche Breadth (Shannon Form)", "生态位宽度公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "B=-\\sum_{i=1}^{n}p_i\\ln p_i",
+    "displayMode": "block",
+    "description": "以资源利用比例计算的 Shannon 多样性可作为生态位宽度指标，值越大表示利用的资源越多样。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["pᵢ 为利用第 i 种资源的比例；也可用 Simpson 形式 1/Σpᵢ²。"],
+    "variables": [
+      {
+        "symbol": "B",
+        "meaning": "生态位宽度"
+      },
+      {
+        "symbol": "i",
+        "meaning": "资源种类编号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "资源种类数"
+      },
+      {
+        "symbol": "p_i",
+        "meaning": "利用第 i 种资源的比例"
+      }
+    ],
+    "examples": ["某物种利用 3 种资源比例分别为 0.5、0.3、0.2，Shannon 生态位宽度 H = −Σpᵢlnpᵢ ≈ 1.03。"],
+    "pitfalls": ["Shannon 生态位宽度中 pᵢ 是该物种利用第 i 种资源的比例，比例之和为 1。"]
+  },
+  {
+    "id": "biology-0107",
+    "name": "群落丰富度",
+    "nameEn": "Species Richness",
+    "aliases": ["群落丰富度", "Species Richness", "物种丰富度公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "ecology",
+    "tags": ["生态学", "中学", "生物"],
+    "latex": "S=\\sum_{i=1}^{n}I_i",
+    "displayMode": "block",
+    "description": "群落中物种丰富度等于各物种是否出现的指示值之和，即物种总数。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Iᵢ 在物种出现时取 1，否则取 0。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "群落物种丰富度"
+      },
+      {
+        "symbol": "i",
+        "meaning": "物种编号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物种总数"
+      },
+      {
+        "symbol": "I_i",
+        "meaning": "物种 i 的出现指示值（出现为 1，否则为 0）"
+      }
+    ],
+    "examples": ["调查 1 m² 样方记录到 8 个物种，群落物种丰富度 R = 8。"],
+    "pitfalls": ["物种丰富度只统计物种数，不考虑个体数量多少；样方面积和取样次数要一致。"]
+  },
+  {
+    "id": "biology-0108",
+    "name": "种群周限增长率",
+    "nameEn": "Finite Rate of Increase",
+    "aliases": ["种群周限增长率", "Finite Rate of Increase", "周限增长率公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "\\lambda=\\frac{N_{t+1}}{N_t}",
+    "displayMode": "block",
+    "description": "周限增长率等于下一时段种群数量与当前数量之比，反映种群逐期增长倍数。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["离散增长模型；与内禀增长率关系为 λ = eʳ。"],
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "种群周限增长率"
+      },
+      {
+        "symbol": "N_t",
+        "meaning": "当前时刻种群数量"
+      },
+      {
+        "symbol": "N_{t+1}",
+        "meaning": "下一时刻种群数量"
+      }
+    ],
+    "examples": ["取 Nₜ₊₁ = 110、Nₜ = 100，由「种群周限增长率」得 λ = 1.1。"],
+    "pitfalls": ["周限增长率 λ=Nₜ₊₁/Nₜ，λ>1 增长、λ<1 下降；别把它与内禀增长率 r 混用。"]
+  },
+  {
+    "id": "biology-0109",
+    "name": "内禀增长率与周限增长率关系",
+    "nameEn": "Relation Between r and Lambda",
+    "aliases": ["内禀增长率与周限增长率关系", "Relation Between r and Lambda", "r与λ换算"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "r=\\ln\\lambda",
+    "displayMode": "block",
+    "description": "内禀增长率等于周限增长率的自然对数，用于在连续与离散增长模型间换算。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["λ 为周限增长率；假设增长过程符合指数模型。"],
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "种群内禀增长率"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "种群周限增长率"
+      }
+    ],
+    "examples": ["取 λ = 1.1，由「内禀增长率与周限增长率关系」得 r = 0.09531。"],
+    "pitfalls": ["内禀增长率 r=lnλ，λ 与 r 描述同一增长过程但数值不同；λ 用比例而非百分数。"]
+  },
+  {
+    "id": "biology-0110",
+    "name": "种群数量翻倍时间",
+    "nameEn": "Population Doubling Time",
+    "aliases": ["种群数量翻倍时间", "Population Doubling Time", "种群倍增时间"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "t_d=\\frac{\\ln 2}{r}",
+    "displayMode": "block",
+    "description": "在指数增长下，种群数量翻倍所需时间等于 ln 2 除以种群增长率 r。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["指数增长、r 恒定为正；逻辑斯谛增长中会变化。"],
+    "variables": [
+      {
+        "symbol": "t_d",
+        "meaning": "种群数量翻倍时间"
+      },
+      {
+        "symbol": "r",
+        "meaning": "种群增长率"
+      }
+    ],
+    "examples": ["取 r = 0.1，由「种群数量翻倍时间」得 td = 6.931。"],
+    "pitfalls": ["种群数量翻倍时间 td=ln2/r 中 r 是内禀增长率，单位要与时间一致；r 为负时无翻倍时间。"]
+  },
+  {
+    "id": "biology-0111",
+    "name": "生物量周转率",
+    "nameEn": "Biomass Turnover Rate",
+    "aliases": ["生物量周转率", "Biomass Turnover Rate", "周转率公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "ecology",
+    "tags": ["生态学", "大学", "生物"],
+    "latex": "T=\\frac{P}{B}",
+    "displayMode": "block",
+    "description": "生物量周转率等于生产力 P 除以生物量 B，表示单位时间内生物量更新的比例。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["P 与 B 采用相同单位；周转率倒数为周转时间。"],
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "生物量周转率",
+        "unit": "时间⁻¹"
+      },
+      {
+        "symbol": "P",
+        "meaning": "生产力"
+      },
+      {
+        "symbol": "B",
+        "meaning": "生物量"
+      }
+    ],
+    "examples": ["取 P = 1000、B = 200，由「生物量周转率」得 T = 5 时间⁻¹。"],
+    "pitfalls": ["生物量周转率=生产量/现有生物量，单位是时间⁻¹，注意生产量与生物量单位一致。"]
+  }
+]

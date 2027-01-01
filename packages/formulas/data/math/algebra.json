@@ -1,0 +1,2413 @@
+[
+  {
+    "id": "math-0001",
+    "name": "加法交换律",
+    "nameEn": "Addition Commutativity",
+    "aliases": ["加法交换律", "addition commutativity", "a+b=b+a"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["运算律", "加法", "小学"],
+    "latex": "a + b = b + a",
+    "displayMode": "inline",
+    "description": "两个数相加，交换加数的位置，和不变。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "第一个加数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "第二个加数"
+      }
+    ],
+    "conditions": ["适用于实数，也可推广到满足交换律的向量、矩阵加法（矩阵加法满足，矩阵乘法不满足）。"],
+    "pitfalls": ["减法与除法不满足交换律，例如 a - b ≠ b - a。"],
+    "examples": ["3 + 5 = 8，5 + 3 = 8，所以 3 + 5 = 5 + 3。"],
+    "references": ["人教版小学数学四年级下册《运算定律》。"],
+    "translations": {
+      "en": {
+        "description": "When two numbers are added, swapping the addends does not change the sum.",
+        "variables": [
+          {
+            "symbol": "a",
+            "meaning": "First addend"
+          },
+          {
+            "symbol": "b",
+            "meaning": "Second addend"
+          }
+        ],
+        "conditions": [
+          "Holds for real numbers and extends to vector and matrix addition satisfying commutativity (matrix addition commutes; matrix multiplication does not)."
+        ],
+        "pitfalls": ["Subtraction and division are not commutative, e.g. a − b ≠ b − a."],
+        "examples": ["3 + 5 = 8 and 5 + 3 = 8, so 3 + 5 = 5 + 3."],
+        "references": ["PEP Grade 4 Mathematics, Volume 2, 'Laws of Operations'."]
+      }
+    }
+  },
+  {
+    "id": "math-0002",
+    "name": "乘法分配律",
+    "nameEn": "Distributive Law",
+    "aliases": ["乘法分配律", "distributive law", "a(b+c)=ab+ac"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["运算律", "乘法", "小学"],
+    "latex": "a(b + c) = ab + ac",
+    "displayMode": "inline",
+    "description": "一个数乘两个数的和，等于把这个数分别与这两个数相乘，再把积相加。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "乘数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "括号内第一个加数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "括号内第二个加数"
+      }
+    ],
+    "conditions": ["适用于实数与整式运算，是合并同类项与因式分解的依据。"],
+    "pitfalls": ["a(b + c) = ab + ac 而不是 ab + c；不要漏乘括号内的第二项。"],
+    "examples": ["25 × (40 + 4) = 25 × 40 + 25 × 4 = 1000 + 100 = 1100。"],
+    "references": ["人教版小学数学四年级下册《运算定律》。"],
+    "translations": {
+      "en": {
+        "description": "Multiplying a number by the sum of two numbers is the same as multiplying it by each number and adding the products.",
+        "variables": [
+          {
+            "symbol": "a",
+            "meaning": "Multiplier"
+          },
+          {
+            "symbol": "b",
+            "meaning": "First addend inside the parentheses"
+          },
+          {
+            "symbol": "c",
+            "meaning": "Second addend inside the parentheses"
+          }
+        ],
+        "conditions": [
+          "Holds for real numbers and polynomial operations; it underpins collecting like terms and factoring."
+        ],
+        "pitfalls": [
+          "a(b + c) = ab + ac, not ab + c; do not forget to multiply the second term inside the parentheses."
+        ],
+        "examples": ["25 × (40 + 4) = 25 × 40 + 25 × 4 = 1000 + 100 = 1100."],
+        "references": ["PEP Grade 4 Mathematics, Volume 2, 'Laws of Operations'."]
+      }
+    }
+  },
+  {
+    "id": "math-0003",
+    "name": "一元二次方程求根公式",
+    "nameEn": "Quadratic Formula",
+    "aliases": ["一元二次方程求根公式", "quadratic formula", "求根公式", "韦达定理"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["一元二次方程", "判别式", "中学"],
+    "latex": "x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}",
+    "displayMode": "block",
+    "description": "对于一元二次方程 ax² + bx + c = 0（a ≠ 0），其根由系数 a、b、c 通过求根公式给出。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "方程的未知数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "二次项系数",
+        "note": "必须满足 a ≠ 0"
+      },
+      {
+        "symbol": "b",
+        "meaning": "一次项系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "常数项"
+      }
+    ],
+    "conditions": [
+      "a ≠ 0；当 b² - 4ac ≥ 0 时在实数范围内有实根，当 b² - 4ac < 0 时在复数范围内有两个共轭复根。"
+    ],
+    "pitfalls": [
+      "a 必须不为 0；分母是 2a，分子是 -b ± √(b² - 4ac)，符号勿写错。",
+      "使用前应先将方程化为一般形式 ax² + bx + c = 0。"
+    ],
+    "examples": [
+      "方程 x² - 3x + 2 = 0 中 a = 1，b = -3，c = 2，判别式为 9 - 8 = 1，故 x = (3 ± 1) / 2，得 x₁ = 2，x₂ = 1。"
+    ],
+    "references": ["人教版初中数学九年级上册《一元二次方程》；普通高中数学必修第一册。"],
+    "translations": {
+      "en": {
+        "description": "For the quadratic equation ax² + bx + c = 0 (a ≠ 0), the roots are given in terms of the coefficients a, b, and c by the quadratic formula.",
+        "variables": [
+          {
+            "symbol": "x",
+            "meaning": "Unknown of the equation"
+          },
+          {
+            "symbol": "a",
+            "meaning": "Quadratic coefficient",
+            "note": "Must satisfy a ≠ 0"
+          },
+          {
+            "symbol": "b",
+            "meaning": "Linear coefficient"
+          },
+          {
+            "symbol": "c",
+            "meaning": "Constant term"
+          }
+        ],
+        "conditions": [
+          "a ≠ 0. When b² − 4ac ≥ 0 there are real roots; when b² − 4ac < 0 there are two conjugate complex roots."
+        ],
+        "pitfalls": [
+          "a must be nonzero; the denominator is 2a and the numerator is −b ± √(b² − 4ac) — do not mix up the signs.",
+          "Rewrite the equation in the standard form ax² + bx + c = 0 first."
+        ],
+        "examples": [
+          "For x² − 3x + 2 = 0, a = 1, b = −3, c = 2 and the discriminant is 9 − 8 = 1, so x = (3 ± 1) / 2, giving x₁ = 2 and x₂ = 1."
+        ],
+        "references": [
+          "PEP Grade 9 Mathematics, Volume 1, 'Quadratic Equations'; PEP High School Mathematics Compulsory Volume 1."
+        ]
+      }
+    }
+  },
+  {
+    "id": "math-0004",
+    "name": "等差数列前 n 项和",
+    "nameEn": "Sum of Arithmetic Sequence",
+    "aliases": ["等差数列前n项和", "sum of arithmetic sequence", "等差数列求和"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["数列", "等差数列", "求和"],
+    "latex": "S_n = \\frac{n(a_1 + a_n)}{2} = n a_1 + \\frac{n(n - 1)}{2} d",
+    "displayMode": "block",
+    "description": "等差数列前 n 项的和等于首项与末项之和乘以项数的一半，也可用首项与公差表示。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "S_n",
+        "meaning": "前 n 项的和"
+      },
+      {
+        "symbol": "n",
+        "meaning": "项数",
+        "note": "正整数"
+      },
+      {
+        "symbol": "a_1",
+        "meaning": "首项"
+      },
+      {
+        "symbol": "a_n",
+        "meaning": "第 n 项"
+      },
+      {
+        "symbol": "d",
+        "meaning": "公差"
+      }
+    ],
+    "conditions": ["适用于等差数列；d 可为正数、负数或 0。"],
+    "pitfalls": ["使用第二个形式时注意公差乘以 n(n-1)/2 而不是 n(n+1)/2。"],
+    "examples": ["1 + 2 + 3 + … + 100 = 100 × (1 + 100) / 2 = 5050。"],
+    "references": ["普通高中数学选择性必修第二册《数列》。"]
+  },
+  {
+    "id": "math-0005",
+    "name": "欧拉恒等式",
+    "nameEn": "Euler's Identity",
+    "aliases": ["欧拉恒等式", "Euler's identity", "欧拉公式", "e^{iπ}+1=0"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["复数", "欧拉公式", "大学"],
+    "latex": "e^{i\\pi} + 1 = 0",
+    "displayMode": "block",
+    "description": "欧拉恒等式把自然对数的底 e、虚数单位 i、圆周率 π、加法单位元 0 与乘法单位元 1 联系在一起，是复分析中欧拉公式在 θ = π 时的特例。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "自然对数的底",
+        "note": "约 2.71828"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位",
+        "note": "i² = −1"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率",
+        "note": "约 3.14159"
+      }
+    ],
+    "conditions": ["在复数域中成立，三角函数的自变量使用弧度制。"],
+    "pitfalls": ["注意 e^{iπ} = -1，因此 e^{iπ} + 1 = 0；不要漏写虚数单位 i。"],
+    "examples": ["由欧拉公式 e^{iθ} = cos θ + i sin θ，取 θ = π 得 e^{iπ} = cos π + i sin π = -1。"],
+    "references": [
+      "同济大学《高等数学》复变函数相关章节；Euler, Introductio in analysin infinitorum (1748)。"
+    ],
+    "translations": {
+      "en": {
+        "description": "Euler's identity connects the base of the natural logarithm e, the imaginary unit i, pi, the additive identity 0, and the multiplicative identity 1. It is the special case θ = π of Euler's formula in complex analysis.",
+        "variables": [
+          {
+            "symbol": "e",
+            "meaning": "Base of the natural logarithm",
+            "note": "≈ 2.71828"
+          },
+          {
+            "symbol": "i",
+            "meaning": "Imaginary unit",
+            "note": "i² = −1"
+          },
+          {
+            "symbol": "\\pi",
+            "meaning": "Pi",
+            "note": "≈ 3.14159"
+          }
+        ],
+        "conditions": ["Holds over the complex numbers, with trigonometric arguments measured in radians."],
+        "pitfalls": ["Note that e^{iπ} = −1, so e^{iπ} + 1 = 0; do not omit the imaginary unit i."],
+        "examples": [
+          "From Euler's formula e^{iθ} = cos θ + i sin θ, setting θ = π gives e^{iπ} = cos π + i sin π = −1."
+        ],
+        "references": [
+          "Tongji University Advanced Mathematics, complex functions chapters; Euler, Introductio in analysin infinitorum (1748)."
+        ]
+      }
+    }
+  },
+  {
+    "id": "math-0006",
+    "name": "加法结合律",
+    "nameEn": "Associative Law of Addition",
+    "aliases": ["加法结合律", "Associative Law of Addition"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "a + (b + c) = (a + b) + c",
+    "displayMode": "inline",
+    "description": "加法结合律是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["对任意实数（以及满足结合律的向量、矩阵加法）成立；改变加法运算顺序不改变结果。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「加法结合律」，左边 = 9，右边 = 9，两边相等。"],
+    "pitfalls": ["加法结合律只改变括号位置，不改变运算符号；对减法不能套用，如 a−b−c ≠ a−(b−c)。"]
+  },
+  {
+    "id": "math-0007",
+    "name": "乘法交换律",
+    "nameEn": "Commutative Law of Multiplication",
+    "aliases": ["乘法交换律", "Commutative Law of Multiplication"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "ab = ba",
+    "displayMode": "inline",
+    "description": "乘法交换律是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数成立；矩阵、向量等更一般的乘法不一定满足交换律。"],
+    "examples": ["取 a = 2、b = 3 验证「乘法交换律」，左边 = 6，右边 = 6，两边相等。"],
+    "pitfalls": ["乘法交换律只对实数等满足交换律的运算成立，矩阵乘法一般 AB ≠ BA。"]
+  },
+  {
+    "id": "math-0008",
+    "name": "乘法结合律",
+    "nameEn": "Associative Law of Multiplication",
+    "aliases": ["乘法结合律", "Associative Law of Multiplication"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "(ab)c = a(bc)",
+    "displayMode": "inline",
+    "description": "乘法结合律是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["对任意实数成立；矩阵乘法也满足结合律，但需保证乘法有定义。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「乘法结合律」，左边 = 24，右边 = 24，两边相等。"],
+    "pitfalls": ["乘法结合律不改变运算顺序的结果，但矩阵乘法需保证相邻乘法有定义。"]
+  },
+  {
+    "id": "math-0009",
+    "name": "减法性质",
+    "nameEn": "Subtraction Property",
+    "aliases": ["减法性质", "Subtraction Property"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "a - b - c = a - (b + c)",
+    "displayMode": "inline",
+    "description": "减法性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["a − b − c = a − (b + c)，对任意实数或整式成立。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「减法性质」，左边 = -5，右边 = -5，两边相等。"],
+    "pitfalls": ["针对「减法性质」：运算律只改变顺序不改变结果，但减法和除法不满足交换律；除法分母不能为 0。"]
+  },
+  {
+    "id": "math-0010",
+    "name": "除法性质",
+    "nameEn": "Division Property",
+    "aliases": ["除法性质", "Division Property"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "a \\div b \\div c = a \\div (bc)",
+    "displayMode": "inline",
+    "description": "除法性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["b、c 均不为 0；连续除以两个数等于除以它们的乘积。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「除法性质」，左边 = 0.1667，右边 = 0.1667，两边相等。"],
+    "pitfalls": ["针对「除法性质」：运算律只改变顺序不改变结果，但减法和除法不满足交换律；除法分母不能为 0。"]
+  },
+  {
+    "id": "math-0011",
+    "name": "平方差公式",
+    "nameEn": "Difference of Squares",
+    "aliases": ["平方差公式", "Difference of Squares"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^2 - b^2 = (a + b)(a - b)",
+    "displayMode": "inline",
+    "description": "平方差公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；用于整式乘法与因式分解。"],
+    "examples": ["取 a = 2、b = 3 验证「平方差公式」，左边 = -5，右边 = -5，两边相等。"],
+    "pitfalls": ["平方差公式中间是减号，别写成 (a−b)²；注意识别相同项与相反项。"]
+  },
+  {
+    "id": "math-0012",
+    "name": "完全平方公式",
+    "nameEn": "Perfect Square Formula",
+    "aliases": ["完全平方公式", "Perfect Square Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "(a + b)^2 = a^2 + 2ab + b^2",
+    "displayMode": "inline",
+    "description": "完全平方公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；中间项符号随括号内两项符号确定。"],
+    "examples": ["取 a = 2、b = 3 验证「完全平方公式」，左边 = 25，右边 = 25，两边相等。"],
+    "pitfalls": ["完全平方公式中间项是 ±2ab，不要漏乘 2；符号由括号内两项符号决定。"]
+  },
+  {
+    "id": "math-0013",
+    "name": "完全平方差公式",
+    "nameEn": "Perfect Square Difference",
+    "aliases": ["完全平方差公式", "Perfect Square Difference"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "(a - b)^2 = a^2 - 2ab + b^2",
+    "displayMode": "inline",
+    "description": "完全平方差公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；中间项为负，注意中间项不要漏乘 2。"],
+    "examples": ["取 a = 2、b = 3 验证「完全平方差公式」，左边 = 1，右边 = 1，两边相等。"],
+    "pitfalls": ["完全平方差中间项为 −2ab，不要写成 a²−b²；展开后有三项。"]
+  },
+  {
+    "id": "math-0014",
+    "name": "立方和公式",
+    "nameEn": "Sum of Cubes",
+    "aliases": ["立方和公式", "Sum of Cubes"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^3 + b^3 = (a + b)(a^2 - ab + b^2)",
+    "displayMode": "inline",
+    "description": "立方和公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；用于立方和型多项式的因式分解。"],
+    "examples": ["取 a = 2、b = 3 验证「立方和公式」，左边 = 35，右边 = 35，两边相等。"],
+    "pitfalls": ["立方和分解为 (a+b)(a²−ab+b²)，括号内中间项是减号且有 ab。"]
+  },
+  {
+    "id": "math-0015",
+    "name": "立方差公式",
+    "nameEn": "Difference of Cubes",
+    "aliases": ["立方差公式", "Difference of Cubes"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^3 - b^3 = (a - b)(a^2 + ab + b^2)",
+    "displayMode": "inline",
+    "description": "立方差公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；用于立方差型多项式的因式分解。"],
+    "examples": ["取 a = 2、b = 3 验证「立方差公式」，左边 = -19，右边 = -19，两边相等。"],
+    "pitfalls": ["立方差分解为 (a−b)(a²+ab+b²)，括号内中间项是加号，勿与立方和混淆。"]
+  },
+  {
+    "id": "math-0016",
+    "name": "完全立方公式",
+    "nameEn": "Binomial Cube",
+    "aliases": ["完全立方公式", "Binomial Cube"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "(a + b)^3 = a^3 + 3a^2b + 3ab^2 + b^3",
+    "displayMode": "inline",
+    "description": "完全立方公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["对任意实数 a、b 恒成立；展开时各项系数依次为 1、3、3、1。"],
+    "examples": ["取 a = 2、b = 3 验证「完全立方公式」，左边 = 125，右边 = 125，两边相等。"],
+    "pitfalls": ["完全立方展开系数依次为 1、3、3、1，中间项不要漏乘 3 或写错符号。"]
+  },
+  {
+    "id": "math-0017",
+    "name": "十字相乘法",
+    "nameEn": "Cross Multiplication Factoring",
+    "aliases": ["十字相乘法", "Cross Multiplication Factoring"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x^2 + (p + q)x + pq = (x + p)(x + q)",
+    "displayMode": "inline",
+    "description": "十字相乘法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "未知数（变量）x"
+      },
+      {
+        "symbol": "p",
+        "meaning": "系数或参数 p"
+      },
+      {
+        "symbol": "q",
+        "meaning": "系数或参数 q"
+      }
+    ],
+    "conditions": ["适用于二次三项式 x² + (p + q)x + pq 的因式分解；p、q 为常数。"],
+    "examples": ["取 x = 2、p = 3、q = 2 验证「十字相乘法」，左边 = 20，右边 = 20，两边相等。"],
+    "pitfalls": ["十字相乘后交叉和要等于一次项系数，注意 p、q 的符号与常数项乘积一致。"]
+  },
+  {
+    "id": "math-0018",
+    "name": "韦达定理",
+    "nameEn": "Vieta's Formulas",
+    "aliases": ["韦达定理", "Vieta's Formulas"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x_1 + x_2 = -\\frac{b}{a},\\quad x_1 x_2 = \\frac{c}{a}",
+    "displayMode": "block",
+    "description": "韦达定理是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x_1, x_2",
+        "meaning": "一元二次方程的两个根"
+      },
+      {
+        "symbol": "b",
+        "meaning": "一次项系数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "二次项系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "常数项"
+      }
+    ],
+    "conditions": ["适用于一元二次方程 ax² + bx + c = 0，且 a ≠ 0；x₁、x₂ 为方程的两根（实根或复根）。"],
+    "examples": ["方程 x² − 5x + 6 = 0 的两根为 x₁ = 2、x₂ = 3，则 x₁ + x₂ = 5 = −b/a，x₁x₂ = 6 = c/a。"],
+    "pitfalls": ["韦达定理前提是 a ≠ 0 且方程为一元二次方程；x₁+x₂=−b/a、x₁x₂=c/a 的符号不要写反。"]
+  },
+  {
+    "id": "math-0019",
+    "name": "一元二次方程判别式",
+    "nameEn": "Quadratic Discriminant",
+    "aliases": ["一元二次方程判别式", "Quadratic Discriminant"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\Delta = b^2 - 4ac",
+    "displayMode": "inline",
+    "description": "一元二次方程判别式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta",
+        "meaning": "一元二次方程的判别式"
+      },
+      {
+        "symbol": "b",
+        "meaning": "一次项系数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "二次项系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "常数项"
+      }
+    ],
+    "conditions": ["适用于一元二次方程 ax² + bx + c = 0，且 a ≠ 0；当 a = 0 时不是二次方程。"],
+    "examples": ["取 b = 3、a = 2、c = 4，由「一元二次方程判别式」得 Δ = -23。"],
+    "pitfalls": ["判别式 Δ=b²−4ac 只适用于一般形式 ax²+bx+c=0；a=0 时不是二次方程。"]
+  },
+  {
+    "id": "math-0020",
+    "name": "绝对值不等式",
+    "nameEn": "Absolute Value Inequality",
+    "aliases": ["绝对值不等式", "Absolute Value Inequality"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\lvert x\\rvert \\leq a \\iff -a \\leq x \\leq a",
+    "displayMode": "inline",
+    "description": "绝对值不等式的数学表达式。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "实数未知数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "非负常数"
+      }
+    ],
+    "conditions": ["适用于实数 x 与 a > 0；若 a ≤ 0 需单独讨论。"],
+    "examples": ["解 |x| ≤ 3 得 −3 ≤ x ≤ 3；方程 |x| = 2 的解为 x = ±2。"],
+    "pitfalls": ["解绝对值不等式 a>0 时 |x|<a 得 −a<x<a，|x|>a 得 x<−a 或 x>a；a≤0 要单独讨论。"]
+  },
+  {
+    "id": "math-0021",
+    "name": "均值不等式",
+    "nameEn": "AM-GM Inequality",
+    "aliases": ["均值不等式", "AM-GM Inequality"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\frac{a + b}{2} \\geq \\sqrt{ab}",
+    "displayMode": "block",
+    "description": "均值不等式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["适用于非负实数 a、b（常用于 a、b > 0）；当且仅当 a = b 时取等号。"],
+    "examples": ["取 a = 2、b = 3 代入「均值不等式」，左边 = 2.5，右边 = 2.449，满足 ≥ 关系。"],
+    "pitfalls": ["均值不等式要求 a,b>0（或非负），等号当且仅当 a=b 时取到；求最值时别漏验证等号条件。"]
+  },
+  {
+    "id": "math-0022",
+    "name": "柯西不等式",
+    "nameEn": "Cauchy-Schwarz Inequality",
+    "aliases": ["柯西不等式", "Cauchy-Schwarz Inequality"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "\\left(\\sum_{i=1}^{n} a_i b_i\\right)^2 \\leq \\left(\\sum_{i=1}^{n} a_i^2\\right)\\left(\\sum_{i=1}^{n} b_i^2\\right)",
+    "displayMode": "block",
+    "description": "柯西不等式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数或指数"
+      },
+      {
+        "symbol": "a_{i}",
+        "meaning": "第 i 组中的数 a_i"
+      },
+      {
+        "symbol": "b_{i}",
+        "meaning": "第 i 组中的数 b_i"
+      }
+    ],
+    "conditions": ["适用于任意实数 a_i、b_i（n ≥ 1）；等号成立当且仅当两组数成比例或其中一组全为 0。"],
+    "examples": [
+      "取 (a, b) = (1, 2)、(c, d) = (3, 4)，(a²+b²)(c²+d²) = 5×25 = 125，且 (ac+bd)² = (3+8)² = 121，故满足柯西不等式 125 ≥ 121。"
+    ],
+    "pitfalls": ["柯西不等式取等条件是两组向量成比例；注意中间项是 2 倍乘积形式，别漏绝对值条件。"]
+  },
+  {
+    "id": "math-0023",
+    "name": "二项式定理",
+    "nameEn": "Binomial Theorem",
+    "aliases": ["二项式定理", "Binomial Theorem"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k",
+    "displayMode": "block",
+    "description": "二项式定理是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数或指数"
+      },
+      {
+        "symbol": "k",
+        "meaning": "非零常数"
+      }
+    ],
+    "conditions": ["适用于非负整数 n；k = 0, 1, …, n，二项式系数为组合数 C(n, k)。"],
+    "examples": ["(a + b)³ = a³ + 3a²b + 3ab² + b³；令 a = b = 1 得 2³ = 1 + 3 + 3 + 1。"],
+    "pitfalls": ["二项式通项中 r 从 0 到 n，C(n,r) 与 a、b 的次数要对应，注意 (−b) 的负号。"]
+  },
+  {
+    "id": "math-0024",
+    "name": "提公因式法",
+    "nameEn": "Common Factor Factoring",
+    "aliases": ["提公因式法", "Common Factor Factoring"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "ab + ac = a(b + c)",
+    "displayMode": "inline",
+    "description": "提公因式法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["适用于各项含有公因式的多项式；公因式可为数、单项式或多项式。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「提公因式法」，左边 = 14，右边 = 14，两边相等。"],
+    "pitfalls": [
+      "提公因式要先找出各项系数的最大公约数和相同字母的最低次幂，提完后括号内项数要与原式一致，别漏掉 1。"
+    ]
+  },
+  {
+    "id": "math-0025",
+    "name": "比例基本性质",
+    "nameEn": "Basic Property of Proportions",
+    "aliases": ["比例基本性质", "Basic Property of Proportions"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{b} = \\frac{c}{d} \\iff ad = bc",
+    "displayMode": "block",
+    "description": "比例基本性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "d",
+        "meaning": "比例中的数 d"
+      }
+    ],
+    "conditions": ["b、d 均不为 0；交叉相乘前后等式等价。"],
+    "examples": ["由 2/3 = 4/6 可得 2×6 = 3×4 = 12；反之亦然。"],
+    "pitfalls": ["比例内项外项位置要对应，比例式变形时注意分母不为 0；合比、等比性质有前提。"]
+  },
+  {
+    "id": "math-0026",
+    "name": "同分母分数加法",
+    "nameEn": "Adding Fractions with Common Denominator",
+    "aliases": ["同分母分数加法", "Adding Fractions with Common Denominator"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{c} + \\frac{b}{c} = \\frac{a + b}{c}",
+    "displayMode": "block",
+    "description": "同分母分数加法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "conditions": ["c ≠ 0；a、b 为任意数。"],
+    "examples": ["取 a = 2、c = 4、b = 3 验证「同分母分数加法」，左边 = 1.25，右边 = 1.25，两边相等。"],
+    "pitfalls": ["分数运算注意分母不为 0、通分与约分；除法要乘倒数，带分数先化假分数。"]
+  },
+  {
+    "id": "math-0027",
+    "name": "分数乘法",
+    "nameEn": "Multiplication of Fractions",
+    "aliases": ["分数乘法", "Multiplication of Fractions"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{b} \\times \\frac{c}{d} = \\frac{ac}{bd}",
+    "displayMode": "block",
+    "description": "分数乘法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "d",
+        "meaning": "比例中的数 d"
+      }
+    ],
+    "conditions": ["b、d 均不为 0；分子乘分子、分母乘分母，能约分时先约分。"],
+    "examples": ["取 a = 2、b = 3、c = 4、d = 0.5 验证「分数乘法」，左边 = 5.333，右边 = 5.333，两边相等。"],
+    "pitfalls": ["分数乘法分子乘分子、分母乘分母，结果要约分；带分数先化假分数。"]
+  },
+  {
+    "id": "math-0028",
+    "name": "分数除法",
+    "nameEn": "Division of Fractions",
+    "aliases": ["分数除法", "Division of Fractions"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{b} \\div \\frac{c}{d} = \\frac{ad}{bc}",
+    "displayMode": "block",
+    "description": "分数除法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "d",
+        "meaning": "比例中的数 d"
+      }
+    ],
+    "conditions": ["b、c、d 均不为 0；除以一个分数等于乘它的倒数。"],
+    "examples": [
+      "取 a = 2、b = 3、c = 4、d = 0.5 验证「分数除法」，左边 = 0.08333，右边 = 0.08333，两边相等。"
+    ],
+    "pitfalls": ["除以一个分数等于乘它的倒数，除数不能为 0；注意分子分母别颠倒。"]
+  },
+  {
+    "id": "math-0029",
+    "name": "百分数化分数",
+    "nameEn": "Percent to Fraction",
+    "aliases": ["百分数化分数", "Percent to Fraction"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "p\\% = \\frac{p}{100}",
+    "displayMode": "block",
+    "description": "百分数化分数是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "百分数的数值"
+      }
+    ],
+    "conditions": ["p 为任意数；百分数表示分母为 100 的分数，p% = p/100。"],
+    "examples": ["75% 化为分数为 75/100 = 3/4，化为小数为 0.75。"],
+    "pitfalls": [
+      "百分数化分数要除以 100 再约分，如 75%=3/4，不要把 75% 直接写成分母 100 的 75/100 后忘记约分。"
+    ]
+  },
+  {
+    "id": "math-0030",
+    "name": "等式基本性质",
+    "nameEn": "Properties of Equality",
+    "aliases": ["等式基本性质", "Properties of Equality"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "a = b \\Rightarrow a + c = b + c",
+    "displayMode": "inline",
+    "description": "等式基本性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "相等的两个数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "等式两边同时加上的数"
+      }
+    ],
+    "conditions": ["c 为任意实数；等式两边同时加、减同一个数或同时乘、除以同一个非零数，等式仍成立。"],
+    "examples": ["若 3 + 2 = 5，两边同时加 4 得 3 + 2 + 4 = 5 + 4 = 9。"],
+    "pitfalls": ["等式两边同乘或同除的数必须不为 0；同加同减要兼顾两边。"]
+  },
+  {
+    "id": "math-0031",
+    "name": "不等式乘法性质",
+    "nameEn": "Multiplication Property of Inequalities",
+    "aliases": ["不等式乘法性质", "Multiplication Property of Inequalities"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "a < b \\Rightarrow -ka > -kb\\ (k > 0)",
+    "displayMode": "inline",
+    "description": "不等式乘法性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "k",
+        "meaning": "非零常数"
+      }
+    ],
+    "conditions": ["k > 0；若不等式两边同乘负数，不等号方向要改变。"],
+    "examples": ["若 2 < 3，取 k = 2，则 −2×2 = −4 > −2×3 = −6，不等号方向改变。"],
+    "pitfalls": ["不等式两边同乘或同除负数时不等号必须改变方向，这是最容易漏的一步。"]
+  },
+  {
+    "id": "math-0032",
+    "name": "对数乘法性质",
+    "nameEn": "Product Rule for Logarithms",
+    "aliases": ["对数乘法性质", "Product Rule for Logarithms"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\log_a(xy) = \\log_a x + \\log_a y",
+    "displayMode": "inline",
+    "description": "对数乘法性质是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数（a>0 且 a≠1）"
+      },
+      {
+        "symbol": "x, y",
+        "meaning": "真数或变量"
+      }
+    ],
+    "conditions": ["a > 0 且 a ≠ 1，x > 0，y > 0；真数必须为正。"],
+    "examples": ["log₂(4×8) = log₂ 32 = 5，log₂ 4 + log₂ 8 = 2 + 3 = 5。"],
+    "pitfalls": ["logₐ(MN)=logₐM+logₐN 要求 M,N>0 且 a>0、a≠1；不能对 logₐ(M+N) 套用。"]
+  },
+  {
+    "id": "math-0033",
+    "name": "换底公式",
+    "nameEn": "Change of Base Formula",
+    "aliases": ["换底公式", "Change of Base Formula"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\log_a b = \\frac{\\log_c b}{\\log_c a}",
+    "displayMode": "block",
+    "description": "换底公式是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, c",
+        "meaning": "对数的底数（大于 0 且不等于 1）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "真数"
+      }
+    ],
+    "conditions": ["a > 0 且 a ≠ 1，b > 0，c > 0 且 c ≠ 1；常用于统一对数底数。"],
+    "examples": ["log₂ 8 = log₁₀ 8 / log₁₀ 2 = 3，用换底公式计算对数很方便。"],
+    "pitfalls": ["换底公式底数 a、c 都需 >0 且 ≠1，真数 b>0；分子分母的底数别写反。"]
+  },
+  {
+    "id": "math-0034",
+    "name": "同底数幂乘法",
+    "nameEn": "Product of Powers",
+    "aliases": ["同底数幂乘法", "Product of Powers"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^m a^n = a^{m+n}",
+    "displayMode": "inline",
+    "description": "同底数幂乘法是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "m",
+        "meaning": "指数或参数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数或指数"
+      }
+    ],
+    "conditions": ["a ≠ 0 时 m、n 可为整数；若 m、n 为实数，需保证 a^m、a^n 有意义（通常 a > 0）。"],
+    "examples": ["2³ × 2⁴ = 2^{3+4} = 2⁷ = 128。"],
+    "pitfalls": ["同底数幂相乘指数相加，不是相乘；系数不要误加成指数。"]
+  },
+  {
+    "id": "math-0035",
+    "name": "零指数与负整数指数",
+    "nameEn": "Zero and Negative Exponents",
+    "aliases": ["零指数与负整数指数", "Zero and Negative Exponents"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^0 = 1,\\quad a^{-n} = \\frac{1}{a^n}",
+    "displayMode": "block",
+    "description": "零指数与负整数指数是代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数或指数"
+      }
+    ],
+    "conditions": ["a ≠ 0，n 为正整数；0⁰ 与 0 的负整数次幂无意义。"],
+    "examples": ["5⁰ = 1；2⁻³ = 1/2³ = 1/8 = 0.125。"],
+    "pitfalls": ["a⁰=1 要求 a≠0，0⁰ 无意义；负指数 a⁻ⁿ=1/aⁿ 要求 a≠0。"]
+  },
+  {
+    "id": "math-0187",
+    "name": "异分母分数加法",
+    "nameEn": "Adding Fractions with Unlike Denominators",
+    "aliases": ["异分母分数加法", "Adding Fractions with Unlike Denominators", "通分加法", "异分母分数相加"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{b}+\\frac{c}{d}=\\frac{ad+bc}{bd}",
+    "displayMode": "block",
+    "description": "两个分母不同的分数相加，先通分再相加，结果为两分母乘积分之交叉相乘之和。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "d",
+        "meaning": "比例中的数 d"
+      }
+    ],
+    "conditions": ["b、d 均不为 0；通分后分子相加。"],
+    "examples": [
+      "取 a = 2、b = 3、c = 4、d = 0.5 验证「异分母分数加法」，左边 = 8.667，右边 = 8.667，两边相等。"
+    ],
+    "pitfalls": ["异分母分数相加先通分，分子整体相加时不要漏乘对应的扩分倍数。"]
+  },
+  {
+    "id": "math-0188",
+    "name": "异分母分数减法",
+    "nameEn": "Subtracting Fractions with Unlike Denominators",
+    "aliases": [
+      "异分母分数减法",
+      "Subtracting Fractions with Unlike Denominators",
+      "通分减法",
+      "异分母分数相减"
+    ],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{a}{b}-\\frac{c}{d}=\\frac{ad-bc}{bd}",
+    "displayMode": "block",
+    "description": "两个分母不同的分数相减，先通分再相减，分子为交叉相乘之差。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      },
+      {
+        "symbol": "d",
+        "meaning": "比例中的数 d"
+      }
+    ],
+    "conditions": ["b、d 均不为 0；通分后分子相减。"],
+    "examples": [
+      "取 a = 2、b = 3、c = 4、d = 0.5 验证「异分母分数减法」，左边 = -7.333，右边 = -7.333，两边相等。"
+    ],
+    "pitfalls": ["异分母分数相减同样先通分，注意减号作用于整个分子，必要时加括号。"]
+  },
+  {
+    "id": "math-0189",
+    "name": "分数的倒数",
+    "nameEn": "Reciprocal of a Fraction",
+    "aliases": ["分数的倒数", "Reciprocal of a Fraction", "倒数"],
+    "subject": "math",
+    "stage": "primary",
+    "category": "algebra",
+    "tags": ["代数", "小学", "数学"],
+    "latex": "\\frac{1}{\\frac{a}{b}}=\\frac{b}{a}",
+    "displayMode": "block",
+    "description": "一个非零分数的倒数是分子分母交换位置，零没有倒数。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0，b ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      }
+    ],
+    "examples": ["取 a = 2、b = 3 验证「分数的倒数」，左边 = 1.5，右边 = 1.5，两边相等。"],
+    "pitfalls": ["0 没有倒数；求倒数后注意符号不变，带分数要先化假分数。"]
+  },
+  {
+    "id": "math-0190",
+    "name": "正比例关系",
+    "nameEn": "Direct Proportionality",
+    "aliases": ["正比例关系", "Direct Proportionality", "正比例函数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "y=kx",
+    "displayMode": "block",
+    "description": "两个变量成正比例时，它们的比值保持不变，图像是过原点的直线。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k 为比例系数，k ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "变量 y"
+      },
+      {
+        "symbol": "k",
+        "meaning": "非零常数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "未知数（变量）x"
+      }
+    ],
+    "examples": ["取 k = 2、x = 2，由「正比例关系」得 y = 4。"],
+    "pitfalls": ["正比例函数 y=kx 中 k≠0；比例系数 k 是常数，不能随 x 改变。"]
+  },
+  {
+    "id": "math-0191",
+    "name": "反比例关系",
+    "nameEn": "Inverse Proportionality",
+    "aliases": ["反比例关系", "Inverse Proportionality", "反比例函数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "y=\\frac{k}{x}",
+    "displayMode": "block",
+    "description": "两个变量成反比例时，它们的乘积保持不变，图像是双曲线。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k 为比例系数，k ≠ 0，x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "变量 y"
+      },
+      {
+        "symbol": "k",
+        "meaning": "非零常数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "未知数（变量）x"
+      }
+    ],
+    "examples": ["取 k = 2、x = 2，由「反比例关系」得 y = 1。"],
+    "pitfalls": ["反比例函数 y=k/x 中 k≠0 且 x≠0，图像不过原点，不要与正比例混淆。"]
+  },
+  {
+    "id": "math-0192",
+    "name": "一元一次方程求解",
+    "nameEn": "Solution of a Linear Equation",
+    "aliases": ["一元一次方程求解", "Solution of a Linear Equation", "解一元一次方程"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x=-\\frac{b}{a}",
+    "displayMode": "block",
+    "description": "形如 ax + b = 0 的一元一次方程，在 a ≠ 0 时解为负 a 分之 b。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "一元一次方程的解"
+      },
+      {
+        "symbol": "a",
+        "meaning": "一次项系数（a≠0）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "常数项"
+      }
+    ],
+    "examples": ["取 b = 3、a = 2，由「一元一次方程求解」得 x = -1.5。"],
+    "pitfalls": ["解一元一次方程 ax+b=0 需保证 a≠0；移项要变号，最后别忘了检验。"]
+  },
+  {
+    "id": "math-0193",
+    "name": "一元一次不等式求解",
+    "nameEn": "Solution of a Linear Inequality",
+    "aliases": ["一元一次不等式求解", "Solution of a Linear Inequality", "解一元一次不等式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x>-\\frac{b}{a}\\quad(a>0)",
+    "displayMode": "block",
+    "description": "解 ax + b > 0 时，若 a > 0 则 x > −b/a；若 a < 0 则不等号方向改变，x < −b/a。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0；a < 0 时解为 x < −b/a。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "一元一次不等式的解集边界"
+      },
+      {
+        "symbol": "a",
+        "meaning": "一次项系数（a>0）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "常数项"
+      }
+    ],
+    "examples": ["解不等式 2x + 3 > 7：2x > 4，得 x > 2（两边同除以正数 2，不等号方向不变）。"],
+    "pitfalls": ["解一元一次不等式时，同乘或同除负数要改变不等号方向。"]
+  },
+  {
+    "id": "math-0194",
+    "name": "二元一次方程组公式解",
+    "nameEn": "Solution of a 2×2 Linear System",
+    "aliases": ["二元一次方程组公式解", "Solution of a 2×2 Linear System", "二元一次方程组", "二阶行列式法"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x=\\frac{b_1c_2-b_2c_1}{a_1b_2-a_2b_1}",
+    "displayMode": "block",
+    "description": "二元一次方程组 a₁x + b₁y = c₁、a₂x + b₂y = c₂ 在系数行列式非零时，可用行列式表示 x 与 y。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a₁b₂ − a₂b₁ ≠ 0；y = (a₁c₂ − a₂c₁)/(a₁b₂ − a₂b₁)。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "方程组的解"
+      },
+      {
+        "symbol": "a_1, a_2",
+        "meaning": "两个方程中 x 的系数"
+      },
+      {
+        "symbol": "b_1, b_2",
+        "meaning": "两个方程中 y 的系数"
+      },
+      {
+        "symbol": "c_1, c_2",
+        "meaning": "两个方程的常数项"
+      }
+    ],
+    "examples": [
+      "取 a₁ = 2、b₁ = 3、c₁ = 4、a₂ = 3、b₂ = 4、c₂ = 5，则 x = (b₁c₂ − b₂c₁)/(a₁b₂ − a₂b₁) = (15 − 16)/(8 − 9) = 1。"
+    ],
+    "pitfalls": ["二元一次方程组公式解要求系数行列式 a₁b₂−a₂b₁≠0，分子分母的行列排列和符号不要写错。"]
+  },
+  {
+    "id": "math-0195",
+    "name": "三元完全平方公式",
+    "nameEn": "Square of a Trinomial",
+    "aliases": ["三元完全平方公式", "Square of a Trinomial", "三项和的平方"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "(a+b+c)^2=a^2+b^2+c^2+2ab+2bc+2ca",
+    "displayMode": "block",
+    "description": "三项和的平方等于各项平方和加上每两项乘积的两倍。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["对任意实数 a、b、c 恒成立；用于三项和的平方展开与配方。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「三元完全平方公式」，左边 = 81，右边 = 81，两边相等。"],
+    "pitfalls": ["三元完全平方展开是 a²+b²+c²+2ab+2bc+2ca，交叉项系数是 2 且有三项，不要遗漏或重复。"]
+  },
+  {
+    "id": "math-0196",
+    "name": "三元立方和恒等式",
+    "nameEn": "Three-Variable Sum of Cubes Identity",
+    "aliases": ["三元立方和恒等式", "Three-Variable Sum of Cubes Identity", "三元立方和公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "a^3+b^3+c^3-3abc=(a+b+c)(a^2+b^2+c^2-ab-bc-ca)",
+    "displayMode": "block",
+    "description": "三个数的立方和减去三倍乘积可分解为三数之和与一个二次齐次式的乘积。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "代数式中的数 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "代数式中的数 b"
+      },
+      {
+        "symbol": "c",
+        "meaning": "代数式中的数 c"
+      }
+    ],
+    "conditions": ["对任意实数 a、b、c 恒成立；当 a + b + c = 0 时可推出 a³ + b³ + c³ = 3abc。"],
+    "examples": ["取 a = 2、b = 3、c = 4 验证「三元立方和恒等式」，左边 = 27，右边 = 27，两边相等。"],
+    "pitfalls": ["三元立方和恒等式 a³+b³+c³−3abc=(a+b+c)(a²+b²+c²−ab−bc−ca)；只有 a+b+c=0 时才简化为 3abc。"]
+  },
+  {
+    "id": "math-0197",
+    "name": "多项式余数定理",
+    "nameEn": "Polynomial Remainder Theorem",
+    "aliases": ["多项式余数定理", "Polynomial Remainder Theorem", "余式定理", "余数定理"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "P(x)=(x-a)Q(x)+P(a)",
+    "displayMode": "block",
+    "description": "多项式 P(x) 除以 x − a 的余数等于 P(a)，商式为 Q(x)。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P(x)",
+        "meaning": "多项式"
+      },
+      {
+        "symbol": "Q(x)",
+        "meaning": "商式"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "a",
+        "meaning": "给定的常数"
+      }
+    ],
+    "conditions": ["P(x) 为多项式，a 为常数，Q(x) 为商式；用于求余数与判断因式。"],
+    "examples": ["P(x) = x² − 3x + 2 除以 x − 1，余数为 P(1) = 1 − 3 + 2 = 0，故 P(x) = (x − 1)(x − 2)。"],
+    "pitfalls": ["余数定理中 P(a) 的余数是 P(x) 除以 x−a 的余数；除式是 x+a 时要代入 x=−a。"]
+  },
+  {
+    "id": "math-0198",
+    "name": "因式定理",
+    "nameEn": "Factor Theorem",
+    "aliases": ["因式定理", "Factor Theorem", "因式分解定理"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "P(a)=0\\iff (x-a)\\mid P(x)",
+    "displayMode": "block",
+    "description": "多项式在 x = a 处取值为零，当且仅当 x − a 是它的一个因式。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P(x)",
+        "meaning": "多项式"
+      },
+      {
+        "symbol": "a",
+        "meaning": "多项式 P(x) 的零点"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["P(x) 为多项式，a 为常数；(x − a) 是 P(x) 的因式当且仅当 P(a) = 0。"],
+    "examples": ["P(x) = x³ − 1 中 P(1) = 0，所以 (x − 1) 是 P(x) 的因式，x³ − 1 = (x − 1)(x² + x + 1)。"],
+    "pitfalls": ["x−a 是 P(x) 的因式当且仅当 P(a)=0；注意符号，不要把 P(−a)=0 与 x−a 对应。"]
+  },
+  {
+    "id": "math-0199",
+    "name": "对数定义",
+    "nameEn": "Definition of Logarithm",
+    "aliases": ["对数定义", "Definition of Logarithm", "对数式与指数式互化"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^b=N\\iff b=\\log_a N",
+    "displayMode": "block",
+    "description": "指数式与对数式可以互相转化，对数 log_a N 表示 a 的多少次方等于 N。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1，N > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数（a>0 且 a≠1）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "指数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "幂的值"
+      }
+    ],
+    "examples": ["由 2³ = 8 得 3 = log₂ 8；反之由 log₃ 9 = 2 得 3² = 9。"],
+    "pitfalls": ["对数定义要求底数 a>0 且 a≠1、真数 N>0；对数的值是指数，不要与真数混淆。"]
+  },
+  {
+    "id": "math-0200",
+    "name": "对数商法则",
+    "nameEn": "Quotient Rule for Logarithms",
+    "aliases": ["对数商法则", "Quotient Rule for Logarithms", "对数除法性质"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\log_a\\frac{M}{N}=\\log_a M-\\log_a N",
+    "displayMode": "block",
+    "description": "同底对数中，真数相除的对数等于被除数对数减去除数对数。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1，M > 0，N > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数"
+      },
+      {
+        "symbol": "M",
+        "meaning": "被除式的真数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "除式的真数"
+      }
+    ],
+    "examples": ["log₂(8/2) = log₂ 4 = 2，log₂ 8 − log₂ 2 = 3 − 1 = 2。"],
+    "pitfalls": ["对数商法则只适用于同底且两个真数都为正；logₐ(M/N)=logₐM−logₐN，顺序不能反。"]
+  },
+  {
+    "id": "math-0201",
+    "name": "对数幂法则",
+    "nameEn": "Power Rule for Logarithms",
+    "aliases": ["对数幂法则", "Power Rule for Logarithms", "对数的幂性质"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\log_a M^n=n\\log_a M",
+    "displayMode": "block",
+    "description": "真数的幂可以提到对数符号前作为系数，常用于化简与解方程。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1，M > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数"
+      },
+      {
+        "symbol": "M",
+        "meaning": "真数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "真数的指数"
+      }
+    ],
+    "examples": ["log₂ 8³ = 3 log₂ 8 = 3×3 = 9。"],
+    "pitfalls": ["对数幂法则 logₐMⁿ=n logₐM 要求 M>0；偶数次方时不要忽略真数必须为正。"]
+  },
+  {
+    "id": "math-0202",
+    "name": "对数恒等式",
+    "nameEn": "Logarithmic Identity",
+    "aliases": ["对数恒等式", "Logarithmic Identity", "对数还原公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^{\\log_a N}=N",
+    "displayMode": "block",
+    "description": "以 a 为底 N 的对数作为 a 的指数，结果还原为 N。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1，N > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "真数"
+      }
+    ],
+    "examples": ["2^{log₂ 8} = 2³ = 8。"],
+    "pitfalls": ["对数恒等式 a^{logₐN}=N 要求 a>0、a≠1、N>0；底数和真数的位置不要互换。"]
+  },
+  {
+    "id": "math-0203",
+    "name": "特殊对数值",
+    "nameEn": "Special Logarithm Values",
+    "aliases": ["特殊对数值", "Special Logarithm Values"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\log_a 1=0,\\quad \\log_a a=1",
+    "displayMode": "block",
+    "description": "1 的对数恒为 0，底数自身的对数恒为 1。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "对数的底数（大于 0 且不等于 1）"
+      }
+    ],
+    "examples": ["log₅ 1 = 0；log₅ 5 = 1。"],
+    "pitfalls": ["logₐa=1、logₐ1=0 的前提是 a>0 且 a≠1；底数不能为 1 或负数。"]
+  },
+  {
+    "id": "math-0204",
+    "name": "根式的乘法性质",
+    "nameEn": "Product Property of Radicals",
+    "aliases": ["根式的乘法性质", "Product Property of Radicals", "二次根式乘法"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\sqrt{a}\\cdot\\sqrt{b}=\\sqrt{ab}",
+    "displayMode": "block",
+    "description": "两个非负数的算术平方根相乘，等于它们乘积的算术平方根。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≥ 0，b ≥ 0。"],
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "非负实数（被开方数）"
+      }
+    ],
+    "examples": ["取 a = 2、b = 3 验证「根式的乘法性质」，左边 = 2.449，右边 = 2.449，两边相等。"],
+    "pitfalls": ["根式乘法 √a·√b=√(ab) 要求 a,b≥0；负数在实数范围内没有偶次方根。"]
+  },
+  {
+    "id": "math-0205",
+    "name": "根式的除法性质",
+    "nameEn": "Quotient Property of Radicals",
+    "aliases": ["根式的除法性质", "Quotient Property of Radicals", "二次根式除法"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\frac{\\sqrt{a}}{\\sqrt{b}}=\\sqrt{\\frac{a}{b}}",
+    "displayMode": "block",
+    "description": "两个二次根式相除，等于被开方数之商的算术平方根。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≥ 0，b > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "被开方数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "正实数（除数）"
+      }
+    ],
+    "examples": ["取 a = 2、b = 3 验证「根式的除法性质」，左边 = 0.8165，右边 = 0.8165，两边相等。"],
+    "pitfalls": ["根式除法要求分母 √b≠0，即 b>0；被开方数 a≥0 时才能直接合并。"]
+  },
+  {
+    "id": "math-0206",
+    "name": "分母有理化",
+    "nameEn": "Rationalizing the Denominator",
+    "aliases": ["分母有理化", "Rationalizing the Denominator", "二次根式分母有理化"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\frac{1}{\\sqrt{a}+\\sqrt{b}}=\\frac{\\sqrt{a}-\\sqrt{b}}{a-b}",
+    "displayMode": "block",
+    "description": "分子分母同乘共轭根式，可把分母中的根号化去。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≥ 0，b ≥ 0，a ≠ b。"],
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "非负实数（a≠b）"
+      }
+    ],
+    "examples": ["取 a = 2、b = 3 验证「分母有理化」，左边 = 0.3178，右边 = 0.3178，两边相等。"],
+    "pitfalls": ["分母有理化乘的是共轭因式，分子分母要同乘，别只乘分母；注意平方差公式。"]
+  },
+  {
+    "id": "math-0207",
+    "name": "分数指数幂",
+    "nameEn": "Fractional Exponent",
+    "aliases": ["分数指数幂", "Fractional Exponent", "分数指数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "a^{\\frac{m}{n}}=\\sqrt[n]{a^m}",
+    "displayMode": "block",
+    "description": "分数指数幂的分子是乘方次数，分母是开方次数。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0，m、n 为正整数且 n ≥ 2；若 a = 0 需 m > 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "底数"
+      },
+      {
+        "symbol": "m",
+        "meaning": "幂指数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "根指数"
+      }
+    ],
+    "examples": ["8^{2/3} = ∛(8²) = ∛64 = 4；16^{1/2} = √16 = 4。"],
+    "pitfalls": [
+      "分数指数幂 a^{m/n} 要求 a>0（或按奇偶次根讨论），分母 n 不能为 0；根式与指数形式转换别写反。"
+    ]
+  },
+  {
+    "id": "math-0208",
+    "name": "一次函数解析式",
+    "nameEn": "Slope-Intercept Form",
+    "aliases": ["一次函数解析式", "Slope-Intercept Form", "一次函数", "直线方程斜截式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "y=kx+b",
+    "displayMode": "block",
+    "description": "一次函数的图像是一条直线，k 决定倾斜方向，b 是直线在 y 轴上的截距。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k ≠ 0 时为一次函数；k = 0 时为常函数。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "函数值"
+      },
+      {
+        "symbol": "k",
+        "meaning": "斜率"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "b",
+        "meaning": "纵截距"
+      }
+    ],
+    "examples": ["取 k = 2、x = 2、b = 3，由「一次函数解析式」得 y = 7。"],
+    "pitfalls": ["一次函数 y=kx+b 中 k≠0 才是严格一次函数；b 是纵截距，不要与斜率混。"]
+  },
+  {
+    "id": "math-0209",
+    "name": "直线斜率公式",
+    "nameEn": "Slope Formula",
+    "aliases": ["直线斜率公式", "Slope Formula", "两点求斜率"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "k=\\frac{y_2-y_1}{x_2-x_1}",
+    "displayMode": "block",
+    "description": "由直线上两点坐标可求斜率，等于纵坐标差与横坐标差之比。",
+    "status": "published",
+    "order": 73,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x₁ ≠ x₂。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "直线斜率"
+      },
+      {
+        "symbol": "x_1, x_2",
+        "meaning": "两点的横坐标"
+      },
+      {
+        "symbol": "y_1, y_2",
+        "meaning": "两点的纵坐标"
+      }
+    ],
+    "examples": ["取 y₂ = 4、y₁ = 3、x₂ = 3、x₁ = 2，由「直线斜率公式」得 k = 1。"],
+    "pitfalls": ["斜率 k=(y₂−y₁)/(x₂−x₁) 要求 x₁≠x₂；竖直直线斜率不存在，分子分母顺序要一致。"]
+  },
+  {
+    "id": "math-0210",
+    "name": "二次函数顶点坐标",
+    "nameEn": "Vertex of a Quadratic Function",
+    "aliases": ["二次函数顶点坐标", "Vertex of a Quadratic Function", "抛物线顶点坐标"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "\\left(-\\frac{b}{2a},\\ \\frac{4ac-b^2}{4a}\\right)",
+    "displayMode": "block",
+    "description": "二次函数 y = ax² + bx + c 图像的顶点坐标为括号内表达式。",
+    "status": "published",
+    "order": 74,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "二次项系数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "一次项系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "常数项"
+      }
+    ],
+    "examples": [
+      "二次函数 y = 2x² + 3x + 4 的顶点横坐标为 −b/(2a) = −3/4 = −0.75，纵坐标为 (4ac − b²)/(4a) = (32 − 9)/8 = 2.875，顶点为 (−0.75, 2.875)。"
+    ],
+    "pitfalls": ["注意二次项系数 a≠0，顶点横坐标 −b/(2a) 的负号；顶点式括号内是 x−h。"]
+  },
+  {
+    "id": "math-0211",
+    "name": "二次函数对称轴",
+    "nameEn": "Axis of Symmetry of a Parabola",
+    "aliases": ["二次函数对称轴", "Axis of Symmetry of a Parabola", "抛物线对称轴"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "x=-\\frac{b}{2a}",
+    "displayMode": "block",
+    "description": "二次函数图像的对称轴是过顶点且垂直于 x 轴的直线。",
+    "status": "published",
+    "order": 75,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "对称轴的横坐标"
+      },
+      {
+        "symbol": "a",
+        "meaning": "二次项系数"
+      },
+      {
+        "symbol": "b",
+        "meaning": "一次项系数"
+      }
+    ],
+    "examples": ["取 b = 3、a = 2，由「二次函数对称轴」得 x = -0.75。"],
+    "pitfalls": ["二次函数对称轴 x=−b/(2a) 要求 a≠0，负号不要漏；顶点横坐标就是对称轴。"]
+  },
+  {
+    "id": "math-0212",
+    "name": "二次函数顶点式",
+    "nameEn": "Vertex Form of a Quadratic",
+    "aliases": ["二次函数顶点式", "Vertex Form of a Quadratic"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "algebra",
+    "tags": ["代数", "中学", "数学"],
+    "latex": "y=a(x-h)^2+k",
+    "displayMode": "block",
+    "description": "把二次函数写成顶点式，可直接读出顶点坐标 (h, k) 与开口方向。",
+    "status": "published",
+    "order": 76,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "抛物线函数值"
+      },
+      {
+        "symbol": "a",
+        "meaning": "二次项系数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "h",
+        "meaning": "顶点横坐标"
+      },
+      {
+        "symbol": "k",
+        "meaning": "顶点纵坐标"
+      }
+    ],
+    "examples": ["取 a = 2、x = 2、h = 4、k = 2，由「二次函数顶点式」得 y = 10。"],
+    "pitfalls": ["顶点式 y=a(x−h)²+k 中顶点是 (h,k)，注意括号内是 x−h，不要把 h 的符号看反。"]
+  },
+  {
+    "id": "math-0213",
+    "name": "复数模长公式",
+    "nameEn": "Modulus of a Complex Number",
+    "aliases": ["复数模长公式", "Modulus of a Complex Number", "复数模"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "|z|=\\sqrt{a^2+b^2}",
+    "displayMode": "inline",
+    "description": "复数 z = a + bi 的模是其在复平面内对应点到原点的距离。",
+    "status": "published",
+    "order": 77,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "z",
+        "meaning": "复数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实部"
+      },
+      {
+        "symbol": "b",
+        "meaning": "虚部"
+      }
+    ],
+    "conditions": ["z = a + bi（a、b 为实数）；|z| 表示复平面上对应点到原点的距离。"],
+    "examples": ["复数 z = 3 + 4i 的模 |z| = √(3² + 4²) = √25 = 5。"],
+    "pitfalls": ["复数 z=a+bi 的模 |z|=√(a²+b²)，不是 a²+b²；b 带符号平方后消失。"]
+  },
+  {
+    "id": "math-0214",
+    "name": "共轭复数",
+    "nameEn": "Complex Conjugate",
+    "aliases": ["共轭复数", "Complex Conjugate", "共轭复数公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "\\overline{z}=a-bi",
+    "displayMode": "block",
+    "description": "复数 z = a + bi 的共轭复数实部相同、虚部相反，两者之积为模的平方。",
+    "status": "published",
+    "order": 78,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "z",
+        "meaning": "复数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "实部"
+      },
+      {
+        "symbol": "b",
+        "meaning": "虚部"
+      }
+    ],
+    "conditions": ["z = a + bi（a、b 为实数）；共轭复数实部相同、虚部相反。"],
+    "examples": ["z = 3 + 4i 的共轭复数为 z̄ = 3 − 4i。"],
+    "pitfalls": ["共轭复数只改变虚部符号，实部不变；z·z̄=|z|² 是实数。"]
+  },
+  {
+    "id": "math-0215",
+    "name": "复数乘法公式",
+    "nameEn": "Multiplication of Complex Numbers",
+    "aliases": ["复数乘法公式", "Multiplication of Complex Numbers", "复数相乘"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "(a+bi)(c+di)=(ac-bd)+(ad+bc)i",
+    "displayMode": "block",
+    "description": "两个复数相乘按多项式展开并利用 i² = −1 合并实部与虚部。",
+    "status": "published",
+    "order": 79,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, c",
+        "meaning": "两个复数的实部"
+      },
+      {
+        "symbol": "b, d",
+        "meaning": "两个复数的虚部"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      }
+    ],
+    "conditions": ["a、b、c、d 均为实数，i² = −1；按多项式乘法展开后合并实部与虚部。"],
+    "examples": ["(1 + 2i)(3 − i) = 3 − i + 6i − 2i² = 5 + 5i。"],
+    "pitfalls": ["复数乘法 i²=−1，展开后要把实部与虚部分别合并，别把 i² 当成 +1。"]
+  },
+  {
+    "id": "math-0216",
+    "name": "复数除法公式",
+    "nameEn": "Division of Complex Numbers",
+    "aliases": ["复数除法公式", "Division of Complex Numbers", "复数相除"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "\\frac{a+bi}{c+di}=\\frac{(ac+bd)+(bc-ad)i}{c^2+d^2}",
+    "displayMode": "block",
+    "description": "复数相除时分子分母同乘分母的共轭复数，使分母变为实数。",
+    "status": "published",
+    "order": 80,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c + di ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "a, c",
+        "meaning": "两个复数的实部"
+      },
+      {
+        "symbol": "b, d",
+        "meaning": "两个复数的虚部"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      }
+    ],
+    "examples": ["(1 + i)/(1 − i) 分子分母同乘 1 + i，得 (2i)/2 = i。"],
+    "pitfalls": ["复数除法分子分母同乘分母的共轭复数，使分母实数化；最后写成 a+bi 形式。"]
+  },
+  {
+    "id": "math-0217",
+    "name": "棣莫弗定理",
+    "nameEn": "De Moivre's Theorem",
+    "aliases": ["棣莫弗定理", "De Moivre's Theorem", "复数乘方公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "\\left[r(\\cos\\theta+i\\sin\\theta)\\right]^n=r^n(\\cos n\\theta+i\\sin n\\theta)",
+    "displayMode": "block",
+    "description": "复数三角形式的 n 次幂等于模的 n 次幂，辐角乘以 n。",
+    "status": "published",
+    "order": 81,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为整数，r ≥ 0。"],
+    "variables": [
+      {
+        "symbol": "r",
+        "meaning": "复数的模"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "复数的辐角"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数幂指数"
+      }
+    ],
+    "examples": ["(cos θ + i sin θ)^3 = cos 3θ + i sin 3θ；取 θ = π/3 时左边 = (1/2 + i√3/2)^3 = −1。"],
+    "pitfalls": ["棣莫弗定理中角度用弧度或度要统一；辐角的多值性在开方时需加 2kπ。"]
+  },
+  {
+    "id": "math-0218",
+    "name": "复数三角形式",
+    "nameEn": "Trigonometric Form of a Complex Number",
+    "aliases": ["复数三角形式", "Trigonometric Form of a Complex Number", "复数的三角表示"],
+    "subject": "math",
+    "stage": "university",
+    "category": "algebra",
+    "tags": ["代数", "大学", "数学"],
+    "latex": "z=r(\\cos\\theta+i\\sin\\theta)",
+    "displayMode": "block",
+    "description": "非零复数可以写成模 r 与辐角 θ 的三角形式，便于乘除与乘方运算。",
+    "status": "published",
+    "order": 82,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["r = |z| > 0，θ 为 z 的辐角。"],
+    "variables": [
+      {
+        "symbol": "z",
+        "meaning": "复数"
+      },
+      {
+        "symbol": "r",
+        "meaning": "复数的模"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "复数的辐角"
+      },
+      {
+        "symbol": "i",
+        "meaning": "虚数单位"
+      }
+    ],
+    "examples": ["复数 z = 1 + i 的模 r = √2、辐角 θ = π/4，故 z = √2(cos π/4 + i sin π/4)。"],
+    "pitfalls": ["复数三角形式 r(cosθ+isinθ) 中 r≥0，θ 是辐角主值；实部余弦、虚部正弦别写反。"]
+  }
+]

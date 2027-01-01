@@ -1,0 +1,843 @@
+[
+  {
+    "id": "biology-0075",
+    "name": "基因频率公式",
+    "nameEn": "Allele Frequency in a Population",
+    "aliases": ["基因频率公式", "Allele Frequency in a Population"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "evolution",
+    "tags": ["进化", "中学", "生物"],
+    "latex": "p = \\frac{2N_{AA} + N_{Aa}}{2N}",
+    "displayMode": "block",
+    "description": "基因频率公式是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "等位基因 A 的频率"
+      },
+      {
+        "symbol": "N_AA",
+        "meaning": "基因型为 AA 的个体数"
+      },
+      {
+        "symbol": "N_Aa",
+        "meaning": "基因型为 Aa 的个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "群体个体总数"
+      }
+    ],
+    "conditions": ["适用于二倍体群体一对等位基因；N_AA、N_Aa、aa 为各基因型个体数，N 为个体总数。"],
+    "examples": ["某群体 AA 占 30%、Aa 占 60%、aa 占 10%，A 基因频率 p = 0.3 + 0.6/2 = 0.6。"],
+    "pitfalls": ["基因频率 p=f(AA)+½f(Aa)，杂合子只贡献一半等位基因；所有等位基因频率之和为 1。"]
+  },
+  {
+    "id": "biology-0076",
+    "name": "基因型频率公式",
+    "nameEn": "Genotype Frequency in a Population",
+    "aliases": ["基因型频率公式", "Genotype Frequency in a Population"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "evolution",
+    "tags": ["进化", "中学", "生物"],
+    "latex": "f(AA) = \\frac{N_{AA}}{N}",
+    "displayMode": "block",
+    "description": "基因型频率公式是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f(AA)",
+        "meaning": "基因型 AA 的频率"
+      },
+      {
+        "symbol": "N_AA",
+        "meaning": "基因型为 AA 的个体数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "群体个体总数"
+      }
+    ],
+    "conditions": ["适用于二倍体群体；N_AA、N_Aa、aa 为各基因型个体数，N 为个体总数。"],
+    "examples": ["随机交配群体中 A 频率 p = 0.6、a 频率 q = 0.4，则 AA = 0.36、Aa = 0.48、aa = 0.16。"],
+    "pitfalls": ["基因型频率之和为 1；哈迪-温伯格平衡下 p²+2pq+q²=1，但非平衡群体不能直接套用。"]
+  },
+  {
+    "id": "biology-0077",
+    "name": "选择系数公式",
+    "nameEn": "Selection Coefficient",
+    "aliases": ["选择系数公式", "Selection Coefficient"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "s = 1 - w",
+    "displayMode": "inline",
+    "description": "选择系数公式是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "选择系数"
+      },
+      {
+        "symbol": "w",
+        "meaning": "相对适合度"
+      }
+    ],
+    "conditions": ["s = 1 − w；w 为相对适合度，s 越大表示选择压力越强。"],
+    "examples": ["取 w = 0.9，由「选择系数公式」得 s = 0.1。"],
+    "pitfalls": ["选择系数 s=1−w，w 为相对适合度；s 越大选择越强，注意 w 与 s 的符号关系。"]
+  },
+  {
+    "id": "biology-0078",
+    "name": "相对适合度公式",
+    "nameEn": "Relative Fitness",
+    "aliases": ["相对适合度公式", "Relative Fitness"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "w = \\frac{W}{W_{\\max}}",
+    "displayMode": "block",
+    "description": "相对适合度公式是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "w",
+        "meaning": "相对适合度"
+      },
+      {
+        "symbol": "W",
+        "meaning": "个体或基因型的绝对适合度"
+      },
+      {
+        "symbol": "W_max",
+        "meaning": "群体中的最大适合度"
+      }
+    ],
+    "conditions": ["w = W / Wmax；W 为个体或基因型的绝对适合度，Wmax 为群体中最大适合度。"],
+    "examples": ["取 W = 0.9，由「相对适合度公式」得 w = 1。"],
+    "pitfalls": ["相对适合度 W=1−s，通常以最适合基因型为 1；不要把适合度写成百分数小数混用。"]
+  },
+  {
+    "id": "biology-0079",
+    "name": "突变选择平衡频率",
+    "nameEn": "Mutation-Selection Balance",
+    "aliases": ["突变选择平衡频率", "Mutation-Selection Balance"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "q = \\sqrt{\\frac{\\mu}{s}}",
+    "displayMode": "block",
+    "description": "突变选择平衡频率是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "q",
+        "meaning": "突变-选择平衡时的隐性等位基因频率"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "每代突变率"
+      },
+      {
+        "symbol": "s",
+        "meaning": "选择系数"
+      }
+    ],
+    "conditions": ["适用于突变与选择达到平衡时的隐性有害等位基因频率；μ 为突变率，s 为选择系数。"],
+    "examples": ["取 μ = 1.000×10⁻⁵、s = 0.1，由「突变选择平衡频率」得 q = 0.01。"],
+    "pitfalls": ["突变选择平衡频率 q≈√(μ/s) 是隐性有害等位基因近似式，要求 s≫μ；不同遗传模式公式不同。"]
+  },
+  {
+    "id": "biology-0080",
+    "name": "遗传漂变方差公式",
+    "nameEn": "Variance of Genetic Drift",
+    "aliases": ["遗传漂变方差公式", "Variance of Genetic Drift"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\sigma^2 = \\frac{pq}{2N}",
+    "displayMode": "block",
+    "description": "遗传漂变方差公式是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\sigma^2",
+        "meaning": "等位基因频率的遗传漂变方差"
+      },
+      {
+        "symbol": "p",
+        "meaning": "等位基因 A 的频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "等位基因 a 的频率"
+      },
+      {
+        "symbol": "N",
+        "meaning": "二倍体个体数"
+      }
+    ],
+    "conditions": ["适用于二倍体随机交配群体；p、q 为等位基因频率，N 为群体有效大小。"],
+    "examples": ["取 p = 0.6、q = 0.4、N = 100，由「遗传漂变方差公式」得 σ² = 0.0012。"],
+    "pitfalls": ["遗传漂变方差 σ²=pq/(2N)，N 是有效群体大小；注意杂合度与基因频率方差的区别。"]
+  },
+  {
+    "id": "biology-0081",
+    "name": "核苷酸多样性",
+    "nameEn": "Nucleotide Diversity",
+    "aliases": ["核苷酸多样性", "Nucleotide Diversity"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\pi = \\frac{\\sum_{i<j}d_{ij}}{n(n - 1)/2}",
+    "displayMode": "block",
+    "description": "核苷酸多样性是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\pi",
+        "meaning": "核苷酸多样性"
+      },
+      {
+        "symbol": "i, j",
+        "meaning": "序列编号（i < j）"
+      },
+      {
+        "symbol": "d_ij",
+        "meaning": "第 i 与第 j 条序列间的差异数或距离"
+      },
+      {
+        "symbol": "n",
+        "meaning": "样本序列数"
+      }
+    ],
+    "conditions": ["π 为平均每对核苷酸差异数；d_ij 为序列 i、j 间的差异数，n 为序列条数。"],
+    "examples": ["比较 4 条等长 DNA 序列，每对序列差异位点比例平均为 0.02，则核苷酸多样性 π = 2%。"],
+    "pitfalls": ["核苷酸多样性 π 是两两序列差异位点比例的均值，不是差异位点总数；注意分母是序列长度。"]
+  },
+  {
+    "id": "biology-0082",
+    "name": "遗传分化指数",
+    "nameEn": "Fixation Index",
+    "aliases": ["遗传分化指数", "Fixation Index"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "F = \\frac{H_T - H_S}{H_T}",
+    "displayMode": "block",
+    "description": "遗传分化指数是进化中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "遗传分化指数（Fst）"
+      },
+      {
+        "symbol": "H_T",
+        "meaning": "总群体的期望杂合度"
+      },
+      {
+        "symbol": "H_S",
+        "meaning": "亚群体的平均期望杂合度"
+      }
+    ],
+    "conditions": ["F_ST = (H_T − H_S) / H_T；H_T 为总群体杂合度，H_S 为亚群平均杂合度。"],
+    "examples": ["取 HT = 0.5、HS = 0.5，由「遗传分化指数」得 F = 0。"],
+    "pitfalls": ["遗传分化指数 F_ST=(H_T−H_S)/H_T，H_T 是总群体杂合度、H_S 是亚群平均杂合度；F 范围 0~1。"]
+  },
+  {
+    "id": "biology-0112",
+    "name": "平均适合度",
+    "nameEn": "Mean Fitness",
+    "aliases": ["平均适合度", "Mean Fitness", "群体平均适合度"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\bar{w}=p^2w_{AA}+2pqw_{Aa}+q^2w_{aa}",
+    "displayMode": "block",
+    "description": "群体平均适合度等于各基因型频率与其相对适合度乘积之和。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["w 为相对适合度，p、q 为等位基因频率。"],
+    "variables": [
+      {
+        "symbol": "\\bar w",
+        "meaning": "群体平均适合度"
+      },
+      {
+        "symbol": "p",
+        "meaning": "等位基因 A 的频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "等位基因 a 的频率"
+      },
+      {
+        "symbol": "w_AA",
+        "meaning": "基因型 AA 的相对适合度"
+      },
+      {
+        "symbol": "w_Aa",
+        "meaning": "基因型 Aa 的相对适合度"
+      },
+      {
+        "symbol": "w_aa",
+        "meaning": "基因型 aa 的相对适合度"
+      }
+    ],
+    "examples": [
+      "基因型 AA、Aa、aa 频率分别为 0.36、0.48、0.16，适合度分别为 1、1、0.8，平均适合度 w̄ = 0.36+0.48+0.128 = 0.968。"
+    ],
+    "pitfalls": ["平均适合度 w̄=Σfᵢwᵢ，要按基因型频率加权求和，不能直接对适合度取算术平均。"]
+  },
+  {
+    "id": "biology-0113",
+    "name": "选择后隐性等位基因频率",
+    "nameEn": "Allele Frequency after Selection",
+    "aliases": ["选择后隐性等位基因频率", "Allele Frequency after Selection", "选择一代后基因频率"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "q'=\\frac{q(1-sq)}{1-sq^2}",
+    "displayMode": "block",
+    "description": "针对隐性纯合子致死的选择经历一代后，隐性等位基因频率变为 q'。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["w_AA = w_Aa = 1，w_aa = 1 − s；s 为选择系数。"],
+    "variables": [
+      {
+        "symbol": "q'",
+        "meaning": "选择一代后隐性等位基因频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "选择前隐性等位基因频率"
+      },
+      {
+        "symbol": "s",
+        "meaning": "隐性纯合子的选择系数"
+      }
+    ],
+    "examples": ["取 q = 0.4、s = 0.1，由「选择后隐性等位基因频率」得 q' = 0.3902。"],
+    "pitfalls": ["选择后隐性等位基因频率变化公式只适用于一定适合度模型，注意 q 与 q′ 的区别及选择方向。"]
+  },
+  {
+    "id": "biology-0114",
+    "name": "超显性平衡等位基因频率",
+    "nameEn": "Equilibrium Frequency under Overdominance",
+    "aliases": ["超显性平衡等位基因频率", "Equilibrium Frequency under Overdominance", "平衡选择公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "p^*=\\frac{s_2}{s_1+s_2}",
+    "displayMode": "block",
+    "description": "杂合子适合度高于两种纯合子（超显性）时，群体可维持稳定的多态平衡。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["w_AA = 1−s₁，w_Aa = 1，w_aa = 1−s₂；q* = s₁/(s₁+s₂)。"],
+    "variables": [
+      {
+        "symbol": "p^*",
+        "meaning": "超显性平衡时等位基因 A 的频率"
+      },
+      {
+        "symbol": "s_1",
+        "meaning": "基因型 AA 的选择系数"
+      },
+      {
+        "symbol": "s_2",
+        "meaning": "基因型 aa 的选择系数"
+      }
+    ],
+    "examples": ["取 s₂ = 0.1、s₁ = 0.1，由「超显性平衡等位基因频率」得 p^* = 0.5。"],
+    "pitfalls": ["超显性平衡频率 p*=s₂/(s₁+s₂)，注意 s₁、s₂ 对应的纯合子基因型不要颠倒。"]
+  },
+  {
+    "id": "biology-0115",
+    "name": "迁移引起的基因频率变化",
+    "nameEn": "Allele Frequency Change from Migration",
+    "aliases": ["迁移引起的基因频率变化", "Allele Frequency Change from Migration", "基因流公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\Delta p=m(p_m-p)",
+    "displayMode": "block",
+    "description": "每代迁移者比例为 m，迁入群体等位基因频率为 p_m 时，受体群体一代后频率变化量等于 m(p_m−p)。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["m 为迁入比例，p 为受体群体原频率；近似忽略选择。"],
+    "variables": [
+      {
+        "symbol": "\\Delta p",
+        "meaning": "等位基因频率的变化量"
+      },
+      {
+        "symbol": "m",
+        "meaning": "每代迁入个体的比例"
+      },
+      {
+        "symbol": "p_m",
+        "meaning": "迁入群体的等位基因频率"
+      },
+      {
+        "symbol": "p",
+        "meaning": "受体群体原来的等位基因频率"
+      }
+    ],
+    "examples": ["取 m = 0.05、pₘ = 0.8、p = 0.6，由「迁移引起的基因频率变化」得 Δ p = 0.01。"],
+    "pitfalls": ["迁移引起的基因频率变化 Δp=m(pₘ−p)，m 是迁移个体比例，方向由 pₘ 与 p 的大小决定。"]
+  },
+  {
+    "id": "biology-0116",
+    "name": "遗传漂变杂合度衰减",
+    "nameEn": "Decay of Heterozygosity by Genetic Drift",
+    "aliases": ["遗传漂变杂合度衰减", "Decay of Heterozygosity by Genetic Drift", "杂合度衰减公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "H_t=H_0\\left(1-\\frac{1}{2N_e}\\right)^t",
+    "displayMode": "block",
+    "description": "有限群体中遗传漂变使每代杂合度按该比例衰减，N_e 越小衰减越快。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["N_e 为有效群体大小，t 为世代数；二倍体 Wright-Fisher 模型。"],
+    "variables": [
+      {
+        "symbol": "H_t",
+        "meaning": "第 t 代的期望杂合度"
+      },
+      {
+        "symbol": "H_0",
+        "meaning": "初始期望杂合度"
+      },
+      {
+        "symbol": "N_e",
+        "meaning": "有效群体大小"
+      },
+      {
+        "symbol": "t",
+        "meaning": "世代数"
+      }
+    ],
+    "examples": ["有效群体 N_e = 100，每代杂合度期望衰减比例为 1/(2N_e) = 0.5%；H_t ≈ H₀(1−1/(2N_e))^t。"],
+    "pitfalls": [
+      "遗传漂变杂合度每代按 1−1/(2Nₑ) 衰减，Nₑ 是有效群体大小而不是实际个体数；长期小群体杂合度下降更快。"
+    ]
+  },
+  {
+    "id": "biology-0117",
+    "name": "核苷酸多态性 Watterson 估计",
+    "nameEn": "Watterson's Theta",
+    "aliases": ["核苷酸多态性 Watterson 估计", "Watterson's Theta", "Watterson theta"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\theta_W=\\frac{S}{a_n}",
+    "displayMode": "block",
+    "description": "中性理论下群体突变参数 θ 的 Watterson 估计量等于分离位点数 S 除以调和和 aₙ。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["aₙ = Σ_{i=1}^{n−1}1/i，n 为样本序列数；中性假设下。"],
+    "variables": [
+      {
+        "symbol": "\\theta_W",
+        "meaning": "Watterson 估计的群体突变参数"
+      },
+      {
+        "symbol": "S",
+        "meaning": "分离位点数"
+      },
+      {
+        "symbol": "a_n",
+        "meaning": "样本量为 n 时的调和和"
+      }
+    ],
+    "examples": ["取 S = 20、aₙ = 2，由「核苷酸多态性 Watterson 估计」得 θW = 10。"],
+    "pitfalls": ["Watterson 估计 θ_W=S/aₙ，S 是分离位点数、aₙ 是调和数；S 为样本中多态位点数不是总突变数。"]
+  },
+  {
+    "id": "biology-0118",
+    "name": "Tajima's D 统计量",
+    "nameEn": "Tajima's D Statistic",
+    "aliases": ["Tajima's D 统计量", "Tajima's D Statistic", "Tajima D"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "D=\\frac{\\pi-\\theta_W}{\\sqrt{V}}",
+    "displayMode": "block",
+    "description": "Tajima's D 比较核苷酸多样性与 Watterson 估计值，用于检验群体是否符合中性演化。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["V 为方差估计；D≈0 符合中性，负值提示群体扩张或净化选择。"],
+    "variables": [
+      {
+        "symbol": "D",
+        "meaning": "Tajima's D 统计量"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "核苷酸多样性"
+      },
+      {
+        "symbol": "\\theta_W",
+        "meaning": "Watterson 估计的突变参数"
+      },
+      {
+        "symbol": "V",
+        "meaning": "统计量的方差估计值"
+      }
+    ],
+    "examples": [
+      "取核苷酸多样性 π = 0.005、Watterson 估计 θW = 0.003、方差 V = 4×10⁻⁶，则 D = (0.005 − 0.003)/√(4×10⁻⁶) = 1。"
+    ],
+    "pitfalls": ["Tajima's D 中 π 是核苷酸多样性、θ_W 是 Watterson 估计，V 是统计量方差；π 不是圆周率。"]
+  },
+  {
+    "id": "biology-0119",
+    "name": "中性突变固定概率",
+    "nameEn": "Fixation Probability of a Neutral Mutation",
+    "aliases": ["中性突变固定概率", "Fixation Probability of a Neutral Mutation", "中性固定概率"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "P_{\\mathrm{fix}}=\\frac{1}{2N}",
+    "displayMode": "block",
+    "description": "二倍体群体中一个新出现的中性等位基因最终被固定的概率等于 1/(2N)。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["N 为二倍体个体数，即 2N 个基因拷贝；群体大小恒定。"],
+    "variables": [
+      {
+        "symbol": "P_fix",
+        "meaning": "中性突变的固定概率"
+      },
+      {
+        "symbol": "N",
+        "meaning": "二倍体个体数",
+        "note": "群体含 2N 个基因拷贝"
+      }
+    ],
+    "examples": ["中性突变的固定概率等于其初始频率；若某中性等位基因频率为 0.1，则固定概率为 0.1。"],
+    "pitfalls": ["中性突变固定概率等于其初始频率，不要用选择模型预测；固定与丢失都是随机的。"]
+  },
+  {
+    "id": "biology-0120",
+    "name": "分子钟估算分化时间",
+    "nameEn": "Molecular Clock Divergence Time",
+    "aliases": ["分子钟估算分化时间", "Molecular Clock Divergence Time", "分子钟公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "t=\\frac{d}{2\\mu}",
+    "displayMode": "block",
+    "description": "若两序列间遗传距离为 d、每位点每代突变率为 μ，则二者分化时间约为 d/(2μ)。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需先估计 μ 并满足分子钟假设；d 为单位长度遗传距离。"],
+    "variables": [
+      {
+        "symbol": "t",
+        "meaning": "分化时间（世代）"
+      },
+      {
+        "symbol": "d",
+        "meaning": "两序列间的遗传距离"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "每位点每代突变率"
+      }
+    ],
+    "examples": ["取 d = 5、μ = 1.000×10⁻⁵，由「分子钟估算分化时间」得 t = 250000。"],
+    "pitfalls": ["分子钟公式 t=d/(2μ) 中分母 2 表示两条谱系独立积累突变；μ 是每位点每代突变率，单位要匹配。"]
+  },
+  {
+    "id": "biology-0121",
+    "name": "Jukes-Cantor 遗传距离",
+    "nameEn": "Jukes-Cantor Distance",
+    "aliases": ["Jukes-Cantor 遗传距离", "Jukes-Cantor Distance", "JC69距离"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "d=-\\frac{3}{4}\\ln\\left(1-\\frac{4}{3}p\\right)",
+    "displayMode": "block",
+    "description": "Jukes-Cantor 模型下，由观测差异比例 p 校正多次替换后得到真实遗传距离。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["p 为两序列差异位点比例，要求 p < 0.75；假设所有替换等速率。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "Jukes-Cantor 遗传距离"
+      },
+      {
+        "symbol": "p",
+        "meaning": "两序列的观测差异位点比例",
+        "note": "要求 p < 0.75"
+      }
+    ],
+    "examples": ["取 p = 0.5，由「Jukes-Cantor 遗传距离」得 d = 0.824。"],
+    "pitfalls": ["Jukes-Cantor 遗传距离 d=−¾ln(1−4p/3) 要求 p<0.75；p 是差异位点比例，超出范围公式无定义。"]
+  },
+  {
+    "id": "biology-0122",
+    "name": "选择导致的频率变化",
+    "nameEn": "Allele Frequency Change under Selection",
+    "aliases": ["选择导致的频率变化", "Allele Frequency Change under Selection", "选择频率变化公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "\\Delta p=\\frac{pq\\left(w_{AA}p+w_{Aa}q-\\bar{w}\\right)}{\\bar{w}}",
+    "displayMode": "block",
+    "description": "一代选择后等位基因频率的变化量等于该式，用于分析不同适合度下等位基因频率的演化方向。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["w 为各基因型相对适合度，w̄ 为平均适合度。"],
+    "variables": [
+      {
+        "symbol": "\\Delta p",
+        "meaning": "选择引起的等位基因频率变化量"
+      },
+      {
+        "symbol": "p",
+        "meaning": "等位基因 A 的频率"
+      },
+      {
+        "symbol": "q",
+        "meaning": "等位基因 a 的频率"
+      },
+      {
+        "symbol": "w_AA",
+        "meaning": "基因型 AA 的相对适合度"
+      },
+      {
+        "symbol": "w_Aa",
+        "meaning": "基因型 Aa 的相对适合度"
+      },
+      {
+        "symbol": "w_aa",
+        "meaning": "基因型 aa 的相对适合度"
+      },
+      {
+        "symbol": "\\bar w",
+        "meaning": "群体平均适合度"
+      }
+    ],
+    "examples": [
+      "某群体 A 频率 p = 0.6、a 频率 q = 0.4，若隐性纯合子选择系数 s = 0.1，则 a 的频率逐代缓慢下降。"
+    ],
+    "pitfalls": ["选择导致的频率变化需按遗传模式与显隐性判断方向，不能只凭等位基因显隐性直接下结论。"]
+  },
+  {
+    "id": "biology-0123",
+    "name": "遗传负荷",
+    "nameEn": "Genetic Load",
+    "aliases": ["遗传负荷", "Genetic Load", "遗传负荷公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "L=1-\\frac{\\bar{w}}{w_{\\max}}",
+    "displayMode": "block",
+    "description": "遗传负荷等于最大适合度与群体平均适合度之差相对最大适合度的比例，反映有害等位基因造成的适合度下降。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["w_max 为群体中最大适合度，w̄ 为平均适合度。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "遗传负荷"
+      },
+      {
+        "symbol": "\\bar w",
+        "meaning": "群体平均适合度"
+      },
+      {
+        "symbol": "w_max",
+        "meaning": "群体最大适合度"
+      }
+    ],
+    "examples": [
+      "当突变率 μ = 1×10⁻⁵、选择系数 s = 0.1 时，平衡隐性致病基因频率 q ≈ √(μ/s) = 0.01，遗传负荷约为 2μ = 2×10⁻⁵。"
+    ],
+    "pitfalls": ["遗传负荷 L=2μ 是平衡状态下有害隐性等位基因的负荷近似，注意选择系数与突变率的单位。"]
+  },
+  {
+    "id": "biology-0124",
+    "name": "有效群体大小（性别比）",
+    "nameEn": "Effective Population Size with Unequal Sex Ratio",
+    "aliases": [
+      "有效群体大小（性别比）",
+      "Effective Population Size with Unequal Sex Ratio",
+      "有效群体大小公式"
+    ],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "N_e=\\frac{4N_mN_f}{N_m+N_f}",
+    "displayMode": "block",
+    "description": "雌雄数量不相等时，有效群体大小等于 4 倍雌雄个体数乘积除以二者之和，受较少一方限制。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["N_m、N_f 分别为雌雄繁殖个体数；其他因素可进一步降低 N_e。"],
+    "variables": [
+      {
+        "symbol": "N_e",
+        "meaning": "有效群体大小"
+      },
+      {
+        "symbol": "N_m",
+        "meaning": "雄性繁殖个体数"
+      },
+      {
+        "symbol": "N_f",
+        "meaning": "雌性繁殖个体数"
+      }
+    ],
+    "examples": ["取 Nₘ = 100、Nf = 100，由「有效群体大小（性别比）」得 Nₑ = 200。"],
+    "pitfalls": ["有效群体大小性别比公式 Nₑ=4NₘN_f/(Nₘ+N_f)，当雌雄数量不等时 Nₑ 小于总数。"]
+  },
+  {
+    "id": "biology-0125",
+    "name": "群体杂合度与有效大小",
+    "nameEn": "Heterozygosity and Effective Population Size",
+    "aliases": ["群体杂合度与有效大小", "Heterozygosity and Effective Population Size", "突变漂变平衡杂合度"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "H\\approx\\frac{4N_e\\mu}{1+4N_e\\mu}",
+    "displayMode": "block",
+    "description": "突变-漂变平衡下，二倍体群体的期望杂合度约为该式，随 N_e 与突变率 μ 增大而升高。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["无限等位基因模型；μ 为每位点每代突变率。"],
+    "variables": [
+      {
+        "symbol": "H",
+        "meaning": "期望杂合度"
+      },
+      {
+        "symbol": "N_e",
+        "meaning": "有效群体大小"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "每位点每代突变率"
+      }
+    ],
+    "examples": ["取 Nₑ = 100、μ = 1.000×10⁻⁵，由「群体杂合度与有效大小」得 H ≈ 0.003984。"],
+    "pitfalls": ["群体杂合度平衡 H=4Nₑμ/(1+4Nₑμ)，μ 是每位点每代突变率；别漏系数 4。"]
+  },
+  {
+    "id": "biology-0126",
+    "name": "选择固定有利突变概率",
+    "nameEn": "Fixation Probability of an Advantageous Mutation",
+    "aliases": [
+      "选择固定有利突变概率",
+      "Fixation Probability of an Advantageous Mutation",
+      "有利突变固定概率"
+    ],
+    "subject": "biology",
+    "stage": "university",
+    "category": "evolution",
+    "tags": ["进化", "大学", "生物"],
+    "latex": "P_{\\mathrm{fix}}\\approx 2s",
+    "displayMode": "block",
+    "description": "小选择优势 s 下，一个新出现的有益突变在群体中被固定的概率约为 2s（二倍体）。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["s 较小且为正；群体大小足够大时可忽略随机漂变。"],
+    "variables": [
+      {
+        "symbol": "P_fix",
+        "meaning": "有利突变的固定概率"
+      },
+      {
+        "symbol": "s",
+        "meaning": "选择优势系数",
+        "note": "小选择优势条件下近似为 2s"
+      }
+    ],
+    "examples": ["当 2N_e s ≪ 1 时，有利突变的固定概率约等于其初始频率；选择系数越大，固定概率越高。"],
+    "pitfalls": [
+      "有利突变固定概率近似为 2s（二倍体）与初始频率相关，小群体漂变不可忽略，不能直接套用固定公式。"
+    ]
+  }
+]

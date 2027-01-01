@@ -1,0 +1,2272 @@
+[
+  {
+    "id": "chemistry-0070",
+    "name": "物质的量公式",
+    "nameEn": "Amount of Substance",
+    "aliases": ["物质的量公式", "amount of substance", "摩尔质量"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物质的量", "摩尔质量", "微观粒子"],
+    "latex": "n = \\frac{m}{M}",
+    "displayMode": "inline",
+    "description": "物质的量等于物质的质量与摩尔质量之比，是联系宏观质量与微观粒子数的桥梁。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "M",
+        "meaning": "摩尔质量",
+        "unit": "g/mol"
+      }
+    ],
+    "conditions": ["M 在数值上等于该物质的相对分子（原子）质量；m 与 M 的单位需匹配（g 与 g/mol）。"],
+    "pitfalls": ["摩尔质量有单位 g/mol，不是相对分子质量（无单位）；注意单位统一。"],
+    "examples": ["18 g 水的物质的量 n = 18 / 18 = 1 mol，约含 6.02 × 10²³ 个水分子。"],
+    "references": ["人教版高中化学必修第一册《物质的量》。"]
+  },
+  {
+    "id": "chemistry-0071",
+    "name": "化学反应速率",
+    "nameEn": "Reaction Rate",
+    "aliases": ["化学反应速率", "reaction rate", "反应速率"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["反应速率", "浓度变化", "化学动力学"],
+    "latex": "v = \\frac{\\Delta c}{\\Delta t}",
+    "displayMode": "inline",
+    "description": "化学反应速率通常用单位时间内反应物浓度的减少量或生成物浓度的增加量来表示。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "化学反应速率",
+        "unit": "mol/(L·s)"
+      },
+      {
+        "symbol": "\\Delta c",
+        "meaning": "浓度的变化量",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "\\Delta t",
+        "meaning": "时间间隔",
+        "unit": "s"
+      }
+    ],
+    "conditions": ["通常取正值；用不同物质表示的反应速率之比等于化学方程式中相应物质的化学计量数之比。"],
+    "pitfalls": ["固体或纯液体的浓度视为常数，一般不用其表示反应速率。"],
+    "examples": ["2 L 容器中，某生成物在 10 s 内增加 0.4 mol，则 v = (0.4 / 2) / 10 = 0.02 mol/(L·s)。"],
+    "references": ["人教版高中化学选择性必修1《化学反应原理》。"]
+  },
+  {
+    "id": "chemistry-0072",
+    "name": "化学平衡常数",
+    "nameEn": "Equilibrium Constant",
+    "aliases": ["化学平衡常数", "equilibrium constant", "Kc"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["化学平衡", "平衡常数", "可逆反应"],
+    "latex": "K_c = \\frac{[\\mathrm{C}]^c [\\mathrm{D}]^d}{[\\mathrm{A}]^a [\\mathrm{B}]^b}",
+    "displayMode": "block",
+    "description": "对于可逆反应 aA + bB ⇌ cC + dD，在一定温度下达到平衡时，生成物平衡浓度幂之积与反应物平衡浓度幂之积的比值为常数 K_c。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_c",
+        "meaning": "浓度平衡常数"
+      },
+      {
+        "symbol": "[\\mathrm{A}], [\\mathrm{B}]",
+        "meaning": "反应物平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[\\mathrm{C}], [\\mathrm{D}]",
+        "meaning": "生成物平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "a, b, c, d",
+        "meaning": "化学方程式中对应物质的化学计量数"
+      }
+    ],
+    "conditions": ["K_c 只与温度有关；表达式中不写入纯固体和纯液体；需在相同温度下比较 K 的大小。"],
+    "pitfalls": ["平衡常数表达式中不能出现固体或纯液体；K 与浓度商 Q 不同，Q 可表示任意时刻状态。"],
+    "examples": ["反应 N₂ + 3H₂ ⇌ 2NH₃ 的 K_c = [NH₃]² / ([N₂][H₂]³)。"],
+    "references": ["天津大学《物理化学》化学平衡章节；人教版高中化学选择性必修1。"]
+  },
+  {
+    "id": "chemistry-0073",
+    "name": "吉布斯自由能判据",
+    "nameEn": "Gibbs Free Energy Equation",
+    "aliases": ["吉布斯自由能判据", "gibbs free energy", "ΔG=ΔH-TΔS"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["热力学", "吉布斯自由能", "自发性"],
+    "latex": "\\Delta G = \\Delta H - T\\Delta S",
+    "displayMode": "block",
+    "description": "在恒温恒压条件下，化学反应的吉布斯自由能变 ΔG 等于焓变减去温度与熵变的乘积，可用于判断反应自发性。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta G",
+        "meaning": "吉布斯自由能变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\Delta H",
+        "meaning": "焓变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "\\Delta S",
+        "meaning": "熵变",
+        "unit": "kJ/(mol·K)"
+      }
+    ],
+    "conditions": ["适用于恒温恒压且不做非体积功的封闭系统；ΔH 与 ΔS 单位需一致（kJ 与 J 不可混用）。"],
+    "pitfalls": ["ΔG < 0 反应自发，ΔG > 0 反应非自发，ΔG = 0 处于平衡；注意 ΔH、ΔS 的单位统一。"],
+    "examples": [
+      "反应 ΔH = -100 kJ/mol、ΔS = -0.1 kJ/(mol·K)，在 T = 500 K 时 ΔG = -100 - 500 × (-0.1) = -50 kJ/mol，反应自发。"
+    ],
+    "references": ["天津大学《物理化学》热力学第二定律章节。"]
+  },
+  {
+    "id": "chemistry-0074",
+    "name": "能斯特方程",
+    "nameEn": "Nernst Equation",
+    "aliases": ["能斯特方程", "nernst equation", "电极电势"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["电化学", "电极电势", "能斯特方程"],
+    "latex": "E = E^\\circ - \\frac{RT}{nF}\\ln Q",
+    "displayMode": "block",
+    "description": "能斯特方程描述电极电势与标准电极电势、温度及反应商之间的关系。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "电极电势",
+        "unit": "V"
+      },
+      {
+        "symbol": "E^\\circ",
+        "meaning": "标准电极电势",
+        "unit": "V"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "n",
+        "meaning": "转移电子数"
+      },
+      {
+        "symbol": "F",
+        "meaning": "法拉第常量",
+        "unit": "C/mol",
+        "note": "约 96485"
+      },
+      {
+        "symbol": "Q",
+        "meaning": "反应商"
+      }
+    ],
+    "conditions": ["适用于可逆电极反应；常取 298 K 简化形式 E = E° - (0.0592 / n) lg Q。"],
+    "pitfalls": ["注意 Q 的写法与反应方向一致；n 为配平后转移的电子数。"],
+    "examples": [
+      "298 K 时，E° = 1.10 V，n = 2，Q = 1.0 × 10⁻⁴ 的电池反应，E ≈ 1.10 - (0.0592 / 2) × (-4) ≈ 1.22 V。"
+    ],
+    "references": ["天津大学《物理化学》电化学章节。"]
+  },
+  {
+    "id": "chemistry-0075",
+    "name": "一级反应速率方程",
+    "nameEn": "First-Order Rate Law",
+    "aliases": ["一级反应速率方程", "first-order rate law", "一级反应"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["化学动力学", "一级反应", "半衰期"],
+    "latex": "\\ln\\frac{c}{c_0} = -kt",
+    "displayMode": "block",
+    "description": "一级反应的速率与反应物浓度成正比，其积分速率方程表示浓度的自然对数随时间线性减小。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "t 时刻反应物浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c_0",
+        "meaning": "初始浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "k",
+        "meaning": "速率常数",
+        "unit": "s⁻¹"
+      },
+      {
+        "symbol": "t",
+        "meaning": "反应时间",
+        "unit": "s"
+      }
+    ],
+    "conditions": ["适用于一级反应；半衰期 t_{1/2} = ln 2 / k 与初始浓度无关。"],
+    "pitfalls": ["注意 ln(c/c₀) 为负值；不要与浓度的线性关系混淆（零级反应才是 c 与 t 线性）。"],
+    "examples": ["某一级反应 k = 0.1 min⁻¹，反应 10 min 后 c/c₀ = e^{-1} ≈ 0.368。"],
+    "references": ["天津大学《物理化学》化学动力学章节。"]
+  },
+  {
+    "id": "chemistry-0076",
+    "name": "粒子数与物质的量关系",
+    "nameEn": "Relation Between Particle Number and Amount of Substance",
+    "aliases": ["粒子数与物质的量关系", "Relation Between Particle Number and Amount of Substance"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "n = \\frac{N}{N_A}",
+    "displayMode": "block",
+    "description": "粒子数与物质的量关系是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "N",
+        "meaning": "粒子数"
+      },
+      {
+        "symbol": "N_A",
+        "meaning": "阿伏加德罗常数",
+        "unit": "mol⁻¹"
+      }
+    ],
+    "conditions": ["N_A 为阿伏加德罗常数，约 6.02×10²³ mol⁻¹；适用于任何由粒子构成的物质。"],
+    "examples": ["1 mol 水含 6.02×10²³ 个水分子，即 n = N/N_A = 1 mol。"],
+    "pitfalls": [
+      "N=nN_A 中 N_A 约为 6.02×10²³ mol⁻¹，微观粒子种类要与化学式对应，注意分子、原子、离子个数区别。"
+    ]
+  },
+  {
+    "id": "chemistry-0077",
+    "name": "气体摩尔体积",
+    "nameEn": "Molar Volume of Gas",
+    "aliases": ["气体摩尔体积", "Molar Volume of Gas"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "V_m = \\frac{V}{n}",
+    "displayMode": "block",
+    "description": "气体摩尔体积是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V_m",
+        "meaning": "气体摩尔体积",
+        "unit": "L/mol"
+      },
+      {
+        "symbol": "V",
+        "meaning": "气体的体积",
+        "unit": "L"
+      },
+      {
+        "symbol": "n",
+        "meaning": "气体的物质的量",
+        "unit": "mol"
+      }
+    ],
+    "conditions": ["适用于气体；V_m 与温度和压强有关，标准状况（0 ℃、101 kPa）下约为 22.4 L/mol。"],
+    "examples": ["标准状况下 2 mol 气体的体积为 44.8 L，则气体摩尔体积 Vₘ = V/n = 44.8/2 = 22.4 L/mol。"],
+    "pitfalls": [
+      "气体摩尔体积 22.4 L/mol 只在标准状况（0 ℃、101 kPa）下近似成立；Vm=V/n 中 V 与 n 要对应同种气体。"
+    ]
+  },
+  {
+    "id": "chemistry-0078",
+    "name": "克拉珀龙方程",
+    "nameEn": "Clapeyron Equation",
+    "aliases": ["克拉珀龙方程", "Clapeyron Equation"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "pV = nRT",
+    "displayMode": "inline",
+    "description": "克拉珀龙方程是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "气体的压强",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "V",
+        "meaning": "气体的体积",
+        "unit": "m³"
+      },
+      {
+        "symbol": "n",
+        "meaning": "气体的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "conditions": ["适用于理想气体或温度不太低、压强不太大的实际气体；T 必须使用热力学温度（K）。"],
+    "examples": ["1 mol 理想气体在 T = 300 K、p = 100 kPa 时，V = nRT/p ≈ 24.9 L。"],
+    "pitfalls": ["克拉珀龙方程 pV=nRT 中 T 必须用热力学温度 K，R 的单位要与 p、V 的单位匹配。"]
+  },
+  {
+    "id": "chemistry-0079",
+    "name": "道尔顿分压定律",
+    "nameEn": "Dalton's Law of Partial Pressures",
+    "aliases": ["道尔顿分压定律", "Dalton's Law of Partial Pressures"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "p_{\\mathrm{tot}} = \\sum_i p_i",
+    "displayMode": "block",
+    "description": "道尔顿分压定律是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p_{tot}",
+        "meaning": "混合气体的总压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "p_i",
+        "meaning": "第 i 种组分的分压",
+        "unit": "Pa"
+      }
+    ],
+    "conditions": ["适用于互不发生反应的理想气体混合物；各组分分压之和等于总压。"],
+    "examples": ["混合气体总压 100 kPa，O₂ 摩尔分数 0.21，则 p(O₂) = 0.21×100 = 21 kPa。"],
+    "pitfalls": ["道尔顿分压定律要求混合气体互不反应；pᵢ=xᵢp总 中 xᵢ 是摩尔分数不是质量分数。"]
+  },
+  {
+    "id": "chemistry-0080",
+    "name": "化学反应商",
+    "nameEn": "Reaction Quotient",
+    "aliases": ["化学反应商", "Reaction Quotient"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "Q = \\frac{[\\mathrm{C}]^c[\\mathrm{D}]^d}{[\\mathrm{A}]^a[\\mathrm{B}]^b}",
+    "displayMode": "block",
+    "description": "化学反应商是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "化学反应商"
+      },
+      {
+        "symbol": "[A], [B]",
+        "meaning": "反应物的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[C], [D]",
+        "meaning": "生成物的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "a, b, c, d",
+        "meaning": "化学计量数"
+      }
+    ],
+    "conditions": ["适用于可逆反应任意时刻；a、b、c、d 为化学计量数，纯固体和纯液体不写入表达式。"],
+    "examples": ["反应 N₂ + 3H₂ ⇌ 2NH₃ 某时刻浓度 N₂=1、H₂=2、NH₃=0.5 mol/L，则 Q = 0.5²/(1×2³) = 0.03125。"],
+    "pitfalls": ["反应商 Q 的表达式用任意时刻浓度或分压，纯固体和纯液体不写入；指数等于化学计量数。"]
+  },
+  {
+    "id": "chemistry-0081",
+    "name": "范特霍夫方程",
+    "nameEn": "van 't Hoff Equation",
+    "aliases": ["范特霍夫方程", "van 't Hoff Equation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\ln\\frac{K_2}{K_1} = -\\frac{\\Delta H}{R}\\left(\\frac{1}{T_2} - \\frac{1}{T_1}\\right)",
+    "displayMode": "block",
+    "description": "范特霍夫方程是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_1, K_2",
+        "meaning": "温度 T_1、T_2 下的平衡常数"
+      },
+      {
+        "symbol": "\\Delta H",
+        "meaning": "反应的焓变",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T_1, T_2",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "conditions": [
+      "适用于反应焓变在所研究温度范围内近似不变的平衡体系；T 为热力学温度，K₁、K₂ 为对应平衡常数。"
+    ],
+    "examples": [
+      "某反应 298 K 时 K° = 10、ΔH° = −50 kJ/mol，由范特霍夫方程估算 318 K 时 K° 约为原来的 0.28 倍，即约 2.8。"
+    ],
+    "pitfalls": ["范特霍夫方程中 ΔH° 取符号，吸热为正、放热为负；温度必须用 K，K° 不要漏单位约定。"]
+  },
+  {
+    "id": "chemistry-0082",
+    "name": "阿伦尼乌斯方程",
+    "nameEn": "Arrhenius Equation",
+    "aliases": ["阿伦尼乌斯方程", "Arrhenius Equation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "k = A e^{-\\frac{E_a}{RT}}",
+    "displayMode": "block",
+    "description": "阿伦尼乌斯方程是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "反应速率常数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "指前因子"
+      },
+      {
+        "symbol": "E_a",
+        "meaning": "活化能",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然对数的底"
+      }
+    ],
+    "conditions": ["适用于温度范围不太大、活化能近似常数的基元反应或表观速率常数；A 为指前因子。"],
+    "examples": [
+      "取 A = 1.000×10¹⁰、Eₐ = 50000 J/mol、R = 8.31 J/(mol·K)、T = 298 K，由「阿伦尼乌斯方程」得 k = 17.03。"
+    ],
+    "pitfalls": ["阿伦尼乌斯方程中 Ea 单位为 J/mol、T 用 K，指前因子 A 与单位有关；取对数时注意 ln 与 lg。"]
+  },
+  {
+    "id": "chemistry-0083",
+    "name": "二级反应速率方程",
+    "nameEn": "Second-Order Rate Equation",
+    "aliases": ["二级反应速率方程", "Second-Order Rate Equation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\frac{1}{c} - \\frac{1}{c_0} = kt",
+    "displayMode": "block",
+    "description": "二级反应速率方程是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "t 时刻反应物的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c_0",
+        "meaning": "反应物的初始浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "k",
+        "meaning": "二级反应速率常数",
+        "unit": "L/(mol·s)"
+      },
+      {
+        "symbol": "t",
+        "meaning": "反应时间",
+        "unit": "s"
+      }
+    ],
+    "conditions": ["适用于只有一种反应物或两种反应物等浓度的二级反应；k 为二级速率常数，t 为反应时间。"],
+    "examples": ["二级反应 k = 0.05 L/(mol·s)，初始浓度 c₀ = 0.1 mol/L，半衰期 t₁/₂ = 1/(kc₀) = 200 s。"],
+    "pitfalls": ["二级反应半衰期 t½=1/(kc₀) 与初始浓度成反比；k 的单位是 L/(mol·s)，不要套成一级反应公式。"]
+  },
+  {
+    "id": "chemistry-0084",
+    "name": "零级反应速率方程",
+    "nameEn": "Zero-Order Rate Equation",
+    "aliases": ["零级反应速率方程", "Zero-Order Rate Equation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "c = c_0 - kt",
+    "displayMode": "inline",
+    "description": "零级反应速率方程是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "t 时刻反应物的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c_0",
+        "meaning": "反应物的初始浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "k",
+        "meaning": "零级反应速率常数",
+        "unit": "mol/(L·s)"
+      },
+      {
+        "symbol": "t",
+        "meaning": "反应时间",
+        "unit": "s"
+      }
+    ],
+    "conditions": ["适用于反应速率与反应物浓度无关的零级反应；c 不能为负，反应物耗尽后公式不再适用。"],
+    "examples": ["取 c₀ = 2 mol/L、k = 0.1 mol/(L·s)、t = 10 s，由「零级反应速率方程」得 c = 1 mol/L。"],
+    "pitfalls": ["零级反应速率与浓度无关，c=c₀−kt；t 不能超过 c₀/k，否则浓度会出现负值。"]
+  },
+  {
+    "id": "chemistry-0085",
+    "name": "一级反应半衰期",
+    "nameEn": "Half-Life of a First-Order Reaction",
+    "aliases": ["一级反应半衰期", "Half-Life of a First-Order Reaction"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "t_{1/2} = \\frac{\\ln 2}{k}",
+    "displayMode": "block",
+    "description": "一级反应半衰期是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "t_{1/2}",
+        "meaning": "一级反应的半衰期",
+        "unit": "s"
+      },
+      {
+        "symbol": "k",
+        "meaning": "一级反应速率常数",
+        "unit": "s⁻¹"
+      }
+    ],
+    "conditions": ["适用于一级反应；半衰期与初始浓度无关，仅由速率常数 k 决定。"],
+    "examples": ["取 k = 0.1 s⁻¹，由「一级反应半衰期」得 t₁/₂ = 6.931 s。"],
+    "pitfalls": ["一级反应半衰期 ln2/k 与初始浓度无关；注意 k 的单位是 s⁻¹，ln2≈0.693。"]
+  },
+  {
+    "id": "chemistry-0086",
+    "name": "渗透压公式",
+    "nameEn": "Osmotic Pressure Formula",
+    "aliases": ["渗透压公式", "Osmotic Pressure Formula"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Pi = cRT",
+    "displayMode": "inline",
+    "description": "渗透压公式是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Pi",
+        "meaning": "溶液的渗透压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "c",
+        "meaning": "溶质的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "conditions": ["适用于稀溶液的理想渗透压估算；Π 为渗透压，c 为溶质粒子总浓度，强电解质需考虑电离。"],
+    "examples": ["取溶质浓度 c = 0.1 mol/L、R = 8.31 kPa·L/(mol·K)、T = 298 K，渗透压 Π = cRT ≈ 247.6 kPa。"],
+    "pitfalls": ["渗透压 Π=cRT 中 T 用 K，c 是溶质粒子的总浓度；强电解质要考虑电离粒子数。"]
+  },
+  {
+    "id": "chemistry-0087",
+    "name": "拉乌尔定律",
+    "nameEn": "Raoult's Law",
+    "aliases": ["拉乌尔定律", "Raoult's Law"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "p_A = p_A^* x_A",
+    "displayMode": "inline",
+    "description": "拉乌尔定律是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p_A",
+        "meaning": "组分 A 的平衡蒸气压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "p_A^*",
+        "meaning": "纯 A 的饱和蒸气压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "x_A",
+        "meaning": "溶液中 A 的摩尔分数"
+      }
+    ],
+    "conditions": ["适用于稀溶液中的挥发性溶剂；p_A* 为同温度下纯溶剂的饱和蒸气压，x_A 为溶剂摩尔分数。"],
+    "examples": ["取 pA^* = 3 Pa、xA = 0.5，由「拉乌尔定律」得 pA = 1.5 Pa。"],
+    "pitfalls": ["拉乌尔定律 p=p*·x 中 x 是溶剂摩尔分数而非溶质摩尔分数；稀溶液中近似为 p*×(1−x溶质)。"]
+  },
+  {
+    "id": "chemistry-0088",
+    "name": "沸点升高公式",
+    "nameEn": "Boiling Point Elevation",
+    "aliases": ["沸点升高公式", "Boiling Point Elevation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta T_b = K_b m",
+    "displayMode": "inline",
+    "description": "沸点升高公式是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta T_b",
+        "meaning": "溶液的沸点升高",
+        "unit": "K"
+      },
+      {
+        "symbol": "K_b",
+        "meaning": "溶剂的摩尔沸点升高常数",
+        "unit": "K·kg/mol"
+      },
+      {
+        "symbol": "m",
+        "meaning": "溶质的质量摩尔浓度",
+        "unit": "mol/kg"
+      }
+    ],
+    "conditions": ["适用于难挥发性非电解质稀溶液；K_b 为溶剂摩尔沸点升高常数，m 为溶质质量摩尔浓度。"],
+    "examples": ["取 Kb = 0.52 K·kg/mol、m = 0.5 mol/kg，由「沸点升高公式」得 Δ Tb = 0.26 K。"],
+    "pitfalls": ["沸点升高 ΔTb=Kb·b 中 b 是质量摩尔浓度（mol/kg 溶剂），不是物质的量浓度；注意单位。"]
+  },
+  {
+    "id": "chemistry-0089",
+    "name": "凝固点降低公式",
+    "nameEn": "Freezing Point Depression",
+    "aliases": ["凝固点降低公式", "Freezing Point Depression"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta T_f = K_f m",
+    "displayMode": "inline",
+    "description": "凝固点降低公式是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta T_f",
+        "meaning": "溶液的凝固点降低",
+        "unit": "K"
+      },
+      {
+        "symbol": "K_f",
+        "meaning": "溶剂的摩尔凝固点降低常数",
+        "unit": "K·kg/mol"
+      },
+      {
+        "symbol": "m",
+        "meaning": "溶质的质量摩尔浓度",
+        "unit": "mol/kg"
+      }
+    ],
+    "conditions": ["适用于难挥发性非电解质稀溶液；K_f 为溶剂摩尔凝固点降低常数，m 为溶质质量摩尔浓度。"],
+    "examples": ["取 Kf = 1.86 K·kg/mol、m = 0.5 mol/kg，由「凝固点降低公式」得 Δ Tf = 0.93 K。"],
+    "pitfalls": ["凝固点降低 ΔTf=Kf·b 同样使用质量摩尔浓度；溶液凝固点低于纯溶剂，别把符号写反。"]
+  },
+  {
+    "id": "chemistry-0090",
+    "name": "化学平衡转化率",
+    "nameEn": "Equilibrium Conversion Rate",
+    "aliases": ["化学平衡转化率", "Equilibrium Conversion Rate"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\alpha = \\frac{\\Delta n}{n_0} \\times 100\\%",
+    "displayMode": "block",
+    "description": "化学平衡转化率是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha",
+        "meaning": "平衡转化率"
+      },
+      {
+        "symbol": "\\Delta n",
+        "meaning": "已转化的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "n_0",
+        "meaning": "初始物质的量",
+        "unit": "mol"
+      }
+    ],
+    "conditions": ["适用于可逆反应达到平衡时的转化率计算；Δn 为已转化物质的量，n₀ 为初始物质的量。"],
+    "examples": [
+      "某反应初始物质的量 n₀ = 2 mol，达到平衡时转化了 Δn = 0.5 mol，则转化率 α = Δn/n₀×100% = 25%。"
+    ],
+    "pitfalls": ["转化率=转化量/起始量×100%，分母是起始量不是平衡量；注意结果写百分数。"]
+  },
+  {
+    "id": "chemistry-0091",
+    "name": "盖斯定律",
+    "nameEn": "Hess's Law",
+    "aliases": ["盖斯定律", "Hess's Law"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "\\Delta H = \\Delta H_1 + \\Delta H_2",
+    "displayMode": "inline",
+    "description": "盖斯定律是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta H",
+        "meaning": "总反应的反应焓变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\Delta H_1, \\Delta H_2",
+        "meaning": "各分步反应的反应焓变",
+        "unit": "kJ/mol"
+      }
+    ],
+    "conditions": ["适用于反应热效应只与始态和终态有关、与途径无关的恒压或恒容过程；各步焓变单位需一致。"],
+    "examples": ["取 Δ H₁ = -100 kJ/mol、Δ H₂ = -100 kJ/mol，由「盖斯定律」得 Δ H = -200 kJ/mol。"],
+    "pitfalls": ["盖斯定律只与始末态有关，反应热相加减时注意各物质状态和化学计量数，反向反应 ΔH 变号。"]
+  },
+  {
+    "id": "chemistry-0092",
+    "name": "分压与摩尔分数关系",
+    "nameEn": "Partial Pressure and Mole Fraction",
+    "aliases": ["分压与摩尔分数关系", "Partial Pressure and Mole Fraction"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "p_i = p_{\\mathrm{tot}} x_i",
+    "displayMode": "inline",
+    "description": "分压与摩尔分数关系是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "p_i",
+        "meaning": "组分 i 的分压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "p_{tot}",
+        "meaning": "混合气体的总压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "x_i",
+        "meaning": "组分 i 的摩尔分数"
+      }
+    ],
+    "conditions": ["适用于理想气体混合物；x_i 为组分 i 的摩尔分数，各组分分压之和等于总压。"],
+    "examples": ["混合气体总压 100 kPa，O₂ 摩尔分数 0.21，则 p(O₂) = 0.21×100 = 21 kPa。"],
+    "pitfalls": ["分压与摩尔分数关系中总压和摩尔分数要对应同一混合体系；摩尔分数之和为 1。"]
+  },
+  {
+    "id": "chemistry-0093",
+    "name": "质量摩尔浓度",
+    "nameEn": "Molality",
+    "aliases": ["质量摩尔浓度", "Molality"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "b_B = \\frac{n_B}{m_A}",
+    "displayMode": "block",
+    "description": "质量摩尔浓度是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "b_B",
+        "meaning": "溶质 B 的质量摩尔浓度",
+        "unit": "mol/kg"
+      },
+      {
+        "symbol": "n_B",
+        "meaning": "溶质 B 的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "m_A",
+        "meaning": "溶剂 A 的质量",
+        "unit": "kg"
+      }
+    ],
+    "conditions": ["适用于稀溶液；n_B 为溶质物质的量（mol），m_A 为溶剂质量（kg），不随温度变化。"],
+    "examples": ["取溶质 nB = 0.5 mol 溶于 mA = 2 kg 溶剂中，质量摩尔浓度 bB = nB/mA = 0.25 mol/kg。"],
+    "pitfalls": ["质量摩尔浓度 b=n溶质/m溶剂(kg)，分母是溶剂质量不是溶液体积或总质量。"]
+  },
+  {
+    "id": "chemistry-0094",
+    "name": "物质的量分数",
+    "nameEn": "Mole Fraction",
+    "aliases": ["物质的量分数", "Mole Fraction"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "x_B = \\frac{n_B}{\\sum_i n_i}",
+    "displayMode": "block",
+    "description": "物质的量分数是物理化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x_B",
+        "meaning": "组分 B 的摩尔分数"
+      },
+      {
+        "symbol": "n_B",
+        "meaning": "组分 B 的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "n_i",
+        "meaning": "组分 i 的物质的量",
+        "unit": "mol"
+      }
+    ],
+    "conditions": ["适用于混合物；x_B 为组分 B 的物质的量与各组分物质的量之和的比值。"],
+    "examples": ["混合气体含 0.2 mol O₂、0.8 mol N₂，O₂ 摩尔分数 x = 0.2/(0.2+0.8) = 0.2。"],
+    "pitfalls": ["物质的量分数先求各组分 n，再除以总物质的量；所有组分摩尔分数之和为 1。"]
+  },
+  {
+    "id": "chemistry-0225",
+    "name": "阿伏加德罗定律推论",
+    "nameEn": "Avogadro's Law Corollary",
+    "aliases": ["阿伏加德罗定律推论", "Avogadro's Law Corollary", "阿伏加德罗定律"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "\\frac{V_1}{V_2}=\\frac{n_1}{n_2}",
+    "displayMode": "block",
+    "description": "同温同压下，不同气体的体积之比等于其物质的量之比。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["同温同压，气体体积与物质的量成正比。"],
+    "variables": [
+      {
+        "symbol": "V_1, V_2",
+        "meaning": "同温同压下两种气体的体积",
+        "unit": "L"
+      },
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "两种气体的物质的量",
+        "unit": "mol"
+      }
+    ],
+    "examples": [
+      "取 V₁ = 2 L、V₂ = 2 L、n₁ = 2 mol、n₂ = 2 mol 验证「阿伏加德罗定律推论」，左边 = 1，右边 = 1，两边相等。"
+    ],
+    "pitfalls": ["阿伏加德罗定律推论只适用于同温同压下的气体，固体液体不适用；注意比较体积时条件相同。"]
+  },
+  {
+    "id": "chemistry-0226",
+    "name": "气体密度与摩尔质量",
+    "nameEn": "Gas Density and Molar Mass",
+    "aliases": ["气体密度与摩尔质量", "Gas Density and Molar Mass", "气体摩尔质量公式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "M=\\frac{\\rho RT}{p}",
+    "displayMode": "block",
+    "description": "由理想气体状态方程可得气体摩尔质量等于密度、气体常量与热力学温度乘积除以压强。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理想气体；ρ 为气体密度，温度用热力学温标。"],
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "气体的摩尔质量",
+        "unit": "g/mol"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "气体的密度",
+        "unit": "g/L"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "p",
+        "meaning": "气体的压强",
+        "unit": "Pa"
+      }
+    ],
+    "examples": [
+      "取 ρ = 2 g/L、R = 8.31 J/(mol·K)、T = 298 K、p = 101 Pa，由「气体密度与摩尔质量」得 M = 49.04 g/mol。"
+    ],
+    "pitfalls": ["气体密度与摩尔质量关系 M=ρRT/p 中 R 的单位要与 p、V 匹配，T 用 K；ρ 单位常用 g/L。"]
+  },
+  {
+    "id": "chemistry-0227",
+    "name": "标准平衡常数与自由能",
+    "nameEn": "Standard Equilibrium Constant and Gibbs Energy",
+    "aliases": ["标准平衡常数与自由能", "Standard Equilibrium Constant and Gibbs Energy", "标准平衡常数公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta_r G^\\circ=-RT\\ln K^\\circ",
+    "displayMode": "block",
+    "description": "标准摩尔反应吉布斯自由能变与标准平衡常数的自然对数成反比，可用于判断反应进行程度。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["温度 T 下标准态；K° 为无量纲标准平衡常数。"],
+    "variables": [
+      {
+        "symbol": "\\Delta_r G^\\circ",
+        "meaning": "标准摩尔反应吉布斯自由能变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "K^\\circ",
+        "meaning": "标准平衡常数"
+      }
+    ],
+    "examples": [
+      "反应的标准平衡常数 K° = 100、T = 298 K，由 ΔrG° = −RT ln K° 得 ΔrG° = −8.314×298×ln100 ≈ −11.4 kJ/mol。"
+    ],
+    "pitfalls": ["ΔrG°=−RT lnK° 中 K° 无量纲，ΔrG°<0 表示标准状态下自发；不要和任意状态 ΔG 混淆。"]
+  },
+  {
+    "id": "chemistry-0228",
+    "name": "电池电动势与自由能",
+    "nameEn": "Cell EMF and Gibbs Energy",
+    "aliases": ["电池电动势与自由能", "Cell EMF and Gibbs Energy", "电化学自由能公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta_r G=-nFE",
+    "displayMode": "block",
+    "description": "原电池反应的吉布斯自由能变等于负的电子转移数、法拉第常量与电池电动势的乘积。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为反应转移电子数，E 为电池电动势。"],
+    "variables": [
+      {
+        "symbol": "\\Delta_r G",
+        "meaning": "反应的摩尔吉布斯自由能变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "n",
+        "meaning": "反应中转移的电子的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "F",
+        "meaning": "法拉第常数",
+        "unit": "C/mol"
+      },
+      {
+        "symbol": "E",
+        "meaning": "原电池的电动势",
+        "unit": "V"
+      }
+    ],
+    "examples": [
+      "电池反应转移电子 n = 2 mol、电动势 E = 1.10 V，则 ΔrG = −nFE = −2×96485×1.10 ≈ −212 kJ/mol。"
+    ],
+    "pitfalls": ["ΔrG=−nFE 中 n 是转移电子数，E 是电动势；ΔG 负值表示反应自发，符号不要丢。"]
+  },
+  {
+    "id": "chemistry-0229",
+    "name": "标准电动势与平衡常数",
+    "nameEn": "Standard EMF and Equilibrium Constant",
+    "aliases": ["标准电动势与平衡常数", "Standard EMF and Equilibrium Constant", "电动势求平衡常数"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "E^\\circ=\\frac{RT}{nF}\\ln K^\\circ",
+    "displayMode": "block",
+    "description": "标准电池电动势与标准平衡常数通过能斯特方程在平衡状态下的关系联系起来。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为转移电子数，温度用热力学温标。"],
+    "variables": [
+      {
+        "symbol": "E^\\circ",
+        "meaning": "标准电动势",
+        "unit": "V"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "n",
+        "meaning": "反应中转移的电子的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "F",
+        "meaning": "法拉第常数",
+        "unit": "C/mol"
+      },
+      {
+        "symbol": "K^\\circ",
+        "meaning": "标准平衡常数"
+      }
+    ],
+    "examples": [
+      "取 R = 8.31 J/(mol·K)、T = 298 K、n = 2 mol、F = 96490 C/mol、K° = 10，由「标准电动势与平衡常数」得 E° = 0.02955 V。"
+    ],
+    "pitfalls": ["标准电动势与平衡常数关系 E°=(RT/nF)lnK°；注意 n 为电子转移数、K° 与温度对应。"]
+  },
+  {
+    "id": "chemistry-0230",
+    "name": "标准摩尔反应焓",
+    "nameEn": "Standard Enthalpy of Reaction from Formation Enthalpies",
+    "aliases": [
+      "标准摩尔反应焓",
+      "Standard Enthalpy of Reaction from Formation Enthalpies",
+      "生成焓计算反应热"
+    ],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta_r H_m^\\circ=\\sum_i\\nu_i\\Delta_f H_m^\\circ(i)",
+    "displayMode": "block",
+    "description": "由标准摩尔生成焓计算反应焓变：生成物生成焓之和减去反应物生成焓之和。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["νᵢ 为化学方程式中计量数，生成物取正、反应物取负。"],
+    "variables": [
+      {
+        "symbol": "\\Delta_r H_m^\\circ",
+        "meaning": "标准摩尔反应焓变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\nu_i",
+        "meaning": "反应中物质 i 的化学计量数"
+      },
+      {
+        "symbol": "\\Delta_f H_m^\\circ(i)",
+        "meaning": "物质 i 的标准摩尔生成焓",
+        "unit": "kJ/mol"
+      }
+    ],
+    "examples": ["反应 H₂(g) + 1/2O₂(g) → H₂O(l) 的标准摩尔反应焓等于生成焓 ΔrH° = −285.8 kJ/mol。"],
+    "pitfalls": ["标准摩尔反应焓由生成焓计算：产物减反应物，稳定单质生成焓为 0；注意化学计量数和状态。"]
+  },
+  {
+    "id": "chemistry-0231",
+    "name": "标准反应熵变",
+    "nameEn": "Standard Entropy of Reaction",
+    "aliases": ["标准反应熵变", "Standard Entropy of Reaction"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta_r S_m^\\circ=\\sum_i\\nu_iS_m^\\circ(i)",
+    "displayMode": "block",
+    "description": "由标准摩尔熵计算反应熵变：生成物标准熵之和减去反应物标准熵之和。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["νᵢ 为计量数，生成物取正、反应物取负。"],
+    "variables": [
+      {
+        "symbol": "\\Delta_r S_m^\\circ",
+        "meaning": "标准摩尔反应熵变",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "\\nu_i",
+        "meaning": "反应中物质 i 的化学计量数"
+      },
+      {
+        "symbol": "S_m^\\circ(i)",
+        "meaning": "物质 i 的标准摩尔熵",
+        "unit": "J/(mol·K)"
+      }
+    ],
+    "examples": [
+      "N₂ + 3H₂ → 2NH₃，各物质 S° 分别为 191.6、130.7、192.8 J/(mol·K)，ΔrS° = 2×192.8 − (191.6+3×130.7) ≈ −198.1 J/(mol·K)。"
+    ],
+    "pitfalls": ["标准反应熵变 ΔrS°=Σ产物S°−Σ反应物S°，化学计量数要乘；单位 J/(mol·K) 别与 kJ 混。"]
+  },
+  {
+    "id": "chemistry-0232",
+    "name": "键焓估算反应热",
+    "nameEn": "Estimating Reaction Enthalpy from Bond Energies",
+    "aliases": ["键焓估算反应热", "Estimating Reaction Enthalpy from Bond Energies", "键能计算反应热"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Delta H=\\sum E_{\\text{reactant bonds}}-\\sum E_{\\text{product bonds}}",
+    "displayMode": "block",
+    "description": "反应焓变近似等于断开反应物化学键吸收的能量总和减去形成生成物化学键放出的能量总和。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["使用平均键能，结果为近似值。"],
+    "variables": [
+      {
+        "symbol": "\\Delta H",
+        "meaning": "反应的焓变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "E",
+        "meaning": "键焓",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\sum E_{reactant bonds}",
+        "meaning": "反应物化学键的键焓总和",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\sum E_{product bonds}",
+        "meaning": "生成物化学键的键焓总和",
+        "unit": "kJ/mol"
+      }
+    ],
+    "examples": [
+      "H₂ + Cl₂ → 2HCl，键焓 H−H 436、Cl−Cl 243、H−Cl 431 kJ/mol，ΔH ≈ 436+243−2×431 = −183 kJ/mol。"
+    ],
+    "pitfalls": ["键焓估算反应热：断键吸收、成键放出，ΔH≈Σ反应物键能−Σ生成物键能，别把符号弄反。"]
+  },
+  {
+    "id": "chemistry-0233",
+    "name": "溶液电荷守恒",
+    "nameEn": "Charge Balance in Solution",
+    "aliases": ["溶液电荷守恒", "Charge Balance in Solution", "电荷守恒关系"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\sum_i c_i z_i=0",
+    "displayMode": "block",
+    "description": "电解质溶液中所有阳离子所带正电荷总浓度等于所有阴离子所带负电荷总浓度。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["zᵢ 为离子电荷数，阳离子取正、阴离子取负。"],
+    "variables": [
+      {
+        "symbol": "c_i",
+        "meaning": "溶液中第 i 种离子的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "z_i",
+        "meaning": "溶液中第 i 种离子的电荷数"
+      }
+    ],
+    "examples": [
+      "NaCl 与 CaCl₂ 混合溶液中 [Na⁺]=0.1、[Ca²⁺]=0.05、[Cl⁻]=0.2 mol/L，满足 [Na⁺]+2[Ca²⁺] = [Cl⁻] = 0.2 mol/L。"
+    ],
+    "pitfalls": ["溶液电荷守恒要乘以离子电荷数，正负电荷总数分别相加后相等，离子浓度系数不能漏。"]
+  },
+  {
+    "id": "chemistry-0234",
+    "name": "物料守恒（一元弱酸）",
+    "nameEn": "Mass Balance for a Monoprotic Weak Acid",
+    "aliases": ["物料守恒（一元弱酸）", "Mass Balance for a Monoprotic Weak Acid", "物料守恒"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "c_0=c(\\mathrm{HA})+c(\\mathrm{A^-})",
+    "displayMode": "block",
+    "description": "一元弱酸溶液中，含 A 微粒的总浓度等于初始浓度，即未电离分子与酸根离子浓度之和。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["忽略水的电离对 A 物种的影响；适用于单一弱酸或相应盐溶液。"],
+    "variables": [
+      {
+        "symbol": "c_0",
+        "meaning": "一元弱酸的初始浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c(HA)",
+        "meaning": "弱酸的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c(A^-)",
+        "meaning": "共轭碱的平衡浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "examples": ["0.1 mol/L 醋酸溶液中 c(CH₃COOH) + c(CH₃COO⁻) = 0.1 mol/L。"],
+    "pitfalls": ["物料守恒按元素守恒书写，注意弱酸分子和离子都含该元素，总浓度等于初始浓度。"]
+  },
+  {
+    "id": "chemistry-0235",
+    "name": "质子守恒（弱酸盐溶液）",
+    "nameEn": "Proton Balance for a Weak Acid Salt",
+    "aliases": ["质子守恒（弱酸盐溶液）", "Proton Balance for a Weak Acid Salt", "质子守恒"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "c(\\mathrm{H^+})=c(\\mathrm{OH^-})+c(\\mathrm{HA})",
+    "displayMode": "block",
+    "description": "以 NaA 为例，水电离出的 H⁺ 与 OH⁻ 守恒，H⁺ 除游离外还用于生成 HA。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["以单一弱酸强碱盐 NaA 溶液为例，水的电离不能忽略。"],
+    "variables": [
+      {
+        "symbol": "c(H^+)",
+        "meaning": "溶液中氢离子的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c(OH^-)",
+        "meaning": "溶液中氢氧根离子的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c(HA)",
+        "meaning": "弱酸的平衡浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "examples": ["0.1 mol/L Na₂CO₃ 溶液中 c(OH⁻) = c(H⁺) + c(HCO₃⁻) + 2c(H₂CO₃)。"],
+    "pitfalls": ["质子守恒是从原始物种得失质子列式，系数和离子电荷要匹配；不要直接照抄物料守恒。"]
+  },
+  {
+    "id": "chemistry-0236",
+    "name": "产率公式",
+    "nameEn": "Percentage Yield",
+    "aliases": ["产率公式", "Percentage Yield", "产率计算"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "中学", "化学"],
+    "latex": "\\eta=\\frac{m_{\\mathrm{actual}}}{m_{\\mathrm{theoretical}}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "实际产量与理论产量之比乘以百分之百即为产率。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["实际产量不得大于理论产量（除非产品不纯）。"],
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "反应的产率"
+      },
+      {
+        "symbol": "m_{actual}",
+        "meaning": "实际得到的产物质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "m_{theoretical}",
+        "meaning": "理论计算的产物质量",
+        "unit": "g"
+      }
+    ],
+    "examples": ["理论产量 10.0 g、实际产量 8.5 g，产率 = 8.5/10.0×100% = 85%。"],
+    "pitfalls": ["产率=实际产量/理论产量×100%，理论产量由限量反应物计算；产率不能超过 100%。"]
+  },
+  {
+    "id": "chemistry-0237",
+    "name": "平衡常数 Kp 与 Kc 关系",
+    "nameEn": "Relation Between Kp and Kc",
+    "aliases": ["平衡常数 Kp 与 Kc 关系", "Relation Between Kp and Kc", "Kp与Kc换算"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "K_p=K_c(RT)^{\\Delta n}",
+    "displayMode": "block",
+    "description": "气相反应的标准平衡常数 Kp 与浓度平衡常数 Kc 通过 RT 的 Δn 次方相互换算，Δn 为生成物与反应物气体计量数之差。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Δn 为气体生成物计量数之和减去气体反应物计量数之和。"],
+    "variables": [
+      {
+        "symbol": "K_p",
+        "meaning": "分压平衡常数"
+      },
+      {
+        "symbol": "K_c",
+        "meaning": "浓度平衡常数"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "\\Delta n",
+        "meaning": "生成物与反应物的化学计量数之差（气体）"
+      }
+    ],
+    "examples": [
+      "取 Kc = 10、R = 8.31 J/(mol·K)、T = 298 K、Δ n = 3，由「平衡常数 Kp 与 Kc 关系」得 Kₚ = 1.519×10¹¹。"
+    ],
+    "pitfalls": ["Kp=Kc(RT)^Δn 中 Δn 只计气体物质，纯固体液体不计；R 的单位与压强单位要匹配。"]
+  },
+  {
+    "id": "chemistry-0238",
+    "name": "阿伦尼乌斯两点式",
+    "nameEn": "Two-Point Arrhenius Equation",
+    "aliases": ["阿伦尼乌斯两点式", "Two-Point Arrhenius Equation", "阿伦尼乌斯方程两点式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\ln\\frac{k_2}{k_1}=-\\frac{E_a}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)",
+    "displayMode": "block",
+    "description": "已知两个温度下的速率常数可求活化能，或由活化能估算另一温度下的速率常数。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Ea 为活化能，温度用热力学温标。"],
+    "variables": [
+      {
+        "symbol": "k_1, k_2",
+        "meaning": "温度 T_1、T_2 下的速率常数"
+      },
+      {
+        "symbol": "E_a",
+        "meaning": "反应的活化能",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T_1, T_2",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "examples": ["反应 A = 1×10¹⁰ s⁻¹、Ea = 50 kJ/mol，300 K 时 k = A e^{−Ea/(RT)} ≈ 20 s⁻¹。"],
+    "pitfalls": ["阿伦尼乌斯两点式 ln(k₂/k₁)=−Ea/R(1/T₂−1/T₁)，温度用 K，注意 Ea 符号和取对数方向。"]
+  },
+  {
+    "id": "chemistry-0239",
+    "name": "二级反应半衰期",
+    "nameEn": "Half-Life of a Second-Order Reaction",
+    "aliases": ["二级反应半衰期", "Half-Life of a Second-Order Reaction", "二级反应半衰期公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "t_{1/2}=\\frac{1}{kc_0}",
+    "displayMode": "block",
+    "description": "二级反应的半衰期与速率常数和初始浓度成反比，与一级反应不同。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["速率方程形如 r = kc²，c₀ 为初始浓度。"],
+    "variables": [
+      {
+        "symbol": "t_{1/2}",
+        "meaning": "二级反应的半衰期",
+        "unit": "s"
+      },
+      {
+        "symbol": "k",
+        "meaning": "二级反应速率常数",
+        "unit": "L/(mol·s)"
+      },
+      {
+        "symbol": "c_0",
+        "meaning": "反应物的初始浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "examples": ["取 k = 0.1 L/(mol·s)、c₀ = 2 mol/L，由「二级反应半衰期」得 t₁/₂ = 5 s。"],
+    "pitfalls": ["二级反应半衰期 t½=1/(kc₀)，与初始浓度成反比；不要与零级、一级半衰期公式混淆。"]
+  },
+  {
+    "id": "chemistry-0240",
+    "name": "活化能定义",
+    "nameEn": "Definition of Activation Energy",
+    "aliases": ["活化能定义", "Definition of Activation Energy", "活化能"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "E_a=E_{\\ddagger}-E_R",
+    "displayMode": "block",
+    "description": "活化能等于过渡态能量与反应物能量之差，是反应发生所需克服的能量势垒。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["E‡ 为过渡态能量，E_R 为反应物能量。"],
+    "variables": [
+      {
+        "symbol": "E_a",
+        "meaning": "反应的活化能",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "E_\\ddagger",
+        "meaning": "过渡态的能量",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "E_R",
+        "meaning": "反应物的能量",
+        "unit": "kJ/mol"
+      }
+    ],
+    "examples": ["阿伦尼乌斯式 k = A e^{−Ea/(RT)} 中 Ea 为活化能；ln k 对 1/T 作图得直线，斜率为 −Ea/R。"],
+    "pitfalls": ["活化能 Ea 是过渡态与反应物能量差；lnk 对 1/T 作图斜率为 −Ea/R，吸放热反应都要正向活化能。"]
+  },
+  {
+    "id": "chemistry-0241",
+    "name": "艾林方程",
+    "nameEn": "Eyring Equation",
+    "aliases": ["艾林方程", "Eyring Equation", "过渡态理论速率方程"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "k=\\frac{k_BT}{h}e^{-\\frac{\\Delta G^{\\ddagger}}{RT}}",
+    "displayMode": "block",
+    "description": "过渡态理论中，反应速率常数与活化吉布斯能的关系由艾林方程给出。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["kB 为玻尔兹曼常量，h 为普朗克常量，ΔG‡ 为活化吉布斯能。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "反应速率常数",
+        "unit": "s⁻¹"
+      },
+      {
+        "symbol": "k_B",
+        "meaning": "玻尔兹曼常量",
+        "unit": "J/K"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "h",
+        "meaning": "普朗克常量",
+        "unit": "J·s"
+      },
+      {
+        "symbol": "\\Delta G^\\ddagger",
+        "meaning": "活化吉布斯自由能",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然对数的底"
+      }
+    ],
+    "examples": ["艾林方程 k = (kBT/h)e^{−ΔG‡/(RT)}；取 T = 300 K、ΔG‡ = 80 kJ/mol，估算 k ≈ 0.074 s⁻¹。"],
+    "pitfalls": ["艾林方程中 k_B 是玻尔兹曼常数、h 是普朗克常数，ΔG‡ 单位为 J/mol 且 T 用 K。"]
+  },
+  {
+    "id": "chemistry-0242",
+    "name": "法拉第电解定律",
+    "nameEn": "Faraday's Laws of Electrolysis",
+    "aliases": ["法拉第电解定律", "Faraday's Laws of Electrolysis", "电解质量公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "m=\\frac{MIt}{zF}",
+    "displayMode": "block",
+    "description": "电解时析出或溶解的物质质量等于摩尔质量、电流、时间之积除以电子转移数与法拉第常量之积。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["z 为电极反应转移电子数，I 为恒定电流，t 为通电时间。"],
+    "variables": [
+      {
+        "symbol": "m",
+        "meaning": "电极上析出物质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "M",
+        "meaning": "析出物质的摩尔质量",
+        "unit": "g/mol"
+      },
+      {
+        "symbol": "I",
+        "meaning": "电流强度",
+        "unit": "A"
+      },
+      {
+        "symbol": "t",
+        "meaning": "通电时间",
+        "unit": "s"
+      },
+      {
+        "symbol": "z",
+        "meaning": "析出物的电子转移数"
+      },
+      {
+        "symbol": "F",
+        "meaning": "法拉第常数",
+        "unit": "C/mol"
+      }
+    ],
+    "examples": [
+      "取 M = 58.5 g/mol、I = 2 A、t = 10 s、z = 4、F = 96490 C/mol，由「法拉第电解定律」得 m = 0.003032 g。"
+    ],
+    "pitfalls": ["法拉第定律 m=MIt/(zF) 中 z 是转移电子数，t 用秒；F 约为 96485 C/mol，单位要统一。"]
+  },
+  {
+    "id": "chemistry-0243",
+    "name": "电流效率",
+    "nameEn": "Current Efficiency",
+    "aliases": ["电流效率", "Current Efficiency", "电解电流效率"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\eta_{\\mathrm{current}}=\\frac{m_{\\mathrm{actual}}}{m_{\\mathrm{theoretical}}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "电解中实际析出物质质量与按法拉第定律计算的理论质量之比称为电流效率。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["理论质量按 m = MIt/(zF) 计算。"],
+    "variables": [
+      {
+        "symbol": "\\eta_{current}",
+        "meaning": "电流效率"
+      },
+      {
+        "symbol": "m_{actual}",
+        "meaning": "实际析出物质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "m_{theoretical}",
+        "meaning": "理论计算析出物质的质量",
+        "unit": "g"
+      }
+    ],
+    "examples": ["电解时理论析出铜 10.0 g、实际析出 9.2 g，电流效率 = 9.2/10.0×100% = 92%。"],
+    "pitfalls": ["电流效率=实际析出质量/理论析出质量×100%，理论量由电量按法拉第定律计算。"]
+  },
+  {
+    "id": "chemistry-0244",
+    "name": "摩尔电导率",
+    "nameEn": "Molar Conductivity",
+    "aliases": ["摩尔电导率", "Molar Conductivity", "摩尔电导率公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Lambda_m=\\frac{\\kappa}{c}",
+    "displayMode": "block",
+    "description": "摩尔电导率等于电导率除以电解质溶液的物质的量浓度。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c 以 mol·m⁻³ 计；常用单位 S·m²·mol⁻¹。"],
+    "variables": [
+      {
+        "symbol": "\\Lambda_m",
+        "meaning": "摩尔电导率",
+        "unit": "S·m²/mol"
+      },
+      {
+        "symbol": "\\kappa",
+        "meaning": "电导率",
+        "unit": "S/m"
+      },
+      {
+        "symbol": "c",
+        "meaning": "电解质的物质的量浓度",
+        "unit": "mol/m³"
+      }
+    ],
+    "examples": ["取 κ = 0.1 S/m、c = 2 mol/m³，由「摩尔电导率」得 Λₘ = 0.05 S·m²/mol。"],
+    "pitfalls": ["摩尔电导率 Λm=κ/c 中 c 单位为 mol/m³，若用 mol/L 要换算；注意 κ 与 c 单位匹配。"]
+  },
+  {
+    "id": "chemistry-0245",
+    "name": "科尔劳施经验式",
+    "nameEn": "Kohlrausch's Law of Migration",
+    "aliases": ["科尔劳施经验式", "Kohlrausch's Law of Migration", "科尔劳施公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\Lambda_m=\\Lambda_m^\\infty-K\\sqrt{c}",
+    "displayMode": "block",
+    "description": "强电解质稀溶液的摩尔电导率与浓度平方根呈线性关系，外推至 c → 0 可得无限稀释摩尔电导率。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["强电解质稀溶液；K 为与温度、离子种类有关的常数。"],
+    "variables": [
+      {
+        "symbol": "\\Lambda_m",
+        "meaning": "摩尔电导率",
+        "unit": "S·m²/mol"
+      },
+      {
+        "symbol": "\\Lambda_m^\\infty",
+        "meaning": "无限稀释摩尔电导率",
+        "unit": "S·m²/mol"
+      },
+      {
+        "symbol": "K",
+        "meaning": "科尔劳施常数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "电解质的浓度",
+        "unit": "mol/m³"
+      }
+    ],
+    "examples": [
+      "取 Λₘ∞ = 0.012 S·m²/mol、K = 0.005、c = 0.1 mol/m³，由「科尔劳施经验式」得 Λₘ = 0.01042 S·m²/mol。"
+    ],
+    "pitfalls": ["科尔劳施经验式 Λm=Λ∞−K√c 中 √c 开方，强电解质稀溶液适用；c 单位与 K 匹配。"]
+  },
+  {
+    "id": "chemistry-0246",
+    "name": "离子强度",
+    "nameEn": "Ionic Strength",
+    "aliases": ["离子强度", "Ionic Strength", "离子强度公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "I=\\frac{1}{2}\\sum_i c_i z_i^2",
+    "displayMode": "block",
+    "description": "溶液中所有离子的浓度与其电荷数平方乘积之和的一半，称为离子强度。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cᵢ 为离子 i 的物质的量浓度，zᵢ 为其电荷数。"],
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "溶液的离子强度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "c_i",
+        "meaning": "第 i 种离子的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "z_i",
+        "meaning": "第 i 种离子的电荷数"
+      }
+    ],
+    "examples": [
+      "0.1 mol/L NaCl 溶液 I = 1/2(0.1×1² + 0.1×1²) = 0.1 mol/L；0.1 mol/L CaCl₂ 溶液 I = 1/2(0.1×4 + 0.2×1) = 0.3 mol/L。"
+    ],
+    "pitfalls": ["离子强度 I=½Σcᵢzᵢ²，必须乘电荷数平方并求和，不要漏 ½；中性分子不计入。"]
+  },
+  {
+    "id": "chemistry-0247",
+    "name": "活度公式",
+    "nameEn": "Activity of an Ion",
+    "aliases": ["活度公式", "Activity of an Ion", "活度定义"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "a=\\gamma c",
+    "displayMode": "block",
+    "description": "电解质溶液中离子的有效浓度（活度）等于活度系数与物质的量浓度的乘积。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["γ 为活度系数；稀溶液中 γ 接近 1。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "溶质的活度"
+      },
+      {
+        "symbol": "\\gamma",
+        "meaning": "活度系数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "溶质的浓度"
+      }
+    ],
+    "examples": ["取 γ = 0.8、c = 0.1，由「活度公式」得 a = 0.08。"],
+    "pitfalls": ["活度 a=γc 中 γ 为活度系数，稀溶液近似为 1；a 相对标准态无量纲。"]
+  },
+  {
+    "id": "chemistry-0248",
+    "name": "亨利定律",
+    "nameEn": "Henry's Law",
+    "aliases": ["亨利定律", "Henry's Law", "亨利定律公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "p=k_Hx",
+    "displayMode": "block",
+    "description": "一定温度下，稀溶液中挥发性溶质的平衡分压与其摩尔分数成正比。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["稀溶液、挥发性溶质；kH 为亨利常数（注意不同教材定义形式可能为 p = kH·c）。"],
+    "variables": [
+      {
+        "symbol": "p",
+        "meaning": "气相中溶质的平衡分压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "k_H",
+        "meaning": "亨利常数",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "x",
+        "meaning": "溶质在液相中的摩尔分数"
+      }
+    ],
+    "examples": ["取 kH = 2 Pa、x = 0.5，由「亨利定律」得 p = 1 Pa。"],
+    "pitfalls": ["亨利定律 p=k_H·x 中 k_H 随温度和气体种类变化；强电解质/反应性气体可能不适用。"]
+  },
+  {
+    "id": "chemistry-0249",
+    "name": "化学势公式",
+    "nameEn": "Chemical Potential of a Solution Component",
+    "aliases": ["化学势公式", "Chemical Potential of a Solution Component", "化学势"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\mu_i=\\mu_i^\\circ+RT\\ln a_i",
+    "displayMode": "block",
+    "description": "溶液中组分 i 的化学势等于其标准化学势加上 RT 乘活度的自然对数。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["aᵢ 为组分 i 的活度；标准态按约定选取。"],
+    "variables": [
+      {
+        "symbol": "\\mu_i",
+        "meaning": "组分 i 的化学势",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "\\mu_i^\\circ",
+        "meaning": "组分 i 的标准化学势",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "a_i",
+        "meaning": "组分 i 的活度"
+      }
+    ],
+    "examples": [
+      "取 μᵢ° = 0 J/mol、R = 8.31 J/(mol·K)、T = 298 K、aᵢ = 0.5，由「化学势公式」得 μᵢ = -1716 J/mol。"
+    ],
+    "pitfalls": ["化学势公式中 aᵢ 为相对活度、μᵢ° 为标准化学势，ln a 的取值不能为负；标准态选择要说明。"]
+  },
+  {
+    "id": "chemistry-0250",
+    "name": "吉布斯相律",
+    "nameEn": "Gibbs Phase Rule",
+    "aliases": ["吉布斯相律", "Gibbs Phase Rule", "相律"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "F=C-P+2",
+    "displayMode": "block",
+    "description": "平衡系统中自由度 F 等于独立组分数 C 减去相数 P 再加 2，2 对应温度与压力两个强度变量，是相平衡分析的基础。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["仅考虑温度、压力影响；若压力固定则 F = C − P + 1。"],
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "条件自由度"
+      },
+      {
+        "symbol": "C",
+        "meaning": "独立组分数"
+      },
+      {
+        "symbol": "P",
+        "meaning": "相数"
+      },
+      {
+        "symbol": "2",
+        "meaning": "温度与压强两个外界变量"
+      }
+    ],
+    "examples": ["纯水（C = 1）在气液两相共存（P = 2）时，自由度 F = C − P + 2 = 1。"],
+    "pitfalls": ["吉布斯相律 F=C−P+2 中 C 是独立组分数、P 是相数；条件自由度还要减去固定变量。"]
+  },
+  {
+    "id": "chemistry-0251",
+    "name": "克劳修斯-克拉珀龙方程",
+    "nameEn": "Clausius-Clapeyron Equation",
+    "aliases": ["克劳修斯-克拉珀龙方程", "Clausius-Clapeyron Equation", "饱和蒸气压方程", "克拉珀龙方程"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\ln\\frac{p_2}{p_1}=-\\frac{\\Delta H_{\\mathrm{vap}}}{R}\\left(\\frac{1}{T_2}-\\frac{1}{T_1}\\right)",
+    "displayMode": "block",
+    "description": "在较小温度范围内，液体的饱和蒸气压随温度的变化可由摩尔蒸发焓通过该积分式描述。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ΔHvap 近似为常数，气相视为理想气体，液体体积忽略。"],
+    "variables": [
+      {
+        "symbol": "p_1, p_2",
+        "meaning": "温度 T_1、T_2 下的饱和蒸气压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "\\Delta H_{vap}",
+        "meaning": "液体的摩尔蒸发焓",
+        "unit": "J/mol"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T_1, T_2",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "examples": ["水的摩尔汽化热 ΔH_vap ≈ 40.7 kJ/mol，在 373 K 附近满足 d(ln p)/dT = ΔH_vap/(RT²)。"],
+    "pitfalls": ["克劳修斯-克拉珀龙方程 ln(p₂/p₁)=−ΔHvap/R(1/T₂−1/T₁) 中 ΔH 为摩尔汽化热、T 用 K。"]
+  },
+  {
+    "id": "chemistry-0252",
+    "name": "菲克第一定律",
+    "nameEn": "Fick's First Law of Diffusion",
+    "aliases": ["菲克第一定律", "Fick's First Law of Diffusion", "扩散定律"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "J=-D\\frac{dc}{dx}",
+    "displayMode": "block",
+    "description": "一维稳态扩散中，物质的扩散通量与浓度梯度成正比，比例系数为扩散系数，负号表示由高浓度向低浓度扩散。",
+    "status": "published",
+    "order": 70,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["稳态扩散，D 为扩散系数，dc/dx 为浓度梯度。"],
+    "variables": [
+      {
+        "symbol": "J",
+        "meaning": "扩散通量",
+        "unit": "mol/(m²·s)"
+      },
+      {
+        "symbol": "D",
+        "meaning": "扩散系数",
+        "unit": "m²/s"
+      },
+      {
+        "symbol": "c",
+        "meaning": "扩散物质的浓度",
+        "unit": "mol/m³"
+      },
+      {
+        "symbol": "x",
+        "meaning": "扩散方向上的距离",
+        "unit": "m"
+      }
+    ],
+    "examples": [
+      "扩散系数 D = 1×10⁻⁹ m²/s、浓度梯度 dC/dx = −2 mol/m⁴，扩散通量 J = −D dC/dx = 2×10⁻⁹ mol/(m²·s)。"
+    ],
+    "pitfalls": ["菲克第一定律 J=−D dC/dx 中负号表示从高浓度向低浓度扩散，浓度梯度单位要一致。"]
+  },
+  {
+    "id": "chemistry-0253",
+    "name": "塔菲尔方程",
+    "nameEn": "Tafel Equation",
+    "aliases": ["塔菲尔方程", "Tafel Equation", "塔菲尔公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "\\eta=a+b\\lg j",
+    "displayMode": "block",
+    "description": "电化学极化较大时，超电势与电流密度的对数呈线性关系，常用于分析电极动力学与腐蚀。",
+    "status": "published",
+    "order": 71,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["|η| 较大时成立；j 为电流密度，b 为塔菲尔斜率。"],
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "超电势",
+        "unit": "V"
+      },
+      {
+        "symbol": "a",
+        "meaning": "塔菲尔常数（与电极反应有关）"
+      },
+      {
+        "symbol": "b",
+        "meaning": "塔菲尔斜率"
+      },
+      {
+        "symbol": "j",
+        "meaning": "电流密度",
+        "unit": "A/m²"
+      }
+    ],
+    "examples": [
+      "塔菲尔方程 η = a + b lg j；取 a = 0.1 V、b = 0.12 V、j = 100 mA/cm²，则 η = 0.1 + 0.12×2 = 0.34 V。"
+    ],
+    "pitfalls": ["塔菲尔方程 η=a+b lg j 中 lg 以 10 为底，j 单位与 a、b 匹配；阳极/阴极过电位符号可能不同。"]
+  },
+  {
+    "id": "chemistry-0254",
+    "name": "离子迁移数",
+    "nameEn": "Ion Transference Number",
+    "aliases": ["离子迁移数", "Ion Transference Number", "迁移数公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "t_+=\\frac{I_+}{I}",
+    "displayMode": "block",
+    "description": "某离子所运载的电流占总电流的分数称为该离子的迁移数，所有离子迁移数之和为 1。",
+    "status": "published",
+    "order": 72,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["I₊ 为该离子迁移的电流，I 为总电流；t₊ + t₋ = 1。"],
+    "variables": [
+      {
+        "symbol": "t_+",
+        "meaning": "阳离子的迁移数"
+      },
+      {
+        "symbol": "I_+",
+        "meaning": "阳离子迁移所携带的电流",
+        "unit": "A"
+      },
+      {
+        "symbol": "I",
+        "meaning": "通过溶液的总电流",
+        "unit": "A"
+      }
+    ],
+    "examples": ["取 I₊ = 0.6 A、I = 1 A，由「离子迁移数」得 t₊ = 0.6。"],
+    "pitfalls": ["离子迁移数 t₊=I₊/I 是某离子承担电流的分数，所有离子迁移数之和为 1；不要与摩尔分数混淆。"]
+  },
+  {
+    "id": "chemistry-0255",
+    "name": "奥斯特瓦尔德稀释定律",
+    "nameEn": "Ostwald's Dilution Law",
+    "aliases": ["奥斯特瓦尔德稀释定律", "Ostwald's Dilution Law", "稀释定律"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "physical-chemistry",
+    "tags": ["物理化学", "大学", "化学"],
+    "latex": "K=\\frac{c\\alpha^2}{1-\\alpha}",
+    "displayMode": "block",
+    "description": "弱电解质电离平衡中，解离常数、浓度与解离度之间满足该关系，可由此求算解离度。",
+    "status": "published",
+    "order": 73,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["弱电解质，α 为解离度，c 为初始浓度；α ≪ 1 时近似为 K ≈ cα²。"],
+    "variables": [
+      {
+        "symbol": "K",
+        "meaning": "解离平衡常数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "弱电解质的初始浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "解离度"
+      }
+    ],
+    "examples": ["取 c = 2 mol/L、α = 0.2，由「奥斯特瓦尔德稀释定律」得 K = 0.1。"],
+    "pitfalls": ["奥斯特瓦尔德稀释定律 K=cα²/(1−α) 要求弱电解质且 α 较小；α 用小数不要用百分数直接代入。"]
+  }
+]

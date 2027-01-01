@@ -1,0 +1,1427 @@
+[
+  {
+    "id": "biology-0020",
+    "name": "光合作用总反应",
+    "nameEn": "Photosynthesis",
+    "aliases": ["光合作用总反应", "photosynthesis", "光合作用"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["光合作用", "叶绿体", "能量转换"],
+    "latex": "\\ce{6CO2 + 6H2O -> C6H12O6 + 6O2}",
+    "displayMode": "block",
+    "description": "绿色植物通过叶绿体，利用光能把二氧化碳和水转化成储存能量的有机物（如葡萄糖），并释放氧气。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需要光照、叶绿体和适宜的温度；总反应式表示总体物质与能量变化，不表示具体步骤。"],
+    "pitfalls": ["注意反应条件为光照和叶绿体（总反应式常省略条件）；不要与细胞呼吸反应式混淆。"],
+    "examples": ["光合作用释放的氧气中的氧元素来自水，而不是二氧化碳。"],
+    "references": ["人教版初中生物七年级上册；普通高中生物学必修1《分子与细胞》第5章。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CO₂",
+        "meaning": "反应物：二氧化碳"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "反应物：水"
+      },
+      {
+        "symbol": "C₆H₁₂O₆",
+        "meaning": "生成物：葡萄糖"
+      },
+      {
+        "symbol": "O₂",
+        "meaning": "生成物：氧气"
+      }
+    ]
+  },
+  {
+    "id": "biology-0021",
+    "name": "细胞呼吸总反应",
+    "nameEn": "Cellular Respiration",
+    "aliases": ["细胞呼吸总反应", "cellular respiration", "有氧呼吸"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞呼吸", "线粒体", "ATP"],
+    "latex": "\\ce{C6H12O6 + 6O2 -> 6CO2 + 6H2O}",
+    "displayMode": "block",
+    "description": "有氧呼吸是细胞在氧的参与下，通过多种酶的催化，把葡萄糖等有机物彻底氧化分解，产生二氧化碳和水，释放能量并生成大量 ATP 的过程。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["有氧呼吸需要氧气和酶的参与；有氧呼吸的主要场所是线粒体，但第一阶段在细胞质基质中进行。"],
+    "pitfalls": ["有氧呼吸释放的能量大部分以热能形式散失，少部分储存在 ATP 中。"],
+    "examples": [
+      "1 mol 葡萄糖彻底氧化分解，释放的能量中约 38 mol ATP 被储存在 ATP 中（不同教材数值可能不同）。"
+    ],
+    "references": ["普通高中生物学必修1《分子与细胞》第5章。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C₆H₁₂O₆",
+        "meaning": "反应物：葡萄糖"
+      },
+      {
+        "symbol": "O₂",
+        "meaning": "反应物：氧气"
+      },
+      {
+        "symbol": "CO₂",
+        "meaning": "生成物：二氧化碳"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "生成物：水"
+      }
+    ]
+  },
+  {
+    "id": "biology-0022",
+    "name": "酶促反应米氏方程",
+    "nameEn": "Michaelis–Menten Equation",
+    "aliases": ["酶促反应米氏方程", "Michaelis-Menten equation", "米氏常数"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["酶动力学", "米氏常数", "生物化学"],
+    "latex": "v = \\frac{V_{\\max}[\\mathrm{S}]}{K_m + [\\mathrm{S}]}",
+    "displayMode": "block",
+    "description": "米氏方程描述单底物酶促反应初速度与底物浓度之间的定量关系，是酶动力学的基础。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "反应初速度"
+      },
+      {
+        "symbol": "V_{\\max}",
+        "meaning": "最大反应速度"
+      },
+      {
+        "symbol": "[\\mathrm{S}]",
+        "meaning": "底物浓度"
+      },
+      {
+        "symbol": "K_m",
+        "meaning": "米氏常数",
+        "note": "v = Vmax/2 时的底物浓度"
+      }
+    ],
+    "conditions": ["适用于单底物、无抑制剂、稳态近似的酶促反应。"],
+    "pitfalls": ["K_m 不是酶与底物的亲和力绝对值，但可近似反映亲和力：K_m 越小，亲和力越高。"],
+    "examples": ["当 [S] = K_m 时，v = V_max / 2；当 [S] ≫ K_m 时，v ≈ V_max（零级反应）。"],
+    "references": ["王镜岩等《生物化学》酶动力学章节。"]
+  },
+  {
+    "id": "biology-0023",
+    "name": "渗透压公式",
+    "nameEn": "Osmotic Pressure",
+    "aliases": ["渗透压公式", "osmotic pressure", "范特霍夫公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["渗透压", "溶液", "生理学"],
+    "latex": "\\pi = iMRT",
+    "displayMode": "block",
+    "description": "稀溶液的渗透压与溶质微粒的物质的量浓度、热力学温度成正比，即范特霍夫公式。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\pi",
+        "meaning": "渗透压",
+        "unit": "Pa"
+      },
+      {
+        "symbol": "i",
+        "meaning": "溶质解离产生的微粒数系数",
+        "note": "非电解质 i = 1，如葡萄糖"
+      },
+      {
+        "symbol": "M",
+        "meaning": "溶质的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "R",
+        "meaning": "气体常量",
+        "unit": "J/(mol·K)"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      }
+    ],
+    "conditions": ["适用于稀溶液；强电解质需乘以解离系数 i（如 NaCl 近似 i = 2）。"],
+    "pitfalls": ["葡萄糖溶液中 i = 1；NaCl 等强电解质需考虑解离系数；注意区分渗透压与渗透浓度。"],
+    "examples": ["0.1 mol/L 葡萄糖溶液（298 K）的渗透压 π ≈ 1 × 0.1 × 8.314 × 298 ≈ 248 kPa。"],
+    "references": ["姚泰等《生理学》细胞生理章节；《医用化学》溶液章节。"]
+  },
+  {
+    "id": "biology-0024",
+    "name": "ATP水解供能反应",
+    "nameEn": "ATP Hydrolysis",
+    "aliases": ["ATP水解供能反应", "ATP Hydrolysis"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{ATP + H2O -> ADP + H3PO4}",
+    "displayMode": "inline",
+    "description": "ATP水解供能反应是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "ATP",
+        "meaning": "反应物：三磷酸腺苷（ATP）"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "反应物：水"
+      },
+      {
+        "symbol": "ADP",
+        "meaning": "生成物：二磷酸腺苷（ADP）"
+      },
+      {
+        "symbol": "H₃PO₄",
+        "meaning": "生成物：磷酸"
+      }
+    ],
+    "conditions": ["表示 ATP 与 ADP 的相互转化；需相应酶催化，ATP 水解释放的能量常与吸能反应偶联。"],
+    "examples": ["按反应方程式的计量关系，1 mol ATP 理论上可生成 1 mol ADP。"],
+    "pitfalls": ["ATP 水解生成 ADP 和 Pi 并释放能量，注意是可逆供能过程，不要写成生成 AMP；能量不是物质。"]
+  },
+  {
+    "id": "biology-0025",
+    "name": "ATP合成反应",
+    "nameEn": "ATP Synthesis",
+    "aliases": ["ATP合成反应", "ATP Synthesis"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{ADP + H3PO4 -> ATP + H2O}",
+    "displayMode": "inline",
+    "description": "ATP合成反应是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "ADP",
+        "meaning": "反应物：二磷酸腺苷（ADP）"
+      },
+      {
+        "symbol": "H₃PO₄",
+        "meaning": "反应物：磷酸"
+      },
+      {
+        "symbol": "ATP",
+        "meaning": "生成物：三磷酸腺苷（ATP）"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "生成物：水"
+      }
+    ],
+    "conditions": ["表示 ADP 与 Pi 合成 ATP；需 ATP 合成酶催化，能量来自放能反应或光能。"],
+    "examples": ["按反应方程式的计量关系，1 mol ADP 理论上可生成 1 mol ATP。"],
+    "pitfalls": ["ATP 合成需吸收能量并消耗 ADP 和 Pi，注意与水解方向相反；能量来自呼吸作用或光合作用。"]
+  },
+  {
+    "id": "biology-0026",
+    "name": "光反应水的光解",
+    "nameEn": "Photolysis of Water in Light Reactions",
+    "aliases": ["光反应水的光解", "Photolysis of Water in Light Reactions"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{2H2O -> 4H+ + 4e- + O2}",
+    "displayMode": "inline",
+    "description": "光反应水的光解是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "H₂O",
+        "meaning": "反应物：水"
+      },
+      {
+        "symbol": "H⁺",
+        "meaning": "生成物：氢离子"
+      },
+      {
+        "symbol": "e⁻",
+        "meaning": "生成物：电子"
+      },
+      {
+        "symbol": "O₂",
+        "meaning": "生成物：氧气"
+      }
+    ],
+    "conditions": ["适用于光合作用光反应；需要光、光合色素和水的参与，产生的 O₂ 来自水的光解。"],
+    "examples": [
+      "2H₂O → 4H⁺ + 4e⁻ + O₂；2 mol H₂O 光解生成 1 mol O₂（约 32 g），同时释放 4 mol H⁺ 和 4 mol e⁻。"
+    ],
+    "pitfalls": ["水的光解发生在类囊体薄膜上，产物为 O₂、H⁺ 和 e⁻；配平注意 2 mol H₂O 生成 1 mol O₂。"]
+  },
+  {
+    "id": "biology-0027",
+    "name": "有氧呼吸第一阶段",
+    "nameEn": "First Stage of Aerobic Respiration",
+    "aliases": ["有氧呼吸第一阶段", "First Stage of Aerobic Respiration"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{C6H12O6 -> 2C3H4O3 + 4[H]}",
+    "displayMode": "inline",
+    "description": "有氧呼吸第一阶段是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C₆H₁₂O₆",
+        "meaning": "反应物：葡萄糖"
+      },
+      {
+        "symbol": "C₃H₄O₃",
+        "meaning": "生成物：丙酮酸"
+      },
+      {
+        "symbol": "[H]",
+        "meaning": "生成物：还原氢（NADH）"
+      }
+    ],
+    "conditions": [
+      "有氧呼吸第一阶段在细胞质基质中进行；葡萄糖分解为丙酮酸并产生少量 NADH，不需要氧气直接参与。"
+    ],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₁₂O₆（约 180.2 g）理论上可生成 2 mol C₃H₄O₃（约 176.1 g）。"
+    ],
+    "pitfalls": ["有氧呼吸第一阶段在细胞质基质中进行，葡萄糖分解为丙酮酸和少量[H]，不要产生 CO₂。"]
+  },
+  {
+    "id": "biology-0028",
+    "name": "无氧呼吸乳酸发酵",
+    "nameEn": "Lactic Acid Fermentation",
+    "aliases": ["无氧呼吸乳酸发酵", "Lactic Acid Fermentation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{C6H12O6 -> 2C3H6O3}",
+    "displayMode": "inline",
+    "description": "无氧呼吸乳酸发酵是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C₆H₁₂O₆",
+        "meaning": "反应物：葡萄糖"
+      },
+      {
+        "symbol": "C₃H₆O₃",
+        "meaning": "生成物：乳酸"
+      }
+    ],
+    "conditions": ["无氧呼吸在细胞质基质中进行；需相应酶催化，产物为乳酸。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₁₂O₆（约 180.2 g）理论上可生成 2 mol C₃H₆O₃（约 180.2 g）。"
+    ],
+    "pitfalls": ["乳酸发酵在细胞质基质中进行，1 mol 葡萄糖生成 2 mol 乳酸和少量能量；不产生 CO₂。"]
+  },
+  {
+    "id": "biology-0029",
+    "name": "酒精发酵反应",
+    "nameEn": "Alcohol Fermentation",
+    "aliases": ["酒精发酵反应", "Alcohol Fermentation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{C6H12O6 -> 2C2H5OH + 2CO2}",
+    "displayMode": "inline",
+    "description": "酒精发酵反应是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C₆H₁₂O₆",
+        "meaning": "反应物：葡萄糖"
+      },
+      {
+        "symbol": "C₂H₅OH",
+        "meaning": "生成物：乙醇"
+      },
+      {
+        "symbol": "CO₂",
+        "meaning": "生成物：二氧化碳"
+      }
+    ],
+    "conditions": ["无氧呼吸在细胞质基质中进行；需相应酶催化，产物为酒精和 CO₂。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₁₂O₆（约 180.2 g）理论上可生成 2 mol C₂H₅OH（约 92.1 g）。"
+    ],
+    "pitfalls": ["酒精发酵产物是乙醇和 CO₂，注意与乳酸发酵区分；1 mol 葡萄糖生成 2 mol 乙醇。"]
+  },
+  {
+    "id": "biology-0030",
+    "name": "肽键形成通式",
+    "nameEn": "Peptide Bond Formation",
+    "aliases": ["肽键形成通式", "Peptide Bond Formation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{-COOH + -NH2 -> -CO-NH- + H2O}",
+    "displayMode": "inline",
+    "description": "肽键形成通式是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "-COOH",
+        "meaning": "反应物：羧基"
+      },
+      {
+        "symbol": "-NH₂",
+        "meaning": "反应物：氨基"
+      },
+      {
+        "symbol": "-CO-NH-",
+        "meaning": "生成物：肽键"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "生成物：水"
+      }
+    ],
+    "conditions": ["氨基酸脱水缩合形成肽键；反应在核糖体上进行并由酶催化。"],
+    "examples": [
+      "—COOH + —NH₂ → —CO—NH— + H₂O；如 2 mol 甘氨酸（约 75 g/mol）缩合生成 1 mol 二肽并脱去 1 mol H₂O（约 18 g）。"
+    ],
+    "pitfalls": ["肽键形成是氨基与羧基脱水缩合，生成 1 分子水；注意肽键结构 —CO—NH— 不要漏写。"]
+  },
+  {
+    "id": "biology-0031",
+    "name": "二核苷酸形成反应",
+    "nameEn": "Dinucleotide Formation",
+    "aliases": ["二核苷酸形成反应", "Dinucleotide Formation"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{Nucleotide + Nucleotide -> Dinucleotide + H2O}",
+    "displayMode": "inline",
+    "description": "二核苷酸形成反应是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "Nucleotide",
+        "meaning": "反应物：核苷酸"
+      },
+      {
+        "symbol": "Dinucleotide",
+        "meaning": "生成物：二核苷酸"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "生成物：水"
+      }
+    ],
+    "conditions": ["两个核苷酸脱水缩合形成二核苷酸；需相应酶催化。"],
+    "examples": [
+      "Nucleotide + Nucleotide → Dinucleotide + H₂O；2 mol 核苷酸缩合生成 1 mol 二核苷酸并脱去 1 mol H₂O（约 18 g）。"
+    ],
+    "pitfalls": ["两个核苷酸形成二核苷酸时脱去 1 分子水，连接磷酸二酯键；不要与碱基配对混淆。"]
+  },
+  {
+    "id": "biology-0032",
+    "name": "净光合速率关系式",
+    "nameEn": "Net Photosynthetic Rate",
+    "aliases": ["净光合速率关系式", "Net Photosynthetic Rate"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "P_{\\mathrm{net}} = P_{\\mathrm{gross}} - R",
+    "displayMode": "inline",
+    "description": "净光合速率关系式是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P_net",
+        "meaning": "净光合速率"
+      },
+      {
+        "symbol": "P_gross",
+        "meaning": "总光合速率"
+      },
+      {
+        "symbol": "R",
+        "meaning": "呼吸速率"
+      }
+    ],
+    "conditions": ["净光合速率 = 总（真正）光合速率 − 呼吸速率；各速率需在同一条件下测定。"],
+    "examples": [
+      "叶片总光合速率 12 μmol CO₂/(m²·s)、呼吸速率 3 μmol CO₂/(m²·s)，净光合速率 = 12 − 3 = 9 μmol CO₂/(m²·s)。"
+    ],
+    "pitfalls": ["净光合速率=总光合速率−呼吸速率，通常用 CO₂ 吸收量或 O₂ 释放量表示，注意正负号与光照条件。"]
+  },
+  {
+    "id": "biology-0033",
+    "name": "米氏方程变形",
+    "nameEn": "Rearranged Michaelis-Menten Equation",
+    "aliases": ["米氏方程变形", "Rearranged Michaelis-Menten Equation"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "K_m = [S]\\left(\\frac{V_{\\max}}{v} - 1\\right)",
+    "displayMode": "block",
+    "description": "米氏方程变形是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_m",
+        "meaning": "米氏常数",
+        "note": "酶促反应速率为最大速率一半时的底物浓度"
+      },
+      {
+        "symbol": "S",
+        "meaning": "底物浓度"
+      },
+      {
+        "symbol": "V_max",
+        "meaning": "酶促反应最大速率"
+      },
+      {
+        "symbol": "v",
+        "meaning": "酶促反应速率"
+      }
+    ],
+    "conditions": ["适用于单底物米氏酶动力学；Km、Vmax 为常数，[S] 为底物浓度。"],
+    "examples": [
+      "某酶 K_m = 0.02 mol/L、V_max = 100 μmol/min，当 [S] = 0.02 mol/L 时，v = V_max/2 = 50 μmol/min。"
+    ],
+    "pitfalls": ["米氏方程 v=Vmax[S]/(Km+[S])，Km 是反应速率为最大一半时的底物浓度，别把 Km 当成 Vmax/2。"]
+  },
+  {
+    "id": "biology-0034",
+    "name": "水势组成公式",
+    "nameEn": "Water Potential Formula",
+    "aliases": ["水势组成公式", "Water Potential Formula"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "\\Psi = \\Psi_s + \\Psi_p",
+    "displayMode": "inline",
+    "description": "水势组成公式是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Psi",
+        "meaning": "水势"
+      },
+      {
+        "symbol": "\\Psi_s",
+        "meaning": "溶质势"
+      },
+      {
+        "symbol": "\\Psi_p",
+        "meaning": "压力势"
+      }
+    ],
+    "conditions": ["适用于植物细胞水势分析；Ψs 为溶质势，Ψp 为压力势。"],
+    "examples": [
+      "某细胞 Ψs = −0.6 MPa、Ψp = 0.2 MPa，则水势 Ψ = Ψs + Ψp = −0.4 MPa，水分子由水势高处向低处移动。"
+    ],
+    "pitfalls": ["水势 Ψ=Ψs+Ψp，溶质势通常为负值，压力势可能为正；水分子从水势高向水势低移动。"]
+  },
+  {
+    "id": "biology-0035",
+    "name": "膜电位能斯特方程",
+    "nameEn": "Nernst Equation for Membrane Potential",
+    "aliases": ["膜电位能斯特方程", "Nernst Equation for Membrane Potential"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "E = \\frac{RT}{zF}\\ln\\frac{[X]_{\\mathrm{out}}}{[X]_{\\mathrm{in}}}",
+    "displayMode": "block",
+    "description": "膜电位能斯特方程是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "膜电位",
+        "unit": "V"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量",
+        "unit": "J·mol⁻¹·K⁻¹"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "z",
+        "meaning": "离子电荷数"
+      },
+      {
+        "symbol": "F",
+        "meaning": "法拉第常量",
+        "unit": "C/mol"
+      },
+      {
+        "symbol": "X_out",
+        "meaning": "膜外离子浓度"
+      },
+      {
+        "symbol": "X_in",
+        "meaning": "膜内离子浓度"
+      }
+    ],
+    "conditions": ["适用于离子跨膜平衡电位的估算；R、T、F 为常数，z 为离子价态，浓度比按膜外与膜内取值。"],
+    "examples": [
+      "K⁺ 浓度细胞内 140 mmol/L、细胞外 5 mmol/L，由能斯特方程 E_K = (RT/F)ln([K⁺]_out/[K⁺]_in) ≈ −88 mV（37 ℃）。"
+    ],
+    "pitfalls": ["能斯特方程注意膜内外的浓度比方向，钾离子平衡电位约为负值；温度和离子价数要代入。"]
+  },
+  {
+    "id": "biology-0036",
+    "name": "酶催化效率公式",
+    "nameEn": "Catalytic Efficiency",
+    "aliases": ["酶催化效率公式", "Catalytic Efficiency"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "k_{cat}/K_m",
+    "displayMode": "inline",
+    "description": "酶催化效率公式是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k_cat",
+        "meaning": "催化常数（转换数）",
+        "unit": "s⁻¹"
+      },
+      {
+        "symbol": "K_m",
+        "meaning": "米氏常数",
+        "unit": "mol/L"
+      }
+    ],
+    "conditions": ["kcat/Km 为酶的催化效率；值越大表示酶对底物的催化效率越高。"],
+    "examples": [
+      "某酶 kcat = 100 s⁻¹、Km = 2×10⁻³ mol/L，催化效率 kcat/Km = 100/(2×10⁻³) = 5×10⁴ L/(mol·s)。"
+    ],
+    "pitfalls": ["kcat/Km 表示催化效率，单位为 L/(mol·s)；kcat 与 Km 单位不同，不能直接相减。"]
+  },
+  {
+    "id": "biology-0037",
+    "name": "细胞分裂指数",
+    "nameEn": "Mitotic Index",
+    "aliases": ["细胞分裂指数", "Mitotic Index"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "MI = \\frac{N_{\\mathrm{mitosis}}}{N_{\\mathrm{total}}} \\times 100\\%",
+    "displayMode": "block",
+    "description": "细胞分裂指数是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "MI",
+        "meaning": "细胞分裂指数",
+        "unit": "%"
+      },
+      {
+        "symbol": "N_mitosis",
+        "meaning": "处于分裂期的细胞数"
+      },
+      {
+        "symbol": "N_total",
+        "meaning": "观察的细胞总数"
+      }
+    ],
+    "conditions": ["统计细胞群体中处于有丝分裂期的细胞比例；需随机取样并保证样本量足够。"],
+    "examples": ["观察 1000 个细胞，处于分裂期 50 个，分裂指数 = 50/1000×100% = 5%。"],
+    "pitfalls": ["细胞分裂指数=分裂期细胞数/观察细胞总数×100%，分母是总细胞数不是间期细胞数。"]
+  },
+  {
+    "id": "biology-0038",
+    "name": "细胞周期时长关系",
+    "nameEn": "Cell Cycle Duration",
+    "aliases": ["细胞周期时长关系", "Cell Cycle Duration"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "G_1 + S + G_2 + M = T",
+    "displayMode": "inline",
+    "description": "细胞周期时长关系是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "G_1",
+        "meaning": "G1 期时长"
+      },
+      {
+        "symbol": "S",
+        "meaning": "S 期时长"
+      },
+      {
+        "symbol": "G_2",
+        "meaning": "G2 期时长"
+      },
+      {
+        "symbol": "M",
+        "meaning": "M 期时长"
+      },
+      {
+        "symbol": "T",
+        "meaning": "细胞周期总时长"
+      }
+    ],
+    "conditions": ["G₁、S、G₂、M 分别表示各时期时长，T 为细胞周期总时长。"],
+    "examples": [
+      "某细胞 G₁ 期 10 h、S 期 8 h、G₂ 期 4 h、M 期 1 h，细胞周期总时长 T = 10 + 8 + 4 + 1 = 23 h。"
+    ],
+    "pitfalls": ["细胞周期总时长是各时期时长之和，注意 G₁、S、G₂、M 期不要漏或重复计时。"]
+  },
+  {
+    "id": "biology-0039",
+    "name": "细胞倍增时间公式",
+    "nameEn": "Population Doubling Time",
+    "aliases": ["细胞倍增时间公式", "Population Doubling Time"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "t_d = \\frac{\\ln 2}{\\mu}",
+    "displayMode": "block",
+    "description": "细胞倍增时间公式是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "t_d",
+        "meaning": "细胞倍增时间"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "比生长速率",
+        "unit": "h⁻¹"
+      }
+    ],
+    "conditions": ["适用于对数生长期的细胞群体；μ 为比生长速率。"],
+    "examples": ["细胞比生长速率 μ = 0.693 h⁻¹，则倍增时间 t_d = ln2/μ ≈ 0.693/0.693 = 1 h。"],
+    "pitfalls": ["细胞倍增时间 td=ln2/μ 中 μ 是比生长速率，单位要与时间统一；别把 ln2 省略。"]
+  },
+  {
+    "id": "biology-0040",
+    "name": "葡萄糖有氧氧化总ATP",
+    "nameEn": "Net ATP Yield of Aerobic Glucose Oxidation",
+    "aliases": ["葡萄糖有氧氧化总ATP", "Net ATP Yield of Aerobic Glucose Oxidation"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "30\\text{--}32\\ \\mathrm{ATP}",
+    "displayMode": "inline",
+    "description": "葡萄糖有氧氧化总ATP是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "ATP",
+        "meaning": "每分子葡萄糖彻底氧化生成的 ATP 分子数",
+        "note": "真核细胞约 30～32 分子"
+      }
+    ],
+    "conditions": ["以葡萄糖为底物彻底氧化分解；不同真核生物及穿梭途径可产生 30～32 个 ATP。"],
+    "examples": [
+      "1 mol 葡萄糖有氧氧化释放约 2870 kJ 能量，净生成约 30~32 mol ATP；若按 30 mol ATP、每分子 ATP 约 30.5 kJ 计，转换效率约 32%。"
+    ],
+    "pitfalls": [
+      "有氧氧化 ATP 数量是理论估计值，原核与真核、不同穿梭系统会有差异；不要把 38 视为绝对精确值。"
+    ]
+  },
+  {
+    "id": "biology-0041",
+    "name": "氨基酸脱水缩合失水数",
+    "nameEn": "Water Molecules Released in Polypeptide Synthesis",
+    "aliases": ["氨基酸脱水缩合失水数", "Water Molecules Released in Polypeptide Synthesis"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "H_2O\\ \\mathrm{count} = n_{\\mathrm{aa}} - n_{\\mathrm{chain}}",
+    "displayMode": "inline",
+    "description": "氨基酸脱水缩合失水数是细胞与生物化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "H_2O",
+        "meaning": "脱去的水分子数"
+      },
+      {
+        "symbol": "n_aa",
+        "meaning": "氨基酸数"
+      },
+      {
+        "symbol": "n_chain",
+        "meaning": "肽链条数"
+      }
+    ],
+    "conditions": ["由一条或多条肽链构成蛋白质；n_aa 为氨基酸数，n_chain 为肽链数。"],
+    "examples": ["100 个氨基酸形成一条肽链，脱去 99 分子水，形成 99 个肽键。"],
+    "pitfalls": ["n 个氨基酸形成一条肽链脱去 n−1 分子水、形成 n−1 个肽键；若形成环肽则为 n 个。"]
+  },
+  {
+    "id": "biology-0083",
+    "name": "糖酵解净生成 ATP 数",
+    "nameEn": "Net ATP Yield of Glycolysis",
+    "aliases": ["糖酵解净生成 ATP 数", "Net ATP Yield of Glycolysis", "糖酵解ATP产量"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\mathrm{ATP}_{\\mathrm{net}}=2",
+    "displayMode": "block",
+    "description": "一分子葡萄糖经糖酵解生成两分子丙酮酸，净生成 2 分子 ATP 和 2 分子 NADH。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["从葡萄糖开始计；若从糖原开始净生成 3 ATP。"],
+    "variables": [
+      {
+        "symbol": "ATP_net",
+        "meaning": "糖酵解净生成的 ATP 分子数"
+      }
+    ],
+    "examples": ["1 mol 葡萄糖经糖酵解净生成 2 mol ATP 和 2 mol 丙酮酸。"],
+    "pitfalls": [
+      "糖酵解 1 mol 葡萄糖净生成 2 mol ATP，同时生成 2 mol 丙酮酸和 2 mol NADH；不要漏还原型辅酶。"
+    ]
+  },
+  {
+    "id": "biology-0084",
+    "name": "乳酸发酵 ATP 产量",
+    "nameEn": "ATP Yield of Lactic Acid Fermentation",
+    "aliases": ["乳酸发酵 ATP 产量", "ATP Yield of Lactic Acid Fermentation", "乳酸发酵能量"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\mathrm{ATP}_{\\mathrm{lactic}}=2",
+    "displayMode": "block",
+    "description": "葡萄糖经乳酸发酵只进行糖酵解阶段，每分子葡萄糖净生成 2 分子 ATP。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["无氧条件，产物为乳酸，不产生额外 ATP。"],
+    "variables": [
+      {
+        "symbol": "ATP_lactic",
+        "meaning": "乳酸发酵生成的 ATP 分子数"
+      }
+    ],
+    "examples": ["1 mol 葡萄糖经乳酸发酵生成 2 mol 乳酸，净生成 2 mol ATP。"],
+    "pitfalls": ["乳酸发酵第一阶段产生 2 ATP，第二阶段乳酸生成不产生 ATP，总净生成仍为 2 mol ATP。"]
+  },
+  {
+    "id": "biology-0085",
+    "name": "酒精发酵 ATP 产量",
+    "nameEn": "ATP Yield of Alcoholic Fermentation",
+    "aliases": ["酒精发酵 ATP 产量", "ATP Yield of Alcoholic Fermentation", "酒精发酵能量"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\mathrm{ATP}_{\\mathrm{alcohol}}=2",
+    "displayMode": "block",
+    "description": "酵母菌酒精发酵时每分子葡萄糖净生成 2 分子 ATP，能量来自糖酵解。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["无氧条件，产物为乙醇和 CO₂。"],
+    "variables": [
+      {
+        "symbol": "ATP_alcohol",
+        "meaning": "酒精发酵生成的 ATP 分子数"
+      }
+    ],
+    "examples": ["1 mol 葡萄糖经酒精发酵生成 2 mol 乙醇和 2 mol CO₂，净生成 2 mol ATP。"],
+    "pitfalls": ["酒精发酵生成乙醇和 CO₂，ATP 仅在糖酵解阶段净生成 2 mol；不要把发酵与有氧呼吸 ATP 混淆。"]
+  },
+  {
+    "id": "biology-0086",
+    "name": "有氧呼吸第二阶段反应",
+    "nameEn": "Second Stage of Aerobic Respiration",
+    "aliases": ["有氧呼吸第二阶段反应", "Second Stage of Aerobic Respiration", "三羧酸循环总反应"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{2C3H4O3 + 6H2O -> 6CO2 + 20[H]}",
+    "displayMode": "block",
+    "description": "丙酮酸进入线粒体基质与水反应，彻底分解为二氧化碳并产生大量还原氢。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["有氧条件，在线粒体基质中进行。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C₃H₄O₃",
+        "meaning": "反应物：丙酮酸"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "反应物：水"
+      },
+      {
+        "symbol": "CO₂",
+        "meaning": "生成物：二氧化碳"
+      },
+      {
+        "symbol": "[H]",
+        "meaning": "生成物：还原氢"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，2 mol C₃H₄O₃（约 176.1 g）理论上可生成 6 mol CO₂（约 264.1 g）。"],
+    "pitfalls": ["有氧呼吸第二阶段在线粒体基质中进行，丙酮酸和水反应生成 CO₂ 和 [H]，注意配平。"]
+  },
+  {
+    "id": "biology-0087",
+    "name": "有氧呼吸第三阶段反应",
+    "nameEn": "Third Stage of Aerobic Respiration",
+    "aliases": ["有氧呼吸第三阶段反应", "Third Stage of Aerobic Respiration", "电子传递链总反应"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\ce{24[H] + 6O2 -> 12H2O}",
+    "displayMode": "block",
+    "description": "还原氢在线粒体内膜上与氧气结合生成水，释放大量能量用于合成 ATP。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["有氧条件，O₂ 作最终电子受体。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "[H]",
+        "meaning": "反应物：还原氢"
+      },
+      {
+        "symbol": "O₂",
+        "meaning": "反应物：氧气"
+      },
+      {
+        "symbol": "H₂O",
+        "meaning": "生成物：水"
+      }
+    ],
+    "examples": [
+      "24[H] + 6O₂ → 12H₂O；1 mol 葡萄糖彻底氧化产生的 24 mol [H] 与 6 mol O₂ 结合，生成 12 mol H₂O（约 216 g）。"
+    ],
+    "pitfalls": ["有氧呼吸第三阶段在线粒体内膜进行，[H] 与 O₂ 结合生成水并释放大量能量，注意 24[H] 配 6O₂。"]
+  },
+  {
+    "id": "biology-0088",
+    "name": "无氧呼吸总 ATP 数",
+    "nameEn": "Total ATP from Anaerobic Respiration",
+    "aliases": ["无氧呼吸总 ATP 数", "Total ATP from Anaerobic Respiration", "无氧呼吸能量"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "\\mathrm{ATP}_{\\mathrm{anaerobic}}=2",
+    "displayMode": "block",
+    "description": "每分子葡萄糖经无氧呼吸（乳酸或酒精发酵）净生成 2 分子 ATP，远少于有氧呼吸。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["仅计底物水平磷酸化产生的 ATP。"],
+    "variables": [
+      {
+        "symbol": "ATP_anaerobic",
+        "meaning": "无氧呼吸净生成的 ATP 分子数"
+      }
+    ],
+    "examples": ["1 mol 葡萄糖无氧呼吸（乳酸或酒精发酵）净生成 2 mol ATP，远少于有氧呼吸。"],
+    "pitfalls": ["无氧呼吸只在第一阶段产生少量 ATP，净生成 2 mol ATP；产物依生物类型为乳酸或酒精。"]
+  },
+  {
+    "id": "biology-0089",
+    "name": "细胞表面积与体积比",
+    "nameEn": "Surface Area to Volume Ratio of a Cell",
+    "aliases": ["细胞表面积与体积比", "Surface Area to Volume Ratio of a Cell", "比表面积公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "\\frac{S}{V}=\\frac{3}{r}",
+    "displayMode": "block",
+    "description": "球形细胞的表面积与体积之比等于 3 除以半径 r，细胞越大该比值越小，限制物质交换效率。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["以半径为 r 的球体近似细胞。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "细胞表面积"
+      },
+      {
+        "symbol": "V",
+        "meaning": "细胞体积"
+      },
+      {
+        "symbol": "r",
+        "meaning": "细胞半径"
+      }
+    ],
+    "examples": ["边长 2 cm 的立方体细胞，表面积 24 cm²、体积 8 cm³，比表面积 = 24/8 = 3 cm⁻¹。"],
+    "pitfalls": ["细胞表面积与体积比随细胞增大而减小，限制细胞不能无限长大；计算时表面积与体积单位要一致。"]
+  },
+  {
+    "id": "biology-0090",
+    "name": "球体细胞表面积",
+    "nameEn": "Surface Area of a Spherical Cell",
+    "aliases": ["球体细胞表面积", "Surface Area of a Spherical Cell", "细胞表面积公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "S=4\\pi r^2",
+    "displayMode": "block",
+    "description": "半径为 r 的球形细胞，其表面积由球面积公式给出。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["球体近似；实际细胞形状多样需按几何体计算。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "球体细胞表面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "细胞半径"
+      }
+    ],
+    "examples": ["取 r = 3，由「球体细胞表面积」得 S = 113.1。"],
+    "pitfalls": ["球体表面积 S=4πr²，半径平方不要写成直径；细胞大小比较时注意单位。"]
+  },
+  {
+    "id": "biology-0091",
+    "name": "球体细胞体积",
+    "nameEn": "Volume of a Spherical Cell",
+    "aliases": ["球体细胞体积", "Volume of a Spherical Cell", "细胞体积公式"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "V=\\frac{4}{3}\\pi r^3",
+    "displayMode": "block",
+    "description": "半径为 r 的球形细胞，其体积由球体积公式给出。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["球体近似。"],
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "球体细胞体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "细胞半径"
+      }
+    ],
+    "examples": ["取 r = 3，由「球体细胞体积」得 V = 113.1。"],
+    "pitfalls": ["球体体积 V=4/3πr³，半径三次方不要漏 4/3；不要与表面积公式混淆。"]
+  },
+  {
+    "id": "biology-0092",
+    "name": "细胞周期某时期时长",
+    "nameEn": "Duration of a Cell Cycle Phase",
+    "aliases": ["细胞周期某时期时长", "Duration of a Cell Cycle Phase", "细胞周期各期时长"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "t_i=T\\times\\frac{N_i}{N}",
+    "displayMode": "block",
+    "description": "细胞周期总时长为 T，某时期细胞数占总细胞数的比例为 Nᵢ/N，则该时期时长约为 T 乘该比例。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需对异步分裂的细胞群体取样统计；仅适用于分裂指数较低的群体估算。"],
+    "variables": [
+      {
+        "symbol": "t_i",
+        "meaning": "某一细胞周期时期的时长"
+      },
+      {
+        "symbol": "T",
+        "meaning": "细胞周期总时长"
+      },
+      {
+        "symbol": "N_i",
+        "meaning": "处于该时期的细胞数"
+      },
+      {
+        "symbol": "N",
+        "meaning": "观察的细胞总数"
+      }
+    ],
+    "examples": ["取 T = 20、Nᵢ = 10、N = 100，由「细胞周期某时期时长」得 tᵢ = 2。"],
+    "pitfalls": ["细胞周期某时期时长=总周期×该时期细胞数占比，注意占比的分母是观察总细胞数。"]
+  },
+  {
+    "id": "biology-0093",
+    "name": "酶转换数",
+    "nameEn": "Enzyme Turnover Number",
+    "aliases": ["酶转换数", "Enzyme Turnover Number", "转换数公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "k_{\\mathrm{cat}}=\\frac{V_{\\max}}{[E]_t}",
+    "displayMode": "block",
+    "description": "酶的转换数等于最大反应速率除以酶的总浓度，表示单位时间内每个酶分子催化底物转化的次数。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["[E]ₜ 为活性中心总浓度；Vmax 以浓度/时间计。"],
+    "variables": [
+      {
+        "symbol": "k_cat",
+        "meaning": "酶转换数",
+        "unit": "s⁻¹"
+      },
+      {
+        "symbol": "V_max",
+        "meaning": "最大反应速率"
+      },
+      {
+        "symbol": "[E]_t",
+        "meaning": "酶的总浓度（活性中心浓度）"
+      }
+    ],
+    "examples": [
+      "酶浓度 1×10⁻⁶ mol/L、Vmax = 100 μmol/(L·min)，转换数 kcat = Vmax/[E] = 100 min⁻¹ ≈ 1.67 s⁻¹。"
+    ],
+    "pitfalls": [
+      "转换数 kcat=Vmax/[E] 中 [E] 是酶活性中心浓度，单位要统一；结果表示每个酶分子每秒转化底物数。"
+    ]
+  },
+  {
+    "id": "biology-0094",
+    "name": "酶活性抑制（竞争性）动力学",
+    "nameEn": "Competitive Inhibition Kinetics",
+    "aliases": ["酶活性抑制（竞争性）动力学", "Competitive Inhibition Kinetics", "竞争性抑制方程"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "v=\\frac{V_{\\max}[S]}{K_m\\left(1+\\frac{[I]}{K_i}\\right)+[S]}",
+    "displayMode": "block",
+    "description": "竞争性抑制剂与底物竞争活性中心，使表观 Km 增大而 Vmax 不变。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["[I] 为抑制剂浓度，Kᵢ 为抑制常数；底物过量可解除抑制。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "酶促反应速率"
+      },
+      {
+        "symbol": "V_max",
+        "meaning": "最大反应速率"
+      },
+      {
+        "symbol": "S",
+        "meaning": "底物浓度"
+      },
+      {
+        "symbol": "K_m",
+        "meaning": "米氏常数"
+      },
+      {
+        "symbol": "I",
+        "meaning": "抑制剂浓度"
+      },
+      {
+        "symbol": "K_i",
+        "meaning": "抑制常数"
+      }
+    ],
+    "examples": [
+      "竞争性抑制剂使 Km 增大、Vmax 不变；如 Km 由 0.02 增至 0.04 mol/L，而 Vmax 仍为 100 μmol/min。"
+    ],
+    "pitfalls": ["竞争性抑制剂使 Km 增大、Vmax 不变；抑制剂与底物竞争活性中心，增加底物浓度可缓解。"]
+  },
+  {
+    "id": "biology-0095",
+    "name": "酶活性抑制（非竞争性）动力学",
+    "nameEn": "Noncompetitive Inhibition Kinetics",
+    "aliases": ["酶活性抑制（非竞争性）动力学", "Noncompetitive Inhibition Kinetics", "非竞争性抑制方程"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "v=\\frac{V_{\\max}[S]}{\\left(K_m+[S]\\right)\\left(1+\\frac{[I]}{K_i}\\right)}",
+    "displayMode": "block",
+    "description": "非竞争性抑制剂结合酶的其他部位，使 Vmax 降低而 Km 不变。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["抑制剂与底物不竞争同一活性中心；Kᵢ 为抑制常数。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "酶促反应速率"
+      },
+      {
+        "symbol": "V_max",
+        "meaning": "最大反应速率"
+      },
+      {
+        "symbol": "S",
+        "meaning": "底物浓度"
+      },
+      {
+        "symbol": "K_m",
+        "meaning": "米氏常数"
+      },
+      {
+        "symbol": "I",
+        "meaning": "抑制剂浓度"
+      },
+      {
+        "symbol": "K_i",
+        "meaning": "抑制常数"
+      }
+    ],
+    "examples": [
+      "非竞争性抑制剂使 Vmax 降低、Km 不变；如 Vmax 由 100 降为 50 μmol/min，Km 仍为 0.02 mol/L。"
+    ],
+    "pitfalls": ["非竞争性抑制剂使 Vmax 降低、Km 不变；抑制剂结合别构位点，增加底物浓度不能恢复最大速率。"]
+  },
+  {
+    "id": "biology-0096",
+    "name": "Gibbs 自由能判据",
+    "nameEn": "Gibbs Free Energy Criterion for Spontaneity",
+    "aliases": ["Gibbs 自由能判据", "Gibbs Free Energy Criterion for Spontaneity", "自由能公式"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "\\Delta G=\\Delta H-T\\Delta S",
+    "displayMode": "block",
+    "description": "恒温恒压下反应自发性由吉布斯自由能变决定：ΔG < 0 自发，ΔG > 0 非自发，ΔG = 0 平衡。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ΔH 为焓变，ΔS 为熵变，T 为热力学温度。"],
+    "variables": [
+      {
+        "symbol": "\\Delta G",
+        "meaning": "吉布斯自由能变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "\\Delta H",
+        "meaning": "焓变",
+        "unit": "kJ/mol"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度",
+        "unit": "K"
+      },
+      {
+        "symbol": "\\Delta S",
+        "meaning": "熵变",
+        "unit": "J·mol⁻¹·K⁻¹"
+      }
+    ],
+    "examples": [
+      "取 Δ H = -100 kJ/mol、T = 298 K、Δ S = 0.1 J·mol⁻¹·K⁻¹，由「Gibbs 自由能判据」得 Δ G = -129.8 kJ/mol。"
+    ],
+    "pitfalls": ["Gibbs 自由能 ΔG=ΔH−TΔS，T 必须用开尔文温度；ΔG<0 反应自发，注意熵单位与焓统一。"]
+  },
+  {
+    "id": "biology-0097",
+    "name": "细胞呼吸能量转换效率",
+    "nameEn": "Energy Efficiency of Cellular Respiration",
+    "aliases": ["细胞呼吸能量转换效率", "Energy Efficiency of Cellular Respiration", "呼吸效率"],
+    "subject": "biology",
+    "stage": "university",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "大学", "生物"],
+    "latex": "\\eta=\\frac{E_{\\mathrm{ATP}}}{\\Delta G_{\\mathrm{glucose}}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "细胞呼吸产生的 ATP 能量占葡萄糖完全氧化释放总能量的百分比，反映能量转换效率。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["E_ATP 通常按每 ATP 约 30.5 kJ/mol 估算。"],
+    "variables": [
+      {
+        "symbol": "\\eta",
+        "meaning": "细胞呼吸能量转换效率",
+        "unit": "%"
+      },
+      {
+        "symbol": "E_ATP",
+        "meaning": "生成的 ATP 所含能量"
+      },
+      {
+        "symbol": "\\Delta G_glucose",
+        "meaning": "葡萄糖完全氧化释放的吉布斯自由能变"
+      }
+    ],
+    "examples": [
+      "1 mol 葡萄糖有氧氧化释放约 2870 kJ 能量，净生成约 30~32 mol ATP；若按 30 mol ATP、每分子 ATP 约 30.5 kJ 计，转换效率约 32%。"
+    ],
+    "pitfalls": [
+      "细胞呼吸能量转换效率=储存在 ATP 中的能量/葡萄糖分解释放总能量×100%，注意 ATP 理论产量取值不同。"
+    ]
+  },
+  {
+    "id": "biology-0098",
+    "name": "蛋白质中残基平均相对分子质量",
+    "nameEn": "Average Residue Mass of a Protein",
+    "aliases": ["蛋白质中残基平均相对分子质量", "Average Residue Mass of a Protein", "蛋白质分子量估算"],
+    "subject": "biology",
+    "stage": "secondary",
+    "category": "cell-biochemistry",
+    "tags": ["细胞与生物化学", "中学", "生物"],
+    "latex": "M_{\\mathrm{protein}}\\approx 110\\times n_{\\mathrm{aa}}",
+    "displayMode": "block",
+    "description": "蛋白质的相对分子质量可近似用平均氨基酸残基质量 110 乘氨基酸总数估算。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["粗略估算；实际取决于氨基酸组成，脱水缩合会略减。"],
+    "variables": [
+      {
+        "symbol": "M_protein",
+        "meaning": "蛋白质的相对分子质量"
+      },
+      {
+        "symbol": "n_aa",
+        "meaning": "氨基酸残基数",
+        "note": "平均残基相对分子质量约 110"
+      }
+    ],
+    "examples": ["某蛋白质相对分子质量约 11000、含 100 个氨基酸残基，平均残基分子量约为 110。"],
+    "pitfalls": ["氨基酸残基平均相对分子质量=蛋白质相对分子质量/氨基酸残基数，注意是残基而非游离氨基酸质量。"]
+  }
+]

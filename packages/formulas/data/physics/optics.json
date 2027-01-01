@@ -1,0 +1,1094 @@
+[
+  {
+    "id": "physics-0090",
+    "name": "光的反射定律",
+    "nameEn": "Law of Reflection",
+    "aliases": ["光的反射定律", "Law of Reflection"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "\\theta_i = \\theta_r",
+    "displayMode": "inline",
+    "description": "光的反射定律是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\theta_i",
+        "meaning": "入射角"
+      },
+      {
+        "symbol": "\\theta_r",
+        "meaning": "反射角"
+      }
+    ],
+    "conditions": ["适用于光在两种介质分界面上的镜面反射；反射角等于入射角，入射光线、反射光线和法线共面。"],
+    "examples": [
+      "光的反射定律：入射角等于反射角；若入射光线与镜面夹角 30°，则入射角为 60°，反射角也为 60°。"
+    ],
+    "pitfalls": ["入射角等于反射角，角度均相对法线测量；入射光线、反射光线和法线共面。"]
+  },
+  {
+    "id": "physics-0091",
+    "name": "光的折射定律",
+    "nameEn": "Law of Refraction",
+    "aliases": ["光的折射定律", "Law of Refraction"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "n_1\\sin\\theta_1 = n_2\\sin\\theta_2",
+    "displayMode": "inline",
+    "description": "光的折射定律是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "两种介质的折射率"
+      },
+      {
+        "symbol": "\\theta_1",
+        "meaning": "入射角"
+      },
+      {
+        "symbol": "\\theta_2",
+        "meaning": "折射角"
+      }
+    ],
+    "conditions": [
+      "适用于光在两种各向同性均匀介质分界面上的折射；θ₁、θ₂ 为入射角和折射角，n₁、n₂ 为对应介质折射率。"
+    ],
+    "examples": [
+      "光从空气（n₁ = 1）射入玻璃（n₂ = 1.5），入射角 θ₁ = 30°，由 sinθ₁/sinθ₂ = n₂/n₁ 得 sinθ₂ ≈ 0.333，θ₂ ≈ 19.5°。"
+    ],
+    "pitfalls": ["n₁sinθ₁=n₂sinθ₂，θ 都是光线与法线的夹角；别当入射角是反射角。"]
+  },
+  {
+    "id": "physics-0092",
+    "name": "折射率定义",
+    "nameEn": "Refractive Index",
+    "aliases": ["折射率定义", "Refractive Index"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "n = \\frac{c}{v}",
+    "displayMode": "block",
+    "description": "折射率定义是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "介质的折射率"
+      },
+      {
+        "symbol": "c",
+        "meaning": "真空中的光速"
+      },
+      {
+        "symbol": "v",
+        "meaning": "光在介质中的速度"
+      }
+    ],
+    "conditions": ["适用于光在真空与介质之间的传播；c 为真空中光速，v 为介质中光速，n ≥ 1。"],
+    "examples": ["光在真空中的速度约 3×10⁸ m/s，在水中约 2.25×10⁸ m/s，则水的折射率 n = c/v ≈ 1.33。"],
+    "pitfalls": ["n=c/v（真空光速/介质光速），n>1；从真空射入介质时 n=sinθ₁/sinθ₂。"]
+  },
+  {
+    "id": "physics-0093",
+    "name": "全反射临界角",
+    "nameEn": "Critical Angle for Total Internal Reflection",
+    "aliases": ["全反射临界角", "Critical Angle for Total Internal Reflection"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "\\sin C = \\frac{n_2}{n_1}",
+    "displayMode": "block",
+    "description": "全反射临界角是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C",
+        "meaning": "全反射临界角"
+      },
+      {
+        "symbol": "n_1",
+        "meaning": "光密介质的折射率"
+      },
+      {
+        "symbol": "n_2",
+        "meaning": "光疏介质的折射率"
+      }
+    ],
+    "conditions": ["适用于光从光密介质射向光疏介质（n₁ > n₂）；入射角等于临界角时折射角为 90°，需 n₁ > n₂。"],
+    "examples": ["光从玻璃（n = 1.5）射向空气，全反射临界角满足 sin C = 1/1.5，C ≈ 41.8°。"],
+    "pitfalls": ["sinC=1/n（光从光密射向光疏介质），入射角需大于等于临界角才发生全反射。"]
+  },
+  {
+    "id": "physics-0094",
+    "name": "薄透镜成像公式",
+    "nameEn": "Thin Lens Equation",
+    "aliases": ["薄透镜成像公式", "Thin Lens Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\frac{1}{f} = \\frac{1}{u} + \\frac{1}{v}",
+    "displayMode": "block",
+    "description": "薄透镜成像公式是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "焦距"
+      },
+      {
+        "symbol": "u",
+        "meaning": "物距"
+      },
+      {
+        "symbol": "v",
+        "meaning": "介质中的光速"
+      }
+    ],
+    "conditions": ["适用于薄透镜近轴光线成像；f 为焦距，u 为物距，v 为像距，符号需按所选正负号规则统一。"],
+    "examples": [
+      "凸透镜焦距 f = 10 cm，物距 u = 30 cm，由 1/f = 1/u + 1/v 得像距 v = 15 cm，成倒立缩小实像，放大率 m = 0.5。"
+    ],
+    "pitfalls": ["1/f=1/u+1/v 的符号约定要统一，u、v、f 的正负不能混；虚像像距取负。"]
+  },
+  {
+    "id": "physics-0095",
+    "name": "透镜放大率公式",
+    "nameEn": "Lens Magnification",
+    "aliases": ["透镜放大率公式", "Lens Magnification"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "m = \\frac{v}{u}",
+    "displayMode": "block",
+    "description": "透镜放大率公式是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "m",
+        "meaning": "放大率"
+      },
+      {
+        "symbol": "v",
+        "meaning": "介质中的光速"
+      },
+      {
+        "symbol": "u",
+        "meaning": "物距"
+      }
+    ],
+    "conditions": ["适用于薄透镜成像；m 为横向放大率，v 为像距，u 为物距；像的虚实和正倒由符号判断。"],
+    "examples": ["凸透镜成像物距 u = 30 cm、像距 v = 15 cm，放大率 m = v/u = 0.5。"],
+    "pitfalls": ["m=−v/u，放大率绝对值可大于或小于 1；倒立实像放大率为负，注意符号。"]
+  },
+  {
+    "id": "physics-0096",
+    "name": "介质中光的波长",
+    "nameEn": "Wavelength in a Medium",
+    "aliases": ["介质中光的波长", "Wavelength in a Medium"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "\\lambda = \\frac{\\lambda_0}{n}",
+    "displayMode": "block",
+    "description": "介质中光的波长是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\lambda",
+        "meaning": "介质中的波长"
+      },
+      {
+        "symbol": "\\lambda_0",
+        "meaning": "真空中的波长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "介质的折射率"
+      }
+    ],
+    "conditions": ["适用于单色光从真空进入均匀介质；λ₀ 为真空中波长，n 为介质折射率，光的频率保持不变。"],
+    "examples": ["光在真空中的波长 λ₀ = 600 nm，进入折射率 n = 1.5 的玻璃后波长 λ = λ₀/n = 400 nm。"],
+    "pitfalls": ["光进入介质频率不变、波速减小，介质中波长 λ=λ₀/n；n 是介质折射率，不是波长之比反写。"]
+  },
+  {
+    "id": "physics-0097",
+    "name": "双缝干涉条纹间距",
+    "nameEn": "Double-Slit Fringe Spacing",
+    "aliases": ["双缝干涉条纹间距", "Double-Slit Fringe Spacing"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\Delta x = \\frac{\\lambda L}{d}",
+    "displayMode": "block",
+    "description": "双缝干涉条纹间距是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta x",
+        "meaning": "相邻明（暗）条纹间距"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      },
+      {
+        "symbol": "L",
+        "meaning": "双缝到屏的距离"
+      },
+      {
+        "symbol": "d",
+        "meaning": "双缝间距"
+      }
+    ],
+    "conditions": ["适用于杨氏双缝干涉；λ 为光波长，L 为双缝到屏的距离，d 为双缝间距，且满足 L ≫ d。"],
+    "examples": ["双缝间距 d = 0.2 mm、双缝到屏距离 L = 1 m，λ = 600 nm 时相邻亮纹间距 Δx = λL/d = 3 mm。"],
+    "pitfalls": ["Δx=λL/d，L 是双缝到屏的距离、d 是双缝间距，两者不要混淆。"]
+  },
+  {
+    "id": "physics-0098",
+    "name": "单缝衍射条件",
+    "nameEn": "Single-Slit Diffraction Condition",
+    "aliases": ["单缝衍射条件", "Single-Slit Diffraction Condition"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "a\\sin\\theta = k\\lambda",
+    "displayMode": "inline",
+    "description": "单缝衍射条件是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "单缝宽度"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "衍射角"
+      },
+      {
+        "symbol": "k",
+        "meaning": "衍射级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      }
+    ],
+    "conditions": [
+      "适用于夫琅禾费单缝衍射；a 为单缝宽度，θ 为衍射角，k 为衍射级次（k = ±1, ±2, …），暗纹条件。"
+    ],
+    "examples": ["单缝宽 a = 0.1 mm、λ = 600 nm，第一暗纹满足 a sinθ = λ，sinθ = 0.006，θ ≈ 0.344°。"],
+    "pitfalls": ["单缝衍射暗纹 a sinθ=kλ，a 是缝宽；中央明纹最亮最宽，别与双缝明纹条件混。"]
+  },
+  {
+    "id": "physics-0099",
+    "name": "光栅方程",
+    "nameEn": "Grating Equation",
+    "aliases": ["光栅方程", "Grating Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "d\\sin\\theta = k\\lambda",
+    "displayMode": "inline",
+    "description": "光栅方程是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "光栅常数"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "衍射角"
+      },
+      {
+        "symbol": "k",
+        "meaning": "衍射级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      }
+    ],
+    "conditions": [
+      "适用于垂直入射的光栅衍射；d 为光栅常数，θ 为衍射角，k 为衍射级次（k = 0, ±1, ±2, …），λ 为波长。"
+    ],
+    "examples": [
+      "光栅常数 d = 2×10⁻⁶ m、λ = 600 nm，垂直入射时 d sinθ = kλ；k = 1 得 sinθ = 0.3，θ ≈ 17.5°。"
+    ],
+    "pitfalls": ["d sinθ=kλ，d 是光栅常数，k 为整数；最大级次受 |sinθ|≤1 限制，θ 是衍射角。"]
+  },
+  {
+    "id": "physics-0100",
+    "name": "布儒斯特角",
+    "nameEn": "Brewster's Angle",
+    "aliases": ["布儒斯特角", "Brewster's Angle"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\tan i_B = \\frac{n_2}{n_1}",
+    "displayMode": "block",
+    "description": "布儒斯特角是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "i_B",
+        "meaning": "布儒斯特角"
+      },
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "两种介质的折射率"
+      }
+    ],
+    "conditions": ["适用于光从折射率 n₁ 的介质射向 n₂ 的介质；反射光为完全偏振光，i_B 为布儒斯特角。"],
+    "examples": ["光从空气射向折射率 n = 1.5 的玻璃，布儒斯特角满足 tanθ_B = n，θ_B ≈ 56.3°。"],
+    "pitfalls": ["tanθ_B=n₂/n₁，反射光为线偏振且垂直入射面；θ_B 是入射角，别漏 tan。"]
+  },
+  {
+    "id": "physics-0101",
+    "name": "马吕斯定律",
+    "nameEn": "Malus's Law",
+    "aliases": ["马吕斯定律", "Malus's Law"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "I = I_0\\cos^2\\theta",
+    "displayMode": "inline",
+    "description": "马吕斯定律是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "出射光强"
+      },
+      {
+        "symbol": "I_0",
+        "meaning": "入射光强"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "偏振片透光轴与入射光偏振方向的夹角"
+      }
+    ],
+    "conditions": ["适用于线偏振光通过理想偏振片；I₀ 为入射线偏振光强度，θ 为偏振方向与偏振片透光轴的夹角。"],
+    "examples": ["自然光通过偏振方向夹角 60° 的两偏振片，透射光强 I = I₀ cos²60° = I₀/4。"],
+    "pitfalls": ["I=I₀cos²θ，θ 是偏振方向与透振方向夹角，cos 要平方；两偏振片正交时 I=0。"]
+  },
+  {
+    "id": "physics-0102",
+    "name": "视深公式",
+    "nameEn": "Apparent Depth Formula",
+    "aliases": ["视深公式", "Apparent Depth Formula"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "h' = \\frac{h}{n}",
+    "displayMode": "block",
+    "description": "视深公式是光学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "h_1",
+        "meaning": "物体的实际深度"
+      },
+      {
+        "symbol": "h",
+        "meaning": "看到的视深"
+      },
+      {
+        "symbol": "n",
+        "meaning": "介质的折射率"
+      }
+    ],
+    "conditions": ["适用于从空气垂直观察水中或透明介质中的物体；h 为实际深度，h′ 为视深，n 为介质折射率。"],
+    "examples": ["水池实际深度 h = 1.2 m、水的折射率 n = 1.33，从正上方看视深 h′ = h/n ≈ 0.9 m。"],
+    "pitfalls": ["h′=h/n 适用于近乎垂直观察，n 是介质折射率；像变浅不是变深，斜视需另算。"]
+  },
+  {
+    "id": "physics-0237",
+    "name": "球面镜成像公式",
+    "nameEn": "Mirror Equation",
+    "aliases": ["球面镜成像公式", "Mirror Equation", "面镜成像公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "\\frac{1}{f}=\\frac{1}{u}+\\frac{1}{v}",
+    "displayMode": "block",
+    "description": "球面镜（凹面镜或凸面镜）成像时，焦距、物距与像距满足与薄透镜形式相同的成像公式。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["符号规则：实像像距为正、虚像为负；凹面镜焦距为正，凸面镜焦距为负。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "焦距"
+      },
+      {
+        "symbol": "u",
+        "meaning": "物距"
+      },
+      {
+        "symbol": "v",
+        "meaning": "介质中的光速"
+      }
+    ],
+    "examples": [
+      "凹面镜焦距 f = 10 cm，物距 u = 30 cm，由 1/f = 1/u + 1/v 得像距 v = 15 cm，成倒立缩小实像。"
+    ],
+    "pitfalls": ["1/f=1/u+1/v 的符号约定要统一，凹面镜会聚、凸面镜发散，f 的正负不要写反。"]
+  },
+  {
+    "id": "physics-0238",
+    "name": "球面镜焦距与曲率半径",
+    "nameEn": "Focal Length of a Spherical Mirror",
+    "aliases": ["球面镜焦距与曲率半径", "Focal Length of a Spherical Mirror"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "f=\\frac{R}{2}",
+    "displayMode": "block",
+    "description": "球面镜的焦距等于其曲率半径的一半，焦点位于顶点与球心连线的中点。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["近轴光线近似；凹面镜 f > 0，凸面镜 f < 0。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "焦距"
+      },
+      {
+        "symbol": "R",
+        "meaning": "曲率半径"
+      }
+    ],
+    "examples": ["取 R = 4，由「球面镜焦距与曲率半径」得 f = 2。"],
+    "pitfalls": ["f=R/2，R 是球面曲率半径；凹面镜 f 为正、凸面镜 f 为负（按符号约定）。"]
+  },
+  {
+    "id": "physics-0239",
+    "name": "眼镜度数公式",
+    "nameEn": "Lens Power in Diopters",
+    "aliases": ["眼镜度数公式", "Lens Power in Diopters", "配镜度数"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "optics",
+    "tags": ["光学", "中学", "物理"],
+    "latex": "\\Phi=\\frac{1}{f}",
+    "displayMode": "block",
+    "description": "透镜的焦度等于焦距（以米为单位）的倒数，单位为屈光度；配镜度数常以 100 倍屈光度表示。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 以米为单位；f > 0 为凸透镜，f < 0 为凹透镜。"],
+    "variables": [
+      {
+        "symbol": "\\Phi",
+        "meaning": "眼镜的焦度"
+      },
+      {
+        "symbol": "f",
+        "meaning": "透镜的焦距"
+      }
+    ],
+    "examples": ["取透镜焦距 f = 0.5 m，则眼镜焦度 Φ = 1/0.5 = 2 D（对应 200 度）。"],
+    "pitfalls": ["Φ=1/f 中 f 必须用米，单位为屈光度；近视镜是凹透镜、度数为负，别用 cm 直接代入。"]
+  },
+  {
+    "id": "physics-0240",
+    "name": "光程定义",
+    "nameEn": "Optical Path Length",
+    "aliases": ["光程定义", "Optical Path Length", "光程公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "L=nr",
+    "displayMode": "block",
+    "description": "光在折射率为 n 的介质中传播几何路程 r，其光程等于折射率与几何路程的乘积。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为介质折射率，r 为几何路程。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "光程"
+      },
+      {
+        "symbol": "n",
+        "meaning": "介质的折射率"
+      },
+      {
+        "symbol": "r",
+        "meaning": "光在介质中传播的几何距离"
+      }
+    ],
+    "examples": ["取 n = 1.5、r = 3，由「光程定义」得 L = 4.5。"],
+    "pitfalls": ["光程=nr，介质中光程等于真空中的等效路程；比较相位差必须用光程不是几何路程。"]
+  },
+  {
+    "id": "physics-0241",
+    "name": "光程差公式",
+    "nameEn": "Optical Path Difference",
+    "aliases": ["光程差公式", "Optical Path Difference"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\Delta=n_2r_2-n_1r_1",
+    "displayMode": "block",
+    "description": "两束相干光在相遇点的光程差等于各自光程之差，用于判断干涉加强与减弱。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两束光频率相同、振动方向相同且相位差恒定。"],
+    "variables": [
+      {
+        "symbol": "\\Delta",
+        "meaning": "两束光的光程差"
+      },
+      {
+        "symbol": "n_1, n_2",
+        "meaning": "两介质的折射率"
+      },
+      {
+        "symbol": "r_1, r_2",
+        "meaning": "两束光在各自介质中的几何路程"
+      }
+    ],
+    "examples": ["取 n₂ = 1.5、r₂ = 4、n₁ = 1.5、r₁ = 3，由「光程差公式」得 Δ = 1.5。"],
+    "pitfalls": ["δ=n₂r₂−n₁r₁，反射时可能有 λ/2 半波损失；相位差 Δφ=2πδ/λ。"]
+  },
+  {
+    "id": "physics-0242",
+    "name": "双缝干涉明纹条件",
+    "nameEn": "Constructive Interference in Double-Slit Experiment",
+    "aliases": [
+      "双缝干涉明纹条件",
+      "Constructive Interference in Double-Slit Experiment",
+      "杨氏双缝明纹条件"
+    ],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "d\\sin\\theta=k\\lambda",
+    "displayMode": "block",
+    "description": "双缝干涉中，光程差等于波长整数倍时出现明条纹，k 为明纹级数。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k = 0, ±1, ±2, …；d 为双缝间距，θ 为衍射角。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "双缝间距"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "衍射角"
+      },
+      {
+        "symbol": "k",
+        "meaning": "明纹级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      }
+    ],
+    "examples": ["双缝干涉明纹满足 d sinθ = kλ；k = 0 为中央明纹，相邻明纹间距 Δx = λL/d。"],
+    "pitfalls": ["光程差 δ=kλ（k=0,±1,…）为明纹，有半波损失要先修正；别与暗纹条件写反。"]
+  },
+  {
+    "id": "physics-0243",
+    "name": "双缝干涉暗纹条件",
+    "nameEn": "Destructive Interference in Double-Slit Experiment",
+    "aliases": ["双缝干涉暗纹条件", "Destructive Interference in Double-Slit Experiment", "杨氏双缝暗纹条件"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "d\\sin\\theta=(2k+1)\\frac{\\lambda}{2}",
+    "displayMode": "block",
+    "description": "双缝干涉中，光程差等于半波长奇数倍时出现暗条纹。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k = 0, ±1, ±2, …"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "双缝间距"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "衍射角"
+      },
+      {
+        "symbol": "k",
+        "meaning": "暗纹级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      }
+    ],
+    "examples": ["双缝干涉暗纹满足 d sinθ = (2k+1)λ/2；k = 0 时第一暗纹 sinθ = λ/(2d)。"],
+    "pitfalls": ["光程差 δ=(2k+1)λ/2 为暗纹，k 为整数；别漏除以 2 或与明纹混。"]
+  },
+  {
+    "id": "physics-0244",
+    "name": "薄膜干涉光程差",
+    "nameEn": "Thin-Film Interference Optical Path Difference",
+    "aliases": ["薄膜干涉光程差", "Thin-Film Interference Optical Path Difference", "薄膜干涉公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\Delta=2nd\\cos r+\\frac{\\lambda}{2}",
+    "displayMode": "block",
+    "description": "单色光照射厚度为 d 的薄膜时，上下表面反射光的光程差包含半波损失项 λ/2。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["薄膜折射率 n，折射角 r；反射光之一存在半波损失时成立。"],
+    "variables": [
+      {
+        "symbol": "\\Delta",
+        "meaning": "薄膜干涉的光程差"
+      },
+      {
+        "symbol": "n",
+        "meaning": "薄膜的折射率"
+      },
+      {
+        "symbol": "d",
+        "meaning": "薄膜厚度"
+      },
+      {
+        "symbol": "r",
+        "meaning": "折射角"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      }
+    ],
+    "examples": ["空气中肥皂膜厚度 d 时，反射光光程差 Δ = 2nd + λ/2，加强或减弱取决于 Δ 与波长的关系。"],
+    "pitfalls": ["光程差≈2nd cosr（是否加减 λ/2 看反射情况），垂直入射为 2nd；半波损失不要漏。"]
+  },
+  {
+    "id": "physics-0245",
+    "name": "劈尖干涉条纹间距",
+    "nameEn": "Fringe Spacing of a Wedge Interference",
+    "aliases": ["劈尖干涉条纹间距", "Fringe Spacing of a Wedge Interference", "劈尖条纹间距"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "l=\\frac{\\lambda}{2n\\theta}",
+    "displayMode": "block",
+    "description": "劈尖干涉中相邻两条明（或暗）纹的间距等于波长除以薄膜折射率与劈尖夹角乘积的二倍。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["θ 为劈尖夹角（弧度），n 为介质折射率。"],
+    "variables": [
+      {
+        "symbol": "l",
+        "meaning": "相邻干涉条纹间距"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "介质的折射率"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "劈尖角"
+      }
+    ],
+    "examples": ["劈尖干涉相邻明纹间距 Δx = λ/(2nθ)，其中 θ 为劈尖夹角。"],
+    "pitfalls": ["相邻条纹间距 l=λ/(2nθ)，θ 是劈尖角且用弧度；别漏 2n 或把 θ 用度。"]
+  },
+  {
+    "id": "physics-0246",
+    "name": "牛顿环暗环半径",
+    "nameEn": "Radius of Newton's Rings (Dark Fringes)",
+    "aliases": ["牛顿环暗环半径", "Radius of Newton's Rings (Dark Fringes)", "牛顿环半径公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "r_k=\\sqrt{k\\lambda R}",
+    "displayMode": "block",
+    "description": "平凸透镜置于平板玻璃上形成的牛顿环中，第 k 级暗环半径由该式给出。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k 为暗环级数，R 为透镜凸面曲率半径；中心为暗斑。"],
+    "variables": [
+      {
+        "symbol": "r_k",
+        "meaning": "第 k 级暗环半径"
+      },
+      {
+        "symbol": "k",
+        "meaning": "暗环级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      },
+      {
+        "symbol": "R",
+        "meaning": "平凸透镜的曲率半径"
+      }
+    ],
+    "examples": ["牛顿环第 k 级暗环半径 r_k = √(kλR)；取 λ = 600 nm、R = 1 m、k = 1 得 r₁ ≈ 0.775 mm。"],
+    "pitfalls": ["暗环半径 r=√(kλR)，k=1,2,…；R 是透镜曲率半径，别漏根号或把明环当暗环。"]
+  },
+  {
+    "id": "physics-0247",
+    "name": "迈克尔逊干涉仪移动距离",
+    "nameEn": "Mirror Displacement in Michelson Interferometer",
+    "aliases": [
+      "迈克尔逊干涉仪移动距离",
+      "Mirror Displacement in Michelson Interferometer",
+      "迈克尔逊干涉仪公式"
+    ],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\Delta d=N\\frac{\\lambda}{2}",
+    "displayMode": "block",
+    "description": "迈克尔逊干涉仪中反射镜移动 Δd 时，视场中移过 N 条干涉条纹，二者满足该关系。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["N 为移过的条纹数，λ 为光源波长。"],
+    "variables": [
+      {
+        "symbol": "\\Delta d",
+        "meaning": "反射镜移动的距离"
+      },
+      {
+        "symbol": "N",
+        "meaning": "干涉条纹移动的数目"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      }
+    ],
+    "examples": ["迈克尔逊干涉仪移动反射镜 d = 0.1 mm，移过条纹数 N = 2d/λ；取 λ = 500 nm 得 N = 400 条。"],
+    "pitfalls": ["反射镜移动 Δd 时 Δk=2Δd/λ，光程改变是 2Δd 不是 Δd，别漏 2。"]
+  },
+  {
+    "id": "physics-0248",
+    "name": "圆孔衍射分辨极限",
+    "nameEn": "Rayleigh Criterion for Circular Aperture",
+    "aliases": ["圆孔衍射分辨极限", "Rayleigh Criterion for Circular Aperture", "瑞利判据"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\theta_{\\min}=1.22\\frac{\\lambda}{D}",
+    "displayMode": "block",
+    "description": "圆孔衍射限制下，系统恰能分辨两个物点的最小角距离等于 1.22 倍波长除以孔径 D。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["D 为圆孔直径，λ 为入射光波长。"],
+    "variables": [
+      {
+        "symbol": "\\theta_{\\min}",
+        "meaning": "圆孔衍射的最小分辨角"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      },
+      {
+        "symbol": "D",
+        "meaning": "圆孔直径"
+      }
+    ],
+    "examples": ["圆孔直径 D = 2 mm、λ = 550 nm，最小分辨角 θ ≈ 1.22λ/D ≈ 3.36×10⁻⁴ rad。"],
+    "pitfalls": ["θ_min=1.22λ/D，D 是圆孔直径，1.22 和 λ/D 不要漏；不要套单缝公式。"]
+  },
+  {
+    "id": "physics-0249",
+    "name": "最小分辨距离",
+    "nameEn": "Minimum Resolvable Distance",
+    "aliases": ["最小分辨距离", "Minimum Resolvable Distance", "分辨本领距离公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\Delta x=1.22\\frac{\\lambda L}{D}",
+    "displayMode": "block",
+    "description": "距离为 L 处、由孔径 D 成像时，两个物点能被分辨的最小间距由瑞利判据得出。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["L 为物到孔径的距离；小角度近似。"],
+    "variables": [
+      {
+        "symbol": "\\Delta x",
+        "meaning": "最小分辨距离"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "光的波长"
+      },
+      {
+        "symbol": "L",
+        "meaning": "观察距离"
+      },
+      {
+        "symbol": "D",
+        "meaning": "圆孔直径"
+      }
+    ],
+    "examples": ["人眼瞳孔直径约 3 mm、λ = 550 nm，最小分辨角约 2.24×10⁻⁴ rad，在 10 m 处约可分辨 2.24 mm。"],
+    "pitfalls": ["Δy=1.22λL/D，L 是距离、D 是孔径；别漏 1.22 或把单位混用。"]
+  },
+  {
+    "id": "physics-0250",
+    "name": "光栅缺级条件",
+    "nameEn": "Missing Orders of a Diffraction Grating",
+    "aliases": ["光栅缺级条件", "Missing Orders of a Diffraction Grating", "光栅缺级"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "k=\\frac{d}{a}k'",
+    "displayMode": "block",
+    "description": "光栅方程与单缝衍射暗纹条件同时满足时，该级主极大缺失，缺级级数由 d/a 的整数倍决定。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["d 为光栅常数，a 为透光缝宽，k′ 为非零整数。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "缺级的衍射主极大级次"
+      },
+      {
+        "symbol": "d",
+        "meaning": "光栅常数"
+      },
+      {
+        "symbol": "a",
+        "meaning": "透光缝宽"
+      },
+      {
+        "symbol": "k_1",
+        "meaning": "单缝衍射的级次"
+      }
+    ],
+    "examples": ["光栅常数 d 与缝宽 a 满足 d/a = 3 时，k = ±3、±6、… 级主极大缺级。"],
+    "pitfalls": ["缺级由 d/a=k/k′ 决定（主极大 k、单缝极小 k′），d 是光栅常数、a 是缝宽。"]
+  },
+  {
+    "id": "physics-0251",
+    "name": "光栅分辨本领",
+    "nameEn": "Resolving Power of a Grating",
+    "aliases": ["光栅分辨本领", "Resolving Power of a Grating", "光栅分辨率"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "R=\\frac{\\lambda}{\\Delta\\lambda}=kN",
+    "displayMode": "block",
+    "description": "光栅的分辨本领等于主极大级数 k 与光栅总刻线数 N 的乘积。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["N 为被照射区域内的总刻线数。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "光栅的分辨本领"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      },
+      {
+        "symbol": "\\Delta\\lambda",
+        "meaning": "可分辨的最小波长差"
+      },
+      {
+        "symbol": "k",
+        "meaning": "衍射级次"
+      },
+      {
+        "symbol": "N",
+        "meaning": "光栅总缝数"
+      }
+    ],
+    "examples": [
+      "光栅分辨率 R = λ/Δλ = kN；取 N = 1000、k = 1 得 R = 1000，λ = 600 nm 时可分辨 Δλ ≈ 0.6 nm。"
+    ],
+    "pitfalls": ["R=λ/Δλ=mN，m 是衍射级次、N 是总刻线数；别把 N 当成单位长度刻线数。"]
+  },
+  {
+    "id": "physics-0252",
+    "name": "增透膜最小厚度",
+    "nameEn": "Minimum Thickness of an Anti-Reflection Coating",
+    "aliases": ["增透膜最小厚度", "Minimum Thickness of an Anti-Reflection Coating", "增透膜厚度公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "d=\\frac{\\lambda}{4n}",
+    "displayMode": "block",
+    "description": "在玻璃表面镀折射率为 n 的增透膜，使反射光发生相消干涉的最小膜厚为真空波长除以 4n。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["垂直入射，薄膜折射率介于空气与玻璃之间且满足半波损失相消条件。"],
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "增透膜的最小厚度"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "入射光波长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "增透膜的折射率"
+      }
+    ],
+    "examples": ["玻璃上增透膜折射率 n ≈ 1.38、λ = 550 nm，最小厚度 d = λ/(4n) ≈ 100 nm。"],
+    "pitfalls": ["d=λ/(4n) 为最小厚度，n 是膜折射率；反射相消要考虑半波损失，别漏 4n。"]
+  },
+  {
+    "id": "physics-0253",
+    "name": "单球面折射公式",
+    "nameEn": "Refraction at a Single Spherical Surface",
+    "aliases": ["单球面折射公式", "Refraction at a Single Spherical Surface", "球面折射成像公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "optics",
+    "tags": ["光学", "大学", "物理"],
+    "latex": "\\frac{n_1}{u}+\\frac{n_2}{v}=\\frac{n_2-n_1}{R}",
+    "displayMode": "block",
+    "description": "近轴光线在曲率半径为 R 的单球面上折射时，物距 u、像距 v 与两侧介质折射率满足该关系。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["近轴光线近似；符号按光线传播方向与球心位置规定。"],
+    "variables": [
+      {
+        "symbol": "n_1",
+        "meaning": "第一介质的折射率"
+      },
+      {
+        "symbol": "u",
+        "meaning": "物距"
+      },
+      {
+        "symbol": "n_2",
+        "meaning": "第二介质的折射率"
+      },
+      {
+        "symbol": "v",
+        "meaning": "像距"
+      },
+      {
+        "symbol": "R",
+        "meaning": "球面的曲率半径"
+      }
+    ],
+    "examples": [
+      "光从空气射入水中，球面半径 R = 0.1 m、n₁ = 1、n₂ = 1.33，近轴成像满足 n₁/u + n₂/v = (n₂−n₁)/R。"
+    ],
+    "pitfalls": ["n₂/v−n₁/u=(n₂−n₁)/R，符号约定要统一，物距像距和曲率半径符号不能丢。"]
+  }
+]

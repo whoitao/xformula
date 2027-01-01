@@ -1,0 +1,2269 @@
+[
+  {
+    "id": "math-0089",
+    "name": "幂函数求导公式",
+    "nameEn": "Power Rule",
+    "aliases": ["幂函数求导公式", "power rule", "导数公式"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["导数", "幂函数", "微积分"],
+    "latex": "\\frac{d}{dx} x^n = n x^{n-1}",
+    "displayMode": "block",
+    "description": "幂函数 xⁿ 的导数为 n 乘 x 的 n−1 次幂，其中 n 为常数。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "幂指数",
+        "note": "实数常数"
+      }
+    ],
+    "conditions": ["x^n 在求导区间内有定义；当 n 为负整数或分数时需避开使幂无意义的点。"],
+    "pitfalls": ["指数 n 减 1 后不要漏乘系数 n；常数的导数为 0。"],
+    "examples": ["d/dx (x³) = 3x²；d/dx (√x) = d/dx (x^{1/2}) = (1/2) x^{-1/2}。"],
+    "references": ["普通高中数学选择性必修第二册《导数》；同济大学《高等数学》导数章节。"]
+  },
+  {
+    "id": "math-0090",
+    "name": "指数函数泰勒展开",
+    "nameEn": "Taylor Series of e^x",
+    "aliases": ["指数函数泰勒展开", "taylor series of e^x", "麦克劳林级数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["泰勒级数", "麦克劳林级数", "级数"],
+    "latex": "e^x = \\sum_{n=0}^{\\infty} \\frac{x^n}{n!}",
+    "displayMode": "block",
+    "description": "指数函数 eˣ 在 x = 0 处的泰勒展开（麦克劳林级数），对任意实数 x 都收敛。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "自然对数的底",
+        "note": "约 2.71828"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量",
+        "note": "实数或复数"
+      },
+      {
+        "symbol": "n!",
+        "meaning": "n 的阶乘"
+      }
+    ],
+    "conditions": ["收敛域为全体实数（在复数域上也处处收敛）。"],
+    "pitfalls": ["0! = 1；n 从 0 开始而不是从 1 开始。"],
+    "examples": ["取 x = 1 可得 e = 1 + 1 + 1/2! + 1/3! + … ≈ 2.71828。"],
+    "references": ["同济大学《高等数学》无穷级数章节。"]
+  },
+  {
+    "id": "math-0091",
+    "name": "常数求导",
+    "nameEn": "Derivative of a Constant",
+    "aliases": ["常数求导", "Derivative of a Constant"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}c = 0",
+    "displayMode": "block",
+    "description": "常数求导是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "c",
+        "meaning": "常数"
+      }
+    ],
+    "conditions": ["c 为常数，对任意可导区间成立。"],
+    "examples": ["d/dx (7) = 0，常数的变化率为 0。"],
+    "pitfalls": ["常数的导数为 0，不要漏写或误写成 1；求导变量要与题目一致。"]
+  },
+  {
+    "id": "math-0092",
+    "name": "和差求导法则",
+    "nameEn": "Sum and Difference Rule",
+    "aliases": ["和差求导法则", "Sum and Difference Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "(f \\pm g)' = f' \\pm g'",
+    "displayMode": "inline",
+    "description": "和差求导法则是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "g",
+        "meaning": "函数"
+      }
+    ],
+    "conditions": ["f、g 在求导点或区间内均可导。"],
+    "examples": ["y = x² + sin x，则 y′ = 2x + cos x。"],
+    "pitfalls": ["逐项求导时注意每一项的系数和符号，不要漏掉负号或常数项。"]
+  },
+  {
+    "id": "math-0093",
+    "name": "乘积求导法则",
+    "nameEn": "Product Rule",
+    "aliases": ["乘积求导法则", "Product Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "(fg)' = f'g + fg'",
+    "displayMode": "inline",
+    "description": "乘积求导法则是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "g",
+        "meaning": "函数"
+      }
+    ],
+    "conditions": ["f、g 在求导点或区间内均可导；注意是“前导后不导 + 前不导后导”。"],
+    "examples": ["y = x·e^x，则 y′ = 1·e^x + x·e^x = (x + 1)e^x。"],
+    "pitfalls": ["乘积求导 (uv)′=u′v+uv′，不要写成 u′v′，两项都要保留。"]
+  },
+  {
+    "id": "math-0094",
+    "name": "商的求导法则",
+    "nameEn": "Quotient Rule",
+    "aliases": ["商的求导法则", "Quotient Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\left(\\frac{f}{g}\\right)' = \\frac{f'g - fg'}{g^2}",
+    "displayMode": "block",
+    "description": "商的求导法则是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "g",
+        "meaning": "函数"
+      }
+    ],
+    "conditions": ["f、g 在求导点或区间内均可导，且 g ≠ 0。"],
+    "examples": ["y = sin x / x，则 y′ = (x cos x − sin x)/x²。"],
+    "pitfalls": ["商的求导分母是 v²，分子顺序是 u′v−uv′，不要漏平方或颠倒顺序。"]
+  },
+  {
+    "id": "math-0095",
+    "name": "链式求导法则",
+    "nameEn": "Chain Rule",
+    "aliases": ["链式求导法则", "Chain Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{dy}{dx} = \\frac{dy}{du}\\frac{du}{dx}",
+    "displayMode": "block",
+    "description": "链式求导法则是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "因变量"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "u",
+        "meaning": "中间变量或函数"
+      }
+    ],
+    "conditions": ["y = f(u) 在 u 处可导，u = g(x) 在 x 处可导；复合函数在对应点可导。"],
+    "examples": ["y = sin 2x，令 u = 2x，则 dy/dx = cos u · 2 = 2cos 2x。"],
+    "pitfalls": ["链式法则必须乘以内层函数的导数，别只对外层求导；注意内层导数符号。"]
+  },
+  {
+    "id": "math-0096",
+    "name": "指数函数求导",
+    "nameEn": "Derivative of Exponential Function",
+    "aliases": ["指数函数求导", "Derivative of Exponential Function"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}e^x = e^x",
+    "displayMode": "block",
+    "description": "指数函数求导是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      }
+    ],
+    "conditions": ["x 为任意实数；a^x 的导数为 a^x ln a（a > 0, a ≠ 1）。"],
+    "examples": ["d/dx e^x = e^x；x = 1 时导数为 e ≈ 2.718。"],
+    "pitfalls": ["e^x 的导数仍是 e^x；底数不是 e 时要多乘 ln a。"]
+  },
+  {
+    "id": "math-0097",
+    "name": "对数函数求导",
+    "nameEn": "Derivative of Natural Logarithm",
+    "aliases": ["对数函数求导", "Derivative of Natural Logarithm"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\ln x = \\frac{1}{x}",
+    "displayMode": "block",
+    "description": "对数函数求导是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["x > 0；ln x 的导数为 1/x。"],
+    "examples": ["d/dx ln x = 1/x；x = 2 时导数为 0.5。"],
+    "pitfalls": ["ln x 的导数是 1/x（x>0）；复合函数 ln u 还要乘 u′。"]
+  },
+  {
+    "id": "math-0098",
+    "name": "正弦函数求导",
+    "nameEn": "Derivative of Sine",
+    "aliases": ["正弦函数求导", "Derivative of Sine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\sin x = \\cos x",
+    "displayMode": "block",
+    "description": "正弦函数求导是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["x 为任意实数，角度使用弧度制。"],
+    "examples": ["d/dx sin x = cos x；x = 0 时导数为 1。"],
+    "pitfalls": ["sin x 的导数是 cos x，注意角度用弧度；复合函数还要乘内层导数。"]
+  },
+  {
+    "id": "math-0099",
+    "name": "余弦函数求导",
+    "nameEn": "Derivative of Cosine",
+    "aliases": ["余弦函数求导", "Derivative of Cosine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\cos x = -\\sin x",
+    "displayMode": "block",
+    "description": "余弦函数求导是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["x 为任意实数，角度使用弧度制。"],
+    "examples": ["d/dx cos x = −sin x；x = π/2 时导数为 −1。"],
+    "pitfalls": ["cos x 的导数是 −sin x，负号最容易漏。"]
+  },
+  {
+    "id": "math-0100",
+    "name": "幂函数不定积分",
+    "nameEn": "Integral of a Power Function",
+    "aliases": ["幂函数不定积分", "Integral of a Power Function"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\int x^n dx = \\frac{x^{n+1}}{n+1} + C",
+    "displayMode": "block",
+    "description": "幂函数不定积分是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "幂指数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "conditions": ["n ≠ −1；C 为积分常数。当 n = −1 时 ∫x⁻¹dx = ln|x| + C。"],
+    "examples": ["∫ x² dx = x³/3 + C；同理 ∫ x³ dx = x⁴/4 + C。"],
+    "pitfalls": ["幂函数积分 ∫xⁿdx=xⁿ⁺¹/(n+1)+C 要求 n≠−1；n=−1 时应为 ln|x|+C，别漏积分常数。"]
+  },
+  {
+    "id": "math-0101",
+    "name": "牛顿-莱布尼茨公式",
+    "nameEn": "Newton-Leibniz Formula",
+    "aliases": ["牛顿-莱布尼茨公式", "Newton-Leibniz Formula"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\int_a^b f(x)dx = F(b) - F(a)",
+    "displayMode": "block",
+    "description": "牛顿-莱布尼茨公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "积分下限和上限"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被积函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      },
+      {
+        "symbol": "F",
+        "meaning": "f 的一个原函数"
+      }
+    ],
+    "conditions": ["f(x) 在 [a, b] 上连续，F(x) 是 f(x) 在该区间上的一个原函数。"],
+    "examples": ["∫₀¹ x² dx = [x³/3]₀¹ = 1/3 − 0 = 1/3。"],
+    "pitfalls": ["牛顿-莱布尼茨公式要求 f(x) 在 [a,b] 上连续且 F 是原函数；代入顺序是 F(b)−F(a)，别写反。"]
+  },
+  {
+    "id": "math-0102",
+    "name": "分部积分公式",
+    "nameEn": "Integration by Parts",
+    "aliases": ["分部积分公式", "Integration by Parts"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\int u\\,dv = uv - \\int v\\,du",
+    "displayMode": "block",
+    "description": "分部积分公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "u",
+        "meaning": "中间变量或函数"
+      },
+      {
+        "symbol": "v",
+        "meaning": "函数"
+      }
+    ],
+    "conditions": ["u、v 具有连续导数；选择 u、v 时通常遵循“反对幂指三”顺序。"],
+    "examples": ["∫ x e^x dx = x e^x − ∫ e^x dx = (x − 1)e^x + C。"],
+    "pitfalls": ["分部积分公式 ∫u dv=uv−∫v du，中间是减号；选择 u 时兼顾求导简化与 dv 易积。"]
+  },
+  {
+    "id": "math-0103",
+    "name": "导数定义",
+    "nameEn": "Definition of Derivative",
+    "aliases": ["导数定义", "Definition of Derivative"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f'(x_0) = \\lim_{\\Delta x \\to 0}\\frac{f(x_0 + \\Delta x) - f(x_0)}{\\Delta x}",
+    "displayMode": "block",
+    "description": "导数定义是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x_0",
+        "meaning": "求导点"
+      },
+      {
+        "symbol": "\\Delta x",
+        "meaning": "自变量的增量"
+      }
+    ],
+    "conditions": ["f(x) 在 x₀ 的某邻域内有定义，且该极限存在；Δx → 0 时差商极限为导数。"],
+    "examples": ["f(x) = x² 时，f′(2) = lim_{Δx→0}[(2+Δx)² − 4]/Δx = lim_{Δx→0}(4 + Δx) = 4。"],
+    "pitfalls": ["导数定义中 Δx 可正可负但必须趋于 0，差商分子是 f(x₀+Δx)−f(x₀)，不要漏分母 Δx。"]
+  },
+  {
+    "id": "math-0104",
+    "name": "洛必达法则",
+    "nameEn": "L'Hôpital's Rule",
+    "aliases": ["洛必达法则", "L'Hôpital's Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\lim_{x \\to a}\\frac{f(x)}{g(x)} = \\lim_{x \\to a}\\frac{f'(x)}{g'(x)}",
+    "displayMode": "block",
+    "description": "洛必达法则是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "a",
+        "meaning": "自变量趋近的常数"
+      },
+      {
+        "symbol": "f, g",
+        "meaning": "两个函数"
+      }
+    ],
+    "conditions": [
+      "适用于 0/0 或 ∞/∞ 型未定式；f、g 在去心邻域可导且 g′ ≠ 0，导数之比的极限存在或为无穷大。"
+    ],
+    "examples": ["lim_{x→0} sin x / x = lim_{x→0} cos x / 1 = 1（0/0 型）。"],
+    "pitfalls": ["洛必达法则只适用于 0/0 或 ∞/∞ 型未定式，且求导后极限存在或为无穷；每步都要重新检查型态。"]
+  },
+  {
+    "id": "math-0105",
+    "name": "泰勒公式",
+    "nameEn": "Taylor's Formula",
+    "aliases": ["泰勒公式", "Taylor's Formula"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f(x) = \\sum_{k=0}^{n}\\frac{f^{(k)}(a)}{k!}(x - a)^k + R_n(x)",
+    "displayMode": "block",
+    "description": "泰勒公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "展开点附近的变量"
+      },
+      {
+        "symbol": "a",
+        "meaning": "泰勒展开点"
+      },
+      {
+        "symbol": "k",
+        "meaning": "求和指标"
+      },
+      {
+        "symbol": "n",
+        "meaning": "展开阶数"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被展开函数"
+      },
+      {
+        "symbol": "R_n(x)",
+        "meaning": "余项"
+      }
+    ],
+    "conditions": ["f(x) 在 x = a 的某邻域内具有 n 阶导数；R_n(x) 为余项，需满足相应余项形式。"],
+    "examples": ["e^x 在 x = 0 处展开为 1 + x + x²/2! + x³/3! + …；取 x = 1 得 e ≈ 2.71828。"],
+    "pitfalls": ["泰勒公式的展开点与余项要对应，拉格朗日余项含 ξ 介于 x 与 a 之间，别忘了除以 (n+1)!。"]
+  },
+  {
+    "id": "math-0106",
+    "name": "全微分公式",
+    "nameEn": "Total Differential",
+    "aliases": ["全微分公式", "Total Differential"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "df = \\frac{\\partial f}{\\partial x}dx + \\frac{\\partial f}{\\partial y}dy",
+    "displayMode": "block",
+    "description": "全微分公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "y",
+        "meaning": "因变量"
+      }
+    ],
+    "conditions": ["f(x, y) 在点 (x, y) 处可微；各偏导数存在且连续时一定可微。"],
+    "examples": ["f(x, y) = x²y，则 df = 2xy dx + x² dy。"],
+    "pitfalls": [
+      "全微分 dz=∂z/∂x dx+∂z/∂y dy，两个偏导都要乘对应微分；偏导连续是可微的充分条件不是必要条件。"
+    ]
+  },
+  {
+    "id": "math-0107",
+    "name": "格林公式",
+    "nameEn": "Green's Theorem",
+    "aliases": ["格林公式", "Green's Theorem"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\oint_L Pdx + Qdy = \\iint_D\\left(\\frac{\\partial Q}{\\partial x} - \\frac{\\partial P}{\\partial y}\\right)dxdy",
+    "displayMode": "block",
+    "description": "格林公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "闭曲线"
+      },
+      {
+        "symbol": "P, Q",
+        "meaning": "具有连续偏导数的函数"
+      },
+      {
+        "symbol": "D",
+        "meaning": "由 L 围成的平面区域"
+      },
+      {
+        "symbol": "x, y",
+        "meaning": "直角坐标"
+      }
+    ],
+    "conditions": ["P、Q 在闭区域 D 上具有连续一阶偏导数；L 为 D 的正向边界曲线（逆时针方向）。"],
+    "examples": ["取 P = −y、Q = x，沿单位圆 L 的 ∮ P dx + Q dy = ∬_D 2 dxdy = 2π。"],
+    "pitfalls": ["格林公式 ∮P dx+Q dy=∬(∂Q/∂x−∂P/∂y)dxdy，曲线正向（逆时针）时取正号，偏导顺序不要写反。"]
+  },
+  {
+    "id": "math-0108",
+    "name": "二重积分极坐标变换",
+    "nameEn": "Double Integral in Polar Coordinates",
+    "aliases": ["二重积分极坐标变换", "Double Integral in Polar Coordinates"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\iint_D f(x,y)dxdy = \\int_\\alpha^\\beta\\int_{r_1}^{r_2} f(r\\cos\\theta, r\\sin\\theta)r\\,dr\\,d\\theta",
+    "displayMode": "block",
+    "description": "二重积分极坐标变换是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "D",
+        "meaning": "平面积分区域"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被积函数"
+      },
+      {
+        "symbol": "x, y",
+        "meaning": "直角坐标"
+      },
+      {
+        "symbol": "\\alpha, \\beta",
+        "meaning": "极角的下限和上限"
+      },
+      {
+        "symbol": "r_1, r_2",
+        "meaning": "极径的下限和上限"
+      },
+      {
+        "symbol": "r",
+        "meaning": "极径"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "极角"
+      }
+    ],
+    "conditions": ["x = r cos θ，y = r sin θ；面积元 dxdy = r dr dθ，积分区域在极坐标下可表示。"],
+    "examples": ["∫∫_D (x² + y²) dxdy 在单位圆盘上化为 ∫₀^{2π}∫₀¹ r³ dr dθ = π/2。"],
+    "pitfalls": ["极坐标面积元 dxdy=r dr dθ，r 不能漏；积分上下限要按区域确定，θ 用弧度。"]
+  },
+  {
+    "id": "math-0109",
+    "name": "平面曲线弧长公式",
+    "nameEn": "Arc Length of a Plane Curve",
+    "aliases": ["平面曲线弧长公式", "Arc Length of a Plane Curve"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "L = \\int_a^b\\sqrt{1 + [f'(x)]^2}dx",
+    "displayMode": "block",
+    "description": "平面曲线弧长公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "平面曲线弧长"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "积分下限和上限"
+      },
+      {
+        "symbol": "f",
+        "meaning": "曲线对应的函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      }
+    ],
+    "conditions": ["f(x) 在 [a, b] 上具有连续导数；曲线段无自交且参数区间对应完整弧段。"],
+    "examples": ["y = x 在 [0, 1] 上，L = ∫₀¹ √(1 + 1²) dx = √2。"],
+    "pitfalls": ["弧长公式 ds=√(1+y′²)dx 中导数要平方且开方，积分区间对应曲线段端点。"]
+  },
+  {
+    "id": "math-0110",
+    "name": "旋转体体积公式",
+    "nameEn": "Volume of a Solid of Revolution",
+    "aliases": ["旋转体体积公式", "Volume of a Solid of Revolution"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "V = \\pi\\int_a^b [f(x)]^2 dx",
+    "displayMode": "block",
+    "description": "旋转体体积公式是微积分中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "V",
+        "meaning": "旋转体体积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "积分下限和上限"
+      },
+      {
+        "symbol": "f",
+        "meaning": "曲线对应的函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      }
+    ],
+    "conditions": ["f(x) 在 [a, b] 上连续且 f(x) ≥ 0；绕 x 轴旋转一周所得旋转体。"],
+    "examples": ["y = x 绕 x 轴旋转（0 ≤ x ≤ 1），V = π∫₀¹ x² dx = π/3。"],
+    "pitfalls": [
+      "旋转体体积用圆盘法 V=π∫y²dx，π 与平方不能漏；绕 y 轴时用壳层法或换元，别直接套绕 x 轴公式。"
+    ]
+  },
+  {
+    "id": "math-0219",
+    "name": "正切函数导数",
+    "nameEn": "Derivative of Tangent",
+    "aliases": ["正切函数导数", "Derivative of Tangent", "tan导数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\tan x=\\sec^2 x",
+    "displayMode": "block",
+    "description": "正切函数的导数是正割的平方。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cos x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["d/dx tan x = sec² x；x = 0 时导数为 1。"],
+    "pitfalls": ["tan x 的导数是 sec²x=1/cos²x，定义域要求 cosx≠0。"]
+  },
+  {
+    "id": "math-0220",
+    "name": "余切函数导数",
+    "nameEn": "Derivative of Cotangent",
+    "aliases": ["余切函数导数", "Derivative of Cotangent", "cot导数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\cot x=-\\csc^2 x",
+    "displayMode": "block",
+    "description": "余切函数的导数是负的余割平方。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["sin x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["d/dx cot x = −csc² x；x = π/2 时导数为 −1。"],
+    "pitfalls": ["cot x 的导数是 −csc²x，负号不要漏，且要求 sinx≠0。"]
+  },
+  {
+    "id": "math-0221",
+    "name": "一般指数函数导数",
+    "nameEn": "Derivative of a General Exponential",
+    "aliases": ["一般指数函数导数", "Derivative of a General Exponential"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}a^x=a^x\\ln a",
+    "displayMode": "block",
+    "description": "底数为 a 的指数函数求导，结果等于原函数乘以 ln a。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "a",
+        "meaning": "指数函数的底数（a>0 且 a≠1）"
+      }
+    ],
+    "examples": ["d/dx 2^x = 2^x ln 2。"],
+    "pitfalls": ["a^x 的导数是 a^x ln a，不要漏乘 ln a；a>0 且 a≠1。"]
+  },
+  {
+    "id": "math-0222",
+    "name": "一般对数函数导数",
+    "nameEn": "Derivative of a General Logarithm",
+    "aliases": ["一般对数函数导数", "Derivative of a General Logarithm", "log_a导数"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\log_a x=\\frac{1}{x\\ln a}",
+    "displayMode": "block",
+    "description": "以 a 为底的对数函数求导，等于 x 乘 ln a 分之一。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a > 0 且 a ≠ 1，x > 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "a",
+        "meaning": "对数的底数（a>0 且 a≠1）"
+      }
+    ],
+    "examples": ["d/dx log₂ x = 1/(x ln 2)；x = 2 时导数为 1/(2 ln 2)。"],
+    "pitfalls": ["logₐx 的导数是 1/(x ln a)，不要漏分母中的 ln a；x>0。"]
+  },
+  {
+    "id": "math-0223",
+    "name": "含绝对值对数导数",
+    "nameEn": "Derivative of ln|x|",
+    "aliases": ["含绝对值对数导数", "Derivative of ln|x|"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\frac{d}{dx}\\ln|x|=\\frac{1}{x}",
+    "displayMode": "block",
+    "description": "当 x ≠ 0 时，ln|x| 的导数等于 1/x。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["d/dx ln|x| = 1/x（x ≠ 0）。"],
+    "pitfalls": ["ln|x| 的导数是 1/x（x≠0），注意定义域分成正负区间。"]
+  },
+  {
+    "id": "math-0224",
+    "name": "反函数求导法则",
+    "nameEn": "Derivative of an Inverse Function",
+    "aliases": ["反函数求导法则", "Derivative of an Inverse Function", "反函数导数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\left(f^{-1}\\right)'(y)=\\frac{1}{f'(x)}",
+    "displayMode": "block",
+    "description": "反函数的导数等于原函数在对应点导数的倒数。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在 x 处可导且 f′(x) ≠ 0，y = f(x)。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "可导函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "原函数的自变量"
+      },
+      {
+        "symbol": "y",
+        "meaning": "反函数的自变量"
+      }
+    ],
+    "examples": ["y = x³ 的反函数为 x = y^{1/3}，dx/dy = 1/(3x²)。"],
+    "pitfalls": ["反函数求导公式 dy/dx=1/(dx/dy)，条件是原函数单调且导数不为 0。"]
+  },
+  {
+    "id": "math-0225",
+    "name": "参数方程求导",
+    "nameEn": "Derivative of Parametric Equations",
+    "aliases": ["参数方程求导", "Derivative of Parametric Equations"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{dy}{dx}=\\frac{y'(t)}{x'(t)}",
+    "displayMode": "block",
+    "description": "参数方程 x = x(t)、y = y(t) 的导数等于 y 对 t 的导数除以 x 对 t 的导数。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x′(t) ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "因变量"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "t",
+        "meaning": "参数或积分变量"
+      }
+    ],
+    "examples": ["x = t²、y = t³，则 dy/dx = (3t²)/(2t) = 3t/2。"],
+    "pitfalls": ["参数方程 dy/dx=(dy/dt)/(dx/dt)，要求 dx/dt≠0，别把分子分母颠倒。"]
+  },
+  {
+    "id": "math-0226",
+    "name": "二阶导数定义",
+    "nameEn": "Second Derivative",
+    "aliases": ["二阶导数定义", "Second Derivative", "二阶导数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f''(x)=\\lim_{h\\to 0}\\frac{f'(x+h)-f'(x)}{h}",
+    "displayMode": "block",
+    "description": "二阶导数是导函数的导数，描述函数变化率的变化率。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "h",
+        "meaning": "自变量的增量"
+      }
+    ],
+    "conditions": ["f′(x) 在 x 的某邻域内有定义，且该极限存在；h → 0。"],
+    "examples": ["f(x) = x³，f′(x) = 3x²，则 f″(2) = lim_{h→0}[3(2+h)² − 12]/h = 12。"],
+    "pitfalls": ["二阶导数是一阶导数的导数，记号与求导顺序不要混；注意定义域。"]
+  },
+  {
+    "id": "math-0227",
+    "name": "隐函数求导",
+    "nameEn": "Implicit Differentiation",
+    "aliases": ["隐函数求导", "Implicit Differentiation"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{dy}{dx}=-\\frac{F_x}{F_y}",
+    "displayMode": "block",
+    "description": "由方程 F(x, y) = 0 确定的隐函数，其导数等于负的 F 对 x 偏导除以 F 对 y 偏导。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["F 可偏导且 F_y ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "自变量与因变量"
+      },
+      {
+        "symbol": "F",
+        "meaning": "隐函数方程对应的二元函数"
+      },
+      {
+        "symbol": "F_x",
+        "meaning": "F 对 x 的偏导数"
+      },
+      {
+        "symbol": "F_y",
+        "meaning": "F 对 y 的偏导数"
+      }
+    ],
+    "examples": ["x² + y² = 1 两边对 x 求导得 2x + 2y·y′ = 0，故 y′ = −x/y。"],
+    "pitfalls": ["隐函数求导时把 y 看成 x 的函数，对含 y 项要乘 y′，最后再解出 y′。"]
+  },
+  {
+    "id": "math-0228",
+    "name": "第一个重要极限",
+    "nameEn": "First Remarkable Limit",
+    "aliases": ["第一个重要极限", "First Remarkable Limit", "重要极限 sinx/x"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\lim_{x\\to 0}\\frac{\\sin x}{x}=1",
+    "displayMode": "block",
+    "description": "当 x 趋于 0 时，sin x 与 x 之比的极限为 1，是三角函数求极限的基础。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "conditions": ["x → 0，角度使用弧度制；极限值为 1。"],
+    "examples": ["lim_{x→0} sin x / x = 1；故 lim_{x→0} sin 2x / x = 2。"],
+    "pitfalls": ["sin x/x→1 要求 x→0 且角度用弧度；不要把分母的 x 漏掉或用于非零极限。"]
+  },
+  {
+    "id": "math-0229",
+    "name": "第二个重要极限",
+    "nameEn": "Second Remarkable Limit",
+    "aliases": ["第二个重要极限", "Second Remarkable Limit", "重要极限 e"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\lim_{x\\to\\infty}\\left(1+\\frac{1}{x}\\right)^x=e",
+    "displayMode": "block",
+    "description": "当 x 趋于无穷时，(1 + 1/x) 的 x 次幂极限为自然常数 e。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x → ∞ 或等价地 t = 1/x → 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      }
+    ],
+    "examples": ["lim_{x→∞} (1 + 1/x)^x = e ≈ 2.71828。"],
+    "pitfalls": ["(1+1/x)^x→e（x→∞）；变量替换时注意指数与底数同时趋向对应形式。"]
+  },
+  {
+    "id": "math-0230",
+    "name": "常用等价无穷小",
+    "nameEn": "Common Equivalent Infinitesimals",
+    "aliases": ["常用等价无穷小", "Common Equivalent Infinitesimals", "等价无穷小替换"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\sin x\\sim x,\\quad 1-\\cos x\\sim\\frac{x^2}{2},\\quad \\ln(1+x)\\sim x",
+    "displayMode": "block",
+    "description": "当 x 趋于 0 时，sin x、1 − cos x、ln(1 + x) 分别与 x、x²/2、x 等价，可在乘除极限中替换。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x → 0，且仅适用于乘除因子替换。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "趋于 0 的自变量"
+      }
+    ],
+    "examples": ["x → 0 时 sin 2x ~ 2x，故 lim_{x→0} sin 2x / x = 2。"],
+    "pitfalls": ["等价无穷小替换一般只适用于乘除因子，加减项中直接替换容易出错；注意 x→0 条件。"]
+  },
+  {
+    "id": "math-0231",
+    "name": "正弦函数泰勒展开",
+    "nameEn": "Taylor Expansion of Sine",
+    "aliases": ["正弦函数泰勒展开", "Taylor Expansion of Sine", "sin麦克劳林展开"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\sin x=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n+1)!}x^{2n+1}",
+    "displayMode": "block",
+    "description": "正弦函数在 x = 0 处的麦克劳林级数为奇次幂交错级数。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["对任意实数 x 收敛。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数（阶数或项数）"
+      }
+    ],
+    "examples": ["sin x = x − x³/3! + x⁵/5! − …；x = 0.1 时 sin 0.1 ≈ 0.09983。"],
+    "pitfalls": ["sin x 展开为奇次项且符号交替，阶乘不要漏；x 用弧度且注意收敛范围。"]
+  },
+  {
+    "id": "math-0232",
+    "name": "余弦函数泰勒展开",
+    "nameEn": "Taylor Expansion of Cosine",
+    "aliases": ["余弦函数泰勒展开", "Taylor Expansion of Cosine", "cos麦克劳林展开"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\cos x=\\sum_{n=0}^{\\infty}\\frac{(-1)^n}{(2n)!}x^{2n}",
+    "displayMode": "block",
+    "description": "余弦函数在 x = 0 处的麦克劳林级数为偶次幂交错级数。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["对任意实数 x 收敛。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数（阶数或项数）"
+      }
+    ],
+    "examples": ["cos x = 1 − x²/2! + x⁴/4! − …；x = 0.1 时 cos 0.1 ≈ 0.9950。"],
+    "pitfalls": ["cos x 展开为偶次项且符号交替，注意常数项 1 与阶乘 2!、4!。"]
+  },
+  {
+    "id": "math-0233",
+    "name": "对数函数泰勒展开",
+    "nameEn": "Taylor Expansion of ln(1+x)",
+    "aliases": ["对数函数泰勒展开", "Taylor Expansion of ln(1+x)"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\ln(1+x)=\\sum_{n=1}^{\\infty}\\frac{(-1)^{n-1}}{n}x^n",
+    "displayMode": "block",
+    "description": "函数 ln(1 + x) 在 x = 0 处的幂级数展开，即交错调和级数型。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["−1 < x ≤ 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数（阶数或项数）"
+      }
+    ],
+    "examples": ["ln(1 + x) = x − x²/2 + x³/3 − …；x = 0.1 时 ln 1.1 ≈ 0.0953。"],
+    "pitfalls": ["ln(1+x) 展开要求 |x|<1（端点另判），注意首项是 x 不是 1，符号交替。"]
+  },
+  {
+    "id": "math-0234",
+    "name": "几何级数展开",
+    "nameEn": "Geometric Series Expansion",
+    "aliases": ["几何级数展开", "Geometric Series Expansion", "等比级数求和"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{1}{1-x}=\\sum_{n=0}^{\\infty}x^n",
+    "displayMode": "block",
+    "description": "分式 1/(1 − x) 可展开为等比级数，是生成函数与近似计算的基础。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["|x| < 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数（阶数或项数）"
+      }
+    ],
+    "examples": ["1/(1 − x) = 1 + x + x² + …（|x| < 1）；x = 0.5 时和为 2。"],
+    "pitfalls": ["1/(1−x) 展开要求 |x|<1；公比与首项不要写反，|x|≥1 时级数发散。"]
+  },
+  {
+    "id": "math-0235",
+    "name": "常用函数高阶导数",
+    "nameEn": "nth Derivative of Common Functions",
+    "aliases": ["常用函数高阶导数", "nth Derivative of Common Functions", "幂函数n阶导数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "(x^n)^{(n)}=n!",
+    "displayMode": "block",
+    "description": "幂函数 xⁿ 的 n 阶导数恒等于 n 的阶乘。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["n 为正整数。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "幂函数的底数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "幂指数（同时为求导阶数）"
+      }
+    ],
+    "examples": ["(x⁵)^{(5)} = 5! = 120。"],
+    "pitfalls": ["高阶导数逐阶求导，注意符号变化与阶乘规律，别漏中间系数。"]
+  },
+  {
+    "id": "math-0236",
+    "name": "乘积高阶导数（莱布尼茨公式）",
+    "nameEn": "Leibniz Rule for Higher Derivatives",
+    "aliases": ["乘积高阶导数（莱布尼茨公式）", "Leibniz Rule for Higher Derivatives", "莱布尼茨公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "(uv)^{(n)}=\\sum_{k=0}^{n}\\binom{n}{k}u^{(k)}v^{(n-k)}",
+    "displayMode": "block",
+    "description": "两个函数乘积的 n 阶导数可按二项式系数展开为各项高阶导数乘积之和。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "u, v",
+        "meaning": "两个可导函数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "求导阶数"
+      },
+      {
+        "symbol": "k",
+        "meaning": "求和指标"
+      }
+    ],
+    "conditions": ["u(x)、v(x) 均具有 n 阶导数；n 为非负整数。"],
+    "examples": ["(x²e^x)^{(3)} = x²e^x + 3·2x·e^x + 3·2·e^x = (x² + 6x + 6)e^x。"],
+    "pitfalls": ["莱布尼茨公式中组合数 C(n,k) 与各阶导数对应，不要漏项或把 k 的范围写错。"]
+  },
+  {
+    "id": "math-0237",
+    "name": "切线方程",
+    "nameEn": "Equation of a Tangent Line",
+    "aliases": ["切线方程", "Equation of a Tangent Line"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "y-f(x_0)=f'(x_0)(x-x_0)",
+    "displayMode": "block",
+    "description": "曲线 y = f(x) 在点 (x₀, f(x₀)) 处的切线方程由点斜式给出。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在 x₀ 处可导。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "切线的纵坐标"
+      },
+      {
+        "symbol": "f",
+        "meaning": "曲线对应的函数"
+      },
+      {
+        "symbol": "x_0",
+        "meaning": "切点的横坐标"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["y = x² 在 x₀ = 1 处，切线为 y − 1 = 2(x − 1)，即 y = 2x − 1。"],
+    "pitfalls": ["切线斜率是导数 f′(x₀)，点斜式 y−y₀=f′(x₀)(x−x₀)；先确认点在曲线上。"]
+  },
+  {
+    "id": "math-0238",
+    "name": "法线方程",
+    "nameEn": "Equation of a Normal Line",
+    "aliases": ["法线方程", "Equation of a Normal Line"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "y-f(x_0)=-\\frac{1}{f'(x_0)}(x-x_0)",
+    "displayMode": "block",
+    "description": "曲线在点 x₀ 处的法线与切线垂直，斜率等于切线斜率的负倒数。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在 x₀ 处可导且 f′(x₀) ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "法线的纵坐标"
+      },
+      {
+        "symbol": "f",
+        "meaning": "曲线对应的函数"
+      },
+      {
+        "symbol": "x_0",
+        "meaning": "切点的横坐标"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["y = x² 在 x₀ = 1 处，法线斜率为 −1/2，方程为 y − 1 = −(x − 1)/2。"],
+    "pitfalls": ["法线斜率与切线斜率乘积为 −1（切线水平/竖直时单独讨论），不要漏负倒数。"]
+  },
+  {
+    "id": "math-0239",
+    "name": "函数单调性判定",
+    "nameEn": "Monotonicity Test",
+    "aliases": ["函数单调性判定", "Monotonicity Test", "导数与单调性"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "f'(x)>0\\Rightarrow f\\ \\text{increasing}",
+    "displayMode": "block",
+    "description": "在区间内导数大于零，函数单调递增；导数小于零，函数单调递减。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["函数在该区间内可导。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["f(x) = x² − 2x，f′(x) = 2x − 2；当 x > 1 时 f′(x) > 0，函数在 (1, +∞) 单调递增。"],
+    "pitfalls": ["导数大于 0 对应递增、小于 0 对应递减，但孤立导数为 0 点不改变单调性；要写区间。"]
+  },
+  {
+    "id": "math-0240",
+    "name": "极值第二判定法",
+    "nameEn": "Second Derivative Test",
+    "aliases": ["极值第二判定法", "Second Derivative Test", "二阶导数判别极值"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f'(x_0)=0,\\ f''(x_0)>0\\Rightarrow x_0\\ \\text{is a local minimum}",
+    "displayMode": "block",
+    "description": "驻点处二阶导数大于零为极小值点，小于零为极大值点。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在 x₀ 邻域二阶可导，f″(x₀) ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x_0",
+        "meaning": "驻点的横坐标"
+      }
+    ],
+    "examples": ["f(x) = x² 在 x₀ = 0 处 f′(0) = 0、f″(0) = 2 > 0，故 x₀ = 0 为极小值点。"],
+    "pitfalls": ["f′(x₀)=0 且 f″(x₀)<0 为极大、>0 为极小，f″=0 时失效，需要进一步判断。"]
+  },
+  {
+    "id": "math-0241",
+    "name": "曲线凹凸性判定",
+    "nameEn": "Concavity Test",
+    "aliases": ["曲线凹凸性判定", "Concavity Test", "二阶导数与凹凸性"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f''(x)>0\\Rightarrow f\\ \\text{is concave up}",
+    "displayMode": "block",
+    "description": "区间内二阶导数大于零时曲线向上凹（凹函数），小于零时向上凸（凸函数）。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["函数在该区间内二阶可导。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["f(x) = x² 时 f″(x) = 2 > 0，曲线在 R 上凹向上。"],
+    "pitfalls": ["f″(x)>0 为凹（下凸）、<0 为凸（上凸），不同教材命名可能不同，答题按定义说明。"]
+  },
+  {
+    "id": "math-0242",
+    "name": "拐点的必要条件",
+    "nameEn": "Necessary Condition for an Inflection Point",
+    "aliases": ["拐点的必要条件", "Necessary Condition for an Inflection Point"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "f''(x_0)=0",
+    "displayMode": "block",
+    "description": "若 (x₀, f(x₀)) 是曲线拐点且二阶导数存在，则二阶导数在 x₀ 处等于零。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["二阶导数在 x₀ 处存在；还需二阶导数变号才确认为拐点。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x_0",
+        "meaning": "拐点的横坐标"
+      }
+    ],
+    "examples": ["f(x) = x³ 的 f″(x) = 6x，f″(0) = 0，点 (0, 0) 为拐点。"],
+    "pitfalls": ["拐点要求二阶导数变号且曲线连续；f″(x₀)=0 不一定是拐点。"]
+  },
+  {
+    "id": "math-0243",
+    "name": "曲率公式",
+    "nameEn": "Curvature of a Plane Curve",
+    "aliases": ["曲率公式", "Curvature of a Plane Curve", "曲率计算公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\kappa=\\frac{|y''|}{\\left(1+(y')^2\\right)^{3/2}}",
+    "displayMode": "block",
+    "description": "平面曲线 y = f(x) 在一点处的曲率由一、二阶导数表示。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 二阶可导。"],
+    "variables": [
+      {
+        "symbol": "\\kappa",
+        "meaning": "曲线曲率"
+      },
+      {
+        "symbol": "y",
+        "meaning": "曲线对应的函数"
+      }
+    ],
+    "examples": ["y = x² 在 x = 0 处 y′ = 0、y″ = 2，曲率 κ = 2/(1 + 0)^{3/2} = 2。"],
+    "pitfalls": ["曲率 κ=|y″|/(1+y′²)^{3/2}，绝对值和分母的 3/2 次方不要漏。"]
+  },
+  {
+    "id": "math-0244",
+    "name": "曲率半径公式",
+    "nameEn": "Radius of Curvature",
+    "aliases": ["曲率半径公式", "Radius of Curvature"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "R=\\frac{1}{\\kappa}",
+    "displayMode": "block",
+    "description": "曲线在某点处的曲率半径等于该点曲率的倒数。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["κ ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "曲率半径"
+      },
+      {
+        "symbol": "\\kappa",
+        "meaning": "曲率"
+      }
+    ],
+    "examples": ["取 κ = 2，由「曲率半径公式」得 R = 0.5。"],
+    "pitfalls": ["曲率半径 R=1/κ，κ=0 时曲率半径为无穷大；注意取绝对值。"]
+  },
+  {
+    "id": "math-0245",
+    "name": "基本积分公式（1/x）",
+    "nameEn": "Integral of 1/x",
+    "aliases": ["基本积分公式（1/x）", "Integral of 1/x"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\frac{1}{x}\\,dx=\\ln|x|+C",
+    "displayMode": "block",
+    "description": "x 分之一的不定积分等于 ln|x| 加常数 C。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["∫ (1/x) dx = ln|x| + C；∫₁ᵉ (1/x) dx = ln e − ln 1 = 1。"],
+    "pitfalls": ["∫(1/x)dx=ln|x|+C，绝对值与积分常数 C 都不能漏；x≠0。"]
+  },
+  {
+    "id": "math-0246",
+    "name": "基本积分公式（指数函数）",
+    "nameEn": "Integral of e^x",
+    "aliases": ["基本积分公式（指数函数）", "Integral of e^x"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int e^x\\,dx=e^x+C",
+    "displayMode": "block",
+    "description": "自然指数函数的不定积分仍为 e 的 x 次幂加常数。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "conditions": ["x 为任意实数；C 为积分常数。"],
+    "examples": ["∫ e^x dx = e^x + C；∫₀¹ e^x dx = e − 1 ≈ 1.718。"],
+    "pitfalls": ["∫e^x dx=e^x+C，不要漏积分常数；底数为 a 时多除以 ln a。"]
+  },
+  {
+    "id": "math-0247",
+    "name": "基本积分公式（正弦）",
+    "nameEn": "Integral of Sine",
+    "aliases": ["基本积分公式（正弦）", "Integral of Sine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\sin x\\,dx=-\\cos x+C",
+    "displayMode": "block",
+    "description": "正弦函数的不定积分是负余弦加常数。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "conditions": ["x 为任意实数；C 为积分常数。"],
+    "examples": ["∫ sin x dx = −cos x + C；∫₀^π sin x dx = 2。"],
+    "pitfalls": ["∫sin x dx=−cos x+C，负号不要漏；x 用弧度。"]
+  },
+  {
+    "id": "math-0248",
+    "name": "基本积分公式（余弦）",
+    "nameEn": "Integral of Cosine",
+    "aliases": ["基本积分公式（余弦）", "Integral of Cosine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\cos x\\,dx=\\sin x+C",
+    "displayMode": "block",
+    "description": "余弦函数的不定积分是正弦加常数。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "conditions": ["x 为任意实数；C 为积分常数。"],
+    "examples": ["∫ cos x dx = sin x + C；∫₀^{π/2} cos x dx = 1。"],
+    "pitfalls": ["∫cos x dx=sin x+C，别把正负号写反；记得加积分常数。"]
+  },
+  {
+    "id": "math-0249",
+    "name": "基本积分公式（正割平方）",
+    "nameEn": "Integral of sec²x",
+    "aliases": ["基本积分公式（正割平方）", "Integral of sec²x"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\sec^2 x\\,dx=\\tan x+C",
+    "displayMode": "block",
+    "description": "正割平方的不定积分是正切加常数。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cos x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["∫ sec² x dx = tan x + C；∫₀^{π/4} sec² x dx = 1。"],
+    "pitfalls": ["∫sec²x dx=tan x+C，定义域要求 cosx≠0；不要与 secx 的积分混淆。"]
+  },
+  {
+    "id": "math-0250",
+    "name": "基本积分公式（反正切型）",
+    "nameEn": "Integral Giving Arctangent",
+    "aliases": ["基本积分公式（反正切型）", "Integral Giving Arctangent"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\frac{1}{1+x^2}\\,dx=\\arctan x+C",
+    "displayMode": "block",
+    "description": "1 加 x 平方分之一的不定积分是反正切函数加常数。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "conditions": ["x 为任意实数；C 为积分常数。"],
+    "examples": ["∫₀¹ 1/(1 + x²) dx = [arctan x]₀¹ = π/4。"],
+    "pitfalls": ["∫1/(a²+x²)dx=(1/a)arctan(x/a)+C，系数 1/a 不要漏，别忘积分常数。"]
+  },
+  {
+    "id": "math-0251",
+    "name": "基本积分公式（反正弦型）",
+    "nameEn": "Integral Giving Arcsine",
+    "aliases": ["基本积分公式（反正弦型）", "Integral Giving Arcsine"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\frac{1}{\\sqrt{1-x^2}}\\,dx=\\arcsin x+C",
+    "displayMode": "block",
+    "description": "根号下 1 − x² 分之一的不定积分是反正弦函数加常数。",
+    "status": "published",
+    "order": 55,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["|x| < 1。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["∫₀^{1/2} 1/√(1 − x²) dx = [arcsin x]₀^{1/2} = π/6。"],
+    "pitfalls": ["∫1/√(a²−x²)dx=arcsin(x/a)+C，定义域 |x|<a；系数与根号别漏。"]
+  },
+  {
+    "id": "math-0252",
+    "name": "基本积分公式（正切）",
+    "nameEn": "Integral of Tangent",
+    "aliases": ["基本积分公式（正切）", "Integral of Tangent"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\tan x\\,dx=-\\ln|\\cos x|+C",
+    "displayMode": "block",
+    "description": "正切函数的不定积分等于负的 ln|cos x| 加常数。",
+    "status": "published",
+    "order": 56,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cos x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["∫ tan x dx = −ln|cos x| + C；∫₀^{π/4} tan x dx = (ln 2)/2。"],
+    "pitfalls": ["∫tan x dx=−ln|cos x|+C，负号与绝对值不要漏；定义域 cosx≠0。"]
+  },
+  {
+    "id": "math-0253",
+    "name": "基本积分公式（正割）",
+    "nameEn": "Integral of Secant",
+    "aliases": ["基本积分公式（正割）", "Integral of Secant"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int\\sec x\\,dx=\\ln|\\sec x+\\tan x|+C",
+    "displayMode": "block",
+    "description": "正割函数的不定积分等于 ln|sec x + tan x| 加常数。",
+    "status": "published",
+    "order": 57,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["cos x ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["∫ sec x dx = ln|sec x + tan x| + C。"],
+    "pitfalls": ["∫sec x dx=ln|sec x+tan x|+C，绝对值与积分常数不要漏。"]
+  },
+  {
+    "id": "math-0254",
+    "name": "定积分区间可加性",
+    "nameEn": "Additivity of Definite Integrals",
+    "aliases": ["定积分区间可加性", "Additivity of Definite Integrals"],
+    "subject": "math",
+    "stage": "secondary",
+    "category": "calculus",
+    "tags": ["微积分", "中学", "数学"],
+    "latex": "\\int_a^b f(x)\\,dx=\\int_a^c f(x)\\,dx+\\int_c^b f(x)\\,dx",
+    "displayMode": "block",
+    "description": "定积分可以在区间内任意插入分点 c 拆成两段积分之和。",
+    "status": "published",
+    "order": 58,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在相关区间上可积。"],
+    "variables": [
+      {
+        "symbol": "a, b, c",
+        "meaning": "积分上下限及区间分点"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被积函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      }
+    ],
+    "examples": ["∫₀² x dx = ∫₀¹ x dx + ∫₁² x dx = 0.5 + 1.5 = 2。"],
+    "pitfalls": ["定积分可加性要求拆分点位于区间内，方向与上下限要对应；上限小于下限时变号。"]
+  },
+  {
+    "id": "math-0255",
+    "name": "变上限积分求导",
+    "nameEn": "Fundamental Theorem of Calculus (Derivative Form)",
+    "aliases": ["变上限积分求导", "Fundamental Theorem of Calculus (Derivative Form)", "变限积分求导"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{d}{dx}\\int_a^x f(t)\\,dt=f(x)",
+    "displayMode": "block",
+    "description": "变上限积分对上限 x 求导，结果等于被积函数在 x 处的值。",
+    "status": "published",
+    "order": 59,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 在区间上连续。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "积分下限"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分上限"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被积函数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "积分变量"
+      }
+    ],
+    "examples": ["d/dx ∫₀^x sin t dt = sin x。"],
+    "pitfalls": ["变上限积分求导先将被积函数中的上限变量替换并乘上限导数；被积函数含参时不能直接求导。"]
+  },
+  {
+    "id": "math-0256",
+    "name": "旋转体侧面积",
+    "nameEn": "Surface Area of a Solid of Revolution",
+    "aliases": ["旋转体侧面积", "Surface Area of a Solid of Revolution", "旋转曲面面积"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "S=2\\pi\\int_a^b y\\sqrt{1+(y')^2}\\,dx",
+    "displayMode": "block",
+    "description": "曲线 y = f(x) 绕 x 轴旋转一周所得旋转体的侧面积由积分给出。",
+    "status": "published",
+    "order": 60,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["y = f(x) ≥ 0，f 在 [a, b] 上连续可导。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "旋转体侧面积"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "积分下限和上限"
+      },
+      {
+        "symbol": "y",
+        "meaning": "曲线对应的函数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "积分变量"
+      }
+    ],
+    "examples": ["y = x 绕 x 轴旋转（0 ≤ x ≤ 1），S = 2π∫₀¹ x√2 dx = π√2。"],
+    "pitfalls": ["旋转体侧面积用弧长微元 ds，不是截面面积；积分变量与半径函数要对应。"]
+  },
+  {
+    "id": "math-0257",
+    "name": "极坐标面积公式",
+    "nameEn": "Area in Polar Coordinates",
+    "aliases": ["极坐标面积公式", "Area in Polar Coordinates", "极坐标求面积"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "A=\\frac{1}{2}\\int_{\\alpha}^{\\beta} r^2\\,d\\theta",
+    "displayMode": "block",
+    "description": "极坐标曲线 r = r(θ) 与两条射线围成的扇形区域面积由二分之一 r² 对 θ 积分给出。",
+    "status": "published",
+    "order": 61,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["α < β，r(θ) 连续。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "极坐标图形的面积"
+      },
+      {
+        "symbol": "\\alpha, \\beta",
+        "meaning": "极角的下限和上限"
+      },
+      {
+        "symbol": "r",
+        "meaning": "极径函数"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "极角"
+      }
+    ],
+    "examples": ["r = 1（0 ≤ θ ≤ 2π）围成的圆面积 A = 1/2∫₀^{2π} 1² dθ = π。"],
+    "pitfalls": ["极坐标面积 A=½∫r²dθ，½ 与 r² 不要漏；积分上下限对应扫过的角范围。"]
+  },
+  {
+    "id": "math-0258",
+    "name": "二重积分直角坐标",
+    "nameEn": "Double Integral in Cartesian Coordinates",
+    "aliases": ["二重积分直角坐标", "Double Integral in Cartesian Coordinates"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\iint_D f(x,y)\\,d\\sigma=\\int_a^b\\int_{\\varphi_1(x)}^{\\varphi_2(x)}f(x,y)\\,dy\\,dx",
+    "displayMode": "block",
+    "description": "把平面区域 D 上的二重积分化为先对 y 后对 x 的二次积分。",
+    "status": "published",
+    "order": 62,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["区域 D 可表示为 a ≤ x ≤ b、φ₁(x) ≤ y ≤ φ₂(x)。"],
+    "variables": [
+      {
+        "symbol": "D",
+        "meaning": "平面积分区域"
+      },
+      {
+        "symbol": "f",
+        "meaning": "被积函数"
+      },
+      {
+        "symbol": "x, y",
+        "meaning": "直角坐标"
+      },
+      {
+        "symbol": "\\sigma",
+        "meaning": "面积元素"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "x 的积分下限和上限"
+      },
+      {
+        "symbol": "\\varphi_1, \\varphi_2",
+        "meaning": "y 的下边界和上边界函数"
+      }
+    ],
+    "examples": ["∫₀¹∫₀^x xy dy dx = ∫₀¹ x³/2 dx = 1/8。"],
+    "pitfalls": ["二重积分先画积分区域、确定上下限，内层积分时外层变量视为常数；别把积分次序弄反。"]
+  },
+  {
+    "id": "math-0259",
+    "name": "方向导数公式",
+    "nameEn": "Directional Derivative",
+    "aliases": ["方向导数公式", "Directional Derivative"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{\\partial f}{\\partial l}=\\nabla f\\cdot\\vec{e}_l",
+    "displayMode": "block",
+    "description": "函数沿方向 l 的方向导数等于梯度与单位方向向量的点积。",
+    "status": "published",
+    "order": 63,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 可微，eₗ 为方向 l 的单位向量。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "l",
+        "meaning": "指定的方向"
+      },
+      {
+        "symbol": "e_l",
+        "meaning": "方向 l 上的单位向量"
+      }
+    ],
+    "examples": [
+      "f(x, y) = x² + y² 在 (1, 1) 处沿 (1, 1)/√2 方向的方向导数为 ∇f·e = (2, 2)·(1/√2, 1/√2) = 2√2。"
+    ],
+    "pitfalls": ["方向导数中方向向量必须是单位向量，公式用 cosα、cosβ 或梯度点乘单位向量；别用非单位向量。"]
+  },
+  {
+    "id": "math-0260",
+    "name": "梯度公式",
+    "nameEn": "Gradient of a Scalar Function",
+    "aliases": ["梯度公式", "Gradient of a Scalar Function", "梯度"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\nabla f=\\left(\\frac{\\partial f}{\\partial x},\\ \\frac{\\partial f}{\\partial y}\\right)",
+    "displayMode": "block",
+    "description": "二元函数的梯度是偏导数构成的向量，指向函数增长最快的方向。",
+    "status": "published",
+    "order": 64,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f 可偏导。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "函数"
+      },
+      {
+        "symbol": "x, y",
+        "meaning": "自变量"
+      }
+    ],
+    "examples": ["f(x, y) = x² + y²，则 ∇f = (2x, 2y)；在 (1, 2) 处梯度为 (2, 4)。"],
+    "pitfalls": ["梯度是向量，指向函数增长最快方向，大小为方向导数最大值；分量是各自变量偏导。"]
+  },
+  {
+    "id": "math-0261",
+    "name": "拉格朗日乘数法",
+    "nameEn": "Lagrange Multipliers",
+    "aliases": ["拉格朗日乘数法", "Lagrange Multipliers", "拉格朗日乘子法"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\nabla f=\\lambda\\nabla g",
+    "displayMode": "block",
+    "description": "在约束 g(x, y) = 0 下求 f 的条件极值时，极值点处两函数梯度平行。",
+    "status": "published",
+    "order": 65,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f、g 可微且 ∇g ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "f, g",
+        "meaning": "目标函数与约束函数"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "拉格朗日乘数"
+      }
+    ],
+    "examples": ["求 x + y 在 x² + y² = 2 上的最大值，令 ∇f = λ∇g 得 x = y = 1，最大值为 2。"],
+    "pitfalls": ["拉格朗日乘数法需联立偏导方程组并比较所有驻点与边界点，别只求出一个驻点就下结论。"]
+  },
+  {
+    "id": "math-0262",
+    "name": "p 级数收敛条件",
+    "nameEn": "Convergence of the p-Series",
+    "aliases": ["p 级数收敛条件", "Convergence of the p-Series", "p级数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\sum_{n=1}^{\\infty}\\frac{1}{n^p}<\\infty\\iff p>1",
+    "displayMode": "block",
+    "description": "p 级数在 p 大于 1 时收敛，在 p 小于或等于 1 时发散。",
+    "status": "published",
+    "order": 66,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["p 为实数。"],
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "求和项的序号（n→∞）"
+      },
+      {
+        "symbol": "p",
+        "meaning": "级数的幂参数"
+      }
+    ],
+    "examples": ["∑ 1/n² 收敛（p = 2 > 1）；∑ 1/n 发散（p = 1）。"],
+    "pitfalls": ["p 级数 ∑1/n^p 在 p>1 时收敛、p≤1 时发散，临界 p=1 是调和级数发散。"]
+  },
+  {
+    "id": "math-0263",
+    "name": "比值审敛法",
+    "nameEn": "Ratio Test",
+    "aliases": ["比值审敛法", "Ratio Test", "达朗贝尔判别法"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\lim_{n\\to\\infty}\\left|\\frac{a_{n+1}}{a_n}\\right|=\\rho<1\\Rightarrow\\sum a_n<\\infty",
+    "displayMode": "block",
+    "description": "正项或任意项级数相邻项比值极限小于 1 时绝对收敛，大于 1 时发散。",
+    "status": "published",
+    "order": 67,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ρ = 1 时失效；aₙ ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "n",
+        "meaning": "求和项的序号"
+      },
+      {
+        "symbol": "a_n",
+        "meaning": "级数第 n 项"
+      },
+      {
+        "symbol": "a_{n+1}",
+        "meaning": "级数第 n+1 项"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "相邻项比值绝对值的极限"
+      }
+    ],
+    "examples": ["∑ 1/n! 中 |a_{n+1}/a_n| = 1/(n+1) → 0 < 1，故级数收敛。"],
+    "pitfalls": ["比值审敛法极限小于 1 收敛、大于 1 发散，等于 1 时失效，不能直接判收敛。"]
+  },
+  {
+    "id": "math-0264",
+    "name": "可分离变量微分方程",
+    "nameEn": "Separable Differential Equation",
+    "aliases": ["可分离变量微分方程", "Separable Differential Equation", "变量分离法"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "\\frac{dy}{dx}=f(x)g(y)\\Rightarrow\\int\\frac{dy}{g(y)}=\\int f(x)\\,dx+C",
+    "displayMode": "block",
+    "description": "一阶可分离变量微分方程可把含 y 与含 x 的项分置两边后分别积分。",
+    "status": "published",
+    "order": 68,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["g(y) ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "x, y",
+        "meaning": "自变量与因变量"
+      },
+      {
+        "symbol": "f, g",
+        "meaning": "分别只含 x 和 y 的函数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["dy/dx = xy 分离变量得 ∫ dy/y = ∫ x dx，通解 y = C e^{x²/2}。"],
+    "pitfalls": ["分离变量时除以含 y 的因子可能丢失常数解（如 y=0），最后要单独检验。"]
+  },
+  {
+    "id": "math-0265",
+    "name": "一阶线性微分方程通解",
+    "nameEn": "General Solution of a First-Order Linear ODE",
+    "aliases": ["一阶线性微分方程通解", "General Solution of a First-Order Linear ODE", "一阶线性微分方程"],
+    "subject": "math",
+    "stage": "university",
+    "category": "calculus",
+    "tags": ["微积分", "大学", "数学"],
+    "latex": "y=e^{-\\int P(x)\\,dx}\\left(\\int Q(x)e^{\\int P(x)\\,dx}\\,dx+C\\right)",
+    "displayMode": "block",
+    "description": "一阶线性微分方程 y′ + P(x)y = Q(x) 的通解由积分因子法给出。",
+    "status": "published",
+    "order": 69,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["P、Q 在所考虑区间上连续。"],
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "微分方程的解"
+      },
+      {
+        "symbol": "x",
+        "meaning": "自变量"
+      },
+      {
+        "symbol": "P(x), Q(x)",
+        "meaning": "一阶线性微分方程的两个系数函数"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "C",
+        "meaning": "积分常数"
+      }
+    ],
+    "examples": ["y′ + y = 1 中 P(x) = 1、Q(x) = 1，通解 y = 1 + C e^{−x}。"],
+    "pitfalls": ["一阶线性通解公式中积分因子为 e^{∫Pdx}，积分常数 C 与绝对值符号不要漏。"]
+  }
+]

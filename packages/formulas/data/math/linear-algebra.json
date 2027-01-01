@@ -1,0 +1,1675 @@
+[
+  {
+    "id": "math-0111",
+    "name": "矩阵乘法定义",
+    "nameEn": "Matrix Multiplication",
+    "aliases": ["矩阵乘法定义", "Matrix Multiplication"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "(AB)_{ij} = \\sum_{k=1}^{n} a_{ik}b_{kj}",
+    "displayMode": "block",
+    "description": "矩阵乘法定义是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A, B",
+        "meaning": "两个可乘矩阵"
+      },
+      {
+        "symbol": "i, j",
+        "meaning": "结果矩阵的行标和列标"
+      },
+      {
+        "symbol": "k",
+        "meaning": "求和指标"
+      },
+      {
+        "symbol": "n",
+        "meaning": "内维数"
+      },
+      {
+        "symbol": "a_{ik}, b_{kj}",
+        "meaning": "矩阵 A、B 的对应元素"
+      }
+    ],
+    "conditions": ["A 为 m×n 矩阵，B 为 n×p 矩阵，列数与行数必须相同；C = AB 为 m×p 矩阵。"],
+    "examples": ["A = [[1, 2], [3, 4]]，B = [[2, 0], [1, 3]]，则 AB = [[4, 6], [10, 12]]。"],
+    "pitfalls": ["矩阵乘法要求左矩阵列数等于右矩阵行数，且 AB 一般不等于 BA；元素是行乘列求和。"]
+  },
+  {
+    "id": "math-0112",
+    "name": "矩阵转置性质",
+    "nameEn": "Transpose of a Product",
+    "aliases": ["矩阵转置性质", "Transpose of a Product"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "(AB)^T = B^T A^T",
+    "displayMode": "inline",
+    "description": "矩阵转置性质是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "矩阵 B"
+      },
+      {
+        "symbol": "T",
+        "meaning": "矩阵的转置"
+      }
+    ],
+    "conditions": ["A、B 为可相乘的矩阵，且 AB 有定义；(AB)^T = B^T A^T，转置后乘积顺序交换。"],
+    "examples": ["A = [[1, 2], [3, 4]]，B = [[2, 1], [0, 1]]，验证得 (AB)ᵀ = BᵀAᵀ。"],
+    "pitfalls": ["(AB)^T=B^T A^T 顺序要反，且 (A^T)^T=A，别直接把乘积转置写成 A^T B^T。"]
+  },
+  {
+    "id": "math-0113",
+    "name": "逆矩阵定义",
+    "nameEn": "Definition of Inverse Matrix",
+    "aliases": ["逆矩阵定义", "Definition of Inverse Matrix"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "AA^{-1} = A^{-1}A = I",
+    "displayMode": "inline",
+    "description": "逆矩阵定义是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "可逆矩阵 A"
+      },
+      {
+        "symbol": "I",
+        "meaning": "单位矩阵"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵且 det A ≠ 0（满秩）；A⁻¹ 为 A 的逆矩阵，I 为同阶单位矩阵。"],
+    "examples": ["A = [[2, 1], [1, 1]]，det A = 1，故 A⁻¹ = [[1, −1], [−1, 2]]，且 AA⁻¹ = I。"],
+    "pitfalls": ["只有方阵且行列式不为 0 才可逆，满足 AA⁻¹=I；不是所有方阵都有逆矩阵。"]
+  },
+  {
+    "id": "math-0114",
+    "name": "二阶行列式",
+    "nameEn": "Second-Order Determinant",
+    "aliases": ["二阶行列式", "Second-Order Determinant"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\det\\begin{pmatrix}a & b\\\\c & d\\end{pmatrix} = ad - bc",
+    "displayMode": "block",
+    "description": "二阶行列式是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b, c, d",
+        "meaning": "二阶行列式的四个元素（a d - b c）"
+      }
+    ],
+    "conditions": ["a、b、c、d 为二阶方阵元素；det A = ad − bc。"],
+    "examples": ["二阶行列式 |2 1; 1 2| = 2×2 − 1×1 = 3。"],
+    "pitfalls": ["二阶行列式 ad−bc，主对角线乘积减副对角线乘积，顺序写反会变号。"]
+  },
+  {
+    "id": "math-0115",
+    "name": "三阶行列式展开",
+    "nameEn": "Expansion of a Third-Order Determinant",
+    "aliases": ["三阶行列式展开", "Expansion of a Third-Order Determinant"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\det A = \\sum_{j=1}^{3}(-1)^{i+j}a_{ij}M_{ij}",
+    "displayMode": "block",
+    "description": "三阶行列式展开是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "j, i",
+        "meaning": "列标和行标"
+      },
+      {
+        "symbol": "a_{ij}",
+        "meaning": "矩阵第 i 行第 j 列元素"
+      },
+      {
+        "symbol": "M_{ij}",
+        "meaning": "元素 a_{ij} 的余子式（此处按第 i 行展开）"
+      }
+    ],
+    "conditions": ["A 为三阶方阵；按第 i 行展开时，M_ij 为对应代数余子式的余子式，注意符号 (−1)^(i+j)。"],
+    "examples": ["行列式 |1 0 0; 0 2 0; 0 0 3| 按第一行展开得 1×(2×3) = 6。"],
+    "pitfalls": ["按行/列展开时元素要乘对应代数余子式并带 (−1)^{i+j} 符号，别漏项或负号。"]
+  },
+  {
+    "id": "math-0116",
+    "name": "伴随矩阵求逆",
+    "nameEn": "Inverse via Adjugate Matrix",
+    "aliases": ["伴随矩阵求逆", "Inverse via Adjugate Matrix"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A^{-1} = \\frac{1}{\\det A}\\operatorname{adj}A",
+    "displayMode": "block",
+    "description": "伴随矩阵求逆是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      }
+    ],
+    "conditions": ["A 为可逆方阵（det A ≠ 0）；adj A 为伴随矩阵，A⁻¹ = adj A / det A。"],
+    "examples": ["A = [[2, 1], [1, 1]]，det A = 1，故 A⁻¹ = [[1, −1], [−1, 2]]，且 AA⁻¹ = I。"],
+    "pitfalls": ["A⁻¹=A*/|A|，分母行列式不能漏且 |A|≠0，伴随矩阵是代数余子式矩阵的转置。"]
+  },
+  {
+    "id": "math-0117",
+    "name": "矩阵秩的不等式",
+    "nameEn": "Rank Inequality for Products",
+    "aliases": ["矩阵秩的不等式", "Rank Inequality for Products"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\operatorname{rank}(AB) \\leq \\min(\\operatorname{rank}A, \\operatorname{rank}B)",
+    "displayMode": "block",
+    "description": "矩阵秩的不等式是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A, B",
+        "meaning": "两个矩阵"
+      }
+    ],
+    "conditions": ["A、B 为可相乘的矩阵；rank(AB) ≤ min(rank A, rank B)。"],
+    "examples": ["A = [[1, 2], [2, 4]] 两行成比例，故 rank A = 1 < min(2, 2) = 2。"],
+    "pitfalls": ["秩不等式方向要记牢，初等变换不改变秩；矩阵乘积的秩不超过任一因子矩阵的秩。"]
+  },
+  {
+    "id": "math-0118",
+    "name": "特征方程",
+    "nameEn": "Characteristic Equation",
+    "aliases": ["特征方程", "Characteristic Equation"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\det(A - \\lambda I) = 0",
+    "displayMode": "inline",
+    "description": "特征方程是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "特征值"
+      },
+      {
+        "symbol": "I",
+        "meaning": "单位矩阵"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵，I 为同阶单位矩阵；λ 为特征值，满足 det(A − λI) = 0。"],
+    "examples": ["A = [[2, 0], [0, 3]]，det(A − λI) = (2 − λ)(3 − λ) = 0，特征值为 λ₁ = 2、λ₂ = 3。"],
+    "pitfalls": ["由 |A−λI|=0 或 |λI−A|=0 求特征值，同一题符号要统一；代数重数与几何重数要区分。"]
+  },
+  {
+    "id": "math-0119",
+    "name": "特征值与矩阵的迹",
+    "nameEn": "Eigenvalues and Trace",
+    "aliases": ["特征值与矩阵的迹", "Eigenvalues and Trace"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\sum_{i=1}^{n}\\lambda_i = \\operatorname{tr}(A)",
+    "displayMode": "block",
+    "description": "特征值与矩阵的迹是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "i",
+        "meaning": "特征值序号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "矩阵阶数"
+      },
+      {
+        "symbol": "\\lambda_i",
+        "meaning": "第 i 个特征值"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵；λ_i 为其全部特征值（按代数重数计），tr(A) 为主对角线元素之和。"],
+    "examples": [
+      "A = [[2, 0], [0, 3]] 的特征值为 2、3；λ₁ + λ₂ = 5 = tr A，λ₁λ₂ = 6 = det A；对 A、B 亦有 tr(AB) = tr(BA) = 8。"
+    ],
+    "pitfalls": ["所有特征值之和等于矩阵的迹 tr(A)，不用先求特征向量，别把和当成行列式。"]
+  },
+  {
+    "id": "math-0120",
+    "name": "特征值与行列式",
+    "nameEn": "Eigenvalues and Determinant",
+    "aliases": ["特征值与行列式", "Eigenvalues and Determinant"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\prod_{i=1}^{n}\\lambda_i = \\det A",
+    "displayMode": "block",
+    "description": "特征值与行列式是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "i",
+        "meaning": "特征值序号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "矩阵阶数"
+      },
+      {
+        "symbol": "\\lambda_i",
+        "meaning": "第 i 个特征值"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵；λ_i 为其全部特征值（按代数重数计），乘积等于 det A。"],
+    "examples": ["A = [[2, 0], [0, 3]] 的特征值为 2、3，故 det A = λ₁λ₂ = 6。"],
+    "pitfalls": ["所有特征值之积等于行列式 |A|，注意重根与负号。"]
+  },
+  {
+    "id": "math-0121",
+    "name": "向量内积坐标公式",
+    "nameEn": "Dot Product in Coordinates",
+    "aliases": ["向量内积坐标公式", "Dot Product in Coordinates"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\mathbf{a}\\cdot\\mathbf{b} = \\sum_{i=1}^{n} a_i b_i",
+    "displayMode": "block",
+    "description": "向量内积坐标公式是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "两个 n 维向量"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分量序号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "向量维数"
+      },
+      {
+        "symbol": "a_i, b_i",
+        "meaning": "两向量的第 i 个分量"
+      }
+    ],
+    "conditions": ["a、b 为同维实向量；分量均为实数，内积结果为标量。"],
+    "examples": ["a = (1, 2, 3)、b = (4, 5, 6)，a·b = 1×4 + 2×5 + 3×6 = 32。"],
+    "pitfalls": ["内积 a·b=axbx+ayby+azbz 结果是标量，别与叉积混淆。"]
+  },
+  {
+    "id": "math-0122",
+    "name": "向量叉积模长公式",
+    "nameEn": "Magnitude of the Cross Product",
+    "aliases": ["向量叉积模长公式", "Magnitude of the Cross Product"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\lvert\\mathbf{a}\\times\\mathbf{b}\\rvert = \\lvert\\mathbf{a}\\rvert\\lvert\\mathbf{b}\\rvert\\sin\\theta",
+    "displayMode": "inline",
+    "description": "向量叉积模长公式的数学表达式。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "两个向量"
+      },
+      {
+        "symbol": "\\theta",
+        "meaning": "两向量的夹角"
+      }
+    ],
+    "conditions": ["a、b 为三维空间向量；θ 为两向量夹角（0 ≤ θ ≤ π），叉积方向符合右手定则。"],
+    "examples": ["a = (1, 0, 0)、b = (0, 1, 0)，a×b = (0, 0, 1)，其模长为 1。"],
+    "pitfalls": ["|a×b|=|a||b|sinθ，方向由右手定则确定，交换顺序结果变号。"]
+  },
+  {
+    "id": "math-0123",
+    "name": "向量夹角公式",
+    "nameEn": "Angle Between Vectors",
+    "aliases": ["向量夹角公式", "Angle Between Vectors"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\cos\\theta = \\frac{\\mathbf{a}\\cdot\\mathbf{b}}{\\lvert\\mathbf{a}\\rvert\\lvert\\mathbf{b}\\rvert}",
+    "displayMode": "block",
+    "description": "向量夹角公式的数学表达式。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\theta",
+        "meaning": "两向量的夹角"
+      },
+      {
+        "symbol": "a, b",
+        "meaning": "两个向量"
+      }
+    ],
+    "conditions": ["a、b 为非零向量；θ 为两向量夹角，范围 0 ≤ θ ≤ π。"],
+    "examples": ["a = (1, 0)、b = (1, 1)，cosθ = 1/(1×√2) = √2/2，故夹角 θ = 45°。"],
+    "pitfalls": ["cosθ=(a·b)/(|a||b|)，分母是两个向量模长乘积，夹角范围 [0,π]。"]
+  },
+  {
+    "id": "math-0124",
+    "name": "正交投影公式",
+    "nameEn": "Orthogonal Projection",
+    "aliases": ["正交投影公式", "Orthogonal Projection"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\operatorname{proj}_v u = \\frac{u\\cdot v}{v\\cdot v}v",
+    "displayMode": "block",
+    "description": "正交投影公式是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "u",
+        "meaning": "被投影的向量"
+      },
+      {
+        "symbol": "v",
+        "meaning": "投影方向向量"
+      }
+    ],
+    "conditions": ["v 为非零向量；u 为待投影向量，proj_v u 表示 u 在 v 方向上的正交投影。"],
+    "examples": ["u = (2, 1)、v = (1, 1)，proj_v u = (u·v)/(v·v)·v = (3/2)(1, 1) = (3/2, 3/2)。"],
+    "pitfalls": ["投影向量=(a·b/|b|²)b，分母是 |b|² 不是 |b|，投影长度可正可负取绝对值。"]
+  },
+  {
+    "id": "math-0125",
+    "name": "线性方程组有解判定",
+    "nameEn": "Criterion for Solvability of Linear Systems",
+    "aliases": ["线性方程组有解判定", "Criterion for Solvability of Linear Systems"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A\\mathbf{x} = b\\ \\text{有解} \\iff \\operatorname{rank}A = \\operatorname{rank}(A\\mid b)",
+    "displayMode": "block",
+    "description": "线性方程组有解的充要条件是系数矩阵的秩等于增广矩阵的秩。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "系数矩阵"
+      },
+      {
+        "symbol": "x",
+        "meaning": "未知向量"
+      },
+      {
+        "symbol": "b",
+        "meaning": "常数项列向量"
+      }
+    ],
+    "conditions": [
+      "A 为 m×n 系数矩阵，b 为 m 维常数列向量；(A|b) 为增广矩阵；方程组相容当且仅当系数矩阵与增广矩阵秩相等。"
+    ],
+    "examples": ["x + y = 2、x − y = 0 的系数矩阵与增广矩阵秩均为 2，有唯一解 x = y = 1。"],
+    "pitfalls": ["比较 r(A) 与 r(A|b)：不相等无解，相等时有解；r(A)=r(A|b)=n 时唯一解。"]
+  },
+  {
+    "id": "math-0126",
+    "name": "克拉默法则",
+    "nameEn": "Cramer's Rule",
+    "aliases": ["克拉默法则", "Cramer's Rule"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "x_i = \\frac{\\det A_i}{\\det A}",
+    "displayMode": "block",
+    "description": "克拉默法则是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x_i",
+        "meaning": "方程组的第 i 个未知数"
+      },
+      {
+        "symbol": "A_i",
+        "meaning": "用 b 替换 A 的第 i 列得到的矩阵"
+      },
+      {
+        "symbol": "A",
+        "meaning": "系数矩阵"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵且 det A ≠ 0；b 为 n 维列向量，A_i 为用 b 替换 A 的第 i 列所得矩阵。"],
+    "examples": ["方程组 2x + y = 5、x + 3y = 10，D = 5、D_x = 5、D_y = 15，故 x = 1、y = 3。"],
+    "pitfalls": ["要求系数行列式 D≠0；分子行列式是把对应列替换为常数项，分母仍是 D。"]
+  },
+  {
+    "id": "math-0127",
+    "name": "施密特正交化",
+    "nameEn": "Gram-Schmidt Orthogonalization",
+    "aliases": ["施密特正交化", "Gram-Schmidt Orthogonalization"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\beta_k = \\alpha_k - \\sum_{i=1}^{k-1}\\frac{\\langle\\alpha_k,\\beta_i\\rangle}{\\langle\\beta_i,\\beta_i\\rangle}\\beta_i",
+    "displayMode": "block",
+    "description": "施密特正交化是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\alpha_k",
+        "meaning": "第 k 个待正交化向量"
+      },
+      {
+        "symbol": "\\beta_k",
+        "meaning": "正交化后的第 k 个向量"
+      },
+      {
+        "symbol": "i",
+        "meaning": "求和指标"
+      },
+      {
+        "symbol": "k",
+        "meaning": "当前向量序号"
+      }
+    ],
+    "conditions": ["α_1, …, α_k 线性无关；β_i 为正交向量组，需按顺序逐个正交化后再单位化。"],
+    "examples": ["对 a₁ = (1, 1)、a₂ = (1, 0) 正交化：b₁ = (1, 1)，b₂ = a₂ − (1/2)b₁ = (1/2, −1/2)。"],
+    "pitfalls": ["施密特正交化每步要减去在已有正交向量上的投影，最后还要单位化；别忘减去所有前面向量。"]
+  },
+  {
+    "id": "math-0128",
+    "name": "矩阵相似",
+    "nameEn": "Similar Matrices",
+    "aliases": ["矩阵相似", "Similar Matrices"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "P^{-1}AP = B",
+    "displayMode": "inline",
+    "description": "矩阵相似是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "可逆相似变换矩阵"
+      },
+      {
+        "symbol": "A, B",
+        "meaning": "相似的两个矩阵"
+      }
+    ],
+    "conditions": ["A、B 为同阶方阵，且存在可逆矩阵 P 使 P⁻¹AP = B；相似矩阵具有相同的特征值、迹和行列式。"],
+    "examples": ["A = [[2, 1], [0, 3]] 与 B = [[2, 0], [0, 3]] 相似，取 P = [[1, 1], [0, 1]] 有 P⁻¹AP = B。"],
+    "pitfalls": ["相似矩阵特征多项式、特征值、迹和行列式相同，但特征向量一般不同。"]
+  },
+  {
+    "id": "math-0129",
+    "name": "二次型矩阵表示",
+    "nameEn": "Matrix Form of a Quadratic Form",
+    "aliases": ["二次型矩阵表示", "Matrix Form of a Quadratic Form"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "f(x) = x^T A x",
+    "displayMode": "inline",
+    "description": "二次型矩阵表示是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f(x)",
+        "meaning": "二次型"
+      },
+      {
+        "symbol": "x",
+        "meaning": "变量列向量"
+      },
+      {
+        "symbol": "A",
+        "meaning": "实对称矩阵"
+      }
+    ],
+    "conditions": ["f(x) = x^T A x，A 为实对称矩阵（可在对称化后使用）；x 为 n 维实向量。"],
+    "examples": ["二次型 f(x, y) = 2x² + 2xy + 2y² 的矩阵为 [[2, 1], [1, 2]]。"],
+    "pitfalls": ["二次型矩阵为对称矩阵，交叉项系数要除以 2 放在非对角元，别直接填整系数。"]
+  },
+  {
+    "id": "math-0130",
+    "name": "奇异值分解",
+    "nameEn": "Singular Value Decomposition",
+    "aliases": ["奇异值分解", "Singular Value Decomposition"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A = U\\Sigma V^T",
+    "displayMode": "inline",
+    "description": "奇异值分解是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "待分解矩阵"
+      },
+      {
+        "symbol": "U",
+        "meaning": "左奇异向量矩阵"
+      },
+      {
+        "symbol": "\\Sigma",
+        "meaning": "奇异值对角矩阵"
+      },
+      {
+        "symbol": "V",
+        "meaning": "右奇异向量矩阵"
+      }
+    ],
+    "conditions": ["A 为 m×n 实矩阵；U、V 为正交矩阵，Σ 为 m×n 对角矩阵，对角元为非负奇异值。"],
+    "examples": ["A = [[3, 0], [0, 4]] 的奇异值为 3、4，其 SVD 中 Σ = diag(3, 4)。"],
+    "pitfalls": ["A=UΣV^T 中 U、V 为正交矩阵，奇异值非负，Σ 尺寸与 A 对应，别漏零奇异值。"]
+  },
+  {
+    "id": "math-0131",
+    "name": "行列式乘法性质",
+    "nameEn": "Determinant of a Product",
+    "aliases": ["行列式乘法性质", "Determinant of a Product"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\det(AB) = \\det A \\det B",
+    "displayMode": "inline",
+    "description": "行列式乘法性质是线性代数中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "矩阵 B"
+      }
+    ],
+    "conditions": ["A、B 为同阶方阵；det(AB) = det A · det B。"],
+    "examples": [
+      "A = [[1, 2], [3, 4]]、B = [[2, 0], [1, 1]]，det A = −2、det B = 2，det(AB) = −4 = det A·det B。"
+    ],
+    "pitfalls": ["|AB|=|A||B|，行列式是标量；矩阵乘法与行列式乘法不要混。"]
+  },
+  {
+    "id": "math-0308",
+    "name": "单位矩阵性质",
+    "nameEn": "Identity Matrix Property",
+    "aliases": ["单位矩阵性质", "Identity Matrix Property", "单位阵性质"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "AI=IA=A",
+    "displayMode": "block",
+    "description": "单位矩阵与任意同阶方阵相乘，结果仍为该方阵本身。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "I",
+        "meaning": "单位矩阵"
+      }
+    ],
+    "conditions": ["I 为与 A 同阶的单位矩阵；A 为任意同阶方阵。"],
+    "examples": ["设 A = [[1, 2], [3, 4]]，则 IA = AI = A；若 A 可逆，则 A⁻¹A = AA⁻¹ = I。"],
+    "pitfalls": ["单位矩阵满足 IA=AI=A，维度要匹配；单位矩阵行列式为 1、迹为阶数 n。"]
+  },
+  {
+    "id": "math-0309",
+    "name": "矩阵数乘性质",
+    "nameEn": "Scalar Multiplication of Matrices",
+    "aliases": ["矩阵数乘性质", "Scalar Multiplication of Matrices"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "k(A+B)=kA+kB",
+    "displayMode": "block",
+    "description": "矩阵的数乘对矩阵加法满足分配律，k 为任意标量。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "求和指标或幂指数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "矩阵 B"
+      }
+    ],
+    "conditions": ["k 为标量，A、B 为同型矩阵；数乘按元素分配。"],
+    "examples": ["A = [[1, 2], [3, 4]]，k = 2、l = 3，则 (kl)A = 6A = [[6, 12], [18, 24]] = k(lA)。"],
+    "pitfalls": ["矩阵数乘 k 是每个元素乘 k，而行列式 |kA|=kⁿ|A|，两者不要混。"]
+  },
+  {
+    "id": "math-0310",
+    "name": "逆矩阵乘积法则",
+    "nameEn": "Inverse of a Matrix Product",
+    "aliases": ["逆矩阵乘积法则", "Inverse of a Matrix Product", "乘积的逆矩阵"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "(AB)^{-1}=B^{-1}A^{-1}",
+    "displayMode": "block",
+    "description": "两个可逆矩阵乘积的逆等于各矩阵逆按相反顺序相乘。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A、B 均为同阶可逆方阵。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "矩阵 B"
+      }
+    ],
+    "examples": [
+      "A = [[2, 1], [1, 1]]、B = [[1, 0], [1, 1]] 均可逆，AB = [[3, 1], [2, 1]]，则 (AB)⁻¹ = [[1, −1], [−2, 3]]。"
+    ],
+    "pitfalls": ["(AB)⁻¹=B⁻¹A⁻¹ 顺序要反，前提 A、B 均可逆。"]
+  },
+  {
+    "id": "math-0311",
+    "name": "数乘矩阵的逆",
+    "nameEn": "Inverse of a Scalar Multiple",
+    "aliases": ["数乘矩阵的逆", "Inverse of a Scalar Multiple", "数乘的逆矩阵"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "(kA)^{-1}=\\frac{1}{k}A^{-1}",
+    "displayMode": "block",
+    "description": "数 k 与可逆矩阵 A 乘积的逆等于 A 的逆除以 k。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k ≠ 0，A 可逆。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "求和指标或幂指数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      }
+    ],
+    "examples": ["A = [[2, 1], [1, 1]]，det A = 1，k = 2 时 (kA)⁻¹ = (1/k)A⁻¹ = (1/2)[[1, −1], [−1, 2]]。"],
+    "pitfalls": ["(kA)⁻¹=(1/k)A⁻¹，要求 k≠0 且 A 可逆，别写反成 kA⁻¹。"]
+  },
+  {
+    "id": "math-0312",
+    "name": "转置的逆",
+    "nameEn": "Inverse of a Transpose",
+    "aliases": ["转置的逆", "Inverse of a Transpose"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "(A^{T})^{-1}=(A^{-1})^{T}",
+    "displayMode": "block",
+    "description": "可逆矩阵转置的逆等于其逆矩阵的转置。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 可逆。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "T",
+        "meaning": "矩阵的转置"
+      }
+    ],
+    "examples": ["A = [[2, 1], [1, 1]]，A⁻¹ = [[1, −1], [−1, 2]]，则 (Aᵀ)⁻¹ = (A⁻¹)ᵀ = [[1, −1], [−1, 2]]。"],
+    "pitfalls": ["(A^T)⁻¹=(A⁻¹)^T，前提 A 可逆，别与转置的乘积反序混淆。"]
+  },
+  {
+    "id": "math-0313",
+    "name": "伴随矩阵性质",
+    "nameEn": "Adjugate Matrix Property",
+    "aliases": ["伴随矩阵性质", "Adjugate Matrix Property", "伴随矩阵公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "AA^{*}=|A|I",
+    "displayMode": "block",
+    "description": "矩阵与其伴随矩阵的乘积等于行列式乘以单位矩阵。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为 n 阶方阵。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "A^*",
+        "meaning": "A 的伴随矩阵"
+      },
+      {
+        "symbol": "I",
+        "meaning": "单位矩阵"
+      }
+    ],
+    "examples": ["A = [[2, 1], [1, 1]] 的伴随矩阵 A* = [[1, −1], [−1, 2]]，且 AA* = A*A = |A|I = I。"],
+    "pitfalls": ["A A*=|A|I，伴随矩阵元素是代数余子式的转置，注意符号与转置。"]
+  },
+  {
+    "id": "math-0314",
+    "name": "行列式转置不变",
+    "nameEn": "Determinant of a Transpose",
+    "aliases": ["行列式转置不变", "Determinant of a Transpose", "行列式转置性质"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|A^{T}|=|A|",
+    "displayMode": "block",
+    "description": "方阵转置后行列式的值保持不变。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "T",
+        "meaning": "矩阵的转置"
+      }
+    ],
+    "conditions": ["A 为方阵；转置不改变行列式的值。"],
+    "examples": [
+      "A = [[1, 2], [3, 4]]，det A = 1×4 − 2×3 = −2；Aᵀ = [[1, 3], [2, 4]]，det Aᵀ = −2，故 det Aᵀ = det A。"
+    ],
+    "pitfalls": ["|A^T|=|A|，转置不改变行列式的值，但矩阵转置本身不是行列式运算。"]
+  },
+  {
+    "id": "math-0315",
+    "name": "行列式数乘性质",
+    "nameEn": "Determinant of a Scalar Multiple",
+    "aliases": ["行列式数乘性质", "Determinant of a Scalar Multiple", "数乘行列式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|kA|=k^n|A|",
+    "displayMode": "block",
+    "description": "n 阶方阵乘以常数 k 后，其行列式等于原行列式乘以 k 的 n 次方。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为 n 阶方阵。"],
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "求和指标或幂指数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "n",
+        "meaning": "矩阵阶数或向量维数"
+      }
+    ],
+    "examples": ["2×2 矩阵 A = [[1, 2], [3, 4]]，k = 3 时 det(kA) = k² det A = 9×(−2) = −18。"],
+    "pitfalls": ["|kA|=kⁿ|A|，n 是矩阵阶数，不要漏指数 n。"]
+  },
+  {
+    "id": "math-0316",
+    "name": "逆矩阵行列式",
+    "nameEn": "Determinant of an Inverse Matrix",
+    "aliases": ["逆矩阵行列式", "Determinant of an Inverse Matrix"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|A^{-1}|=\\frac{1}{|A|}",
+    "displayMode": "block",
+    "description": "可逆矩阵的逆矩阵行列式等于原矩阵行列式的倒数。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 可逆，即 |A| ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      }
+    ],
+    "examples": ["A = [[2, 1], [1, 1]]，det A = 1，则 det(A⁻¹) = 1/det A = 1。"],
+    "pitfalls": ["|A⁻¹|=1/|A|，要求 |A|≠0，倒数关系和符号不要漏。"]
+  },
+  {
+    "id": "math-0317",
+    "name": "代数余子式",
+    "nameEn": "Cofactor of a Matrix Entry",
+    "aliases": ["代数余子式", "Cofactor of a Matrix Entry", "余子式与代数余子式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "C_{ij}=(-1)^{i+j}M_{ij}",
+    "displayMode": "block",
+    "description": "元素 aᵢⱼ 的代数余子式等于去掉第 i 行第 j 列所得余子式乘以 (−1) 的 i + j 次方。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "C_{ij}",
+        "meaning": "元素 a_{ij} 的代数余子式"
+      },
+      {
+        "symbol": "i, j",
+        "meaning": "行标和列标"
+      },
+      {
+        "symbol": "M_{ij}",
+        "meaning": "元素 a_{ij} 的余子式"
+      }
+    ],
+    "conditions": ["A 为方阵，M_ij 为元素 a_ij 的余子式；代数余子式 C_ij = (−1)^(i+j) M_ij。"],
+    "examples": ["A = [[1, 2], [3, 4]] 中，A₁₁ = (−1)^{1+1}·4 = 4，A₁₂ = (−1)^{1+2}·3 = −3。"],
+    "pitfalls": ["A_{ij}=(−1)^{i+j}M_{ij}，符号由 i+j 决定；余子式与代数余子式差一个符号。"]
+  },
+  {
+    "id": "math-0318",
+    "name": "行列式按行展开",
+    "nameEn": "Laplace Expansion Along a Row",
+    "aliases": ["行列式按行展开", "Laplace Expansion Along a Row", "拉普拉斯展开"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|A|=\\sum_{j=1}^{n}a_{ij}C_{ij}",
+    "displayMode": "block",
+    "description": "行列式等于任意一行元素与其对应代数余子式乘积之和。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "j",
+        "meaning": "列标（按第 i 行展开）"
+      },
+      {
+        "symbol": "n",
+        "meaning": "矩阵阶数"
+      },
+      {
+        "symbol": "a_{ij}, C_{ij}",
+        "meaning": "第 i 行第 j 列元素及其代数余子式"
+      }
+    ],
+    "conditions": ["A 为 n 阶方阵，按第 i 行展开；C_ij 为对应代数余子式。"],
+    "examples": ["三阶行列式 |1 2 0; 0 3 1; 2 0 1| 按第一行展开得 1×(3×1−1×0) − 2×(0×1−1×2) = 3 + 4 = 7。"],
+    "pitfalls": ["按某行展开为各元素乘其代数余子式之和，别漏 (−1)^{i+j} 符号。"]
+  },
+  {
+    "id": "math-0319",
+    "name": "三角矩阵行列式",
+    "nameEn": "Determinant of a Triangular Matrix",
+    "aliases": ["三角矩阵行列式", "Determinant of a Triangular Matrix"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|A|=a_{11}a_{22}\\cdots a_{nn}",
+    "displayMode": "block",
+    "description": "上三角或下三角方阵的行列式等于主对角线上所有元素的乘积。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "三角矩阵 A"
+      },
+      {
+        "symbol": "a_{11}, a_{22}, a_{nn}",
+        "meaning": "主对角线上的元素"
+      }
+    ],
+    "conditions": ["A 为 n 阶上三角或下三角矩阵；行列式等于主对角线元素之积。"],
+    "examples": ["上三角矩阵 A = [[2, 1, 3], [0, 4, 5], [0, 0, 6]] 的行列式等于对角线元素乘积 2×4×6 = 48。"],
+    "pitfalls": ["三角矩阵行列式等于主对角线元素之积，副对角线情形还要考虑符号。"]
+  },
+  {
+    "id": "math-0320",
+    "name": "矩阵的迹循环性",
+    "nameEn": "Cyclic Property of Trace",
+    "aliases": ["矩阵的迹循环性", "Cyclic Property of Trace", "迹的性质"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\operatorname{tr}(AB)=\\operatorname{tr}(BA)",
+    "displayMode": "block",
+    "description": "两个矩阵乘积的迹在交换乘法顺序后保持不变。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为 m×n 矩阵，B 为 n×m 矩阵。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "B",
+        "meaning": "矩阵 B"
+      }
+    ],
+    "examples": [
+      "A = [[2, 0], [0, 3]] 的特征值为 2、3；λ₁ + λ₂ = 5 = tr A，λ₁λ₂ = 6 = det A；对 A、B 亦有 tr(AB) = tr(BA) = 8。"
+    ],
+    "pitfalls": ["tr(AB)=tr(BA) 要求乘积有定义且为方阵；循环置换成立，但不能随意交换顺序。"]
+  },
+  {
+    "id": "math-0321",
+    "name": "向量模长公式",
+    "nameEn": "Magnitude of a Vector",
+    "aliases": ["向量模长公式", "Magnitude of a Vector", "向量长度公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "|\\vec{a}|=\\sqrt{\\vec{a}\\cdot\\vec{a}}",
+    "displayMode": "block",
+    "description": "向量模长等于它与自身点积的算术平方根，即各分量平方和的平方根。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "向量 a"
+      }
+    ],
+    "conditions": ["a 为实向量（或三维向量）；模长 |a| = √(a·a)，要求分量均为实数。"],
+    "examples": ["向量 a = (3, −2, 6)，||a||₂ = √(9 + 4 + 36) = 7。"],
+    "pitfalls": ["|a|=√(ax²+ay²+az²)，各分量平方求和再开方，别漏分量或根号。"]
+  },
+  {
+    "id": "math-0322",
+    "name": "向量叉积坐标式",
+    "nameEn": "Cross Product in Coordinates",
+    "aliases": ["向量叉积坐标式", "Cross Product in Coordinates", "叉积坐标公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\vec{a}\\times\\vec{b}=(a_2b_3-a_3b_2,\\ a_3b_1-a_1b_3,\\ a_1b_2-a_2b_1)",
+    "displayMode": "block",
+    "description": "三维向量叉积的分量由坐标交叉相乘相减得到，方向垂直于原两向量。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b",
+        "meaning": "两个三维向量"
+      },
+      {
+        "symbol": "a_1, a_2, a_3",
+        "meaning": "向量 a 的三个分量"
+      },
+      {
+        "symbol": "b_1, b_2, b_3",
+        "meaning": "向量 b 的三个分量"
+      }
+    ],
+    "conditions": ["a、b 为三维空间向量；叉积结果仍为三维向量，方向符合右手定则。"],
+    "examples": ["a = (1, 0, 0)、b = (0, 1, 0)，a×b = (0, 0, 1)，其模长为 1。"],
+    "pitfalls": ["叉积按行列式展开时 j 分量带负号，向量顺序写反会变号。"]
+  },
+  {
+    "id": "math-0323",
+    "name": "向量混合积",
+    "nameEn": "Scalar Triple Product",
+    "aliases": ["向量混合积", "Scalar Triple Product", "混合积公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "[\\vec{a},\\vec{b},\\vec{c}]=\\vec{a}\\cdot(\\vec{b}\\times\\vec{c})",
+    "displayMode": "block",
+    "description": "三个向量的混合积等于第一个向量与另两个向量叉积的点积，其绝对值表示平行六面体体积。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a, b, c",
+        "meaning": "三个三维向量"
+      }
+    ],
+    "conditions": ["a、b、c 为三维空间向量；混合积的绝对值表示以三向量为棱的平行六面体体积。"],
+    "examples": ["a = (1, 0, 0)、b = (0, 1, 0)、c = (0, 0, 2)，(a×b)·c = 2，对应平行六面体体积为 2。"],
+    "pitfalls": ["(a×b)·c 是标量，绝对值表示平行六面体体积；交换两向量变号，循环顺序不变。"]
+  },
+  {
+    "id": "math-0324",
+    "name": "向量垂直条件",
+    "nameEn": "Orthogonality Condition",
+    "aliases": ["向量垂直条件", "Orthogonality Condition"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\vec{a}\\perp\\vec{b}\\iff \\vec{a}\\cdot\\vec{b}=0",
+    "displayMode": "block",
+    "description": "两个非零向量垂直的充要条件是它们的点积为零。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["a、b 均为非零向量。"],
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "向量 a"
+      },
+      {
+        "symbol": "b",
+        "meaning": "向量 b 或列向量"
+      }
+    ],
+    "examples": ["a = (1, 2)、b = (2, −1)，a·b = 1×2 + 2×(−1) = 0，故 a ⊥ b。"],
+    "pitfalls": ["a·b=0 时两非零向量垂直，注意零向量与任意向量内积为 0 的特殊情况。"]
+  },
+  {
+    "id": "math-0325",
+    "name": "齐次方程组基础解系个数",
+    "nameEn": "Dimension of Solution Space",
+    "aliases": ["齐次方程组基础解系个数", "Dimension of Solution Space", "基础解系", "解空间维数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\dim N(A)=n-r(A)",
+    "displayMode": "block",
+    "description": "n 元齐次线性方程组 Ax = 0 的基础解系所含向量个数等于未知数个数减去系数矩阵的秩。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为 m×n 矩阵，r(A) 为矩阵的秩。"],
+    "variables": [
+      {
+        "symbol": "N(A)",
+        "meaning": "齐次方程组的解空间"
+      },
+      {
+        "symbol": "n",
+        "meaning": "未知数个数"
+      },
+      {
+        "symbol": "r(A)",
+        "meaning": "矩阵 A 的秩"
+      }
+    ],
+    "examples": [
+      "3 个未知数、系数矩阵秩 r = 2 的齐次线性方程组 Ax = 0，基础解系含 n − r = 3 − 2 = 1 个向量。"
+    ],
+    "pitfalls": ["基础解系向量个数为 n−r(A)，n 是未知数个数；基础解系需线性无关。"]
+  },
+  {
+    "id": "math-0326",
+    "name": "非齐次方程组通解结构",
+    "nameEn": "General Solution of a Nonhomogeneous System",
+    "aliases": ["非齐次方程组通解结构", "General Solution of a Nonhomogeneous System", "非齐次通解"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "x=x_p+x_h",
+    "displayMode": "block",
+    "description": "非齐次线性方程组的通解等于一个特解加上对应齐次方程组的通解。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["方程组有解，x_p 为一个特解，x_h 为对应齐次通解。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "非齐次方程组的通解"
+      },
+      {
+        "symbol": "x_p",
+        "meaning": "一个特解"
+      },
+      {
+        "symbol": "x_h",
+        "meaning": "对应齐次方程组的通解"
+      }
+    ],
+    "examples": [
+      "非齐次方程组特解 η* = (1, 0, 1)，对应齐次方程组基础解系 ξ = (1, 1, 0)，通解为 x = η* + Cξ。"
+    ],
+    "pitfalls": ["非齐次通解=特解+对应齐次方程组通解，不能只写特解。"]
+  },
+  {
+    "id": "math-0327",
+    "name": "特征向量定义",
+    "nameEn": "Eigenvector Equation",
+    "aliases": ["特征向量定义", "Eigenvector Equation", "特征值定义"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A\\vec{v}=\\lambda\\vec{v}",
+    "displayMode": "block",
+    "description": "矩阵 A 作用在特征向量 v 上只改变其长度（或反向），比例系数为特征值 λ。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["v 为非零向量。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "v",
+        "meaning": "特征向量"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "对应的特征值"
+      }
+    ],
+    "examples": ["A = [[2, 0], [0, 3]]、v = (1, 0)，Av = (2, 0) = 2v，故 v 是特征值 2 的特征向量。"],
+    "pitfalls": ["满足 Av=λv，且特征向量 v 不能是零向量；特征值可以是 0。"]
+  },
+  {
+    "id": "math-0328",
+    "name": "特征值幂性质",
+    "nameEn": "Powers of Eigenvalues",
+    "aliases": ["特征值幂性质", "Powers of Eigenvalues"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A^k\\vec{v}=\\lambda^k\\vec{v}",
+    "displayMode": "block",
+    "description": "若 λ 是 A 的特征值、v 是对应特征向量，则 λᵏ 是 Aᵏ 的特征值。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k 为正整数，v ≠ 0。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "k",
+        "meaning": "正整数幂指数"
+      },
+      {
+        "symbol": "v",
+        "meaning": "特征向量"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "对应的特征值"
+      }
+    ],
+    "examples": ["A = [[2, 0], [0, 3]] 特征值为 2、3，则 A² 的特征值为 4、9，tr(A²) = 4 + 9 = 13。"],
+    "pitfalls": ["A^k 的特征值为 λ^k（同一特征向量），A⁻¹ 的特征值为 1/λ（要求 λ≠0）。"]
+  },
+  {
+    "id": "math-0329",
+    "name": "矩阵对角化",
+    "nameEn": "Diagonalization of a Matrix",
+    "aliases": ["矩阵对角化", "Diagonalization of a Matrix", "相似对角化"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "P^{-1}AP=\\Lambda",
+    "displayMode": "block",
+    "description": "若 n 阶矩阵 A 有 n 个线性无关的特征向量，则可通过可逆矩阵 P 相似对角化。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["P 的列向量为 A 的特征向量，Λ 的对角元为相应特征值。"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "可逆矩阵（特征向量矩阵）"
+      },
+      {
+        "symbol": "A",
+        "meaning": "矩阵 A"
+      },
+      {
+        "symbol": "\\Lambda",
+        "meaning": "由特征值构成的对角矩阵"
+      }
+    ],
+    "examples": ["A = [[2, 1], [0, 3]] 与 B = [[2, 0], [0, 3]] 相似，取 P = [[1, 1], [0, 1]] 有 P⁻¹AP = B。"],
+    "pitfalls": ["n 阶矩阵可对角化需要 n 个线性无关特征向量；n 个互异特征值是充分条件。"]
+  },
+  {
+    "id": "math-0330",
+    "name": "实对称矩阵正交对角化",
+    "nameEn": "Orthogonal Diagonalization of a Real Symmetric Matrix",
+    "aliases": [
+      "实对称矩阵正交对角化",
+      "Orthogonal Diagonalization of a Real Symmetric Matrix",
+      "正交相似对角化"
+    ],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "Q^{T}AQ=\\Lambda",
+    "displayMode": "block",
+    "description": "实对称矩阵一定可以通过正交矩阵 Q 对角化，且 Q 的列向量是两两正交的特征向量。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为实对称矩阵，Q 为正交矩阵。"],
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "正交矩阵"
+      },
+      {
+        "symbol": "A",
+        "meaning": "实对称矩阵"
+      },
+      {
+        "symbol": "\\Lambda",
+        "meaning": "对角矩阵"
+      }
+    ],
+    "examples": [
+      "实对称矩阵 A = [[2, 1], [1, 2]] 的特征值为 1、3，对应正交单位特征向量 q₁ = (1, −1)/√2、q₂ = (1, 1)/√2，使 QᵀAQ = diag(1, 3)。"
+    ],
+    "pitfalls": ["实对称矩阵不同特征值对应的特征向量正交，正交对角化后别忘了单位化。"]
+  },
+  {
+    "id": "math-0331",
+    "name": "正交矩阵条件",
+    "nameEn": "Orthogonal Matrix Condition",
+    "aliases": ["正交矩阵条件", "Orthogonal Matrix Condition", "正交矩阵定义"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "Q^{T}Q=QQ^{T}=I",
+    "displayMode": "block",
+    "description": "方阵为正交矩阵当且仅当其转置等于其逆，列（行）向量组构成标准正交基。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["Q 为实方阵。"],
+    "variables": [
+      {
+        "symbol": "Q",
+        "meaning": "正交矩阵 Q 或矩阵 Q"
+      },
+      {
+        "symbol": "T",
+        "meaning": "矩阵的转置"
+      },
+      {
+        "symbol": "I",
+        "meaning": "单位矩阵"
+      }
+    ],
+    "examples": ["A = [[cosθ, −sinθ], [sinθ, cosθ]] 满足 AᵀA = I，是正交矩阵。"],
+    "pitfalls": ["正交矩阵满足 A^T A=I 或 A⁻¹=A^T，列向量是单位正交组，行列式为 ±1。"]
+  },
+  {
+    "id": "math-0332",
+    "name": "正定矩阵顺序主子式判定",
+    "nameEn": "Sylvester's Criterion for Positive Definiteness",
+    "aliases": [
+      "正定矩阵顺序主子式判定",
+      "Sylvester's Criterion for Positive Definiteness",
+      "正定矩阵判定",
+      "西尔维斯特准则"
+    ],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\Delta_k>0\\ (k=1,2,\\dots,n)\\iff A\\succ 0",
+    "displayMode": "block",
+    "description": "实对称矩阵正定的充要条件是它的各阶顺序主子式都大于零。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为实对称矩阵。"],
+    "variables": [
+      {
+        "symbol": "\\Delta_k",
+        "meaning": "矩阵 A 的 k 阶顺序主子式"
+      },
+      {
+        "symbol": "k",
+        "meaning": "阶数"
+      },
+      {
+        "symbol": "n",
+        "meaning": "矩阵阶数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "实对称矩阵"
+      }
+    ],
+    "examples": ["A = [[2, 1], [1, 2]] 的一阶顺序主子式 Δ₁ = 2 > 0，二阶 Δ₂ = 2×2−1×1 = 3 > 0，故 A 正定。"],
+    "pitfalls": ["正定要求各阶顺序主子式全大于 0；半正定才允许等于 0，且需另判。"]
+  },
+  {
+    "id": "math-0333",
+    "name": "二次型正交标准形",
+    "nameEn": "Canonical Form of a Quadratic Form",
+    "aliases": ["二次型正交标准形", "Canonical Form of a Quadratic Form", "二次型标准化"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "x^{T}Ax=\\lambda_1y_1^2+\\lambda_2y_2^2+\\cdots+\\lambda_ny_n^2",
+    "displayMode": "block",
+    "description": "通过正交变换 x = Qy，实二次型可化为只含平方项的标准形，系数为矩阵的特征值。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为实对称矩阵，Q 为正交矩阵。"],
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "原变量向量"
+      },
+      {
+        "symbol": "A",
+        "meaning": "实对称矩阵"
+      },
+      {
+        "symbol": "\\lambda_1, \\lambda_2, \\lambda_n",
+        "meaning": "矩阵的特征值"
+      },
+      {
+        "symbol": "y_1, y_2, y_n",
+        "meaning": "新变量向量的分量"
+      }
+    ],
+    "examples": ["二次型 f(x, y) = 2x² + 2xy + 2y² 的特征值为 1、3，经正交变换化为标准形 f = y₁² + 3y₂²。"],
+    "pitfalls": ["先用正交变换化标准形，标准形系数是特征值，别漏变量替换关系。"]
+  },
+  {
+    "id": "math-0334",
+    "name": "向量 2-范数",
+    "nameEn": "Euclidean Norm of a Vector",
+    "aliases": ["向量 2-范数", "Euclidean Norm of a Vector", "欧几里得范数"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "\\|x\\|_2=\\sqrt{\\sum_{i=1}^{n}x_i^2}",
+    "displayMode": "block",
+    "description": "向量的 2-范数（欧几里得范数）等于各分量平方和的平方根。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x",
+        "meaning": "向量 x"
+      },
+      {
+        "symbol": "i",
+        "meaning": "分量序号"
+      },
+      {
+        "symbol": "n",
+        "meaning": "向量维数"
+      },
+      {
+        "symbol": "x_i",
+        "meaning": "向量 x 的第 i 个分量"
+      }
+    ],
+    "conditions": ["x 为 n 维实向量（或复向量取模）；2-范数为各分量平方和的平方根。"],
+    "examples": ["向量 a = (3, −2, 6)，||a||₂ = √(9 + 4 + 36) = 7。"],
+    "pitfalls": ["||x||₂=√(Σxᵢ²)，先平方求和再开方，别漏根号。"]
+  },
+  {
+    "id": "math-0335",
+    "name": "最小二乘正规方程",
+    "nameEn": "Normal Equations for Least Squares",
+    "aliases": ["最小二乘正规方程", "Normal Equations for Least Squares", "最小二乘法正规方程"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "A^{T}A\\hat{x}=A^{T}b",
+    "displayMode": "block",
+    "description": "超定方程组 Ax = b 的最小二乘解满足正规方程，即使残差平方和最小的解。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 列满秩时 AᵀA 可逆，解唯一。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "设计矩阵"
+      },
+      {
+        "symbol": "\\hat{x}",
+        "meaning": "最小二乘解向量"
+      },
+      {
+        "symbol": "b",
+        "meaning": "观测值列向量"
+      }
+    ],
+    "examples": [
+      "对数据 (1, 2)、(2, 4)、(3, 5) 拟合 y = ax + b，正规方程 [[14, 6], [6, 3]][a b]ᵀ = [25, 11]ᵀ，解得 a = 1.5、b ≈ 0.667。"
+    ],
+    "pitfalls": ["正规方程 A^T A x=A^T b，要求 A 列满秩时解唯一；别漏 A^T。"]
+  },
+  {
+    "id": "math-0336",
+    "name": "正交投影矩阵",
+    "nameEn": "Orthogonal Projection Matrix",
+    "aliases": ["正交投影矩阵", "Orthogonal Projection Matrix", "投影矩阵公式"],
+    "subject": "math",
+    "stage": "university",
+    "category": "linear-algebra",
+    "tags": ["线性代数", "大学", "数学"],
+    "latex": "P=A(A^{T}A)^{-1}A^{T}",
+    "displayMode": "block",
+    "description": "把向量投影到矩阵 A 的列空间上的正交投影矩阵由该式给出，满足 P² = P 且 Pᵀ = P。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 列满秩。"],
+    "variables": [
+      {
+        "symbol": "P",
+        "meaning": "正交投影矩阵"
+      },
+      {
+        "symbol": "A",
+        "meaning": "列满秩矩阵"
+      }
+    ],
+    "examples": ["v = (2, 0) 时，投影矩阵 P = vvᵀ/(vᵀv) = [[1, 0], [0, 0]]，且 P² = P。"],
+    "pitfalls": ["P=A(A^T A)⁻¹A^T，满足 P²=P 且 P^T=P；A 列满秩时公式才有意义。"]
+  }
+]

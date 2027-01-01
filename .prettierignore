@@ -1,0 +1,9 @@
+pnpm-lock.yaml
+node_modules
+docs/
+dist/
+coverage/
+packages/formulas/generated
+apps/web/.next
+apps/web/out
+apps/desktop/src-tauri/target

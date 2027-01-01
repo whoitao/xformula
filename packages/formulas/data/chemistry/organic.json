@@ -1,0 +1,1791 @@
+[
+  {
+    "id": "chemistry-0048",
+    "name": "乙醇燃烧",
+    "nameEn": "Combustion of Ethanol",
+    "aliases": ["乙醇燃烧", "combustion of ethanol", "酒精燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["燃烧", "乙醇", "有机化学"],
+    "latex": "\\ce{C2H5OH + 3O2 -> 2CO2 + 3H2O}",
+    "displayMode": "block",
+    "description": "乙醇（酒精）在氧气中充分燃烧生成二氧化碳和水，放出热量。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["乙醇充分燃烧需要充足氧气；乙醇可作为燃料使用。"],
+    "pitfalls": ["配平时注意乙醇分子中含 1 个氧原子，需结合氧原子守恒配平 O₂ 的系数 3。"],
+    "examples": ["医用酒精（体积分数 75%）遇明火会燃烧，使用时应远离火源。"],
+    "references": ["人教版初中化学九年级上册《燃料及其利用》；高中化学必修第二册《有机化合物》。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ]
+  },
+  {
+    "id": "chemistry-0049",
+    "name": "乙酸化学式",
+    "nameEn": "Chemical Formula of Acetic Acid",
+    "aliases": ["乙酸化学式", "Chemical Formula of Acetic Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COOH}",
+    "displayMode": "inline",
+    "description": "乙酸化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃COOH 的摩尔质量约为 60.1 g/mol，其中 O 约占 53.3%、C 约占 40.0%、H 约占 6.7%。"],
+    "pitfalls": ["乙酸 CH₃COOH 中羧基 —COOH 的 O 原子不要漏算，注意与乙醇 C₂H₅OH 结构不同。"]
+  },
+  {
+    "id": "chemistry-0050",
+    "name": "乙烯化学式",
+    "nameEn": "Chemical Formula of Ethylene",
+    "aliases": ["乙烯化学式", "Chemical Formula of Ethylene"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C2H4}",
+    "displayMode": "inline",
+    "description": "乙烯化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H4",
+        "meaning": "乙烯"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₂H₄ 的摩尔质量约为 28.1 g/mol，其中 C 约占 85.6%、H 约占 14.4%。"],
+    "pitfalls": ["乙烯 C₂H₄ 含碳碳双键，不要写成 C₂H₆；燃烧与加成反应都要按双键配平。"]
+  },
+  {
+    "id": "chemistry-0051",
+    "name": "苯化学式",
+    "nameEn": "Chemical Formula of Benzene",
+    "aliases": ["苯化学式", "Chemical Formula of Benzene"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H6}",
+    "displayMode": "inline",
+    "description": "苯化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H6",
+        "meaning": "苯"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₆H₆ 的摩尔质量约为 78.1 g/mol，其中 C 约占 92.3%、H 约占 7.7%。"],
+    "pitfalls": ["苯 C₆H₆ 是平面正六边形，碳碳键介于单双键之间；不要把它当成单双键交替的普通烯烃。"]
+  },
+  {
+    "id": "chemistry-0052",
+    "name": "甲醛化学式",
+    "nameEn": "Chemical Formula of Formaldehyde",
+    "aliases": ["甲醛化学式", "Chemical Formula of Formaldehyde"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{HCHO}",
+    "displayMode": "inline",
+    "description": "甲醛化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HCHO",
+        "meaning": "甲醛"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["HCHO 的摩尔质量约为 30 g/mol，其中 O 约占 53.3%、C 约占 40.0%、H 约占 6.7%。"],
+    "pitfalls": ["甲醛 HCHO 的醛基含 C=O，注意化学式中不要漏氢或氧；与甲醇 CH₃OH 区分。"]
+  },
+  {
+    "id": "chemistry-0053",
+    "name": "蔗糖化学式",
+    "nameEn": "Chemical Formula of Sucrose",
+    "aliases": ["蔗糖化学式", "Chemical Formula of Sucrose"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C12H22O11}",
+    "displayMode": "inline",
+    "description": "蔗糖化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C12H22O11",
+        "meaning": "蔗糖"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₁₂H₂₂O₁₁ 的摩尔质量约为 342.3 g/mol，其中 O 约占 51.4%、C 约占 42.1%、H 约占 6.5%。"],
+    "pitfalls": ["蔗糖 C₁₂H₂₂O₁₁ 水解生成葡萄糖和果糖各 1 mol，不要只写葡萄糖；摩尔质量约为 342 g/mol。"]
+  },
+  {
+    "id": "chemistry-0054",
+    "name": "淀粉化学式",
+    "nameEn": "Chemical Formula of Starch",
+    "aliases": ["淀粉化学式", "Chemical Formula of Starch"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{(C6H10O5)_n}",
+    "displayMode": "inline",
+    "description": "淀粉化学式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "(C6H10O5)_n",
+        "meaning": "淀粉"
+      }
+    ],
+    "conditions": ["(C₆H₁₀O₅)ₙ 表示淀粉的化学式，n 为聚合度且为正整数；淀粉属于天然高分子化合物。"],
+    "examples": [
+      "C₆H₁₀O₅ 重复单元的摩尔质量约为 162.1 g/mol，其中 O 约占 49.3%、C 约占 44.4%；聚合度为 n 时摩尔质量为 162.1n g/mol。"
+    ],
+    "pitfalls": ["淀粉化学式用重复单元 (C₆H₁₀O₅)ₙ 表示，n 不能漏；它属于高分子，不是单糖。"]
+  },
+  {
+    "id": "chemistry-0055",
+    "name": "乙酸的燃烧反应",
+    "nameEn": "Combustion of Acetic Acid",
+    "aliases": ["乙酸的燃烧反应", "Combustion of Acetic Acid"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COOH + 2O2 -> 2CO2 + 2H2O}",
+    "displayMode": "inline",
+    "description": "乙酸的燃烧反应是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["乙酸充分燃烧需要充足氧气并点燃。"],
+    "examples": ["按反应方程式的计量关系，1 mol CH₃COOH（约 60.1 g）理论上可生成 2 mol CO₂（约 88 g）。"],
+    "pitfalls": [
+      "乙酸 CH₃COOH 燃烧：CH₃COOH + 2O₂ → 2CO₂ + 2H₂O；注意羧基中已有 2 个氧，耗 O₂ 为 2 而不是 2.5。"
+    ]
+  },
+  {
+    "id": "chemistry-0056",
+    "name": "乙烯的燃烧反应",
+    "nameEn": "Combustion of Ethylene",
+    "aliases": ["乙烯的燃烧反应", "Combustion of Ethylene"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C2H4 + 3O2 -> 2CO2 + 2H2O}",
+    "displayMode": "inline",
+    "description": "乙烯的燃烧反应是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H4",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["乙烯充分燃烧需要充足氧气并点燃。"],
+    "examples": ["按反应方程式的计量关系，1 mol C₂H₄（约 28.1 g）理论上可生成 2 mol CO₂（约 88 g）。"],
+    "pitfalls": ["乙烯 C₂H₄ 燃烧：C₂H₄ + 3O₂ → 2CO₂ + 2H₂O；注意火焰明亮带黑烟，氧气不足生成 CO。"]
+  },
+  {
+    "id": "chemistry-0057",
+    "name": "苯的燃烧反应",
+    "nameEn": "Combustion of Benzene",
+    "aliases": ["苯的燃烧反应", "Combustion of Benzene"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{2C6H6 + 15O2 -> 12CO2 + 6H2O}",
+    "displayMode": "inline",
+    "description": "苯的燃烧反应是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H6",
+        "meaning": "苯（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["苯充分燃烧需要充足氧气并点燃，火焰明亮并产生浓烟。"],
+    "examples": ["按反应方程式的计量关系，2 mol C₆H₆（约 156.2 g）理论上可生成 12 mol CO₂（约 528.1 g）。"],
+    "pitfalls": ["苯 C₆H₆ 燃烧：2C₆H₆ + 15O₂ → 12CO₂ + 6H₂O；注意苯含碳量高、燃烧冒浓黑烟，不能使溴水褪色。"]
+  },
+  {
+    "id": "chemistry-0058",
+    "name": "烷烃通式",
+    "nameEn": "General Formula of Alkanes",
+    "aliases": ["烷烃通式", "General Formula of Alkanes"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C_nH_{2n+2}}",
+    "displayMode": "inline",
+    "description": "烷烃通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C_nH_{2n+2}",
+        "meaning": "烷烃（通式）"
+      }
+    ],
+    "conditions": ["C_nH_{2n+2} 表示链状饱和烷烃的通式；n 为正整数，n ≥ 1。"],
+    "examples": ["取 n = 3，烷烃 C₃H₈（丙烷）的摩尔质量约为 3×12 + 8×1 = 44 g/mol。"],
+    "pitfalls": ["烷烃通式 CₙH₂ₙ₊₂ 只适用于饱和链烃，注意碳原子数 n≥1，环烷烃不符合该通式。"]
+  },
+  {
+    "id": "chemistry-0059",
+    "name": "烯烃通式",
+    "nameEn": "General Formula of Alkenes",
+    "aliases": ["烯烃通式", "General Formula of Alkenes"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C_nH_{2n}}",
+    "displayMode": "inline",
+    "description": "烯烃通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C_nH_{2n}",
+        "meaning": "烯烃（通式）"
+      }
+    ],
+    "conditions": ["C_nH_{2n} 表示含一个碳碳双键的链状烯烃通式；n 为正整数，n ≥ 2。"],
+    "examples": ["取 n = 3，烯烃 C₃H₆（丙烯）的摩尔质量约为 3×12 + 6×1 = 42 g/mol。"],
+    "pitfalls": ["烯烃通式 CₙH₂ₙ 要求含一个碳碳双键（n≥2），环烷烃也有相同通式但性质不同。"]
+  },
+  {
+    "id": "chemistry-0060",
+    "name": "炔烃通式",
+    "nameEn": "General Formula of Alkynes",
+    "aliases": ["炔烃通式", "General Formula of Alkynes"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C_nH_{2n-2}}",
+    "displayMode": "inline",
+    "description": "炔烃通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C_nH_{2n-2}",
+        "meaning": "炔烃（通式）"
+      }
+    ],
+    "conditions": ["C_nH_{2n-2} 表示含一个碳碳三键的链状炔烃通式；n 为正整数，n ≥ 2。"],
+    "examples": ["取 n = 3，炔烃 C₃H₄（丙炔）的摩尔质量约为 3×12 + 4×1 = 40 g/mol。"],
+    "pitfalls": ["炔烃通式 CₙH₂ₙ₋₂ 要求含一个碳碳三键（n≥2），注意与二烯烃通式相同但结构不同。"]
+  },
+  {
+    "id": "chemistry-0061",
+    "name": "醇类通式",
+    "nameEn": "General Formula of Alcohols",
+    "aliases": ["醇类通式", "General Formula of Alcohols"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C_nH_{2n+1}OH}",
+    "displayMode": "inline",
+    "description": "醇类通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C_nH_{2n+1}OH",
+        "meaning": "饱和一元醇（通式）"
+      }
+    ],
+    "conditions": ["C_nH_{2n+1}OH 表示饱和一元醇的通式；n 为正整数，n ≥ 1。"],
+    "examples": ["取 n = 2，醇类 C₂H₅OH（乙醇）的摩尔质量约为 2×12 + 6×1 + 16 = 46 g/mol。"],
+    "pitfalls": ["醇类通式 CₙH₂ₙ₊₁OH 中羟基 —OH 是官能团，注意与醚类同分异构，n≥1。"]
+  },
+  {
+    "id": "chemistry-0062",
+    "name": "羧酸通式",
+    "nameEn": "General Formula of Carboxylic Acids",
+    "aliases": ["羧酸通式", "General Formula of Carboxylic Acids"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C_nH_{2n+1}COOH}",
+    "displayMode": "inline",
+    "description": "羧酸通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C_nH_{2n+1}COOH",
+        "meaning": "饱和一元羧酸（通式）"
+      }
+    ],
+    "conditions": ["C_nH_{2n+1}COOH 表示饱和一元羧酸的通式；n 为正整数，n ≥ 1（n = 0 时为甲酸 HCOOH）。"],
+    "examples": ["取 n = 2，羧酸 CH₃COOH（乙酸）的摩尔质量约为 2×12 + 4×1 + 32 = 60 g/mol。"],
+    "pitfalls": ["羧酸通式 R—COOH 中羧基含两个氧，注意与酯类同分异构，酸性来自羧基。"]
+  },
+  {
+    "id": "chemistry-0063",
+    "name": "乙酸乙酯碱性水解",
+    "nameEn": "Alkaline Hydrolysis of Ethyl Acetate",
+    "aliases": ["乙酸乙酯碱性水解", "Alkaline Hydrolysis of Ethyl Acetate"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COOC2H5 + NaOH -> CH3COONa + C2H5OH}",
+    "displayMode": "inline",
+    "description": "乙酸乙酯碱性水解是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOC2H5",
+        "meaning": "乙酸乙酯（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "CH3COONa",
+        "meaning": "乙酸钠（生成物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      }
+    ],
+    "conditions": ["在 NaOH 溶液并加热条件下进行，属于不可逆的皂化反应，生成乙酸钠和乙醇。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₃COOC₂H₅（约 88.1 g）理论上可生成 1 mol CH₃COONa（约 82 g）。"
+    ],
+    "pitfalls": [
+      "乙酸乙酯在 NaOH 溶液中加热不可逆水解生成乙酸钠和乙醇；注意产物是羧酸盐不是乙酸，方程式用等号不用可逆符号。"
+    ]
+  },
+  {
+    "id": "chemistry-0064",
+    "name": "乙烯与溴加成",
+    "nameEn": "Addition of Bromine to Ethylene",
+    "aliases": ["乙烯与溴加成", "Addition of Bromine to Ethylene"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH2=CH2 + Br2 -> CH2BrCH2Br}",
+    "displayMode": "inline",
+    "description": "乙烯与溴加成是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH2=CH2",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "Br2",
+        "meaning": "溴（反应物）"
+      },
+      {
+        "symbol": "CH2BrCH2Br",
+        "meaning": "1,2-二溴乙烷（生成物）"
+      }
+    ],
+    "conditions": ["乙烯与溴水或溴的四氯化碳溶液常温下发生加成反应，使溴褪色。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₂=CH₂（约 28.1 g）理论上可生成 1 mol CH₂BrCH₂Br（约 187.9 g）。"
+    ],
+    "pitfalls": [
+      "乙烯与溴水或溴的 CCl₄ 溶液加成生成 1,2-二溴乙烷 CH₂BrCH₂Br，使溴水褪色；注意双键打开只加不取代，无 HBr 生成。"
+    ]
+  },
+  {
+    "id": "chemistry-0065",
+    "name": "乙醛催化氧化",
+    "nameEn": "Catalytic Oxidation of Acetaldehyde",
+    "aliases": ["乙醛催化氧化", "Catalytic Oxidation of Acetaldehyde"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{2CH3CHO + O2 ->[\\Delta] 2CH3COOH}",
+    "displayMode": "inline",
+    "description": "乙醛催化氧化是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸（生成物）"
+      }
+    ],
+    "conditions": ["需催化剂（如银或铜）并加热，乙醛被氧化为乙酸。"],
+    "examples": [
+      "按反应方程式的计量关系，2 mol CH₃CHO（约 88.1 g）理论上可生成 2 mol CH₃COOH（约 120.1 g）。"
+    ],
+    "pitfalls": [
+      "乙醛在催化剂（如 Cu/Ag）加热下被 O₂ 氧化为乙酸：2CH₃CHO + O₂ → 2CH₃COOH；注意是催化氧化不是燃烧，产物为羧酸。"
+    ]
+  },
+  {
+    "id": "chemistry-0066",
+    "name": "葡萄糖发酵",
+    "nameEn": "Fermentation of Glucose",
+    "aliases": ["葡萄糖发酵", "Fermentation of Glucose"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H12O6 ->[\\mathrm{enzyme}] 2C2H5OH + 2CO2 ^}",
+    "displayMode": "inline",
+    "description": "葡萄糖发酵是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H12O6",
+        "meaning": "葡萄糖（反应物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      }
+    ],
+    "conditions": ["需酵母菌等微生物中的酶催化，在无氧条件下进行，生成乙醇和 CO₂。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₁₂O₆（约 180.2 g）理论上可生成 2 mol C₂H₅OH（约 92.1 g）。"
+    ],
+    "pitfalls": [
+      "葡萄糖在酒化酶催化、无氧条件下发酵生成乙醇和 CO₂：C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂；注意无氧、酶催化，不是有氧呼吸生成 CO₂ 和 H₂O。"
+    ]
+  },
+  {
+    "id": "chemistry-0067",
+    "name": "硬脂酸甲酯皂化",
+    "nameEn": "Saponification of Methyl Stearate",
+    "aliases": ["硬脂酸甲酯皂化", "Saponification of Methyl Stearate"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "organic",
+    "tags": ["有机化学", "大学", "化学"],
+    "latex": "\\ce{C17H35COOCH3 + NaOH -> C17H35COONa + CH3OH}",
+    "displayMode": "inline",
+    "description": "硬脂酸甲酯皂化是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C17H35COOCH3",
+        "meaning": "硬脂酸甲酯（反应物）"
+      },
+      {
+        "symbol": "NaOH",
+        "meaning": "氢氧化钠（反应物）"
+      },
+      {
+        "symbol": "C17H35COONa",
+        "meaning": "硬脂酸钠（生成物）"
+      },
+      {
+        "symbol": "CH3OH",
+        "meaning": "甲醇（生成物）"
+      }
+    ],
+    "conditions": ["在 NaOH 溶液并加热条件下水解，生成硬脂酸钠和甲醇。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₁₇H₃₅COOCH₃（约 298.5 g）理论上可生成 1 mol C₁₇H₃₅COONa（约 306.5 g）。"
+    ],
+    "pitfalls": [
+      "硬脂酸甲酯 C₁₇H₃₅COOCH₃ 在 NaOH 加热下皂化生成硬脂酸钠和甲醇，不是硬脂酸和甲醇；注意酯键断裂产物是羧酸盐。"
+    ]
+  },
+  {
+    "id": "chemistry-0068",
+    "name": "氨基酸通式",
+    "nameEn": "General Formula of Amino Acids",
+    "aliases": ["氨基酸通式", "General Formula of Amino Acids"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "organic",
+    "tags": ["有机化学", "大学", "化学"],
+    "latex": "\\ce{R-CH(NH2)-COOH}",
+    "displayMode": "inline",
+    "description": "氨基酸通式是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "R-CH(NH2)-COOH",
+        "meaning": "α-氨基酸（通式）"
+      }
+    ],
+    "conditions": ["R—CH(NH₂)—COOH 表示 α-氨基酸通式；R 为烃基或氢，不同 R 对应不同氨基酸。"],
+    "examples": [
+      "取 R = H 时为甘氨酸 H₂N—CH₂—COOH，摩尔质量约 75 g/mol；取 R = CH₃ 时为丙氨酸，约 89 g/mol。"
+    ],
+    "pitfalls": ["氨基酸通式中 R 基不同决定种类，至少含一个氨基和一个羧基；脱水缩合时注意失水。"]
+  },
+  {
+    "id": "chemistry-0069",
+    "name": "苯乙烯加聚反应",
+    "nameEn": "Polymerization of Styrene",
+    "aliases": ["苯乙烯加聚反应", "Polymerization of Styrene"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "organic",
+    "tags": ["有机化学", "大学", "化学"],
+    "latex": "\\ce{n C6H5-CH=CH2 ->[-CH(C6H5)-CH2-]_n}",
+    "displayMode": "inline",
+    "description": "苯乙烯加聚反应是有机化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5-CH=CH2",
+        "meaning": "苯乙烯（反应物）"
+      },
+      {
+        "symbol": "[-CH(C6H5)-CH2-]_n",
+        "meaning": "聚苯乙烯（生成物）"
+      }
+    ],
+    "conditions": ["需引发剂或催化剂；n 表示聚合度，生成聚苯乙烯。"],
+    "examples": [
+      "n 个苯乙烯分子 C₆H₅CH=CH₂ 发生加聚反应，生成聚苯乙烯 —[CH(C₆H₅)—CH₂]ₙ—；重复单元 C₈H₈ 的摩尔质量为 104 g/mol，聚合物摩尔质量为 104n g/mol。"
+    ],
+    "pitfalls": [
+      "苯乙烯加聚时双键打开，苯环作为侧基不参与聚合；重复单元为 —[CH(C₆H₅)—CH₂]ₙ—，注意 n 不参与摩尔质量。"
+    ]
+  },
+  {
+    "id": "chemistry-0193",
+    "name": "乙烷化学式",
+    "nameEn": "Chemical Formula of Ethane",
+    "aliases": ["乙烷化学式", "Chemical Formula of Ethane", "乙烷"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C2H6}",
+    "displayMode": "block",
+    "description": "乙烷是最简单的含两个碳原子的烷烃，分子式为 C₂H₆，结构简式为 CH₃CH₃。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H6",
+        "meaning": "乙烷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₂H₆ 的摩尔质量约为 30.1 g/mol，其中 C 约占 79.9%、H 约占 20.1%。"],
+    "pitfalls": [
+      "C₂H₆ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0194",
+    "name": "丙烷化学式",
+    "nameEn": "Chemical Formula of Propane",
+    "aliases": ["丙烷化学式", "Chemical Formula of Propane", "丙烷"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C3H8}",
+    "displayMode": "block",
+    "description": "丙烷含有三个碳原子，分子式为 C₃H₈，结构简式为 CH₃CH₂CH₃。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C3H8",
+        "meaning": "丙烷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₃H₈ 的摩尔质量约为 44.1 g/mol，其中 C 约占 81.7%、H 约占 18.3%。"],
+    "pitfalls": [
+      "C₃H₈ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0195",
+    "name": "丁烷化学式",
+    "nameEn": "Chemical Formula of Butane",
+    "aliases": ["丁烷化学式", "Chemical Formula of Butane", "丁烷"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C4H10}",
+    "displayMode": "block",
+    "description": "丁烷含有四个碳原子，分子式为 C₄H₁₀，存在正丁烷与异丁烷两种同分异构体。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C4H10",
+        "meaning": "丁烷"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₄H₁₀ 的摩尔质量约为 58.1 g/mol，其中 C 约占 82.7%、H 约占 17.3%。"],
+    "pitfalls": [
+      "C₄H₁₀ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0196",
+    "name": "丙烯化学式",
+    "nameEn": "Chemical Formula of Propylene",
+    "aliases": ["丙烯化学式", "Chemical Formula of Propylene", "丙烯"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C3H6}",
+    "displayMode": "block",
+    "description": "丙烯是含一个碳碳双键的三碳烯烃，结构简式为 CH₂=CHCH₃，分子式为 C₃H₆。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C3H6",
+        "meaning": "丙烯"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₃H₆ 的摩尔质量约为 42.1 g/mol，其中 C 约占 85.6%、H 约占 14.4%。"],
+    "pitfalls": [
+      "C₃H₆ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0197",
+    "name": "乙炔化学式",
+    "nameEn": "Chemical Formula of Acetylene",
+    "aliases": ["乙炔化学式", "Chemical Formula of Acetylene", "乙炔"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C2H2}",
+    "displayMode": "block",
+    "description": "乙炔是最简单的炔烃，含碳碳三键，结构简式为 CH≡CH，分子式为 C₂H₂。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H2",
+        "meaning": "乙炔"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₂H₂ 的摩尔质量约为 26 g/mol，其中 C 约占 92.3%、H 约占 7.7%。"],
+    "pitfalls": [
+      "C₂H₂ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；注意碳氢原子个数符合对应通式，不要漏氢或多写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0198",
+    "name": "甲苯化学式",
+    "nameEn": "Chemical Formula of Toluene",
+    "aliases": ["甲苯化学式", "Chemical Formula of Toluene", "甲苯"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H5CH3}",
+    "displayMode": "block",
+    "description": "甲苯是苯环上一个氢被甲基取代的芳香烃，结构简式为 C₆H₅CH₃，分子式为 C₇H₈。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5CH3",
+        "meaning": "甲苯"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₆H₅CH₃ 的摩尔质量约为 92.1 g/mol，其中 C 约占 91.2%、H 约占 8.8%。"],
+    "pitfalls": [
+      "C₆H₅CH₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；苯环不是单双键交替，注意碳氢原子个数与通式对应。"
+    ]
+  },
+  {
+    "id": "chemistry-0199",
+    "name": "甲醇化学式",
+    "nameEn": "Chemical Formula of Methanol",
+    "aliases": ["甲醇化学式", "Chemical Formula of Methanol", "甲醇"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3OH}",
+    "displayMode": "block",
+    "description": "甲醇是最简单的饱和一元醇，结构简式为 CH₃OH，有毒，不能饮用。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3OH",
+        "meaning": "甲醇"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃OH 的摩尔质量约为 32 g/mol，其中 O 约占 49.9%、C 约占 37.5%、H 约占 12.6%。"],
+    "pitfalls": [
+      "CH₃OH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羟基 —OH 含一个 O 和一个 H，注意与醚类同分异构，计算摩尔质量不要漏氧。"
+    ]
+  },
+  {
+    "id": "chemistry-0200",
+    "name": "丙醇化学式",
+    "nameEn": "Chemical Formula of Propan-1-ol",
+    "aliases": ["丙醇化学式", "Chemical Formula of Propan-1-ol", "正丙醇", "1-丙醇"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3CH2CH2OH}",
+    "displayMode": "block",
+    "description": "正丙醇是含三个碳原子的饱和一元醇，结构简式为 CH₃CH₂CH₂OH，分子式为 C₃H₈O。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CH2CH2OH",
+        "meaning": "丙醇"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃CH₂CH₂OH 的摩尔质量约为 60.1 g/mol，其中 C 约占 60.0%、O 约占 26.6%、H 约占 13.4%。"],
+    "pitfalls": [
+      "CH₃CH₂CH₂OH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羟基 —OH 含一个 O 和一个 H，注意与醚类同分异构，计算摩尔质量不要漏氧。"
+    ]
+  },
+  {
+    "id": "chemistry-0201",
+    "name": "乙醛化学式",
+    "nameEn": "Chemical Formula of Acetaldehyde",
+    "aliases": ["乙醛化学式", "Chemical Formula of Acetaldehyde", "乙醛"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3CHO}",
+    "displayMode": "block",
+    "description": "乙醛是含两个碳原子的饱和一元醛，结构简式为 CH₃CHO，分子式为 C₂H₄O。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃CHO 的摩尔质量约为 44.1 g/mol，其中 C 约占 54.5%、O 约占 36.3%、H 约占 9.2%。"],
+    "pitfalls": [
+      "CH₃CHO 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；醛基 —CHO 含 C=O 和 H，注意与酮类区分，不要漏写氢。"
+    ]
+  },
+  {
+    "id": "chemistry-0202",
+    "name": "丙酮化学式",
+    "nameEn": "Chemical Formula of Acetone",
+    "aliases": ["丙酮化学式", "Chemical Formula of Acetone", "丙酮"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COCH3}",
+    "displayMode": "block",
+    "description": "丙酮是最简单的饱和酮，结构简式为 CH₃COCH₃，分子式为 C₃H₆O，常用作有机溶剂。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COCH3",
+        "meaning": "丙酮"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃COCH₃ 的摩尔质量约为 58.1 g/mol，其中 C 约占 62.0%、O 约占 27.5%、H 约占 10.4%。"],
+    "pitfalls": [
+      "CH₃COCH₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羰基 C=O 两侧都连烃基，注意与醛类区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0203",
+    "name": "甲酸化学式",
+    "nameEn": "Chemical Formula of Formic Acid",
+    "aliases": ["甲酸化学式", "Chemical Formula of Formic Acid", "甲酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{HCOOH}",
+    "displayMode": "block",
+    "description": "甲酸是最简单的饱和一元羧酸，结构简式为 HCOOH，兼具醛基与羧基的性质。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HCOOH",
+        "meaning": "甲酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["HCOOH 的摩尔质量约为 46 g/mol，其中 O 约占 69.5%、C 约占 26.1%、H 约占 4.4%。"],
+    "pitfalls": [
+      "写 HCOOH 时注意元素符号大小写和原子个数，计算摩尔质量时按化学式组成计算；羧基 —COOH 含两个 O 和一个 H，注意与同碳数酯类区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0204",
+    "name": "乙酸乙酯化学式",
+    "nameEn": "Chemical Formula of Ethyl Acetate",
+    "aliases": ["乙酸乙酯化学式", "Chemical Formula of Ethyl Acetate", "乙酸乙酯"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COOC2H5}",
+    "displayMode": "block",
+    "description": "乙酸乙酯是由乙酸与乙醇酯化生成的酯，结构简式为 CH₃COOC₂H₅，分子式为 C₄H₈O₂。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOC2H5",
+        "meaning": "乙酸乙酯"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["CH₃COOC₂H₅ 的摩尔质量约为 88.1 g/mol，其中 C 约占 54.5%、O 约占 36.3%、H 约占 9.2%。"],
+    "pitfalls": [
+      "CH₃COOC₂H₅ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；酯基 —COO— 含两个 O，注意与同碳数羧酸区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0205",
+    "name": "苯酚化学式",
+    "nameEn": "Chemical Formula of Phenol",
+    "aliases": ["苯酚化学式", "Chemical Formula of Phenol", "苯酚"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H5OH}",
+    "displayMode": "block",
+    "description": "苯酚是羟基直接连接在苯环上的芳香族化合物，结构简式为 C₆H₅OH，具有弱酸性。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5OH",
+        "meaning": "苯酚"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₆H₅OH 的摩尔质量约为 94.1 g/mol，其中 C 约占 76.6%、O 约占 17.0%、H 约占 6.4%。"],
+    "pitfalls": [
+      "C₆H₅OH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羟基直接连在苯环上属于酚，注意与芳香醇区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0206",
+    "name": "苯甲酸化学式",
+    "nameEn": "Chemical Formula of Benzoic Acid",
+    "aliases": ["苯甲酸化学式", "Chemical Formula of Benzoic Acid", "苯甲酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H5COOH}",
+    "displayMode": "block",
+    "description": "苯甲酸是苯环上连有羧基的芳香酸，结构简式为 C₆H₅COOH，可用作食品防腐剂。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5COOH",
+        "meaning": "苯甲酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₆H₅COOH 的摩尔质量约为 122.1 g/mol，其中 C 约占 68.8%、O 约占 26.2%、H 约占 5.0%。"],
+    "pitfalls": [
+      "C₆H₅COOH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羧基 —COOH 含两个 O 和一个 H，注意与同碳数酯类区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0207",
+    "name": "乙二醇化学式",
+    "nameEn": "Chemical Formula of Ethylene Glycol",
+    "aliases": ["乙二醇化学式", "Chemical Formula of Ethylene Glycol", "乙二醇"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{HOCH2CH2OH}",
+    "displayMode": "block",
+    "description": "乙二醇是含两个羟基的二元醇，结构简式为 HOCH₂CH₂OH，可用于配制防冻液。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "HOCH2CH2OH",
+        "meaning": "乙二醇"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["HOCH₂CH₂OH 的摩尔质量约为 62.1 g/mol，其中 O 约占 51.6%、C 约占 38.7%、H 约占 9.7%。"],
+    "pitfalls": [
+      "HOCH₂CH₂OH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羟基 —OH 含一个 O 和一个 H，注意与醚类同分异构，计算摩尔质量不要漏氧。",
+      "每个 —OH 各含一个 O 和一个 H，括号或重复单元不要漏乘。"
+    ]
+  },
+  {
+    "id": "chemistry-0208",
+    "name": "甘油化学式",
+    "nameEn": "Chemical Formula of Glycerol",
+    "aliases": ["甘油化学式", "Chemical Formula of Glycerol", "丙三醇", "甘油"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C3H5(OH)3}",
+    "displayMode": "block",
+    "description": "丙三醇俗称甘油，含三个羟基，结构简式为 C₃H₅(OH)₃，具有吸湿性。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C3H5(OH)3",
+        "meaning": "甘油"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₃H₅(OH)₃ 的摩尔质量约为 92.1 g/mol，其中 O 约占 52.1%、C 约占 39.1%、H 约占 8.8%。"],
+    "pitfalls": [
+      "C₃H₅(OH)₃ 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；括号内原子要整体乘以括号外的下标，不能只乘括号内第一个元素。",
+      "每个 —OH 各含一个 O 和一个 H，括号或重复单元不要漏乘。"
+    ]
+  },
+  {
+    "id": "chemistry-0209",
+    "name": "硬脂酸化学式",
+    "nameEn": "Chemical Formula of Stearic Acid",
+    "aliases": ["硬脂酸化学式", "Chemical Formula of Stearic Acid", "硬脂酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C17H35COOH}",
+    "displayMode": "block",
+    "description": "硬脂酸是饱和高级脂肪酸，结构简式为 C₁₇H₃₅COOH，常温下为固体。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C17H35COOH",
+        "meaning": "硬脂酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₁₇H₃₅COOH 的摩尔质量约为 284.5 g/mol，其中 C 约占 76.0%、H 约占 12.8%、O 约占 11.2%。"],
+    "pitfalls": [
+      "C₁₇H₃₅COOH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羧基 —COOH 含两个 O 和一个 H，注意与同碳数酯类区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0210",
+    "name": "油酸化学式",
+    "nameEn": "Chemical Formula of Oleic Acid",
+    "aliases": ["油酸化学式", "Chemical Formula of Oleic Acid", "油酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C17H33COOH}",
+    "displayMode": "block",
+    "description": "油酸是含一个碳碳双键的不饱和高级脂肪酸，结构简式为 C₁₇H₃₃COOH，常温下为液体。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C17H33COOH",
+        "meaning": "油酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["C₁₇H₃₃COOH 的摩尔质量约为 282.5 g/mol，其中 C 约占 76.5%、H 约占 12.1%、O 约占 11.3%。"],
+    "pitfalls": [
+      "C₁₇H₃₃COOH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；羧基 —COOH 含两个 O 和一个 H，注意与同碳数酯类区分。"
+    ]
+  },
+  {
+    "id": "chemistry-0211",
+    "name": "甘氨酸化学式",
+    "nameEn": "Chemical Formula of Glycine",
+    "aliases": ["甘氨酸化学式", "Chemical Formula of Glycine", "甘氨酸"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{NH2CH2COOH}",
+    "displayMode": "block",
+    "description": "甘氨酸是最简单的氨基酸，结构简式为 NH₂CH₂COOH，同时含有氨基和羧基。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "NH2CH2COOH",
+        "meaning": "甘氨酸"
+      }
+    ],
+    "conditions": [
+      "该化学式表示相应纯净物的组成；下标表示原子个数比，适用于组成和相对分子质量计算，不适用于混合物。"
+    ],
+    "examples": ["NH₂CH₂COOH 的摩尔质量约为 75.1 g/mol，其中 O 约占 42.6%、C 约占 32.0%、N 约占 18.7%。"],
+    "pitfalls": [
+      "NH₂CH₂COOH 中下标只表示紧邻原子的个数，计算摩尔质量时不要漏乘下标；同时含氨基 —NH₂ 和羧基 —COOH，注意两性及脱水缩合时失水。"
+    ]
+  },
+  {
+    "id": "chemistry-0212",
+    "name": "醛类通式",
+    "nameEn": "General Formula of Aldehydes",
+    "aliases": ["醛类通式", "General Formula of Aldehydes", "醛通式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{RCHO}",
+    "displayMode": "block",
+    "description": "饱和一元醛的通式为 RCHO，官能团为醛基 —CHO。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R 为烃基或氢；饱和一元醛分子通式为 C_nH_{2n}O。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "RCHO",
+        "meaning": "醛（通式）"
+      }
+    ],
+    "examples": ["取 R = H 时为甲醛 HCHO，摩尔质量约 30 g/mol；取 R = CH₃ 时为乙醛 CH₃CHO，约 44 g/mol。"],
+    "pitfalls": ["醛类通式 R—CHO 中醛基碳氢相连，注意与酮类同分异构，醛基可被氧化。"]
+  },
+  {
+    "id": "chemistry-0213",
+    "name": "酮类通式",
+    "nameEn": "General Formula of Ketones",
+    "aliases": ["酮类通式", "General Formula of Ketones", "酮通式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{RCOR'}",
+    "displayMode": "block",
+    "description": "酮的通式为 RCOR′，羰基碳原子与两个烃基相连，官能团为羰基。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R、R′ 为烃基；饱和一元酮分子通式为 C_nH_{2n}O。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "RCOR'",
+        "meaning": "酮（通式）"
+      }
+    ],
+    "examples": ["取 R = R′ = CH₃ 时为丙酮 CH₃COCH₃，摩尔质量约 58 g/mol。"],
+    "pitfalls": ["酮类通式 R—CO—R′ 中羰基两侧都连烃基，注意与醛类区分，醛能发生银镜反应而酮一般不能。"]
+  },
+  {
+    "id": "chemistry-0214",
+    "name": "酯类通式",
+    "nameEn": "General Formula of Esters",
+    "aliases": ["酯类通式", "General Formula of Esters", "酯通式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{RCOOR'}",
+    "displayMode": "block",
+    "description": "酯的通式为 RCOOR′，由羧酸与醇脱水缩合形成，官能团为酯基 —COO—。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R、R′ 为烃基。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "RCOOR'",
+        "meaning": "酯（通式）"
+      }
+    ],
+    "examples": ["取 R = CH₃、R′ = CH₃ 时为乙酸甲酯 CH₃COOCH₃，摩尔质量约 74 g/mol。"],
+    "pitfalls": ["酯类通式 R—COO—R′ 中酯基两侧可相同或不同，注意与羧酸同分异构。"]
+  },
+  {
+    "id": "chemistry-0215",
+    "name": "油脂通式",
+    "nameEn": "General Formula of Fats and Oils",
+    "aliases": ["油脂通式", "General Formula of Fats and Oils", "油脂结构通式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "organic",
+    "tags": ["有机化学", "大学", "化学"],
+    "latex": "\\ce{C3H5(COOR)3}",
+    "displayMode": "block",
+    "description": "油脂是高级脂肪酸与甘油形成的三酯，通式为 C₃H₅(COOR)₃。",
+    "status": "published",
+    "order": 45,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["R 为高级脂肪酸的烃基，可饱和或不饱和。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C3H5(COOR)3",
+        "meaning": "油脂（通式）"
+      }
+    ],
+    "examples": [
+      "取 R = R′ = R″ = C₁₇H₃₅（硬脂酸甘油酯），摩尔质量约为 3×12 + 5×1 + 3×16 + 3×(17×12 + 35×1 + 2×16) ≈ 891 g/mol。"
+    ],
+    "pitfalls": [
+      "油脂是高级脂肪酸甘油酯，不是高分子；注意植物油含不饱和键可加成/氢化，皂化生成甘油和高级脂肪酸盐。"
+    ]
+  },
+  {
+    "id": "chemistry-0216",
+    "name": "甲烷与氯气取代",
+    "nameEn": "Chlorination of Methane",
+    "aliases": ["甲烷与氯气取代", "Chlorination of Methane", "甲烷取代反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH4 + Cl2 ->[\\mathrm{light}] CH3Cl + HCl}",
+    "displayMode": "block",
+    "description": "甲烷与氯气在光照条件下发生取代反应生成一氯甲烷和氯化氢，可继续取代生成二氯甲烷等。",
+    "status": "published",
+    "order": 46,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["光照条件；产物为混合物。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH4",
+        "meaning": "甲烷（反应物）"
+      },
+      {
+        "symbol": "Cl2",
+        "meaning": "氯气（反应物）"
+      },
+      {
+        "symbol": "CH3Cl",
+        "meaning": "一氯甲烷（生成物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol CH₄（约 16 g）理论上可生成 1 mol CH₃Cl（约 50.5 g）。"],
+    "pitfalls": ["甲烷与氯气是分步取代反应，产物为混合物且会生成 HCl；光照条件不能写成点燃。"]
+  },
+  {
+    "id": "chemistry-0217",
+    "name": "乙烷燃烧",
+    "nameEn": "Combustion of Ethane",
+    "aliases": ["乙烷燃烧", "Combustion of Ethane", "乙烷完全燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{2C2H6 + 7O2 -> 4CO2 + 6H2O}",
+    "displayMode": "block",
+    "description": "乙烷完全燃烧生成二氧化碳和水，发出淡蓝色火焰。",
+    "status": "published",
+    "order": 47,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H6",
+        "meaning": "乙烷（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["乙烷充分燃烧需要充足氧气并点燃，生成 CO₂ 和 H₂O。"],
+    "examples": ["按反应方程式的计量关系，2 mol C₂H₆（约 60.1 g）理论上可生成 4 mol CO₂（约 176 g）。"],
+    "pitfalls": ["乙烷燃烧需配平氧气与 CO₂、H₂O 系数；乙烷 C₂H₆ 不要按甲烷处理。"]
+  },
+  {
+    "id": "chemistry-0218",
+    "name": "丙烷燃烧",
+    "nameEn": "Combustion of Propane",
+    "aliases": ["丙烷燃烧", "Combustion of Propane", "丙烷完全燃烧"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C3H8 + 5O2 -> 3CO2 + 4H2O}",
+    "displayMode": "block",
+    "description": "丙烷完全燃烧生成二氧化碳和水，是液化石油气的主要成分之一。",
+    "status": "published",
+    "order": 48,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C3H8",
+        "meaning": "丙烷（反应物）"
+      },
+      {
+        "symbol": "O2",
+        "meaning": "氧气（反应物）"
+      },
+      {
+        "symbol": "CO2",
+        "meaning": "二氧化碳（生成物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（生成物）"
+      }
+    ],
+    "conditions": ["丙烷充分燃烧需要充足氧气并点燃，生成 CO₂ 和 H₂O。"],
+    "examples": ["按反应方程式的计量关系，1 mol C₃H₈（约 44.1 g）理论上可生成 3 mol CO₂（约 132 g）。"],
+    "pitfalls": ["丙烷 C₃H₈ 燃烧产物为 CO₂ 和 H₂O，注意完全燃烧与氧气充足条件。"]
+  },
+  {
+    "id": "chemistry-0219",
+    "name": "乙烯与氯化氢加成",
+    "nameEn": "Addition of Hydrogen Chloride to Ethylene",
+    "aliases": ["乙烯与氯化氢加成", "Addition of Hydrogen Chloride to Ethylene", "乙烯加氯化氢"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH2=CH2 + HCl ->[\\mathrm{cat.}] CH3CH2Cl}",
+    "displayMode": "block",
+    "description": "乙烯与氯化氢发生加成反应生成氯乙烷。",
+    "status": "published",
+    "order": 49,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH2=CH2",
+        "meaning": "乙烯（反应物）"
+      },
+      {
+        "symbol": "HCl",
+        "meaning": "盐酸（氯化氢）（反应物）"
+      },
+      {
+        "symbol": "CH3CH2Cl",
+        "meaning": "氯乙烷（生成物）"
+      }
+    ],
+    "conditions": ["需催化剂并加热；乙烯与 HCl 加成生成氯乙烷。"],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₂=CH₂（约 28.1 g）理论上可生成 1 mol CH₃CH₂Cl（约 64.5 g）。"
+    ],
+    "pitfalls": ["乙烯与 HCl 加成生成氯乙烷 CH₃CH₂Cl，双键打开而非取代，别写成 C₂H₅Cl 与 H₂。"]
+  },
+  {
+    "id": "chemistry-0220",
+    "name": "苯与溴取代",
+    "nameEn": "Bromination of Benzene",
+    "aliases": ["苯与溴取代", "Bromination of Benzene", "苯的溴代反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H6 + Br2 ->[\\mathrm{FeBr3}] C6H5Br + HBr}",
+    "displayMode": "block",
+    "description": "苯在溴化铁催化下与液溴发生取代反应生成溴苯和溴化氢。",
+    "status": "published",
+    "order": 50,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["液溴、FeBr₃ 催化；不能使用溴水。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H6",
+        "meaning": "苯（反应物）"
+      },
+      {
+        "symbol": "Br2",
+        "meaning": "溴（反应物）"
+      },
+      {
+        "symbol": "C6H5Br",
+        "meaning": "溴苯（生成物）"
+      },
+      {
+        "symbol": "HBr",
+        "meaning": "氢溴酸（生成物）"
+      }
+    ],
+    "examples": ["按反应方程式的计量关系，1 mol C₆H₆（约 78.1 g）理论上可生成 1 mol C₆H₅Br（约 157 g）。"],
+    "pitfalls": ["苯与溴取代需要 FeBr₃ 催化，生成溴苯和 HBr；溴水不能使苯发生取代，注意与苯酚反应区分。"]
+  },
+  {
+    "id": "chemistry-0221",
+    "name": "苯酚与浓溴水反应",
+    "nameEn": "Phenol with Bromine Water",
+    "aliases": ["苯酚与浓溴水反应", "Phenol with Bromine Water", "苯酚溴代反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{C6H5OH + 3Br2 -> C6H2Br3OH v + 3HBr}",
+    "displayMode": "block",
+    "description": "苯酚与浓溴水反应生成白色 2,4,6-三溴苯酚沉淀和溴化氢，常用于苯酚的定性检验。",
+    "status": "published",
+    "order": 51,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["浓溴水，常温。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C6H5OH",
+        "meaning": "苯酚（反应物）"
+      },
+      {
+        "symbol": "Br2",
+        "meaning": "溴（反应物）"
+      },
+      {
+        "symbol": "C6H2Br3OH",
+        "meaning": "2,4,6-三溴苯酚（生成物）"
+      },
+      {
+        "symbol": "HBr",
+        "meaning": "氢溴酸（生成物）"
+      }
+    ],
+    "examples": [
+      "按反应方程式的计量关系，1 mol C₆H₅OH（约 94.1 g）理论上可生成 1 mol C₆H₂Br₃OH（约 330.8 g）。"
+    ],
+    "pitfalls": ["苯酚与浓溴水生成 2,4,6-三溴苯酚白色沉淀，注意三个溴取代位置和酚羟基保留。"]
+  },
+  {
+    "id": "chemistry-0222",
+    "name": "乙醇与钠反应",
+    "nameEn": "Ethanol Reacting with Sodium",
+    "aliases": ["乙醇与钠反应", "Ethanol Reacting with Sodium", "乙醇与金属钠"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{2C2H5OH + 2Na -> 2C2H5ONa + H2 ^}",
+    "displayMode": "block",
+    "description": "乙醇与金属钠反应生成乙醇钠和氢气，钠沉于乙醇底部，反应比钠与水缓和。",
+    "status": "published",
+    "order": 52,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（反应物）"
+      },
+      {
+        "symbol": "Na",
+        "meaning": "钠（反应物）"
+      },
+      {
+        "symbol": "C2H5ONa",
+        "meaning": "乙醇钠（生成物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（生成物）"
+      }
+    ],
+    "conditions": ["钠与无水乙醇在常温下反应，生成乙醇钠和氢气；反应比钠与水缓和。"],
+    "examples": [
+      "按反应方程式的计量关系，2 mol C₂H₅OH（约 92.1 g）理论上可生成 2 mol C₂H₅ONa（约 136.1 g）。"
+    ],
+    "pitfalls": ["乙醇与钠反应生成乙醇钠和氢气，醇羟基氢参与反应；注意配平氢气系数。"]
+  },
+  {
+    "id": "chemistry-0223",
+    "name": "乙酸乙酯酸性水解",
+    "nameEn": "Acidic Hydrolysis of Ethyl Acetate",
+    "aliases": ["乙酸乙酯酸性水解", "Acidic Hydrolysis of Ethyl Acetate", "乙酸乙酯水解"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3COOC2H5 + H2O <=>[\\mathrm{H+}][\\Delta] CH3COOH + C2H5OH}",
+    "displayMode": "block",
+    "description": "乙酸乙酯在稀硫酸并加热条件下发生可逆水解，生成乙酸和乙醇。",
+    "status": "published",
+    "order": 53,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["酸催化、加热；反应可逆。"],
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3COOC2H5",
+        "meaning": "乙酸乙酯（反应物）"
+      },
+      {
+        "symbol": "H2O",
+        "meaning": "水（反应物）"
+      },
+      {
+        "symbol": "CH3COOH",
+        "meaning": "乙酸（生成物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      }
+    ],
+    "examples": [
+      "按反应方程式的计量关系，1 mol CH₃COOC₂H₅（约 88.1 g）理论上可生成 1 mol CH₃COOH（约 60.1 g）。"
+    ],
+    "pitfalls": ["乙酸乙酯酸性水解是可逆反应，生成乙酸和乙醇；注意方程式用可逆符号且不要漏水。"]
+  },
+  {
+    "id": "chemistry-0224",
+    "name": "乙醛加氢还原",
+    "nameEn": "Hydrogenation of Acetaldehyde",
+    "aliases": ["乙醛加氢还原", "Hydrogenation of Acetaldehyde", "乙醛还原反应"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "organic",
+    "tags": ["有机化学", "中学", "化学"],
+    "latex": "\\ce{CH3CHO + H2 ->[\\mathrm{cat.}][\\Delta] C2H5OH}",
+    "displayMode": "block",
+    "description": "乙醛在催化剂、加热条件下与氢气加成被还原为乙醇。",
+    "status": "published",
+    "order": 54,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "katexExtensions": ["mhchem"],
+    "variables": [
+      {
+        "symbol": "CH3CHO",
+        "meaning": "乙醛（反应物）"
+      },
+      {
+        "symbol": "H2",
+        "meaning": "氢气（反应物）"
+      },
+      {
+        "symbol": "C2H5OH",
+        "meaning": "乙醇（生成物）"
+      }
+    ],
+    "conditions": ["需催化剂并加热，乙醛与氢气加成还原为乙醇。"],
+    "examples": ["按反应方程式的计量关系，1 mol CH₃CHO（约 44.1 g）理论上可生成 1 mol C₂H₅OH（约 46.1 g）。"],
+    "pitfalls": ["乙醛加氢还原生成乙醇，C=O 变成 CH—OH；注意催化剂条件和配平。"]
+  }
+]

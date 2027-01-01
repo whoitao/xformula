@@ -1,0 +1,12 @@
+[[permission]]
+identifier = "desktop-bridge"
+description = "允许 XFormula 本地页面调用桌面端剪贴板、日志、关于与外部链接命令。"
+commands.allow = [
+  "copy_text",
+  "copy_html",
+  "copy_image",
+  "log_web_event",
+  "set_web_build",
+  "open_logs",
+  "open_external",
+]

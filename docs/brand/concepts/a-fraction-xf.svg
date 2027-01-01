@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="XFormula 标志方案 A：分数条 XF">
+  <rect width="64" height="64" rx="15" fill="#c1462b"/>
+  <g fill="none" stroke="#fffaf0" stroke-width="6">
+    <path d="M14 13 L30 43"/>
+    <path d="M30 13 L14 43"/>
+  </g>
+  <path d="M36.5 13 H53 V19 H42.5 V28 H49.5 V34 H42.5 V43 H36.5 Z" fill="#fffaf0"/>
+  <rect x="9" y="48" width="46" height="3.5" rx="1.75" fill="#fffaf0"/>
+</svg>

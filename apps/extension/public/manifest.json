@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "XFormula · 公式速查",
+  "version": "0.1.0",
+  "description": "搜索并一键复制 LaTeX 公式，内置完整公式库，离线可用。",
+  "action": {
+    "default_title": "XFormula · 公式速查",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "32": "icons/32x32.png",
+      "128": "icons/128x128.png"
+    }
+  },
+  "icons": {
+    "32": "icons/32x32.png",
+    "128": "icons/128x128.png"
+  },
+  "permissions": ["storage", "clipboardWrite"]
+}

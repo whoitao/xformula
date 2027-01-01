@@ -1,0 +1,27 @@
+{
+  "name": "@xformula/formulas",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./generated/formulas.json": "./generated/formulas.json",
+    "./generated/search-index.json": "./generated/search-index.json",
+    "./generated/meta.json": "./generated/meta.json",
+    "./taxonomy.json": "./data/taxonomy.json"
+  },
+  "scripts": {
+    "validate": "tsx scripts/validate.ts",
+    "build:index": "tsx scripts/build-index.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "minisearch": "^7.3.0",
+    "pinyin-pro": "^3.27.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "katex": "^0.16.22"
+  }
+}

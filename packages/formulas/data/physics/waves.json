@@ -1,0 +1,1006 @@
+[
+  {
+    "id": "physics-0103",
+    "name": "简谐振动位移方程",
+    "nameEn": "Simple Harmonic Motion",
+    "aliases": ["简谐振动位移方程", "simple harmonic motion", "简谐运动"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动", "简谐运动", "相位"],
+    "latex": "x(t) = A\\cos(\\omega t + \\varphi)",
+    "displayMode": "block",
+    "description": "简谐振动的位移随时间按余弦（或正弦）规律变化，由振幅、角频率和初相位决定。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "x(t)",
+        "meaning": "t 时刻的位移",
+        "unit": "m"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅",
+        "unit": "m"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率",
+        "unit": "rad/s",
+        "note": "ω = 2π/T"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间",
+        "unit": "s"
+      },
+      {
+        "symbol": "\\varphi",
+        "meaning": "初相位",
+        "unit": "rad"
+      }
+    ],
+    "conditions": ["适用于无阻尼简谐振动；相位需使用弧度制。"],
+    "pitfalls": ["A 为振幅而不是最大位移的一半；ω 与频率 f 的关系为 ω = 2πf。"],
+    "examples": ["A = 0.1 m、ω = 2π rad/s、φ = 0 时，x(t) = 0.1 cos(2πt) m，周期 T = 1 s。"],
+    "references": ["大学物理《力学》振动章节；普通高中物理选择性必修第一册《机械振动》。"]
+  },
+  {
+    "id": "physics-0104",
+    "name": "波速公式",
+    "nameEn": "Wave Speed Formula",
+    "aliases": ["波速公式", "wave speed formula", "波长与频率"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "waves",
+    "tags": ["波", "波长", "频率"],
+    "latex": "v = \\lambda f",
+    "displayMode": "inline",
+    "description": "波在介质中的传播速度等于波长与频率的乘积。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "波速",
+        "unit": "m/s"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长",
+        "unit": "m"
+      },
+      {
+        "symbol": "f",
+        "meaning": "频率",
+        "unit": "Hz"
+      }
+    ],
+    "conditions": ["波速由介质决定；波从一种介质进入另一种介质时频率不变、波长改变。"],
+    "pitfalls": ["波速与质点振动速度不同；频率由波源决定，不随介质改变。"],
+    "examples": ["波长 2 m、频率 50 Hz 的波，波速 v = 2 × 50 = 100 m/s。"],
+    "references": ["普通高中物理选择性必修第一册《机械波》。"]
+  },
+  {
+    "id": "physics-0105",
+    "name": "简谐振动速度公式",
+    "nameEn": "Velocity in Simple Harmonic Motion",
+    "aliases": ["简谐振动速度公式", "Velocity in Simple Harmonic Motion"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "v = -\\omega A\\sin(\\omega t + \\varphi)",
+    "displayMode": "inline",
+    "description": "简谐振动速度公式是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "简谐振动的速度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "\\varphi",
+        "meaning": "初相"
+      }
+    ],
+    "conditions": [
+      "适用于简谐振动；v 为振动速度，ω 为角频率，A 为振幅，φ 为初相，t 为时间；角度使用弧度制。"
+    ],
+    "examples": ["弹簧振子振幅 A = 0.1 m、角频率 ω = 2 rad/s，最大速度 v_max = Aω = 0.2 m/s。"],
+    "pitfalls": ["v=−Aω sin(ωt+φ)（对应余弦位移），速度与位移相位相差 π/2，别漏 ω 和负号。"]
+  },
+  {
+    "id": "physics-0106",
+    "name": "简谐振动周期公式",
+    "nameEn": "Period of a Spring Oscillator",
+    "aliases": ["简谐振动周期公式", "Period of a Spring Oscillator"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "T = 2\\pi\\sqrt{\\frac{m}{k}}",
+    "displayMode": "block",
+    "description": "简谐振动周期公式是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "简谐振动的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "m",
+        "meaning": "振子质量"
+      },
+      {
+        "symbol": "k",
+        "meaning": "劲度系数"
+      }
+    ],
+    "conditions": ["适用于弹簧振子；m 为振子质量，k 为弹簧劲度系数，忽略阻力；周期与振幅无关。"],
+    "examples": ["取 m = 10、k = 2，由「简谐振动周期公式」得 T = 14.05。"],
+    "pitfalls": ["T=2π√(m/k)，m 与 k 对应同一振子；别漏根号或 2π。"]
+  },
+  {
+    "id": "physics-0107",
+    "name": "单摆周期公式",
+    "nameEn": "Period of a Simple Pendulum",
+    "aliases": ["单摆周期公式", "Period of a Simple Pendulum"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "T = 2\\pi\\sqrt{\\frac{L}{g}}",
+    "displayMode": "block",
+    "description": "单摆周期公式是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "单摆的周期"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "L",
+        "meaning": "摆长"
+      },
+      {
+        "symbol": "g",
+        "meaning": "重力加速度"
+      }
+    ],
+    "conditions": ["适用于小角度（通常 θ < 5°）单摆；L 为摆长，g 为当地重力加速度，忽略空气阻力。"],
+    "examples": ["取 L = 4、g = 9.8，由「单摆周期公式」得 T = 4.014。"],
+    "pitfalls": ["T=2π√(L/g) 仅在小角度近似下成立，与摆球质量无关；L 是摆长不是振幅。"]
+  },
+  {
+    "id": "physics-0108",
+    "name": "平面简谐波方程",
+    "nameEn": "Plane Harmonic Wave Equation",
+    "aliases": ["平面简谐波方程", "Plane Harmonic Wave Equation"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "y = A\\sin(\\omega t - kx)",
+    "displayMode": "inline",
+    "description": "平面简谐波方程是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "y",
+        "meaning": "质点位移"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      },
+      {
+        "symbol": "k",
+        "meaning": "波数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "位置坐标"
+      }
+    ],
+    "conditions": [
+      "适用于沿 x 轴正方向传播的平面简谐波；A 为振幅，ω 为角频率，k 为波数，φ 为初相，ωt − kx 表示正向传播。"
+    ],
+    "examples": ["取 A = 0.1、ω = 0.5、t = 2、k = 2、x = 2，由「平面简谐波方程」得 y = -0.01411。"],
+    "pitfalls": ["y=A cos[ω(t−x/v)+φ]，向 +x 传播用负号；相位差与波程差关系别写反。"]
+  },
+  {
+    "id": "physics-0109",
+    "name": "波数与波长关系",
+    "nameEn": "Wave Number and Wavelength",
+    "aliases": ["波数与波长关系", "Wave Number and Wavelength"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "k = \\frac{2\\pi}{\\lambda}",
+    "displayMode": "block",
+    "description": "波数与波长关系是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "k",
+        "meaning": "波数"
+      },
+      {
+        "symbol": "\\pi",
+        "meaning": "圆周率"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      }
+    ],
+    "conditions": ["适用于简谐波；k 为波数（rad/m），λ 为波长，k = 2π/λ。"],
+    "examples": ["取 λ = 2，由「波数与波长关系」得 k = 3.142。"],
+    "pitfalls": ["k=2π/λ，单位 rad/m；别把波数 k 当成波速或频率。"]
+  },
+  {
+    "id": "physics-0110",
+    "name": "纵波波速公式",
+    "nameEn": "Speed of a Longitudinal Wave",
+    "aliases": ["纵波波速公式", "Speed of a Longitudinal Wave"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "v = \\sqrt{\\frac{B}{\\rho}}",
+    "displayMode": "block",
+    "description": "纵波波速公式是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "纵波波速"
+      },
+      {
+        "symbol": "B",
+        "meaning": "体积模量"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "介质密度"
+      }
+    ],
+    "conditions": ["适用于弹性介质中的纵波；B 为介质的体积模量，ρ 为介质密度。"],
+    "examples": ["取 B = 2、ρ = 2，由「纵波波速公式」得 v = 1。"],
+    "pitfalls": ["v=√(E/ρ) 或气体中 √(γRT/M)，E、ρ 与介质对应；纵波可在固液气中传播。"]
+  },
+  {
+    "id": "physics-0111",
+    "name": "弦上横波波速",
+    "nameEn": "Transverse Wave Speed on a String",
+    "aliases": ["弦上横波波速", "Transverse Wave Speed on a String"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "v = \\sqrt{\\frac{T}{\\mu}}",
+    "displayMode": "block",
+    "description": "弦上横波波速是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "弦上横波波速"
+      },
+      {
+        "symbol": "T",
+        "meaning": "弦的张力"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "弦的线密度"
+      }
+    ],
+    "conditions": ["适用于张紧的均匀弦线；T 为弦的张力，μ 为弦的线密度（单位长度质量）。"],
+    "examples": ["取 T = 300、μ = 2，由「弦上横波波速」得 v = 12.25。"],
+    "pitfalls": ["v=√(T/μ)，T 是张力、μ 是线密度 kg/m；别把线密度当体密度。"]
+  },
+  {
+    "id": "physics-0112",
+    "name": "多普勒效应公式",
+    "nameEn": "Doppler Effect Formula",
+    "aliases": ["多普勒效应公式", "Doppler Effect Formula"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "f' = \\frac{v \\pm v_o}{v \\mp v_s}f",
+    "displayMode": "block",
+    "description": "多普勒效应公式是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "f'",
+        "meaning": "观察者接收到的频率"
+      },
+      {
+        "symbol": "f",
+        "meaning": "波源发出的频率"
+      },
+      {
+        "symbol": "v",
+        "meaning": "波速"
+      },
+      {
+        "symbol": "v_o",
+        "meaning": "观察者速度"
+      },
+      {
+        "symbol": "v_s",
+        "meaning": "波源速度"
+      }
+    ],
+    "conditions": [
+      "适用于声源与观察者在同一直线上相对介质运动；v 为声速，v_o 为观察者速度，v_s 为声源速度，符号按相互靠近或远离选取。"
+    ],
+    "examples": ["救护车以 20 m/s 驶向静止观察者，声速 340 m/s、鸣笛频率 600 Hz，接收到频率约 637 Hz。"],
+    "pitfalls": ["f′=f(v±v₀)/(v∓vs)，观察者与波源运动方向决定正负，分子分母符号相反，别写同号。"]
+  },
+  {
+    "id": "physics-0113",
+    "name": "波的干涉加强条件",
+    "nameEn": "Constructive Interference Condition",
+    "aliases": ["波的干涉加强条件", "Constructive Interference Condition"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "\\Delta r = n\\lambda",
+    "displayMode": "inline",
+    "description": "波的干涉加强条件是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\Delta r",
+        "meaning": "两波源的波程差"
+      },
+      {
+        "symbol": "n",
+        "meaning": "整数级次"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      }
+    ],
+    "conditions": ["适用于两列频率相同、振动方向相同、相位差恒定的相干波；Δr 为波程差，n 为整数，λ 为波长。"],
+    "examples": ["取 n = 3、λ = 2，由「波的干涉加强条件」得 Δ r = 6。"],
+    "pitfalls": ["光程差/波程差 Δr=kλ 时加强，相位差 Δφ=2πΔr/λ；别与减弱条件混。"]
+  },
+  {
+    "id": "physics-0114",
+    "name": "两端固定驻波波长",
+    "nameEn": "Standing Wave on a Fixed String",
+    "aliases": ["两端固定驻波波长", "Standing Wave on a Fixed String"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "\\lambda_n = \\frac{2L}{n}",
+    "displayMode": "block",
+    "description": "两端固定驻波波长是振动与波中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\lambda_n",
+        "meaning": "两端固定驻波的第 n 个波长"
+      },
+      {
+        "symbol": "L",
+        "meaning": "弦长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数"
+      }
+    ],
+    "conditions": ["适用于两端固定的弦线形成稳定驻波；L 为弦长，n 为正整数（波腹数），对应第 n 个谐波。"],
+    "examples": ["取 L = 4、n = 3，由「两端固定驻波波长」得 λₙ = 2.667。"],
+    "pitfalls": ["两端固定时 λ_n=2L/n（n=1,2,…），两端都是波节；别漏 2L 或把基频取错。"]
+  },
+  {
+    "id": "physics-0282",
+    "name": "频率与周期关系",
+    "nameEn": "Relation Between Frequency and Period",
+    "aliases": ["频率与周期关系", "Relation Between Frequency and Period", "周期与频率"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "waves",
+    "tags": ["振动与波", "中学", "物理"],
+    "latex": "f=\\frac{1}{T}",
+    "displayMode": "block",
+    "description": "频率等于周期的倒数，表示单位时间内完成全振动的次数。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["T > 0，f 的单位为赫兹。"],
+    "variables": [
+      {
+        "symbol": "f",
+        "meaning": "频率"
+      },
+      {
+        "symbol": "T",
+        "meaning": "周期"
+      }
+    ],
+    "examples": ["取 T = 2，由「频率与周期关系」得 f = 0.5。"],
+    "pitfalls": ["f=1/T，ω=2πf=2π/T；Hz 对应 s⁻¹，别漏 2π。"]
+  },
+  {
+    "id": "physics-0283",
+    "name": "简谐运动回复力",
+    "nameEn": "Restoring Force in Simple Harmonic Motion",
+    "aliases": ["简谐运动回复力", "Restoring Force in Simple Harmonic Motion", "回复力公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "waves",
+    "tags": ["振动与波", "中学", "物理"],
+    "latex": "F=-kx",
+    "displayMode": "block",
+    "description": "做简谐运动的物体所受回复力与位移成正比、方向相反，负号表示力总指向平衡位置。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["k 为回复力系数，x 为相对平衡位置的位移。"],
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "回复力"
+      },
+      {
+        "symbol": "k",
+        "meaning": "波数或劲度系数"
+      },
+      {
+        "symbol": "x",
+        "meaning": "位置坐标"
+      }
+    ],
+    "examples": ["弹簧振子 k = 50 N/m、位移 x = 0.02 m，回复力 F = −kx = −1 N，方向指向平衡位置。"],
+    "pitfalls": ["F=−kx，负号表示回复力与位移方向相反；平衡位置 F=0，k 是劲度系数。"]
+  },
+  {
+    "id": "physics-0284",
+    "name": "简谐运动加速度",
+    "nameEn": "Acceleration in Simple Harmonic Motion",
+    "aliases": ["简谐运动加速度", "Acceleration in Simple Harmonic Motion", "简谐运动加速度公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "a=-\\omega^2 x",
+    "displayMode": "block",
+    "description": "简谐运动的加速度与位移成正比、方向相反，比例系数为角频率的平方。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "a",
+        "meaning": "加速度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "x",
+        "meaning": "位置坐标"
+      }
+    ],
+    "conditions": [
+      "适用于简谐振动；a 为加速度，ω 为角频率，x 为相对平衡位置的位移；加速度方向总指向平衡位置。"
+    ],
+    "examples": ["弹簧振子 A = 0.1 m、ω = 2 rad/s，最大加速度 a_max = Aω² = 0.4 m/s²。"],
+    "pitfalls": ["a=−ω²x，方向与位移相反、大小与位移成正比；别漏 ω 的平方或负号。"]
+  },
+  {
+    "id": "physics-0285",
+    "name": "简谐运动最大速度",
+    "nameEn": "Maximum Speed in Simple Harmonic Motion",
+    "aliases": ["简谐运动最大速度", "Maximum Speed in Simple Harmonic Motion"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "v_{\\max}=\\omega A",
+    "displayMode": "block",
+    "description": "简谐运动物体经过平衡位置时速度最大，等于角频率与振幅的乘积。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["A 为振幅，ω 为角频率。"],
+    "variables": [
+      {
+        "symbol": "v_{\\max}",
+        "meaning": "简谐振动的最大速度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      }
+    ],
+    "examples": ["取 ω = 0.5、A = 0.1，由「简谐运动最大速度」得 vₘₐₓ = 0.05。"],
+    "pitfalls": ["v_max=Aω，在平衡位置取到；A 是振幅，ω=2π/T，别漏 ω。"]
+  },
+  {
+    "id": "physics-0286",
+    "name": "简谐运动总能量",
+    "nameEn": "Total Energy of a Simple Harmonic Oscillator",
+    "aliases": ["简谐运动总能量", "Total Energy of a Simple Harmonic Oscillator", "简谐运动能量"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "E=\\frac{1}{2}kA^2",
+    "displayMode": "block",
+    "description": "弹簧振子的机械能等于回复力系数与振幅平方乘积的一半，在振动过程中守恒。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["无阻尼自由振动。"],
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "简谐振动的总能量"
+      },
+      {
+        "symbol": "k",
+        "meaning": "劲度系数"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      }
+    ],
+    "examples": ["取 k = 2、A = 0.1，由「简谐运动总能量」得 E = 0.01。"],
+    "pitfalls": ["E=½kA²=½mω²A²，能量与振幅平方成正比；别漏 ½ 或平方。"]
+  },
+  {
+    "id": "physics-0287",
+    "name": "波的干涉减弱条件",
+    "nameEn": "Destructive Interference Condition",
+    "aliases": ["波的干涉减弱条件", "Destructive Interference Condition", "干涉相消条件"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "\\Delta r=(2k+1)\\frac{\\lambda}{2}",
+    "displayMode": "block",
+    "description": "两列相干波到达同一点的光程（波程）差等于半波长奇数倍时，振动相互减弱。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["两波源频率相同、相位差恒定；k 为整数。"],
+    "variables": [
+      {
+        "symbol": "\\Delta r",
+        "meaning": "两波源的波程差"
+      },
+      {
+        "symbol": "k",
+        "meaning": "整数"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      }
+    ],
+    "examples": ["取 k = 2、λ = 2，由「波的干涉减弱条件」得 Δ r = 5。"],
+    "pitfalls": ["Δr=(2k+1)λ/2 时减弱，相位差为 π 的奇数倍；别与加强条件写反。"]
+  },
+  {
+    "id": "physics-0288",
+    "name": "驻波相邻波节间距",
+    "nameEn": "Distance Between Adjacent Nodes in a Standing Wave",
+    "aliases": ["驻波相邻波节间距", "Distance Between Adjacent Nodes in a Standing Wave", "波节间距公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "d=\\frac{\\lambda}{2}",
+    "displayMode": "block",
+    "description": "驻波中相邻两个波节（或相邻两个波腹）之间的距离等于半个波长。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "d",
+        "meaning": "相邻波节的间距"
+      },
+      {
+        "symbol": "\\lambda",
+        "meaning": "波长"
+      }
+    ],
+    "conditions": ["适用于稳定驻波；相邻波节（或相邻波腹）之间的距离 d 等于半个波长 λ/2。"],
+    "examples": ["取 λ = 2，由「驻波相邻波节间距」得 d = 1。"],
+    "pitfalls": ["相邻波节（或相邻波腹）间距为 λ/2，不是 λ；驻波波节处位移恒为零。"]
+  },
+  {
+    "id": "physics-0289",
+    "name": "一端固定一端自由驻波波长",
+    "nameEn": "Standing Wave with One Fixed and One Free End",
+    "aliases": [
+      "一端固定一端自由驻波波长",
+      "Standing Wave with One Fixed and One Free End",
+      "一端自由驻波条件"
+    ],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "\\lambda_n=\\frac{4L}{2n-1}",
+    "displayMode": "block",
+    "description": "一端固定、一端自由的弦线形成驻波时，可能的波长为 4L/(2n − 1)，n 为正整数。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["L 为弦长，n = 1, 2, 3, …"],
+    "variables": [
+      {
+        "symbol": "\\lambda_n",
+        "meaning": "一端固定一端自由驻波的第 n 个波长"
+      },
+      {
+        "symbol": "L",
+        "meaning": "弦长"
+      },
+      {
+        "symbol": "n",
+        "meaning": "正整数"
+      }
+    ],
+    "examples": ["取 L = 4、n = 3，由「一端固定一端自由驻波波长」得 λₙ = 3.2。"],
+    "pitfalls": ["一端固定一端自由时 λ_n=4L/(2n−1)，只含奇次谐波，基频 λ=4L；别套两端固定公式。"]
+  },
+  {
+    "id": "physics-0290",
+    "name": "声波回声测距",
+    "nameEn": "Echo Ranging",
+    "aliases": ["声波回声测距", "Echo Ranging", "回声定位公式"],
+    "subject": "physics",
+    "stage": "secondary",
+    "category": "waves",
+    "tags": ["振动与波", "中学", "物理"],
+    "latex": "s=\\frac{vt}{2}",
+    "displayMode": "block",
+    "description": "利用回声测距时，声波往返路程为 vt，障碍物到声源的距离等于其一半。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["声速 v 已知，t 为发出到接收回声的时间。"],
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "声源到障碍物的距离"
+      },
+      {
+        "symbol": "v",
+        "meaning": "声速"
+      },
+      {
+        "symbol": "t",
+        "meaning": "听到回声的时间"
+      }
+    ],
+    "examples": ["声速 v = 340 m/s，经过 t = 2 s 听到回声，则障碍物距离 s = vt/2 = 340×2/2 = 340 m。"],
+    "pitfalls": ["s=½vt，声音往返一次，t 是往返总时间，别漏 ½。"]
+  },
+  {
+    "id": "physics-0291",
+    "name": "理想气体中的声速",
+    "nameEn": "Speed of Sound in an Ideal Gas",
+    "aliases": ["理想气体中的声速", "Speed of Sound in an Ideal Gas", "气体声速公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "v=\\sqrt{\\frac{\\gamma RT}{M}}",
+    "displayMode": "block",
+    "description": "理想气体中纵波声速由比热比、气体常量、热力学温度与摩尔质量决定。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["γ 为比热比，M 为气体摩尔质量（kg/mol），T 为热力学温度。"],
+    "variables": [
+      {
+        "symbol": "v",
+        "meaning": "理想气体中的声速"
+      },
+      {
+        "symbol": "\\gamma",
+        "meaning": "比热比"
+      },
+      {
+        "symbol": "R",
+        "meaning": "摩尔气体常量"
+      },
+      {
+        "symbol": "T",
+        "meaning": "热力学温度"
+      },
+      {
+        "symbol": "M",
+        "meaning": "气体的摩尔质量"
+      }
+    ],
+    "examples": [
+      "空气 γ = 1.4、M = 0.029 kg/mol，T = 293 K、R = 8.31 J/(mol·K)，声速 v = √(γRT/M) ≈ 343 m/s。"
+    ],
+    "pitfalls": ["v=√(γRT/M)，T 用 K、M 用 kg/mol，别漏 γ；理想气体中声速与压强无关。"]
+  },
+  {
+    "id": "physics-0292",
+    "name": "拍频公式",
+    "nameEn": "Beat Frequency",
+    "aliases": ["拍频公式", "Beat Frequency", "拍频"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "f_{\\text{beat}}=|f_1-f_2|",
+    "displayMode": "block",
+    "description": "频率相近的两列声波叠加时，合振动振幅周期性变化，拍频等于两频率之差的绝对值。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["f₁、f₂ 相差较小。"],
+    "variables": [
+      {
+        "symbol": "f_beat",
+        "meaning": "拍频"
+      },
+      {
+        "symbol": "f_1, f_2",
+        "meaning": "两个声源的频率"
+      }
+    ],
+    "examples": ["两个频率 440 Hz、444 Hz 的音叉同时发声，拍频为 444 − 440 = 4 Hz。"],
+    "pitfalls": ["f拍=|f₁−f₂|，是两频率之差不是和；单位 Hz。"]
+  },
+  {
+    "id": "physics-0293",
+    "name": "波的强度公式",
+    "nameEn": "Intensity of a Wave",
+    "aliases": ["波的强度公式", "Intensity of a Wave", "波强公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "I=\\frac{1}{2}\\rho v\\omega^2A^2",
+    "displayMode": "block",
+    "description": "机械波的平均能流密度（波强）等于介质密度、波速、角频率平方与振幅平方乘积的一半。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平面简谐波，ρ 为介质密度，A 为振幅。"],
+    "variables": [
+      {
+        "symbol": "I",
+        "meaning": "波的强度"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "介质密度"
+      },
+      {
+        "symbol": "v",
+        "meaning": "波速"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      }
+    ],
+    "examples": ["取 ρ = 3、v = 3、ω = 0.5、A = 0.1，由「波的强度公式」得 I = 0.01125。"],
+    "pitfalls": ["球面波 I=P/(4πr²) 或 I=½ρvω²A²，面积与振幅平方不要漏，别漏 ½ 或 ρ。"]
+  },
+  {
+    "id": "physics-0294",
+    "name": "简谐波能量密度",
+    "nameEn": "Energy Density of a Harmonic Wave",
+    "aliases": ["简谐波能量密度", "Energy Density of a Harmonic Wave", "波的能量密度"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "w=\\frac{1}{2}\\rho\\omega^2A^2",
+    "displayMode": "block",
+    "description": "简谐波在介质中的平均能量密度等于介质密度、角频率平方与振幅平方乘积的一半。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["平面简谐波，ρ 为介质密度。"],
+    "variables": [
+      {
+        "symbol": "w",
+        "meaning": "简谐波的能量密度"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "介质密度"
+      },
+      {
+        "symbol": "\\omega",
+        "meaning": "角频率"
+      },
+      {
+        "symbol": "A",
+        "meaning": "振幅"
+      }
+    ],
+    "examples": ["取 ρ = 3、ω = 0.5、A = 0.1，由「简谐波能量密度」得 w = 0.00375。"],
+    "pitfalls": ["w=½ρ ω²A²，½、ρ、ω²、A² 都不要漏；平均能流密度为 wv。"]
+  },
+  {
+    "id": "physics-0295",
+    "name": "声强级公式",
+    "nameEn": "Sound Intensity Level",
+    "aliases": ["声强级公式", "Sound Intensity Level", "分贝公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "L=10\\lg\\frac{I}{I_0}",
+    "displayMode": "block",
+    "description": "声强级以分贝为单位，等于待测声强与基准声强 I₀ 之比取常用对数再乘 10。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["I₀ = 10⁻¹² W/m² 为听阈基准声强。"],
+    "variables": [
+      {
+        "symbol": "L",
+        "meaning": "声强级",
+        "unit": "dB"
+      },
+      {
+        "symbol": "I",
+        "meaning": "声强"
+      },
+      {
+        "symbol": "I_0",
+        "meaning": "参考声强（10⁻¹² W/m²）"
+      }
+    ],
+    "examples": ["声强 I = 1×10⁻⁶ W/m² 时，声强级 L = 10 lg(I/I₀) = 60 dB（I₀ = 1×10⁻¹² W/m²）。"],
+    "pitfalls": ["L=10 lg(I/I₀)，I₀=10⁻¹² W/m²；公式是 10 倍常用对数，别漏 I₀。"]
+  },
+  {
+    "id": "physics-0296",
+    "name": "阻尼振动振幅衰减",
+    "nameEn": "Amplitude Decay of a Damped Oscillation",
+    "aliases": ["阻尼振动振幅衰减", "Amplitude Decay of a Damped Oscillation", "阻尼振动公式"],
+    "subject": "physics",
+    "stage": "university",
+    "category": "waves",
+    "tags": ["振动与波", "大学", "物理"],
+    "latex": "A=A_0e^{-\\beta t}",
+    "displayMode": "block",
+    "description": "阻尼振动中振幅随时间按指数规律衰减，β 为阻尼衰减系数。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["弱阻尼情形；A₀ 为初始振幅。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "t 时刻的振幅"
+      },
+      {
+        "symbol": "A_0",
+        "meaning": "初始振幅"
+      },
+      {
+        "symbol": "e",
+        "meaning": "自然常数"
+      },
+      {
+        "symbol": "\\beta",
+        "meaning": "阻尼系数"
+      },
+      {
+        "symbol": "t",
+        "meaning": "时间"
+      }
+    ],
+    "examples": ["取 A₀ = 0.1、β = 2、t = 2，由「阻尼振动振幅衰减」得 A = 0.001832。"],
+    "pitfalls": ["A=A₀e^{−βt}，β 是阻尼系数，指数为负、t 与 β 单位匹配。"]
+  }
+]

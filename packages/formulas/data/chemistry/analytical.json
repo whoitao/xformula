@@ -1,0 +1,1626 @@
+[
+  {
+    "id": "chemistry-0095",
+    "name": "物质的量浓度",
+    "nameEn": "Molar Concentration",
+    "aliases": ["物质的量浓度", "molar concentration", "摩尔浓度"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["溶液", "浓度", "物质的量"],
+    "latex": "c = \\frac{n}{V}",
+    "displayMode": "inline",
+    "description": "物质的量浓度表示单位体积溶液中所含溶质的物质的量。",
+    "status": "published",
+    "order": 1,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "溶质的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "n",
+        "meaning": "溶质的物质的量",
+        "unit": "mol"
+      },
+      {
+        "symbol": "V",
+        "meaning": "溶液的体积",
+        "unit": "L"
+      }
+    ],
+    "conditions": ["V 是溶液的总体积而不是溶剂的体积；从浓溶液稀释时溶质的物质的量不变。"],
+    "pitfalls": ["V 必须用溶液体积（L），不是水的体积；注意与质量分数区分。"],
+    "examples": ["将 0.5 mol NaCl 溶于水配成 2 L 溶液，浓度 c = 0.5 / 2 = 0.25 mol/L。"],
+    "references": ["人教版高中化学必修第一册《物质的量》。"]
+  },
+  {
+    "id": "chemistry-0096",
+    "name": "pH 计算公式",
+    "nameEn": "pH Formula",
+    "aliases": ["pH计算公式", "pH formula", "酸碱度"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["pH", "酸碱性", "氢离子"],
+    "latex": "\\mathrm{pH} = -\\log_{10}[\\mathrm{H}^+]",
+    "displayMode": "inline",
+    "description": "pH 是溶液中氢离子浓度的负常用对数，用于表示溶液的酸碱度。",
+    "status": "published",
+    "order": 2,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\mathrm{pH}",
+        "meaning": "酸碱度",
+        "note": "常温下 7 为中性"
+      },
+      {
+        "symbol": "[\\mathrm{H}^+]",
+        "meaning": "溶液中氢离子的物质的量浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "conditions": ["适用于稀溶液（通常 c < 1 mol/L）；常温（25 ℃）下 pH = 7 为中性。"],
+    "pitfalls": ["pH 越小酸性越强；温度改变时中性溶液的 pH 不一定等于 7。"],
+    "examples": ["25 ℃ 时 [H⁺] = 1.0 × 10⁻³ mol/L 的溶液，pH = -log₁₀(10⁻³) = 3。"],
+    "references": ["人教版高中化学选择性必修1《化学反应原理》。"]
+  },
+  {
+    "id": "chemistry-0097",
+    "name": "溶质质量分数",
+    "nameEn": "Mass Fraction",
+    "aliases": ["溶质质量分数", "mass fraction", "质量百分比浓度"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["溶液", "质量分数", "浓度"],
+    "latex": "w = \\frac{m_{\\mathrm{solute}}}{m_{\\mathrm{solution}}} \\times 100\\%",
+    "displayMode": "inline",
+    "description": "溶质质量分数是溶质质量与溶液质量之比，常用百分数表示。",
+    "status": "published",
+    "order": 3,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "w",
+        "meaning": "溶质质量分数"
+      },
+      {
+        "symbol": "m_{\\mathrm{solute}}",
+        "meaning": "溶质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "m_{\\mathrm{solution}}",
+        "meaning": "溶液的质量",
+        "unit": "g",
+        "note": "溶液质量 = 溶质质量 + 溶剂质量"
+      }
+    ],
+    "conditions": ["适用于任何溶液；溶液质量等于溶质质量与溶剂质量之和。"],
+    "pitfalls": ["分母是溶液质量而不是溶剂质量；稀释前后溶质质量不变。"],
+    "examples": ["将 20 g 食盐溶于 80 g 水中，溶质质量分数 w = 20 / (20 + 80) × 100% = 20%。"],
+    "references": ["人教版初中化学九年级下册《溶液》。"]
+  },
+  {
+    "id": "chemistry-0098",
+    "name": "摩尔质量公式",
+    "nameEn": "Molar Mass Formula",
+    "aliases": ["摩尔质量公式", "Molar Mass Formula"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "M = \\frac{m}{n}",
+    "displayMode": "block",
+    "description": "摩尔质量公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 4,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "M",
+        "meaning": "摩尔质量",
+        "unit": "g/mol"
+      },
+      {
+        "symbol": "m",
+        "meaning": "物质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "n",
+        "meaning": "物质的量",
+        "unit": "mol"
+      }
+    ],
+    "conditions": ["适用于由分子或原子构成的纯净物；M 在数值上等于相对分子（原子）质量，单位 g/mol。"],
+    "examples": ["取 18 g 水，其物质的量为 1 mol，则摩尔质量 M = m/n = 18/1 = 18 g/mol。"],
+    "pitfalls": [
+      "M=m/n 中 m 用 g、n 用 mol，单位统一为 g/mol；n 要与粒子种类对应，计算摩尔质量时不要漏乘化学式下标。"
+    ]
+  },
+  {
+    "id": "chemistry-0099",
+    "name": "溶液稀释公式",
+    "nameEn": "Dilution Formula",
+    "aliases": ["溶液稀释公式", "Dilution Formula"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "c_1 V_1 = c_2 V_2",
+    "displayMode": "inline",
+    "description": "溶液稀释公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 5,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c_1, c_2",
+        "meaning": "稀释前、后溶液的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "V_1, V_2",
+        "meaning": "稀释前、后溶液的体积",
+        "unit": "L"
+      }
+    ],
+    "conditions": [
+      "稀释过程中溶质的物质的量不变；c₁、c₂ 为稀释前后浓度，V₁、V₂ 为对应溶液体积，单位需一致。"
+    ],
+    "examples": ["将 0.1 mol/L 的盐酸 1 L 加水稀释至 2 L，则 c₂ = c₁V₁/V₂ = 0.1×1/2 = 0.05 mol/L。"],
+    "pitfalls": ["稀释前后溶质物质的量不变：c₁V₁=c₂V₂，V 的体积单位前后一致，不要用质量分数代替浓度。"]
+  },
+  {
+    "id": "chemistry-0100",
+    "name": "一元酸碱滴定关系",
+    "nameEn": "Monoprotic Acid-Base Titration Relation",
+    "aliases": ["一元酸碱滴定关系", "Monoprotic Acid-Base Titration Relation"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "c_{\\mathrm{a}} V_{\\mathrm{a}} = c_{\\mathrm{b}} V_{\\mathrm{b}}",
+    "displayMode": "inline",
+    "description": "一元酸碱滴定关系的数学表达式。",
+    "status": "published",
+    "order": 6,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "c_a",
+        "meaning": "酸的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "V_a",
+        "meaning": "酸的体积",
+        "unit": "L"
+      },
+      {
+        "symbol": "c_b",
+        "meaning": "碱的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "V_b",
+        "meaning": "碱的体积",
+        "unit": "L"
+      }
+    ],
+    "conditions": ["适用于一元酸与一元碱恰好完全中和；强酸强碱滴定或计量比 1:1 时直接成立。"],
+    "examples": [
+      "用 0.1000 mol/L NaOH 滴定 25.00 mL 盐酸，消耗 NaOH 20.00 mL，则 c(HCl) = 0.1000×20.00/25.00 = 0.0800 mol/L。"
+    ],
+    "pitfalls": ["一元酸碱滴定终点 n(酸)=n(碱)，即 c酸V酸=c碱V碱；注意滴定体积读数和指示剂选择。"]
+  },
+  {
+    "id": "chemistry-0101",
+    "name": "滴定度公式",
+    "nameEn": "Titer Formula",
+    "aliases": ["滴定度公式", "Titer Formula"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "T = \\frac{m}{V}",
+    "displayMode": "block",
+    "description": "滴定度公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 7,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "T",
+        "meaning": "滴定度（每毫升标准溶液相当于被测物的质量）",
+        "unit": "g/mL"
+      },
+      {
+        "symbol": "m",
+        "meaning": "被测物的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "V",
+        "meaning": "消耗标准溶液的体积",
+        "unit": "mL"
+      }
+    ],
+    "conditions": ["T 表示每毫升标准溶液相当于被测物质的质量；m 为被测物质量，V 为消耗标准溶液体积。"],
+    "examples": [
+      "滴定消耗标准溶液 V = 20.00 mL，相当于被测物质量 m = 0.0800 g，则滴定度 T = m/V = 0.004000 g/mL。"
+    ],
+    "pitfalls": [
+      "滴定度 T 表示每毫升标准溶液相当于被测物的质量（g/mL），体积用 mL；换算成物质的量浓度时注意化学计量比。"
+    ]
+  },
+  {
+    "id": "chemistry-0102",
+    "name": "相对误差",
+    "nameEn": "Relative Error",
+    "aliases": ["相对误差", "Relative Error"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "E_r = \\frac{x - \\mu}{\\mu} \\times 100\\%",
+    "displayMode": "block",
+    "description": "相对误差是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 8,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E_r",
+        "meaning": "相对误差"
+      },
+      {
+        "symbol": "x",
+        "meaning": "测定值"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "真实值"
+      }
+    ],
+    "conditions": ["μ 为真实值且 μ ≠ 0；用于衡量测定结果偏离真实值的相对程度。"],
+    "examples": ["取测定值 x = 9.5、真实值 μ = 10，则相对误差 Eᵣ = (9.5 − 10)/10×100% = −5%。"],
+    "pitfalls": ["相对误差=(绝对误差/真值)×100%，真值作分母而不是测量值；结果常写百分数，按题意保留正负号。"]
+  },
+  {
+    "id": "chemistry-0103",
+    "name": "绝对误差",
+    "nameEn": "Absolute Error",
+    "aliases": ["绝对误差", "Absolute Error"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "E = x - \\mu",
+    "displayMode": "inline",
+    "description": "绝对误差是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 9,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "绝对误差"
+      },
+      {
+        "symbol": "x",
+        "meaning": "测定值"
+      },
+      {
+        "symbol": "\\mu",
+        "meaning": "真实值"
+      }
+    ],
+    "conditions": ["E = 测定值 − 真实值；可正可负，单位与测定值相同。"],
+    "examples": ["取 x = 9.5、μ = 10，由「绝对误差」得 E = -0.5。"],
+    "pitfalls": ["绝对误差=测量值−真值，有单位且有正负号；不要与相对误差（百分数）混淆。"]
+  },
+  {
+    "id": "chemistry-0104",
+    "name": "标准偏差",
+    "nameEn": "Standard Deviation",
+    "aliases": ["标准偏差", "Standard Deviation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "s = \\sqrt{\\frac{\\sum_{i=1}^{n}(x_i - \\bar{x})^2}{n - 1}}",
+    "displayMode": "block",
+    "description": "标准偏差是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 10,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "样本标准偏差"
+      },
+      {
+        "symbol": "x_i",
+        "meaning": "第 i 次测定值"
+      },
+      {
+        "symbol": "\\bar{x}",
+        "meaning": "测定值的平均值"
+      },
+      {
+        "symbol": "n",
+        "meaning": "测定次数"
+      }
+    ],
+    "conditions": ["适用于 n 次平行测定且 n ≥ 2；分母为 n − 1，表示样本标准偏差。"],
+    "examples": ["5 次测定值 10.1、9.9、10.0、10.2、9.8，平均 10.0，样本标准偏差 s = √(0.10/4) ≈ 0.158。"],
+    "pitfalls": ["样本标准偏差分母是 n−1，总体才是 n；单位与被测量相同，别漏贝塞尔校正。"]
+  },
+  {
+    "id": "chemistry-0105",
+    "name": "平均偏差",
+    "nameEn": "Average Deviation",
+    "aliases": ["平均偏差", "Average Deviation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\bar{d} = \\frac{\\sum_{i=1}^{n}\\lvert x_i - \\bar{x}\\rvert}{n}",
+    "displayMode": "block",
+    "description": "平均偏差的数学表达式。",
+    "status": "published",
+    "order": 11,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\bar{d}",
+        "meaning": "平均偏差"
+      },
+      {
+        "symbol": "x_i",
+        "meaning": "第 i 次测定值"
+      },
+      {
+        "symbol": "\\bar{x}",
+        "meaning": "测定值的平均值"
+      },
+      {
+        "symbol": "n",
+        "meaning": "测定次数"
+      }
+    ],
+    "conditions": ["适用于多次平行测定；取各次偏差绝对值的平均值，结果非负。"],
+    "examples": ["测定值 10.1、9.9、10.0、10.2、9.8 的平均偏差 d̄ = (0.1+0.1+0+0.2+0.2)/5 = 0.12。"],
+    "pitfalls": ["平均偏差=Σ|xᵢ−x̄|/n，先取绝对值再平均；不要与标准偏差的平方和混淆。"]
+  },
+  {
+    "id": "chemistry-0106",
+    "name": "变异系数",
+    "nameEn": "Coefficient of Variation",
+    "aliases": ["变异系数", "Coefficient of Variation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "CV = \\frac{s}{\\bar{x}} \\times 100\\%",
+    "displayMode": "block",
+    "description": "变异系数是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 12,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "CV",
+        "meaning": "变异系数"
+      },
+      {
+        "symbol": "s",
+        "meaning": "标准偏差"
+      },
+      {
+        "symbol": "\\bar{x}",
+        "meaning": "测定值的平均值"
+      }
+    ],
+    "conditions": ["适用于平均值不为 0 且不同量纲或不同均值数据的离散程度比较。"],
+    "examples": ["取标准偏差 s = 0.5、平均值 x̄ = 10，则变异系数 CV = 0.5/10×100% = 5%。"],
+    "pitfalls": ["变异系数 CV=s/x̄×100%，用于比较不同量纲数据的离散程度；x̄ 接近 0 时不稳定，结果写百分数。"]
+  },
+  {
+    "id": "chemistry-0107",
+    "name": "置信区间",
+    "nameEn": "Confidence Interval",
+    "aliases": ["置信区间", "Confidence Interval"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\mu = \\bar{x} \\pm t\\frac{s}{\\sqrt{n}}",
+    "displayMode": "block",
+    "description": "置信区间是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 13,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\mu",
+        "meaning": "总体均值"
+      },
+      {
+        "symbol": "\\bar{x}",
+        "meaning": "样本均值"
+      },
+      {
+        "symbol": "t",
+        "meaning": "置信因子（t 分布分位数）"
+      },
+      {
+        "symbol": "s",
+        "meaning": "样本标准偏差"
+      },
+      {
+        "symbol": "n",
+        "meaning": "测定次数"
+      }
+    ],
+    "conditions": ["适用于少量测定且总体标准差未知的正态分布数据；t 为给定置信度下的 t 分布分位数。"],
+    "examples": [
+      "x̄ = 10.0、s = 0.16、n = 5，取 t₀.₀₂₅,₄ = 2.776，置信区间 μ = 10.0 ± 2.776×0.16/√5 ≈ 10.0 ± 0.20。"
+    ],
+    "pitfalls": ["置信区间 x̄±t·s/√n 中 s 是样本标准偏差、n 是测定次数，t 由置信度和自由度决定，别漏 √n。"]
+  },
+  {
+    "id": "chemistry-0108",
+    "name": "朗伯-比尔定律",
+    "nameEn": "Beer-Lambert Law",
+    "aliases": ["朗伯-比尔定律", "Beer-Lambert Law"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "A = \\varepsilon bc",
+    "displayMode": "inline",
+    "description": "朗伯-比尔定律是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 14,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "吸光度"
+      },
+      {
+        "symbol": "\\varepsilon",
+        "meaning": "摩尔吸光系数",
+        "unit": "L/(mol·cm)"
+      },
+      {
+        "symbol": "b",
+        "meaning": "光程（比色皿厚度）",
+        "unit": "cm"
+      },
+      {
+        "symbol": "c",
+        "meaning": "吸光物质的物质的量浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "conditions": ["适用于稀溶液、单色平行光及均匀非散射介质；吸光物质浓度与吸光度在一定范围内成线性关系。"],
+    "examples": ["取 ε = 2 L/(mol·cm)、b = 3 cm、c = 0.1 mol/L，由「朗伯-比尔定律」得 A = 0.6。"],
+    "pitfalls": ["A=εbc 中 b 为光程（cm）、c 常用 mol/L，ε 单位与浓度单位匹配；A 无量纲，定律适用于稀溶液。"]
+  },
+  {
+    "id": "chemistry-0109",
+    "name": "透光率与吸光度关系",
+    "nameEn": "Transmittance and Absorbance",
+    "aliases": ["透光率与吸光度关系", "Transmittance and Absorbance"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "A = -\\lg T",
+    "displayMode": "inline",
+    "description": "透光率与吸光度关系是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 15,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "吸光度"
+      },
+      {
+        "symbol": "T",
+        "meaning": "透光率"
+      }
+    ],
+    "conditions": ["T 为透光率，通常用百分数或 0～1 的小数表示；A 为吸光度，T = 10^(−A)。"],
+    "examples": ["透光率 T = 10% = 0.1 时，吸光度 A = −lgT = −lg0.1 = 1.00。"],
+    "pitfalls": ["A=−lgT=lg(I₀/I)，T 要用小数（如 0.1 而不是 10）；透光率与吸光度不是线性反比。"]
+  },
+  {
+    "id": "chemistry-0110",
+    "name": "分配系数",
+    "nameEn": "Distribution Coefficient",
+    "aliases": ["分配系数", "Distribution Coefficient"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "K_D = \\frac{[A]_{\\mathrm{org}}}{[A]_{\\mathrm{aq}}}",
+    "displayMode": "block",
+    "description": "分配系数是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 16,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_D",
+        "meaning": "分配系数"
+      },
+      {
+        "symbol": "[A]_{org}",
+        "meaning": "溶质在有机相中的平衡浓度"
+      },
+      {
+        "symbol": "[A]_{aq}",
+        "meaning": "溶质在水相中的平衡浓度"
+      }
+    ],
+    "conditions": ["适用于溶质在两相稀溶液中达到分配平衡；需固定温度并保证两相体积、组成稳定。"],
+    "examples": ["溶质在有机相浓度 0.6 mol/L、水相浓度 0.2 mol/L，分配系数 K_D = 0.6/0.2 = 3。"],
+    "pitfalls": [
+      "分配系数 K_D=c有机/c水 是平衡浓度比，与分配比 D（含多种形态的总浓度比）不同；注意两相体积是否相同。"
+    ]
+  },
+  {
+    "id": "chemistry-0111",
+    "name": "萃取率公式",
+    "nameEn": "Extraction Efficiency",
+    "aliases": ["萃取率公式", "Extraction Efficiency"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "E = \\frac{D V_{\\mathrm{org}}}{D V_{\\mathrm{org}} + V_{\\mathrm{aq}}} \\times 100\\%",
+    "displayMode": "block",
+    "description": "萃取率公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 17,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "E",
+        "meaning": "萃取率"
+      },
+      {
+        "symbol": "D",
+        "meaning": "分配比"
+      },
+      {
+        "symbol": "V_{org}",
+        "meaning": "有机相体积",
+        "unit": "mL"
+      },
+      {
+        "symbol": "V_{aq}",
+        "meaning": "水相体积",
+        "unit": "mL"
+      }
+    ],
+    "conditions": ["适用于多次或单次萃取；D 为分配比，V_org、V_aq 分别为有机相和水相体积。"],
+    "examples": [
+      "分配比 D = 4、V_org = 20 mL、V_aq = 20 mL，萃取率 E = D V_org/(D V_org + V_aq)×100% = 80%。"
+    ],
+    "pitfalls": [
+      "萃取率 E=D/(D+V水/V有机)×100%，V水/V有机 不要写反；同样萃取剂多次少量萃取比一次等量效率高。"
+    ]
+  },
+  {
+    "id": "chemistry-0112",
+    "name": "缓冲溶液pH公式",
+    "nameEn": "Henderson-Hasselbalch Equation",
+    "aliases": ["缓冲溶液pH公式", "Henderson-Hasselbalch Equation"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\mathrm{pH} = \\mathrm{p}K_a + \\lg\\frac{[\\mathrm{A}^-]}{[\\mathrm{HA}]}",
+    "displayMode": "block",
+    "description": "缓冲溶液pH公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 18,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "缓冲溶液的酸碱度"
+      },
+      {
+        "symbol": "pK_a",
+        "meaning": "弱酸的负对数解离常数"
+      },
+      {
+        "symbol": "[A^-]",
+        "meaning": "共轭碱的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[HA]",
+        "meaning": "弱酸的平衡浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "conditions": ["适用于弱酸及其共轭碱组成的缓冲体系；需考虑活度时用活度代替浓度，缓冲容量有限。"],
+    "examples": ["0.1 mol/L HA（pKa = 4.75）与 0.1 mol/L NaA 等体积混合，pH = pKa + lg([A⁻]/[HA]) = 4.75。"],
+    "pitfalls": [
+      "Henderson-Hasselbalch 式 pH=pKa+lg(c盐/c酸)，先判断共轭酸碱对；近似式要求 c≫Ka 且缓冲比在 0.1~10。"
+    ]
+  },
+  {
+    "id": "chemistry-0113",
+    "name": "水的离子积常数",
+    "nameEn": "Ion Product of Water",
+    "aliases": ["水的离子积常数", "Ion Product of Water"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "K_w = [\\mathrm{H}^+][\\mathrm{OH}^-]",
+    "displayMode": "inline",
+    "description": "水的离子积常数是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 19,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_w",
+        "meaning": "水的离子积常数"
+      },
+      {
+        "symbol": "[H^+]",
+        "meaning": "氢离子平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[OH^-]",
+        "meaning": "氢氧根离子平衡浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "conditions": ["适用于稀水溶液；K_w 随温度变化，25 ℃ 时约为 1.0×10⁻¹⁴。"],
+    "examples": ["25 ℃ 时 Kw = 1.0×10⁻¹⁴；纯水中 [H⁺] = [OH⁻] = 1.0×10⁻⁷ mol/L。"],
+    "pitfalls": ["Kw=c(H⁺)·c(OH⁻)，25 ℃ 约为 1.0×10⁻¹⁴；Kw 随温度升高而增大，pH+pOH=14 只在 25 ℃ 成立。"]
+  },
+  {
+    "id": "chemistry-0114",
+    "name": "pH与pOH关系",
+    "nameEn": "Relation Between pH and pOH",
+    "aliases": ["pH与pOH关系", "Relation Between pH and pOH"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "\\mathrm{pH} + \\mathrm{pOH} = 14",
+    "displayMode": "inline",
+    "description": "pH与pOH关系是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 20,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "溶液的酸碱度"
+      },
+      {
+        "symbol": "pOH",
+        "meaning": "氢氧根离子浓度的负对数"
+      },
+      {
+        "symbol": "14",
+        "meaning": "常温下水的 pK_w 值"
+      }
+    ],
+    "conditions": ["适用于稀水溶液；常温（25 ℃）下 pH + pOH = 14，其他温度需用该温度下的 pK_w。"],
+    "examples": ["常温下某溶液 pH = 3，则 pOH = 14 − pH = 11，c(OH⁻) = 1×10⁻¹¹ mol/L。"],
+    "pitfalls": ["pH+pOH=pKw，25 ℃ 时等于 14；其他温度 pKw 不同，不能一律用 14。"]
+  },
+  {
+    "id": "chemistry-0115",
+    "name": "溶度积常数",
+    "nameEn": "Solubility Product Constant",
+    "aliases": ["溶度积常数", "Solubility Product Constant"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "K_{sp} = [\\mathrm{M}^{m+}]^n[\\mathrm{X}^{n-}]^m",
+    "displayMode": "inline",
+    "description": "溶度积常数是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 21,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_{sp}",
+        "meaning": "难溶电解质的溶度积常数"
+      },
+      {
+        "symbol": "[M^{m+}]",
+        "meaning": "阳离子的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[X^{n-}]",
+        "meaning": "阴离子的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "m, n",
+        "meaning": "化学式中阴、阳离子的个数"
+      }
+    ],
+    "conditions": ["适用于难溶电解质饱和溶液且只与温度有关；离子浓度均指平衡浓度，纯固体不写入表达式。"],
+    "examples": ["AgCl 饱和溶液中 [Ag⁺] = [Cl⁻] = 1.3×10⁻⁵ mol/L，Ksp = (1.3×10⁻⁵)² ≈ 1.7×10⁻¹⁰。"],
+    "pitfalls": [
+      "Ksp 表达式中离子浓度指数等于化学式系数，纯固体不写入；同离子效应会降低溶解度，注意浓度单位。"
+    ]
+  },
+  {
+    "id": "chemistry-0116",
+    "name": "配位稳定常数",
+    "nameEn": "Formation Constant",
+    "aliases": ["配位稳定常数", "Formation Constant"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "K_f = \\frac{[\\mathrm{ML}_n]}{[\\mathrm{M}][\\mathrm{L}]^n}",
+    "displayMode": "block",
+    "description": "配位稳定常数是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 22,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "K_f",
+        "meaning": "配位化合物的稳定常数"
+      },
+      {
+        "symbol": "[ML_n]",
+        "meaning": "配位化合物的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[M]",
+        "meaning": "中心离子的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "[L]",
+        "meaning": "配体的平衡浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "n",
+        "meaning": "配位数"
+      }
+    ],
+    "conditions": ["适用于配位反应达到平衡且只与温度有关；[ML_n]、[M]、[L] 均为平衡浓度，需注意配位数 n。"],
+    "examples": [
+      "[Cu(NH₃)₄]²⁺ 溶液中 [ML_n] = 0.1、[M] = 0.01、[L] = 0.02 mol/L，K_f = 0.1/(0.01×0.02⁴) ≈ 6.25×10⁷。"
+    ],
+    "pitfalls": ["Kf=[MLₙ]/([M][L]ⁿ)，配体浓度要按配位数 n 次方；逐级稳定常数与总稳定常数不要混。"]
+  },
+  {
+    "id": "chemistry-0117",
+    "name": "电导率公式",
+    "nameEn": "Conductivity Formula",
+    "aliases": ["电导率公式", "Conductivity Formula"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\kappa = \\frac{1}{\\rho}",
+    "displayMode": "block",
+    "description": "电导率公式是分析化学中的基础公式，用于相关计算与推导。",
+    "status": "published",
+    "order": 23,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "variables": [
+      {
+        "symbol": "\\kappa",
+        "meaning": "电导率",
+        "unit": "S/m"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "电阻率",
+        "unit": "Ω·m"
+      }
+    ],
+    "conditions": ["适用于均匀各向同性导体或电解质溶液；ρ 为电阻率，κ 为电导率，二者互为倒数。"],
+    "examples": ["取 ρ = 0.01 Ω·m，由「电导率公式」得 κ = 100 S/m。"],
+    "pitfalls": ["κ=1/ρ=G·l/A，注意 S/cm 与 S/m、cm 与 m 的单位换算；电导率不是电阻。"]
+  },
+  {
+    "id": "chemistry-0118",
+    "name": "溶解度定义",
+    "nameEn": "Solubility",
+    "aliases": ["溶解度定义", "Solubility", "溶解度公式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "S=\\frac{m_{\\mathrm{solute}}}{m_{\\mathrm{solvent}}}\\times 100",
+    "displayMode": "block",
+    "description": "一定温度下某固态溶质在 100 g 溶剂中达到饱和时所溶解的质量（g）称为该温度下的溶解度。",
+    "status": "published",
+    "order": 24,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["溶剂质量按 100 g 计；温度与溶质、溶剂种类固定。"],
+    "variables": [
+      {
+        "symbol": "S",
+        "meaning": "溶解度",
+        "unit": "g/100 g 溶剂"
+      },
+      {
+        "symbol": "m_{solute}",
+        "meaning": "溶质的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "m_{solvent}",
+        "meaning": "溶剂的质量",
+        "unit": "g"
+      }
+    ],
+    "examples": ["20 ℃ 时 100 g 水中最多溶解 36 g NaCl，溶解度 S = 36 g/100 g 水 = 36 g。"],
+    "pitfalls": ["溶解度 S 指 100 g 溶剂（通常水）中最多溶解的溶质质量（g），不是 100 g 溶液；必须注明温度。"]
+  },
+  {
+    "id": "chemistry-0119",
+    "name": "饱和溶液质量分数与溶解度",
+    "nameEn": "Mass Fraction of a Saturated Solution",
+    "aliases": ["饱和溶液质量分数与溶解度", "Mass Fraction of a Saturated Solution", "溶解度与质量分数换算"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "w=\\frac{S}{100+S}\\times 100\\%",
+    "displayMode": "block",
+    "description": "饱和溶液中溶质的质量分数可由溶解度 S 换算，等于 S 除以 100 与 S 之和。",
+    "status": "published",
+    "order": 25,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["S 为该温度下溶解度（g/100 g 溶剂）。"],
+    "variables": [
+      {
+        "symbol": "w",
+        "meaning": "饱和溶液中溶质的质量分数"
+      },
+      {
+        "symbol": "S",
+        "meaning": "该温度下的溶解度",
+        "unit": "g/100 g 水"
+      }
+    ],
+    "examples": ["取某温度下溶解度 S = 36 g/100 g 水，则饱和溶液质量分数 w = 36/(100+36)×100% ≈ 26.5%。"],
+    "pitfalls": ["w=S/(100+S)×100%，分母是溶液质量 100+S；S 单位是 g/100 g 水，别把分母写成 100。"]
+  },
+  {
+    "id": "chemistry-0120",
+    "name": "溶液稀释质量分数关系",
+    "nameEn": "Dilution Relation for Mass Fraction",
+    "aliases": ["溶液稀释质量分数关系", "Dilution Relation for Mass Fraction", "质量分数稀释公式"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "m_1w_1=m_2w_2",
+    "displayMode": "block",
+    "description": "溶液加水稀释前后溶质质量不变，浓溶液质量乘质量分数等于稀溶液质量乘质量分数。",
+    "status": "published",
+    "order": 26,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["稀释过程无溶质损失。"],
+    "variables": [
+      {
+        "symbol": "m_1, m_2",
+        "meaning": "稀释前、后溶液的质量",
+        "unit": "g"
+      },
+      {
+        "symbol": "w_1, w_2",
+        "meaning": "稀释前、后溶质的质量分数"
+      }
+    ],
+    "examples": ["将 100 g 质量分数 20% 的食盐水蒸发浓缩至 50 g，则 w₂ = 100×20%/50 = 40%。"],
+    "pitfalls": ["稀释前后溶质质量不变：m₁w₁=m₂w₂；注意 m 是溶液质量，不是溶剂或溶质质量。"]
+  },
+  {
+    "id": "chemistry-0121",
+    "name": "物质的量浓度与质量分数换算",
+    "nameEn": "Conversion Between Molarity and Mass Fraction",
+    "aliases": [
+      "物质的量浓度与质量分数换算",
+      "Conversion Between Molarity and Mass Fraction",
+      "浓度换算公式"
+    ],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "c=\\frac{1000\\rho w}{M}",
+    "displayMode": "block",
+    "description": "已知溶液密度 ρ（g/mL）、溶质质量分数 w 与摩尔质量 M（g/mol），可换算为物质的量浓度。",
+    "status": "published",
+    "order": 27,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["ρ 单位为 g/mL；若 ρ 用 g/L 则系数为 1。"],
+    "variables": [
+      {
+        "symbol": "c",
+        "meaning": "溶质的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "\\rho",
+        "meaning": "溶液的密度",
+        "unit": "g/mL"
+      },
+      {
+        "symbol": "w",
+        "meaning": "溶质的质量分数"
+      },
+      {
+        "symbol": "M",
+        "meaning": "溶质的摩尔质量",
+        "unit": "g/mol"
+      }
+    ],
+    "examples": [
+      "取 ρ = 2 g/mL、w = 0.5、M = 58.5 g/mol，由「物质的量浓度与质量分数换算」得 c = 17.09 mol/L。"
+    ],
+    "pitfalls": ["c=1000ρw/M 中 ρ 用 g/cm³（或 g/mL）、M 用 g/mol；1000 是 L 与 mL 的换算，别漏。"]
+  },
+  {
+    "id": "chemistry-0122",
+    "name": "氧化还原滴定计量关系",
+    "nameEn": "Redox Titration Stoichiometry",
+    "aliases": ["氧化还原滴定计量关系", "Redox Titration Stoichiometry", "氧化还原滴定公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "c_1V_1z_1=c_2V_2z_2",
+    "displayMode": "block",
+    "description": "氧化还原滴定到达化学计量点时，氧化剂与还原剂得失电子总数相等。",
+    "status": "published",
+    "order": 28,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["z₁、z₂ 分别为氧化剂、还原剂在反应中转移的电子数。"],
+    "variables": [
+      {
+        "symbol": "c_1, c_2",
+        "meaning": "氧化剂、还原剂的物质的量浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "V_1, V_2",
+        "meaning": "氧化剂、还原剂溶液的体积",
+        "unit": "mL"
+      },
+      {
+        "symbol": "z_1, z_2",
+        "meaning": "氧化剂、还原剂在反应中的电子转移数"
+      }
+    ],
+    "examples": ["KMnO₄ 滴定 Fe²⁺ 时 MnO₄⁻ 得 5e⁻、Fe²⁺ 失 1e⁻，由 c₁V₁z₁ = c₂V₂z₂ 可计算待测液浓度。"],
+    "pitfalls": ["先由电子得失配平找出 n(氧化剂):n(还原剂)，再按化学计量比计算；不要照搬酸碱 1:1 关系。"]
+  },
+  {
+    "id": "chemistry-0123",
+    "name": "缓冲容量公式",
+    "nameEn": "Buffer Capacity",
+    "aliases": ["缓冲容量公式", "Buffer Capacity", "缓冲指数"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\beta=2.303c\\alpha(1-\\alpha)",
+    "displayMode": "block",
+    "description": "缓冲溶液的缓冲容量与总浓度 c 及缓冲对的解离分数 α 有关，α = 0.5 时缓冲容量最大。",
+    "status": "published",
+    "order": 29,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c 为缓冲对总浓度，α 为共轭碱的摩尔分数。"],
+    "variables": [
+      {
+        "symbol": "\\beta",
+        "meaning": "缓冲容量",
+        "unit": "mol/(L·pH)"
+      },
+      {
+        "symbol": "c",
+        "meaning": "缓冲溶液的总浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "\\alpha",
+        "meaning": "缓冲对的解离度"
+      }
+    ],
+    "examples": ["取 c = 0.1 mol/L、α = 0.2，由「缓冲容量公式」得 β = 0.03685 mol/(L·pH)。"],
+    "pitfalls": [
+      "缓冲容量 β 越大抗酸碱能力越强，在 pH=pKa 附近最大；稀释会降低缓冲容量，注意 c 是缓冲对总浓度。"
+    ]
+  },
+  {
+    "id": "chemistry-0124",
+    "name": "缓冲范围",
+    "nameEn": "Buffer Range",
+    "aliases": ["缓冲范围", "Buffer Range", "缓冲溶液有效范围"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "\\mathrm{pH}=\\mathrm{p}K_a\\pm 1",
+    "displayMode": "block",
+    "description": "缓冲溶液的有效缓冲范围约为弱酸的 pKa 加减 1 个 pH 单位。",
+    "status": "published",
+    "order": 30,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["缓冲对浓度比在 10:1 至 1:10 之间；弱碱缓冲对同理使用 pKb 转换。"],
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "缓冲溶液的有效 pH 范围"
+      },
+      {
+        "symbol": "pK_a",
+        "meaning": "共轭酸的负对数解离常数"
+      }
+    ],
+    "examples": ["HA 的 pKa = 4.75 时，有效缓冲范围约为 pH = pKa ± 1 = 3.75 ~ 5.75。"],
+    "pitfalls": ["缓冲范围约为 pH=pKa±1，超出范围缓冲能力显著下降；pKa 对应共轭酸的 Ka。"]
+  },
+  {
+    "id": "chemistry-0125",
+    "name": "酸碱指示剂变色范围",
+    "nameEn": "Color Change Range of Acid-Base Indicators",
+    "aliases": ["酸碱指示剂变色范围", "Color Change Range of Acid-Base Indicators", "指示剂变色范围"],
+    "subject": "chemistry",
+    "stage": "secondary",
+    "category": "analytical",
+    "tags": ["分析化学", "中学", "化学"],
+    "latex": "\\mathrm{pH}=\\mathrm{p}K_{\\mathrm{In}}\\pm 1",
+    "displayMode": "block",
+    "description": "酸碱指示剂的理论变色范围约为其 pKIn 加减 1，实际变色范围由人眼对颜色的敏感程度决定。",
+    "status": "published",
+    "order": 31,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["pKIn 为指示剂酸式与碱式形态浓度相等时的 pH。"],
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "指示剂的变色范围"
+      },
+      {
+        "symbol": "pK_{In}",
+        "meaning": "指示剂的变色点"
+      }
+    ],
+    "examples": ["酚酞的 pK_In ≈ 9.1，变色范围约为 pH 8.1 ~ 10.1，酸性无色、碱性粉红色。"],
+    "pitfalls": ["指示剂变色范围约为 pH=pKa±1，选择指示剂要使变色范围落在滴定突跃内，不要只看颜色变化。"]
+  },
+  {
+    "id": "chemistry-0126",
+    "name": "一元弱酸 pH 近似式",
+    "nameEn": "Approximate pH of a Weak Monoprotic Acid",
+    "aliases": ["一元弱酸 pH 近似式", "Approximate pH of a Weak Monoprotic Acid", "弱酸pH公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\mathrm{pH}=\\frac{1}{2}\\left(\\mathrm{p}K_a-\\lg c\\right)",
+    "displayMode": "block",
+    "description": "一元弱酸稀溶液且电离度较小时，pH 约为二分之一（pKa − lg c）。",
+    "status": "published",
+    "order": 32,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c 为弱酸初始浓度；要求 cKa 足够大且解离度小于约 5%。"],
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "一元弱酸溶液的酸碱度"
+      },
+      {
+        "symbol": "pK_a",
+        "meaning": "弱酸的负对数解离常数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "弱酸的初始浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "examples": ["0.1 mol/L 醋酸（pKa = 4.75），pH ≈ 1/2(pKa − lg c) = 1/2(4.75 + 1) = 2.875。"],
+    "pitfalls": ["[H⁺]≈√(Ka·c) 要求 Ka 很小且 c/Ka≥500（或 α<5%）；不满足时要用一元二次方程精确解。"]
+  },
+  {
+    "id": "chemistry-0127",
+    "name": "一元弱碱 pH 近似式",
+    "nameEn": "Approximate pH of a Weak Monoprotic Base",
+    "aliases": ["一元弱碱 pH 近似式", "Approximate pH of a Weak Monoprotic Base", "弱碱pH公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "\\mathrm{pH}=14-\\frac{1}{2}\\left(\\mathrm{p}K_b-\\lg c\\right)",
+    "displayMode": "block",
+    "description": "常温下一元弱碱稀溶液且电离度较小时，可用该近似式估算 pH。",
+    "status": "published",
+    "order": 33,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["25 ℃、c 为弱碱初始浓度；要求 cKb 足够大且解离度较小。"],
+    "variables": [
+      {
+        "symbol": "pH",
+        "meaning": "一元弱碱溶液的酸碱度"
+      },
+      {
+        "symbol": "pK_b",
+        "meaning": "弱碱的负对数解离常数"
+      },
+      {
+        "symbol": "c",
+        "meaning": "弱碱的初始浓度",
+        "unit": "mol/L"
+      }
+    ],
+    "examples": ["0.1 mol/L 氨水（pKb = 4.75），pH ≈ 14 − 1/2(pKb − lg c) = 11.125。"],
+    "pitfalls": ["[OH⁻]≈√(Kb·c)，先求 pOH 再换算 pH；同样要检查近似条件，弱碱 Kb=Kw/Ka(共轭酸)。"]
+  },
+  {
+    "id": "chemistry-0128",
+    "name": "溶度积与溶解度（AB 型）",
+    "nameEn": "Solubility from Ksp for AB-Type Salt",
+    "aliases": ["溶度积与溶解度（AB 型）", "Solubility from Ksp for AB-Type Salt", "AB型溶解度"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "s=\\sqrt{K_{sp}}",
+    "displayMode": "block",
+    "description": "1:1 型难溶电解质（如 AgCl）的摩尔溶解度 s 等于溶度积常数的平方根。",
+    "status": "published",
+    "order": 34,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["纯水中，忽略配位等副反应；s 单位为 mol/L。"],
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "难溶电解质的溶解度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "K_{sp}",
+        "meaning": "溶度积常数"
+      }
+    ],
+    "examples": ["AB 型难溶盐 Ksp = 1.0×10⁻¹²，溶解度 s = √Ksp = 1.0×10⁻⁶ mol/L。"],
+    "pitfalls": ["AB 型 Ksp=s²，s=√Ksp；s 单位为 mol/L，记得开方并注意同离子效应。"]
+  },
+  {
+    "id": "chemistry-0129",
+    "name": "溶度积与溶解度（AB₂ 型）",
+    "nameEn": "Solubility from Ksp for AB₂-Type Salt",
+    "aliases": ["溶度积与溶解度（AB₂ 型）", "Solubility from Ksp for AB₂-Type Salt", "AB2型溶解度"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "s=\\sqrt[3]{\\frac{K_{sp}}{4}}",
+    "displayMode": "block",
+    "description": "AB₂ 型难溶电解质（如 Mg(OH)₂）的摩尔溶解度等于 Ksp/4 的立方根。",
+    "status": "published",
+    "order": 35,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["纯水中，忽略水解等副反应；适用 Ksp = 4s³。"],
+    "variables": [
+      {
+        "symbol": "s",
+        "meaning": "难溶电解质的溶解度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "K_{sp}",
+        "meaning": "溶度积常数"
+      }
+    ],
+    "examples": ["AB₂ 型难溶盐 Ksp = 4.0×10⁻⁹，溶解度 s = ∛(Ksp/4) = 1.0×10⁻³ mol/L。"],
+    "pitfalls": ["AB₂ 型 Ksp=s·(2s)²=4s³，s=∛(Ksp/4)；不要写成 s³ 或漏掉系数 4。"]
+  },
+  {
+    "id": "chemistry-0130",
+    "name": "吸光度加和性",
+    "nameEn": "Additivity of Absorbance",
+    "aliases": ["吸光度加和性", "Additivity of Absorbance", "吸光度加和"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "A=\\sum_i A_i=\\left(\\sum_i\\varepsilon_i c_i\\right)b",
+    "displayMode": "block",
+    "description": "多组分溶液在某波长下的总吸光度等于各组分吸光度之和，可用于多组分同时测定。",
+    "status": "published",
+    "order": 36,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["各组分间无相互作用，遵循朗伯-比尔定律。"],
+    "variables": [
+      {
+        "symbol": "A",
+        "meaning": "溶液的总吸光度"
+      },
+      {
+        "symbol": "A_i",
+        "meaning": "第 i 种吸光组分的吸光度"
+      },
+      {
+        "symbol": "\\varepsilon_i",
+        "meaning": "第 i 种组分的摩尔吸光系数",
+        "unit": "L/(mol·cm)"
+      },
+      {
+        "symbol": "c_i",
+        "meaning": "第 i 种组分的浓度",
+        "unit": "mol/L"
+      },
+      {
+        "symbol": "b",
+        "meaning": "光程",
+        "unit": "cm"
+      }
+    ],
+    "examples": [
+      "两组分的 ε₁b = 100、ε₂b = 200 L/mol，c₁ = 1×10⁻³、c₂ = 2×10⁻³ mol/L，总吸光度 A = 100×0.001 + 200×0.002 = 0.5。"
+    ],
+    "pitfalls": ["多组分吸光度可加和 A总=ΣAᵢ，但仅限同一光程且无相互作用；透光率不能直接相加。"]
+  },
+  {
+    "id": "chemistry-0131",
+    "name": "检出限",
+    "nameEn": "Limit of Detection",
+    "aliases": ["检出限", "Limit of Detection", "LOD", "检出限公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "LOD=\\frac{3s_b}{k}",
+    "displayMode": "block",
+    "description": "分析方法的检出限常按空白信号标准偏差的 3 倍除以校准曲线斜率估算。",
+    "status": "published",
+    "order": 37,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["s_b 为空白测定标准偏差，k 为方法灵敏度（标准曲线斜率）。"],
+    "variables": [
+      {
+        "symbol": "LOD",
+        "meaning": "检出限"
+      },
+      {
+        "symbol": "s_b",
+        "meaning": "空白测定值的标准偏差"
+      },
+      {
+        "symbol": "k",
+        "meaning": "校正曲线的斜率"
+      }
+    ],
+    "examples": ["取 sb = 0.5、k = 2，由「检出限」得 LOD = 0.75。"],
+    "pitfalls": ["LOD=3s_b/k 中 s_b 是空白信号的标准偏差、k 是校准曲线斜率；注意与 LOQ=10s_b/k 区分。"]
+  },
+  {
+    "id": "chemistry-0132",
+    "name": "定量限",
+    "nameEn": "Limit of Quantitation",
+    "aliases": ["定量限", "Limit of Quantitation", "LOQ", "定量限公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "LOQ=\\frac{10s_b}{k}",
+    "displayMode": "block",
+    "description": "分析方法的定量限常按空白信号标准偏差的 10 倍除以校准曲线斜率估算。",
+    "status": "published",
+    "order": 38,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["s_b 为空白测定标准偏差，k 为标准曲线斜率。"],
+    "variables": [
+      {
+        "symbol": "LOQ",
+        "meaning": "定量限"
+      },
+      {
+        "symbol": "s_b",
+        "meaning": "空白测定值的标准偏差"
+      },
+      {
+        "symbol": "k",
+        "meaning": "校正曲线的斜率"
+      }
+    ],
+    "examples": ["取 sb = 0.5、k = 2，由「定量限」得 LOQ = 2.5。"],
+    "pitfalls": ["LOQ=10s_b/k，约为 LOD 的 3.3 倍；s_b 与 k 的单位要与响应信号一致。"]
+  },
+  {
+    "id": "chemistry-0133",
+    "name": "加标回收率",
+    "nameEn": "Spike Recovery",
+    "aliases": ["加标回收率", "Spike Recovery", "回收率公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "R=\\frac{c_{\\mathrm{found}}-c_{\\mathrm{original}}}{c_{\\mathrm{added}}}\\times 100\\%",
+    "displayMode": "block",
+    "description": "在样品中加入已知量标准物质，回收率等于测得增加量与加入量之比，反映方法准确度。",
+    "status": "published",
+    "order": 39,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["c_found 为加标后测得总量，c_original 为原样品测得量，c_added 为加标量。"],
+    "variables": [
+      {
+        "symbol": "R",
+        "meaning": "加标回收率"
+      },
+      {
+        "symbol": "c_{found}",
+        "meaning": "加标后测得的浓度"
+      },
+      {
+        "symbol": "c_{original}",
+        "meaning": "原样品的浓度"
+      },
+      {
+        "symbol": "c_{added}",
+        "meaning": "加入标准物质的浓度"
+      }
+    ],
+    "examples": [
+      "原样 1.00 mg/L、加标 0.50 mg/L、加标后测得 1.48 mg/L，回收率 R = (1.48−1.00)/0.50×100% = 96%。"
+    ],
+    "pitfalls": ["回收率=(加标后测定量−样品本底)/加标量×100%，分母是加标量不是加标后总量；注意体积变化。"]
+  },
+  {
+    "id": "chemistry-0134",
+    "name": "标准加入法",
+    "nameEn": "Standard Addition Method",
+    "aliases": ["标准加入法", "Standard Addition Method", "标准加入法公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "c_x=\\frac{A_xc_s}{A_{x+s}-A_x}",
+    "displayMode": "block",
+    "description": "单点标准加入法中，由原样品与加标后样品的吸光度可求原样品中待测物浓度。",
+    "status": "published",
+    "order": 40,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["加入标准溶液体积对样品体积影响可忽略或已校正；A_x+s 为加标后吸光度。"],
+    "variables": [
+      {
+        "symbol": "c_x",
+        "meaning": "待测组分的浓度"
+      },
+      {
+        "symbol": "A_x",
+        "meaning": "待测溶液的吸光度"
+      },
+      {
+        "symbol": "c_s",
+        "meaning": "标准溶液的浓度"
+      },
+      {
+        "symbol": "A_{x+s}",
+        "meaning": "加标后溶液的吸光度"
+      }
+    ],
+    "examples": ["取 Aₓ = 0.2、cₛ = 0.1、Aₓ₊ₛ = 0.6，由「标准加入法」得 cₓ = 0.05。"],
+    "pitfalls": ["标准加入法用响应值对加入量作图外推求原浓度，加入体积会稀释样品，需做体积校正。"]
+  },
+  {
+    "id": "chemistry-0135",
+    "name": "色谱容量因子",
+    "nameEn": "Retention Factor in Chromatography",
+    "aliases": ["色谱容量因子", "Retention Factor in Chromatography", "保留因子", "容量因子公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "k'=\\frac{t_R-t_0}{t_0}",
+    "displayMode": "block",
+    "description": "容量因子（保留因子）等于组分保留时间扣除死时间后除以死时间，反映组分在固定相与流动相间的分配。",
+    "status": "published",
+    "order": 41,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t_R 为保留时间，t_0 为不被保留物质的死时间。"],
+    "variables": [
+      {
+        "symbol": "k\\prime",
+        "meaning": "容量因子（保留因子）"
+      },
+      {
+        "symbol": "t_R",
+        "meaning": "组分的保留时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "t_0",
+        "meaning": "死时间",
+        "unit": "min"
+      }
+    ],
+    "examples": ["某组分保留时间 t_R = 5 min、死时间 t₀ = 1 min，容量因子 k′ = (5−1)/1 = 4。"],
+    "pitfalls": ["容量因子 k=(t_R−t₀)/t₀，用调整保留时间；k 与柱温、流动相有关，不要与分配系数混。"]
+  },
+  {
+    "id": "chemistry-0136",
+    "name": "色谱理论塔板数",
+    "nameEn": "Number of Theoretical Plates",
+    "aliases": ["色谱理论塔板数", "Number of Theoretical Plates", "理论塔板数公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "N=16\\left(\\frac{t_R}{W}\\right)^2",
+    "displayMode": "block",
+    "description": "用峰底宽 W 计算色谱柱理论塔板数；若用半峰宽 W₁/₂，则为 N = 5.54(t_R/W₁/₂)²。",
+    "status": "published",
+    "order": 42,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t_R 与 W 采用相同时间或长度单位；W 为峰底宽。"],
+    "variables": [
+      {
+        "symbol": "N",
+        "meaning": "理论塔板数"
+      },
+      {
+        "symbol": "t_R",
+        "meaning": "组分的保留时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "W",
+        "meaning": "色谱峰的峰底宽",
+        "unit": "min"
+      }
+    ],
+    "examples": ["取 tR = 3 min、W = 0.5 min，由「色谱理论塔板数」得 N = 576。"],
+    "pitfalls": ["N=16(t_R/W)² 或 N=5.54(t_R/W₁/₂)²，W 用基线峰宽、W₁/₂ 用半高峰宽，两者公式常数不同。"]
+  },
+  {
+    "id": "chemistry-0137",
+    "name": "色谱分离度",
+    "nameEn": "Chromatographic Resolution",
+    "aliases": ["色谱分离度", "Chromatographic Resolution", "分离度公式"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "R_s=\\frac{2(t_{R2}-t_{R1})}{W_1+W_2}",
+    "displayMode": "block",
+    "description": "相邻两色谱峰的分离度等于保留时间之差的两倍除以两峰底宽之和，Rs ≥ 1.5 通常视为基线分离。",
+    "status": "published",
+    "order": 43,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["t_R1、t_R2 为相邻组分保留时间，W₁、W₂ 为对应峰底宽。"],
+    "variables": [
+      {
+        "symbol": "R_s",
+        "meaning": "相邻两峰的分离度"
+      },
+      {
+        "symbol": "t_{R1}, t_{R2}",
+        "meaning": "相邻两组分的保留时间",
+        "unit": "min"
+      },
+      {
+        "symbol": "W_1, W_2",
+        "meaning": "相邻两峰的峰底宽",
+        "unit": "min"
+      }
+    ],
+    "examples": ["取 tR₂ = 5 min、tR₁ = 3 min、W₁ = 0.5 min、W₂ = 0.5 min，由「色谱分离度」得 Rₛ = 4。"],
+    "pitfalls": ["R_s=2(t_R2−t_R1)/(W₁+W₂)，W 用同一单位基线峰宽；R_s≥1.5 才视为基线分离。"]
+  },
+  {
+    "id": "chemistry-0138",
+    "name": "重量分析换算因数",
+    "nameEn": "Gravimetric Factor",
+    "aliases": ["重量分析换算因数", "Gravimetric Factor", "换算因数"],
+    "subject": "chemistry",
+    "stage": "university",
+    "category": "analytical",
+    "tags": ["分析化学", "大学", "化学"],
+    "latex": "F=\\frac{M_{\\mathrm{analyte}}}{M_{\\mathrm{precipitate}}}",
+    "displayMode": "block",
+    "description": "重量分析中，待测组分摩尔质量与称量形式摩尔质量之比称为换算因数，常为化学计量数的比值。",
+    "status": "published",
+    "order": 44,
+    "createdAt": "2027-01-01",
+    "updatedAt": "2027-01-01",
+    "conditions": ["需按化学计量关系调整系数，使分子分母中待测元素原子数相等。"],
+    "variables": [
+      {
+        "symbol": "F",
+        "meaning": "重量分析换算因数"
+      },
+      {
+        "symbol": "M_{analyte}",
+        "meaning": "被测组分的摩尔质量",
+        "unit": "g/mol"
+      },
+      {
+        "symbol": "M_{precipitate}",
+        "meaning": "称量形式的摩尔质量",
+        "unit": "g/mol"
+      }
+    ],
+    "examples": ["测定 Fe 时称量 Fe₂O₃，换算因数 F = 2M(Fe)/M(Fe₂O₃) = 111.7/159.7 ≈ 0.699。"],
+    "pitfalls": [
+      "换算因数 F=a·M(待测)/(b·M(称量形式))，如由 Fe₂O₃ 求 Fe 时 F=2M(Fe)/M(Fe₂O₃)，分子分母系数不要反。"
+    ]
+  }
+]
