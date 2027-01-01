@@ -2278,6 +2278,44 @@ html[data-shell='desktop']:not([data-sidebar='collapsed']) .xf-menu.lang-pop {
   padding: 26px 0 60px;
 }
 
+.download-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+  border-bottom: 1px solid var(--line);
+}
+
+.download-tab {
+  position: relative;
+  padding: 10px 14px;
+  border: 0;
+  background: none;
+  color: var(--ink-3);
+  font: inherit;
+  font-size: 13.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.download-tab:hover {
+  color: var(--ink);
+}
+
+.download-tab.is-active {
+  color: var(--accent-strong);
+}
+
+.download-tab.is-active::after {
+  content: '';
+  position: absolute;
+  right: 12px;
+  bottom: -1px;
+  left: 12px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--accent);
+}
+
 .download-card {
   margin-bottom: 16px;
   padding: 24px 28px;
@@ -2418,32 +2456,6 @@ html[data-shell='desktop']:not([data-sidebar='collapsed']) .xf-menu.lang-pop {
   padding: 0 16px;
   text-decoration: none;
   font-size: 12.5px;
-}
-
-.download-notes {
-  margin-top: 18px;
-  padding-top: 16px;
-  border-top: 1px solid var(--line);
-}
-
-.download-notes h3 {
-  margin: 0 0 8px;
-  color: var(--ink);
-  font-size: 13.5px;
-}
-
-.download-notes pre {
-  margin: 0;
-  padding: 12px 14px;
-  border-radius: 10px;
-  background: var(--surface-2);
-  border: 1px solid var(--line);
-  color: var(--ink-2);
-  font-family: inherit;
-  font-size: 12.5px;
-  line-height: 1.75;
-  white-space: pre-wrap;
-  word-break: break-word;
 }
 
 .download-releases-link {

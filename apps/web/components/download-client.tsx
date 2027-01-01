@@ -18,7 +18,6 @@ interface DesktopDownload {
 interface DesktopRelease {
   version: string;
   pubDate: string;
-  notes?: string;
   downloads: DesktopDownload[];
   releasesUrl?: string;
 }
@@ -77,6 +76,7 @@ export function DownloadClient() {
   });
   const [installedVersion, setInstalledVersion] = useState<string | null>(null);
   const [canInstall, setCanInstall] = useState<boolean | null>(null);
+  const [tab, setTab] = useState<'desktop' | 'extension'>('desktop');
 
   const load = useCallback(async () => {
     setState({ status: 'loading' });
@@ -155,176 +155,196 @@ export function DownloadClient() {
               </div>
             </div>
 
-            {state.status === 'loading' && (
-              <div className="download-card download-placeholder" aria-busy="true" />
-            )}
+            <div className="download-tabs" role="tablist" aria-label={t('download.title')}>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={tab === 'desktop'}
+                className={tab === 'desktop' ? 'download-tab is-active' : 'download-tab'}
+                onClick={() => setTab('desktop')}
+              >
+                {t('download.tabDesktop')}
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={tab === 'extension'}
+                className={tab === 'extension' ? 'download-tab is-active' : 'download-tab'}
+                onClick={() => setTab('extension')}
+              >
+                {t('download.tabExtension')}
+              </button>
+            </div>
 
-            {state.status === 'error' && (
-              <article className="download-card download-state">
-                <p>{t('download.loadError')}</p>
-                <button type="button" className="btn-secondary-sm" onClick={() => void load()}>
-                  <RefreshCw className="icon" aria-hidden="true" />
-                  {t('download.retry')}
-                </button>
-              </article>
-            )}
-
-            {state.status === 'ready' && !release && (
-              <article className="download-card download-state">
-                <span className="download-state-icon" aria-hidden="true">
-                  <Package className="icon" />
-                </span>
-                <h2>{t('download.noDataTitle')}</h2>
-                <p>{t('download.noDataDesc')}</p>
-              </article>
-            )}
-
-            {release && (
-              <article className="download-card download-release">
-                <div className="download-head">
-                  <div className="download-title">
-                    <h2>XFormula Desktop</h2>
-                    <span className="download-version">v{release.version}</span>
-                  </div>
-                  <span className="download-date">
-                    {t('download.published')} · {formatDate(release.pubDate, locale)}
-                  </span>
-                </div>
-
-                <div className="download-list">
-                  {release.downloads.map((item) => (
-                    <div className="download-item" key={`${item.platform}-${item.arch}`}>
-                      <div className="download-info">
-                        <span className="download-platform">{platformLabel(item)}</span>
-                        <div className="download-meta">
-                          <span>
-                            {t('download.size')} · {formatSize(item.size)}
-                          </span>
-                          <span className="download-sha" title={item.sha256}>
-                            {t('download.sha256')} · {item.sha256.slice(0, 16)}…
-                          </span>
-                        </div>
-                      </div>
-                      <a
-                        className="btn-primary download-btn"
-                        href={item.url}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <Download className="icon" aria-hidden="true" />
-                        {t('download.download')}
-                      </a>
-                    </div>
-                  ))}
-                </div>
-
-                {release.notes && (
-                  <div className="download-notes">
-                    <h3>{t('download.releaseNotes')}</h3>
-                    <pre>{release.notes}</pre>
-                  </div>
+            {tab === 'desktop' && (
+              <>
+                {state.status === 'loading' && (
+                  <div className="download-card download-placeholder" aria-busy="true" />
                 )}
 
-                <a
-                  className="download-releases-link"
-                  href={release.releasesUrl || 'https://github.com/whoitao/xformula/releases'}
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  {t('download.releasesLink')}
-                </a>
-              </article>
+                {state.status === 'error' && (
+                  <article className="download-card download-state">
+                    <p>{t('download.loadError')}</p>
+                    <button type="button" className="btn-secondary-sm" onClick={() => void load()}>
+                      <RefreshCw className="icon" aria-hidden="true" />
+                      {t('download.retry')}
+                    </button>
+                  </article>
+                )}
+
+                {state.status === 'ready' && !release && (
+                  <article className="download-card download-state">
+                    <span className="download-state-icon" aria-hidden="true">
+                      <Package className="icon" />
+                    </span>
+                    <h2>{t('download.noDataTitle')}</h2>
+                    <p>{t('download.noDataDesc')}</p>
+                  </article>
+                )}
+
+                {release && (
+                  <article className="download-card download-release">
+                    <div className="download-head">
+                      <div className="download-title">
+                        <h2>XFormula Desktop</h2>
+                        <span className="download-version">v{release.version}</span>
+                      </div>
+                      <span className="download-date">
+                        {t('download.published')} · {formatDate(release.pubDate, locale)}
+                      </span>
+                    </div>
+
+                    <div className="download-list">
+                      {release.downloads.map((item) => (
+                        <div className="download-item" key={`${item.platform}-${item.arch}`}>
+                          <div className="download-info">
+                            <span className="download-platform">{platformLabel(item)}</span>
+                            <div className="download-meta">
+                              <span>
+                                {t('download.size')} · {formatSize(item.size)}
+                              </span>
+                              <span className="download-sha" title={item.sha256}>
+                                {t('download.sha256')} · {item.sha256.slice(0, 16)}…
+                              </span>
+                            </div>
+                          </div>
+                          <a
+                            className="btn-primary download-btn"
+                            href={item.url}
+                            target="_blank"
+                            rel="noreferrer"
+                          >
+                            <Download className="icon" aria-hidden="true" />
+                            {t('download.download')}
+                          </a>
+                        </div>
+                      ))}
+                    </div>
+
+                    <a
+                      className="download-releases-link"
+                      href={release.releasesUrl || 'https://github.com/whoitao/xformula/releases'}
+                      target="_blank"
+                      rel="noreferrer"
+                    >
+                      {t('download.releasesLink')}
+                    </a>
+                  </article>
+                )}
+
+                <article className="download-card">
+                  <div className="download-section-title">
+                    <span className="download-section-icon" aria-hidden="true">
+                      <Package className="icon" />
+                    </span>
+                    <h2>{t('download.firstLaunch')}</h2>
+                  </div>
+                  <h3>macOS</h3>
+                  <p>{t('download.macosNote')}</p>
+                  <h3>Windows</h3>
+                  <p>{t('download.windowsNote')}</p>
+                </article>
+              </>
             )}
 
-            <article className="download-card">
-              <div className="download-section-title">
-                <span className="download-section-icon" aria-hidden="true">
-                  <Package className="icon" />
-                </span>
-                <h2>{t('download.firstLaunch')}</h2>
-              </div>
-              <h3>macOS</h3>
-              <p>{t('download.macosNote')}</p>
-              <h3>Windows</h3>
-              <p>{t('download.windowsNote')}</p>
-            </article>
-
-            <article className="download-card">
-              <div className="download-head">
-                <div className="download-title">
-                  <h2>{t('download.extensionTitle')}</h2>
-                  {extension && <span className="download-version">v{extension.version}</span>}
-                  {installedVersion && (
-                    <span className="download-installed">
-                      {t('download.extensionInstalled', { version: installedVersion })}
+            {tab === 'extension' && (
+              <article className="download-card">
+                <div className="download-head">
+                  <div className="download-title">
+                    <h2>{t('download.extensionTitle')}</h2>
+                    {extension && <span className="download-version">v{extension.version}</span>}
+                    {installedVersion && (
+                      <span className="download-installed">
+                        {t('download.extensionInstalled', { version: installedVersion })}
+                      </span>
+                    )}
+                  </div>
+                  {extension?.pubDate && (
+                    <span className="download-date">
+                      {t('download.published')} · {formatDate(extension.pubDate, locale)}
                     </span>
                   )}
                 </div>
-                {extension?.pubDate && (
-                  <span className="download-date">
-                    {t('download.published')} · {formatDate(extension.pubDate, locale)}
-                  </span>
+
+                <p>{t('download.extensionDesc')}</p>
+
+                {extensionState.status === 'error' && (
+                  <p className="download-hint">{t('download.loadError')}</p>
                 )}
-              </div>
 
-              <p>{t('download.extensionDesc')}</p>
+                {extensionState.status === 'ready' && !extension && (
+                  <p className="download-hint">{t('download.extensionPending')}</p>
+                )}
 
-              {extensionState.status === 'error' && (
-                <p className="download-hint">{t('download.loadError')}</p>
-              )}
+                {extension && (
+                  <>
+                    {installedVersion && installedVersion !== extension.version && (
+                      <p className="download-hint">
+                        {t('download.extensionOutdated', { version: extension.version })}
+                      </p>
+                    )}
 
-              {extensionState.status === 'ready' && !extension && (
-                <p className="download-hint">{t('download.extensionPending')}</p>
-              )}
-
-              {extension && (
-                <>
-                  {installedVersion && installedVersion !== extension.version && (
-                    <p className="download-hint">
-                      {t('download.extensionOutdated', { version: extension.version })}
-                    </p>
-                  )}
-
-                  <div className="download-list">
-                    <div className="download-item">
-                      <div className="download-info">
-                        <span className="download-platform">{t('download.extensionPlatform')}</span>
-                        <div className="download-meta">
-                          <span>
-                            {t('download.size')} · {formatSize(extension.size)}
-                          </span>
-                          <span className="download-sha" title={extension.sha256}>
-                            {t('download.sha256')} · {extension.sha256.slice(0, 16)}…
-                          </span>
+                    <div className="download-list">
+                      <div className="download-item">
+                        <div className="download-info">
+                          <span className="download-platform">{t('download.extensionPlatform')}</span>
+                          <div className="download-meta">
+                            <span>
+                              {t('download.size')} · {formatSize(extension.size)}
+                            </span>
+                            <span className="download-sha" title={extension.sha256}>
+                              {t('download.sha256')} · {extension.sha256.slice(0, 16)}…
+                            </span>
+                          </div>
                         </div>
+                        <a
+                          className="btn-primary download-btn"
+                          href={extension.url}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          <Download className="icon" aria-hidden="true" />
+                          {t('download.download')}
+                        </a>
                       </div>
-                      <a
-                        className="btn-primary download-btn"
-                        href={extension.url}
-                        target="_blank"
-                        rel="noreferrer"
-                      >
-                        <Download className="icon" aria-hidden="true" />
-                        {t('download.download')}
-                      </a>
                     </div>
-                  </div>
 
-                  <h3>{t('download.extensionInstallTitle')}</h3>
-                  <ol className="download-steps">
-                    <li>{t('download.extensionStep1', { file: extensionFile })}</li>
-                    <li>{t('download.extensionStep2')}</li>
-                    <li>{t('download.extensionStep3')}</li>
-                  </ol>
+                    <h3>{t('download.extensionInstallTitle')}</h3>
+                    <ol className="download-steps">
+                      <li>{t('download.extensionStep1', { file: extensionFile })}</li>
+                      <li>{t('download.extensionStep2')}</li>
+                      <li>{t('download.extensionStep3')}</li>
+                    </ol>
 
-                  {canInstall === false && (
-                    <p className="download-hint">{t('download.extensionBrowserOther')}</p>
-                  )}
-                </>
-              )}
+                    {canInstall === false && (
+                      <p className="download-hint">{t('download.extensionBrowserOther')}</p>
+                    )}
+                  </>
+                )}
 
-              <p className="download-hint">{t('download.extensionNote')}</p>
-            </article>
+                <p className="download-hint">{t('download.extensionNote')}</p>
+              </article>
+            )}
           </div>
         </div>
       </main>
