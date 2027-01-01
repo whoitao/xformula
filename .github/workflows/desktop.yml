@@ -1,8 +1,8 @@
 name: Desktop Release
 
-# Pushing a desktop-vX.Y.Z tag builds macOS Universal + Windows NSIS,
-# attaches the artifacts to a draft release of the same version, and generates
-# the updater / download page manifests.
+# Pushing a desktop-vX.Y.Z tag builds macOS (Apple Silicon + Intel, one bundle each)
+# and Windows NSIS, attaches the artifacts to a draft release of the same version,
+# and generates the updater / download page manifests.
 # Drafts are excluded from releases/latest until a human reviews and publishes them.
 
 on:
@@ -49,7 +49,9 @@ jobs:
       matrix:
         include:
           - os: macos-15
-            args: --target universal-apple-darwin
+            args: --target aarch64-apple-darwin
+          - os: macos-15
+            args: --target x86_64-apple-darwin
           - os: windows-latest
             args: ''
     runs-on: ${{ matrix.os }}

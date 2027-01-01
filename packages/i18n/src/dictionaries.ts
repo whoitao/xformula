@@ -125,7 +125,7 @@ export const zhCN = {
   'download.size': '大小',
   'download.sha256': 'SHA256',
   'download.releaseNotes': '更新说明',
-  'download.macos': 'macOS 13+ (Universal)',
+  'download.macos': 'macOS 13+',
   'download.windows': 'Windows 10/11 (x64)',
   'download.firstLaunch': '首次打开说明',
   'download.macosNote':
@@ -284,7 +284,7 @@ export const enUS: Dictionary = {
   'download.size': 'Size',
   'download.sha256': 'SHA256',
   'download.releaseNotes': 'Release notes',
-  'download.macos': 'macOS 13+ (Universal)',
+  'download.macos': 'macOS 13+',
   'download.windows': 'Windows 10/11 (x64)',
   'download.firstLaunch': 'First-launch notes',
   'download.macosNote':

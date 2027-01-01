@@ -47,6 +47,12 @@ function formatDate(value: string, locale: string): string {
   }
 }
 
+const ARCH_LABELS: Record<string, string> = {
+  aarch64: 'Apple Silicon',
+  x64: 'Intel',
+  universal: 'Universal',
+};
+
 export function DownloadClient() {
   const { locale, t } = useI18n();
   const [state, setState] = useState<LoadState>({ status: 'loading' });
@@ -74,7 +80,10 @@ export function DownloadClient() {
 
   const release = state.status === 'ready' ? state.release : null;
   const platformLabel = (item: DesktopDownload) => {
-    if (item.platform === 'macos') return t('download.macos');
+    if (item.platform === 'macos') {
+      const arch = ARCH_LABELS[item.arch];
+      return arch ? `${t('download.macos')} · ${arch}` : t('download.macos');
+    }
     if (item.platform === 'windows') return t('download.windows');
     return item.label;
   };

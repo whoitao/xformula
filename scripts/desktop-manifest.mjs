@@ -84,18 +84,58 @@ async function main() {
   const names = entries.filter((entry) => entry.isFile()).map((entry) => entry.name);
   const find = (pattern) => names.find((name) => pattern.test(name));
 
-  const macUpdater = find(/\.app\.tar\.gz$/);
-  const macDmg = find(/\.dmg$/i);
+  // macOS 按架构出包：XFormula_<version>_aarch64.dmg / _x64.dmg + XFormula_aarch64.app.tar.gz。
+  // 旧版本用的是 universal 产物，这里保留兼容分支，回填三个更新平台键。
+  const MAC_VARIANTS = [
+    {
+      arch: 'aarch64',
+      tokens: ['_aarch64'],
+      updaterKeys: ['darwin-aarch64'],
+      label: 'macOS 13+ (Apple Silicon)',
+    },
+    {
+      arch: 'x64',
+      tokens: ['_x64', '_x86_64'],
+      updaterKeys: ['darwin-x86_64'],
+      label: 'macOS 13+ (Intel)',
+    },
+    {
+      arch: 'universal',
+      tokens: ['_universal'],
+      updaterKeys: ['darwin-aarch64', 'darwin-x86_64', 'darwin-universal'],
+      label: 'macOS 13+ (Universal)',
+    },
+  ];
+
+  const findMac = (suffix, variant) =>
+    names.find((name) => suffix.test(name) && variant.tokens.some((token) => name.includes(token)));
+
   const winSetup = find(/-setup\.exe$/i);
 
   const platforms = {};
   const downloads = [];
 
-  if (macUpdater) {
-    const signature = await readSignature(args.dir, macUpdater);
-    const url = assetUrl(args.tag, macUpdater);
-    for (const key of ['darwin-aarch64', 'darwin-x86_64', 'darwin-universal']) {
-      platforms[key] = { signature, url };
+  for (const variant of MAC_VARIANTS) {
+    const macUpdater = findMac(/\.app\.tar\.gz$/i, variant);
+    if (macUpdater) {
+      const signature = await readSignature(args.dir, macUpdater);
+      const url = assetUrl(args.tag, macUpdater);
+      for (const key of variant.updaterKeys) {
+        platforms[key] = { signature, url };
+      }
+    }
+
+    const macDmg = findMac(/\.dmg$/i, variant);
+    if (macDmg) {
+      const { size, sha256 } = await digest(join(args.dir, macDmg));
+      downloads.push({
+        platform: 'macos',
+        arch: variant.arch,
+        label: variant.label,
+        url: assetUrl(args.tag, macDmg),
+        size,
+        sha256,
+      });
     }
   }
 
@@ -108,19 +148,7 @@ async function main() {
   }
 
   if (Object.keys(platforms).length === 0) {
-    throw new Error('no updater bundles found (.app.tar.gz or *-setup.exe)');
-  }
-
-  if (macDmg) {
-    const { size, sha256 } = await digest(join(args.dir, macDmg));
-    downloads.push({
-      platform: 'macos',
-      arch: 'universal',
-      label: 'macOS 13+ (Universal)',
-      url: assetUrl(args.tag, macDmg),
-      size,
-      sha256,
-    });
+    throw new Error(`no updater bundles found (.app.tar.gz or *-setup.exe) in: ${names.join(', ')}`);
   }
 
   if (winSetup) {

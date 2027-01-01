@@ -33,9 +33,9 @@
 4. 流水线 `.github/workflows/desktop.yml` 自动执行：
    - `check-desktop-version.mjs` 校验 tag 与 package / tauri.conf / Cargo.toml / Cargo.lock 一致；
    - 创建 **draft** Release；
-   - 矩阵构建 `macos-15`（`--target universal-apple-darwin`）与 `windows-latest`（NSIS），上传安装包、`.app.tar.gz` 与 `.sig`；
+   - 矩阵构建：`macos-15` × 2（`--target aarch64-apple-darwin` 与 `--target x86_64-apple-darwin`，分架构出包）与 `windows-latest`（NSIS），上传安装包、`.app.tar.gz` 与 `.sig`；
    - 生成 `latest.json`（Tauri 更新清单）与 `desktop.json`（官网下载页清单）并回传 Release。
-5. 人工审阅草稿资产（macOS `.dmg` / `.app.tar.gz` / `.sig`，Windows `*-setup.exe` / `.sig`，两份 manifest），确认后手动 **Publish**。
+5. 人工审阅草稿资产（macOS `XFormula_X.Y.Z_aarch64.dmg` / `XFormula_X.Y.Z_x64.dmg` 与各自 `.app.tar.gz` / `.sig`，Windows `*-setup.exe` / `.sig`，两份 manifest），确认后手动 **Publish**。
 6. 发布后刷新站点下载数据（流水线自动完成）：
    - `manifest` 任务的 `Sync site snapshots` 步骤把 `latest.json` / `desktop.json` 提交为 `apps/web/data/desktop/latest.json` 与 `apps/web/data/desktop/releases.json`，提交到 main 会自动触发 Vercel 生产构建。
    - 静态导出的 `/desktop/[asset]` 路由直接读取仓库内这两份快照，因此构建过程不再依赖 GitHub 网络。
@@ -51,7 +51,8 @@
 ## 已知限制
 
 - 首期不做 OS 代码签名 / 公证：macOS 首次需右键「打开」（或 `xattr -dr com.apple.quarantine`），Windows 可能触发 SmartScreen；下载页与发布说明已写明步骤。
-- 首期仅支持 macOS 13+（Universal）与 Windows 10/11 x64（自动补装 WebView2 Bootstrapper），不支持 Linux。
+- 首期仅支持 macOS 13+（Apple Silicon `aarch64` 与 Intel `x64` 各一个包）与 Windows 10/11 x64（自动补装 WebView2 Bootstrapper），不支持 Linux。
+- macOS 不再出 Universal 单包：Universal 会把内嵌 Web 资产与 Rust 代码各存两份，安装包体积接近翻倍（实测 99.4 MB vs 单架构约 50 MB）。
 - 桌面端内嵌静态站，公式内容与界面更新随桌面版本经签名更新器发布，网页部署不会直接影响桌面端。
 - 静态导出站点无法做运行时反向代理：`/desktop/latest.json`、`/desktop/releases.json` 读取仓库内快照 `apps/web/data/desktop/*.json`，发版流水线自动提交更新；手工发布 Release 时需同步更新这两份文件。
 
@@ -60,7 +61,7 @@
 - [ ] `apps/desktop/package.json` 版本与 `docs/desktop-release-notes.md` 标题一致
 - [ ] `node scripts/sync-desktop-version.mjs` 已执行，`node scripts/check-desktop-version.mjs desktop-vX.Y.Z` 通过
 - [ ] `plugins.updater.pubkey` 已替换为正式公钥（非占位值），Secrets 已配置
-- [ ] 草稿 Release 资产齐全：macOS `.dmg`、`.app.tar.gz`、`.sig`；Windows `*-setup.exe`、`.sig`；`latest.json`、`desktop.json`
+- [ ] 草稿 Release 资产齐全：macOS `aarch64` / `x64` 两个 `.dmg` 与各自 `.app.tar.gz`、`.sig`；Windows `*-setup.exe`、`.sig`；`latest.json`、`desktop.json`
 - [ ] 下载页 SHA256 与 Release 资产一致
 - [ ] 安装后断网可搜索并复制；重启保留窗口位置；重复启动聚焦已有窗口
 - [ ] 从上一版本升级：签名验真、版本号变化、重启后数据保留
