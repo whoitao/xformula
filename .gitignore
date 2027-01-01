@@ -14,6 +14,7 @@ packages/formulas/generated
 # tauri
 apps/desktop/src-tauri/target
 apps/desktop/src-tauri/gen
+apps/extension/artifacts
 
 # next.js generated
 apps/web/next-env.d.ts

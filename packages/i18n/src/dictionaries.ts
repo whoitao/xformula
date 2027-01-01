@@ -141,7 +141,16 @@ export const zhCN = {
   'download.extensionDesc':
     '工具栏一键打开 popup：搜索、按学科与学段筛选、复制公式，离线内置完整公式库，支持主题与语言切换。',
   'download.extensionNote':
-    '在 Chrome 打开 chrome://extensions，开启「开发者模式」，点击「加载已解压的扩展程序」并选择扩展构建目录即可安装。',
+    '未上架 Chrome 应用商店，因此不支持一键安装与自动更新；升级时重新下载并替换扩展目录即可。',
+  'download.extensionInstalled': '已安装 v{version}',
+  'download.extensionOutdated': '有新版本 v{version}，重新下载并替换扩展目录即可升级。',
+  'download.extensionInstallTitle': '安装方式',
+  'download.extensionStep1': '下载并解压 {file}',
+  'download.extensionStep2': '在 Chrome 打开 chrome://extensions，开启「开发者模式」',
+  'download.extensionStep3': '点击「加载已解压的扩展程序」，选择解压后的目录',
+  'download.extensionBrowserOther': '当前浏览器无法加载未上架的扩展，请用桌面版 Chrome / Edge 打开本页下载。',
+  'download.extensionPending': '首个扩展版本尚未发布，发布后这里会显示版本、大小与 SHA256。',
+  'download.extensionPlatform': 'Chrome / Edge（Chromium 内核）',
   'download.platform': '平台',
   'subject.math': '数学',
   'subject.physics': '物理',
@@ -301,7 +310,19 @@ export const enUS: Dictionary = {
   'download.extensionDesc':
     'Open the toolbar popup to search, filter by subject and stage, and copy formulas. The full library is bundled for offline use, with theme and language switching.',
   'download.extensionNote':
-    'Open chrome://extensions in Chrome, enable Developer mode, click "Load unpacked", and select the extension build directory.',
+    'Not listed on the Chrome Web Store yet, so there is no one-click install or auto-update; to upgrade, download the new zip and replace the extension folder.',
+  'download.extensionInstalled': 'Installed v{version}',
+  'download.extensionOutdated':
+    'v{version} is available — download it and replace the extension folder to upgrade.',
+  'download.extensionInstallTitle': 'How to install',
+  'download.extensionStep1': 'Download and unzip {file}',
+  'download.extensionStep2': 'Open chrome://extensions in Chrome and enable Developer mode',
+  'download.extensionStep3': 'Click "Load unpacked" and select the unzipped folder',
+  'download.extensionBrowserOther':
+    'This browser cannot load an unlisted extension. Open this page in desktop Chrome / Edge to download.',
+  'download.extensionPending':
+    'The first extension release is not published yet. Version, size, and SHA256 will appear here once it is.',
+  'download.extensionPlatform': 'Chrome / Edge (Chromium)',
   'download.platform': 'Platform',
   'subject.math': 'Mathematics',
   'subject.physics': 'Physics',

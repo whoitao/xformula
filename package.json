@@ -21,7 +21,10 @@
     "build:extension": "pnpm --filter @xformula/extension build",
     "desktop:version:sync": "node scripts/sync-desktop-version.mjs",
     "desktop:version:check": "node scripts/check-desktop-version.mjs",
-    "desktop:manifest": "node scripts/desktop-manifest.mjs"
+    "desktop:manifest": "node scripts/desktop-manifest.mjs",
+    "extension:version:sync": "node scripts/sync-extension-version.mjs",
+    "extension:version:check": "node scripts/check-extension-version.mjs",
+    "extension:manifest": "node scripts/extension-manifest.mjs"
   },
   "devDependencies": {
     "@eslint/js": "^9.35.0",

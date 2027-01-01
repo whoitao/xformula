@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useState } from 'react';
-import { Download, Package, Puzzle, RefreshCw } from 'lucide-react';
+import { Download, Package, RefreshCw } from 'lucide-react';
 import { useI18n } from '@xformula/i18n';
 import { SiteHeader } from './site-header';
 import { SiteFooter } from './site-footer';
@@ -23,8 +23,16 @@ interface DesktopRelease {
   releasesUrl?: string;
 }
 
-type LoadState =
-  { status: 'loading' } | { status: 'error' } | { status: 'ready'; release: DesktopRelease | null };
+interface ExtensionRelease {
+  version: string;
+  pubDate: string;
+  url: string;
+  size: number;
+  sha256: string;
+  releasesUrl?: string;
+}
+
+type LoadState<T> = { status: 'loading' } | { status: 'error' } | { status: 'ready'; release: T | null };
 
 function formatSize(bytes: number): string {
   if (!Number.isFinite(bytes) || bytes <= 0) return '—';
@@ -53,9 +61,22 @@ const ARCH_LABELS: Record<string, string> = {
   universal: 'Universal',
 };
 
+// Unpacked extensions only load in desktop Chromium browsers (Chrome, Edge, Brave,
+// Arc…). Mobile browsers and Firefox are excluded.
+function canLoadExtension(): boolean {
+  const ua = navigator.userAgent;
+  if (/Android|iPhone|iPad|iPod/.test(ua)) return false;
+  return /Chrome\/|Chromium\/|Edg\//.test(ua);
+}
+
 export function DownloadClient() {
   const { locale, t } = useI18n();
-  const [state, setState] = useState<LoadState>({ status: 'loading' });
+  const [state, setState] = useState<LoadState<DesktopRelease>>({ status: 'loading' });
+  const [extensionState, setExtensionState] = useState<LoadState<ExtensionRelease>>({
+    status: 'loading',
+  });
+  const [installedVersion, setInstalledVersion] = useState<string | null>(null);
+  const [canInstall, setCanInstall] = useState<boolean | null>(null);
 
   const load = useCallback(async () => {
     setState({ status: 'loading' });
@@ -74,11 +95,44 @@ export function DownloadClient() {
     }
   }, []);
 
+  const loadExtension = useCallback(async () => {
+    setExtensionState({ status: 'loading' });
+    try {
+      const response = await fetch('/extension/releases.json', { cache: 'no-store' });
+      if (!response.ok) throw new Error(`status ${response.status}`);
+      const data = (await response.json()) as Partial<ExtensionRelease>;
+      if (!data.version || !data.url || !data.size) throw new Error('invalid manifest');
+      if (data.version === '0.0.0') {
+        setExtensionState({ status: 'ready', release: null });
+        return;
+      }
+      setExtensionState({ status: 'ready', release: data as ExtensionRelease });
+    } catch {
+      setExtensionState({ status: 'error' });
+    }
+  }, []);
+
   useEffect(() => {
     void load();
-  }, [load]);
+    void loadExtension();
+  }, [load, loadExtension]);
+
+  // The extension's content script stamps its version on <html> and fires an
+  // event; either may happen before or after this component mounts.
+  useEffect(() => {
+    setCanInstall(canLoadExtension());
+    const readInstalled = () => {
+      const version = document.documentElement.dataset.xformulaExt;
+      if (version) setInstalledVersion(version);
+    };
+    readInstalled();
+    window.addEventListener('xformula-extension-ready', readInstalled);
+    return () => window.removeEventListener('xformula-extension-ready', readInstalled);
+  }, []);
 
   const release = state.status === 'ready' ? state.release : null;
+  const extension = extensionState.status === 'ready' ? extensionState.release : null;
+  const extensionFile = extension ? decodeURIComponent(extension.url.split('/').pop() ?? '') : '';
   const platformLabel = (item: DesktopDownload) => {
     if (item.platform === 'macos') {
       const arch = ARCH_LABELS[item.arch];
@@ -196,13 +250,79 @@ export function DownloadClient() {
             </article>
 
             <article className="download-card">
-              <div className="download-section-title">
-                <span className="download-section-icon" aria-hidden="true">
-                  <Puzzle className="icon" />
-                </span>
-                <h2>{t('download.extensionTitle')}</h2>
+              <div className="download-head">
+                <div className="download-title">
+                  <h2>{t('download.extensionTitle')}</h2>
+                  {extension && <span className="download-version">v{extension.version}</span>}
+                  {installedVersion && (
+                    <span className="download-installed">
+                      {t('download.extensionInstalled', { version: installedVersion })}
+                    </span>
+                  )}
+                </div>
+                {extension?.pubDate && (
+                  <span className="download-date">
+                    {t('download.published')} · {formatDate(extension.pubDate, locale)}
+                  </span>
+                )}
               </div>
+
               <p>{t('download.extensionDesc')}</p>
+
+              {extensionState.status === 'error' && (
+                <p className="download-hint">{t('download.loadError')}</p>
+              )}
+
+              {extensionState.status === 'ready' && !extension && (
+                <p className="download-hint">{t('download.extensionPending')}</p>
+              )}
+
+              {extension && (
+                <>
+                  {installedVersion && installedVersion !== extension.version && (
+                    <p className="download-hint">
+                      {t('download.extensionOutdated', { version: extension.version })}
+                    </p>
+                  )}
+
+                  <div className="download-list">
+                    <div className="download-item">
+                      <div className="download-info">
+                        <span className="download-platform">{t('download.extensionPlatform')}</span>
+                        <div className="download-meta">
+                          <span>
+                            {t('download.size')} · {formatSize(extension.size)}
+                          </span>
+                          <span className="download-sha" title={extension.sha256}>
+                            {t('download.sha256')} · {extension.sha256.slice(0, 16)}…
+                          </span>
+                        </div>
+                      </div>
+                      <a
+                        className="btn-primary download-btn"
+                        href={extension.url}
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        <Download className="icon" aria-hidden="true" />
+                        {t('download.download')}
+                      </a>
+                    </div>
+                  </div>
+
+                  <h3>{t('download.extensionInstallTitle')}</h3>
+                  <ol className="download-steps">
+                    <li>{t('download.extensionStep1', { file: extensionFile })}</li>
+                    <li>{t('download.extensionStep2')}</li>
+                    <li>{t('download.extensionStep3')}</li>
+                  </ol>
+
+                  {canInstall === false && (
+                    <p className="download-hint">{t('download.extensionBrowserOther')}</p>
+                  )}
+                </>
+              )}
+
               <p className="download-hint">{t('download.extensionNote')}</p>
             </article>
           </div>

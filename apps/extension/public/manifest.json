@@ -15,5 +15,12 @@
     "32": "icons/32x32.png",
     "128": "icons/128x128.png"
   },
-  "permissions": ["storage", "clipboardWrite"]
+  "permissions": ["storage", "clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": ["https://xformula.whoitao.top/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
 }

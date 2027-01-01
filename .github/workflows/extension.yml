@@ -1,0 +1,92 @@
+name: Extension Release
+
+# Pushing an extension-vX.Y.Z tag validates the versions, builds the MV3 bundle,
+# zips it, attaches it to a draft release, and commits the download-page manifest
+# snapshot (apps/web/data/extension/releases.json) which triggers the Vercel build.
+# Drafts are excluded from releases/latest until a human reviews and publishes them.
+
+on:
+  push:
+    tags:
+      - 'extension-v*'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: extension-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.21.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Validate tag and versions
+        run: node scripts/check-extension-version.mjs "$GITHUB_REF_NAME"
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Build extension zip
+        run: |
+          pnpm build:index
+          pnpm --filter @xformula/extension build:zip
+
+      - name: Generate extension.json
+        run: |
+          node scripts/extension-manifest.mjs \
+            --dir apps/extension/artifacts \
+            --tag "$GITHUB_REF_NAME" \
+            --notes docs/extension-release-notes.md \
+            --out release-manifest
+
+      - name: Create or reuse draft release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          if ! gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            gh release create "$GITHUB_REF_NAME" \
+              --draft \
+              --title "XFormula Extension ${GITHUB_REF_NAME#extension-v}" \
+              --notes-file docs/extension-release-notes.md
+          fi
+
+      - name: Upload assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release upload "$GITHUB_REF_NAME" \
+            apps/extension/artifacts/*.zip \
+            release-manifest/extension.json \
+            --clobber
+
+      # The site is a static export, so the download page data is versioned in the
+      # repo. Pushing the snapshot to main also triggers the Vercel production build.
+      - name: Sync site snapshot
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          dest="apps/web/data/extension/releases.json"
+          content=$(base64 < release-manifest/extension.json | tr -d '\n')
+          current=$(gh api "repos/$GITHUB_REPOSITORY/contents/$dest" --jq .content 2>/dev/null | tr -d '\n' || true)
+          if [ "$content" = "$current" ]; then
+            echo "$dest already up to date"
+            exit 0
+          fi
+          args=(-f "branch=main" -f "message=chore(extension): sync $dest for $GITHUB_REF_NAME" -f "content=$content")
+          if [ -n "$current" ]; then
+            sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/$dest" --jq .sha)
+            args+=(-f "sha=$sha")
+          fi
+          gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$dest" "${args[@]}" >/dev/null
+          echo "synced $dest"
