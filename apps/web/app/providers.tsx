@@ -1,7 +1,8 @@
 'use client';
 
-import { useCallback, useEffect, type ReactNode } from 'react';
+import { useCallback, useEffect, useState, type ReactNode } from 'react';
 import { usePathname } from 'next/navigation';
+import { Analytics } from '@vercel/analytics/next';
 import { ThemeProvider } from '@xformula/ui';
 import { I18nProvider, type Lang } from '@xformula/i18n';
 import { getContentMeta } from '@xformula/formulas';
@@ -45,6 +46,17 @@ function stripEn(pathname: string): string {
   return pathname;
 }
 
+function WebAnalytics() {
+  const [enabled, setEnabled] = useState(false);
+  useEffect(() => {
+    const isDesktop =
+      document.documentElement.dataset.shell === 'desktop' ||
+      Boolean((window as unknown as { __XFORMULA_DESKTOP__?: unknown }).__XFORMULA_DESKTOP__);
+    if (!isDesktop) setEnabled(true);
+  }, []);
+  return enabled ? <Analytics /> : null;
+}
+
 export function localizedPath(pathname: string, lang: Lang): string {
   const base = stripEn(pathname || '/');
   if (lang === 'en') return base === '/' ? '/en/' : `/en${base}`;
@@ -69,6 +81,7 @@ export function Providers({ children, initialLang }: { children: ReactNode; init
     <ThemeProvider>
       <I18nProvider initialLang={initialLang} onSwitchLang={onSwitchLang}>
         <DesktopBridgeEffect />
+        <WebAnalytics />
         {children}
       </I18nProvider>
     </ThemeProvider>

@@ -9,6 +9,7 @@
     "typecheck": "tsc --noEmit -p tsconfig.json"
   },
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "@xformula/core": "workspace:*",
     "@xformula/formulas": "workspace:*",
     "@xformula/i18n": "workspace:*",
