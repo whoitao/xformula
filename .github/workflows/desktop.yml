@@ -114,3 +114,27 @@ jobs:
             release-manifest/latest.json \
             release-manifest/desktop.json \
             --clobber
+
+      # The site is a static export, so the download page data is versioned in the
+      # repo. Pushing the snapshots to main also triggers the Vercel production build.
+      - name: Sync site snapshots
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          for pair in latest.json:latest.json desktop.json:releases.json; do
+            src="release-manifest/${pair%%:*}"
+            dest="apps/web/data/desktop/${pair##*:}"
+            content=$(base64 < "$src" | tr -d '\n')
+            current=$(gh api "repos/$GITHUB_REPOSITORY/contents/$dest" --jq .content 2>/dev/null | tr -d '\n' || true)
+            if [ "$content" = "$current" ]; then
+              echo "$dest already up to date"
+              continue
+            fi
+            args=(-f "branch=main" -f "message=chore(desktop): sync $dest for $GITHUB_REF_NAME" -f "content=$content")
+            if [ -n "$current" ]; then
+              sha=$(gh api "repos/$GITHUB_REPOSITORY/contents/$dest" --jq .sha)
+              args+=(-f "sha=$sha")
+            fi
+            gh api -X PUT "repos/$GITHUB_REPOSITORY/contents/$dest" "${args[@]}" >/dev/null
+            echo "synced $dest"
+          done

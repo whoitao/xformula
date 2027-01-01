@@ -36,8 +36,9 @@
    - 矩阵构建 `macos-15`（`--target universal-apple-darwin`）与 `windows-latest`（NSIS），上传安装包、`.app.tar.gz` 与 `.sig`；
    - 生成 `latest.json`（Tauri 更新清单）与 `desktop.json`（官网下载页清单）并回传 Release。
 5. 人工审阅草稿资产（macOS `.dmg` / `.app.tar.gz` / `.sig`，Windows `*-setup.exe` / `.sig`，两份 manifest），确认后手动 **Publish**。
-6. 发布后刷新站点下载数据：
-   - `/desktop/latest.json` 与 `/desktop/releases.json` 在站点构建时从 `releases/latest/download` 拉取并静态写入 `out/desktop/`，发布 Release 后需重新部署站点以刷新快照。
+6. 发布后刷新站点下载数据（流水线自动完成）：
+   - `manifest` 任务的 `Sync site snapshots` 步骤把 `latest.json` / `desktop.json` 提交为 `apps/web/data/desktop/latest.json` 与 `apps/web/data/desktop/releases.json`，提交到 main 会自动触发 Vercel 生产构建。
+   - 静态导出的 `/desktop/[asset]` 路由直接读取仓库内这两份快照，因此构建过程不再依赖 GitHub 网络。
    - 打开 `/download` 核对版本号、大小与 SHA256 与 Release 资产一致（`sha256sum` / `shasum -a 256`）。
    - 验证 `https://<域名>/desktop/latest.json` 与 `https://<域名>/desktop/releases.json` 可访问。
 
@@ -52,7 +53,7 @@
 - 首期不做 OS 代码签名 / 公证：macOS 首次需右键「打开」（或 `xattr -dr com.apple.quarantine`），Windows 可能触发 SmartScreen；下载页与发布说明已写明步骤。
 - 首期仅支持 macOS 13+（Universal）与 Windows 10/11 x64（自动补装 WebView2 Bootstrapper），不支持 Linux。
 - 桌面端内嵌静态站，公式内容与界面更新随桌面版本经签名更新器发布，网页部署不会直接影响桌面端。
-- 静态导出站点无法做运行时反向代理：`/desktop/latest.json`、`/desktop/releases.json` 在构建时抓取 GitHub Release 最新资产并写入静态文件（离线构建时回落为占位清单），发布新版本后需重新构建部署站点。
+- 静态导出站点无法做运行时反向代理：`/desktop/latest.json`、`/desktop/releases.json` 读取仓库内快照 `apps/web/data/desktop/*.json`，发版流水线自动提交更新；手工发布 Release 时需同步更新这两份文件。
 
 ## 检查清单
 
