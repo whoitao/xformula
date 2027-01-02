@@ -30,7 +30,7 @@ export default async function FormulaDetailPage({ params }: { params: Promise<{ 
       <main className="site-main">
         <DetailView formula={formula} related={related} />
       </main>
-      <SiteFooter formulaId={formula.id} />
+      <SiteFooter />
     </div>
   );
 }

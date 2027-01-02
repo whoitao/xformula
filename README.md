@@ -1,12 +1,15 @@
-<p align="left">
-  <img src="apps/web/app/icon.svg" alt="XFormula logo" width="96" height="96" />
+English | [简体中文](README.zh-CN.md)
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/v02/lockup-horizontal-dark.svg">
+    <img src="docs/brand/v02/lockup-horizontal.svg" width="320" alt="XFormula">
+  </picture>
 </p>
 
-# XFormula
+<p align="center"><em>A fast, offline-friendly formula reference for teachers, students, and researchers.</em></p>
 
-**English** | [简体中文](README.zh-CN.md)
-
-A fast, offline-friendly formula reference for teachers, students, and researchers. Search across mathematics, physics, chemistry, and biology, read clear explanations, and copy formulas in the format you need.
+Search across mathematics, physics, chemistry, and biology, read clear explanations, and copy formulas in the format you need.
 
 Website: [xformula.whoitao.top](https://xformula.whoitao.top)
 

@@ -1,12 +1,15 @@
-<p align="left">
-  <img src="apps/web/app/icon.svg" alt="XFormula logo" width="96" height="96" />
+[English](README.md) | 简体中文
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/brand/v02/lockup-horizontal-dark.svg">
+    <img src="docs/brand/v02/lockup-horizontal.svg" width="320" alt="XFormula">
+  </picture>
 </p>
 
-# XFormula
+<p align="center"><em>面向教师、学生与科研人员的离线友好公式速查工具</em></p>
 
-[English](README.md) | **简体中文**
-
-面向教师、学生与科研人员的公式速查工具：覆盖数学、物理、化学、生物，搜到即复制，复制即正确，并支持离线使用。
+覆盖数学、物理、化学、生物，搜到即复制，复制即正确，并支持离线使用。
 
 官网：[xformula.whoitao.top](https://xformula.whoitao.top)
 

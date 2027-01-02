@@ -16,7 +16,7 @@ import {
   type CopyFormat,
 } from '@xformula/core';
 import { useI18n } from '@xformula/i18n';
-import { FormatMenu, Toast, type ToastState, useListKeyboard } from '@xformula/ui';
+import { Toast, type ToastState, useListKeyboard } from '@xformula/ui';
 import { FormulaCard } from './formula-card';
 import { SiteHeader } from './site-header';
 import { SiteFooter } from './site-footer';
@@ -141,19 +141,7 @@ export function FavoritesClient() {
       <main className="site-main">
         <div className="container">
           <div className="favorites-page">
-            <div className="page-head">
-              <div>
-                <h1>{t('favorites.title')}</h1>
-              </div>
-              <FormatMenu
-                value={format}
-                onChange={handleFormatChange}
-                triggerClassName="select-like page-format"
-                matchTrigger
-                ariaLabel={t('sidebar.copyFormat')}
-                align="end"
-              />
-            </div>
+            <h1 className="sr-only">{t('favorites.title')}</h1>
 
             <section className="fav-section" aria-labelledby="favorites-title">
               <div className="section-bar">

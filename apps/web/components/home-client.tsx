@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState, type FormEvent } from 'react';
-import { BookOpen, Clock3, Download, GraduationCap, Heart, Search } from 'lucide-react';
+import { BookOpen, Download, GraduationCap, Search } from 'lucide-react';
 import {
   getSearchIndexJson,
   listFormulas,
@@ -18,7 +18,6 @@ import {
   createFormulaSearch,
   readCopyFormatPreference,
   readFavorites,
-  readRecent,
   recordRecent,
   toggleFavorite,
   writeCopyFormatPreference,
@@ -72,7 +71,6 @@ export function HomeClient() {
   const [toast, setToast] = useState<ToastState | null>(null);
   const [copiedId, setCopiedId] = useState<string | null>(null);
   const [favorites, setFavorites] = useState<string[]>([]);
-  const [recent, setRecent] = useState<string[]>([]);
   const [ready, setReady] = useState(false);
   const [desktopShell, setDesktopShell] = useState(false);
   const heroInputRef = useRef<HTMLInputElement>(null);
@@ -87,7 +85,6 @@ export function HomeClient() {
     if (isStage(st)) setStage(st);
     setFormat(readCopyFormatPreference());
     setFavorites(readFavorites());
-    setRecent(readRecent());
     setReady(true);
     setDesktopShell(
       document.documentElement.dataset.shell === 'desktop' ||
@@ -225,7 +222,7 @@ export function HomeClient() {
       });
       if (ok) {
         setCopiedId(formula.id);
-        setRecent(recordRecent(formula.id));
+        recordRecent(formula.id);
         trackCopy(formula, {
           format,
           mode: outcome.resolved.mode,
@@ -337,22 +334,6 @@ export function HomeClient() {
           <div className="home-layout">
             <aside className="sidebar">
               <div className="side-card">
-                <h2 className="side-title">{t('sidebar.mine')}</h2>
-                <div className="side-list">
-                  <Link className="side-link" href={localizedPath('/favorites', lang)}>
-                    <Heart className="icon" aria-hidden="true" />
-                    <span>{t('sidebar.favorites')}</span>
-                    <span className="side-count">{favorites.length}</span>
-                  </Link>
-                  <Link className="side-link" href={`${localizedPath('/favorites', lang)}#recent`}>
-                    <Clock3 className="icon" aria-hidden="true" />
-                    <span>{t('sidebar.recent')}</span>
-                    <span className="side-count">{recent.length}</span>
-                  </Link>
-                </div>
-              </div>
-
-              <div className="side-card">
                 <h2 className="side-title">{t('sidebar.subjects')}</h2>
                 <div className="side-list">
                   <button
@@ -426,7 +407,6 @@ export function HomeClient() {
                   ariaLabel={t('sidebar.copyFormat')}
                   align="start"
                 />
-                <p className="side-hint">{t('sidebar.copySettingsHint')}</p>
               </div>
 
               {!desktopShell && (
@@ -435,7 +415,6 @@ export function HomeClient() {
                     <Download className="icon" aria-hidden="true" />
                     {t('sidebar.desktopTitle')}
                   </div>
-                  <p className="sd-desc">{t('sidebar.desktopDesc')}</p>
                   <Link className="sd-link" href={localizedPath('/download', lang)}>
                     {t('sidebar.desktopLink')} →
                   </Link>
