@@ -117,8 +117,6 @@ export const zhCN = {
   'extension.category': '分类',
   'extension.showing': '显示前 {shown} 条，共 {total} 条',
   'download.title': '下载 XFormula',
-  'download.lead':
-    '桌面端内嵌完整公式库与搜索索引，断网也能搜索与复制；Chrome 扩展让你在浏览器里随时调用公式速查。',
   'download.version': '版本',
   'download.published': '发布时间',
   'download.download': '下载',
@@ -286,8 +284,6 @@ export const enUS: Dictionary = {
   'extension.category': 'Category',
   'extension.showing': 'Showing {shown} of {total}',
   'download.title': 'Download XFormula',
-  'download.lead':
-    'The desktop app bundles the full formula library and search index for offline search and copy; the Chrome extension puts quick reference in your browser toolbar.',
   'download.version': 'Version',
   'download.published': 'Published',
   'download.download': 'Download',

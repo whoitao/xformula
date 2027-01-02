@@ -148,12 +148,7 @@ export function DownloadClient() {
       <main className="site-main">
         <div className="container">
           <div className="download-page">
-            <div className="page-head">
-              <div>
-                <h1>{t('download.title')}</h1>
-                <p>{t('download.lead')}</p>
-              </div>
-            </div>
+            <h1 className="sr-only">{t('download.title')}</h1>
 
             <div className="download-tabs" role="tablist" aria-label={t('download.title')}>
               <button
