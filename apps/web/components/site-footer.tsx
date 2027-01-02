@@ -23,7 +23,9 @@ export function SiteFooter({ formulaId }: { formulaId?: string }) {
             </Link>
           ) : null}
           <Link href={localizedPath('/about', lang)}>{t('footer.about')}</Link>
-          <Link href={localizedPath('/download', lang)}>{t('nav.download')}</Link>
+          <a href="/donate.jpg" target="_blank" rel="noreferrer">
+            {t('footer.donate')}
+          </a>
         </div>
       </div>
     </footer>
