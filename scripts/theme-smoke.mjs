@@ -42,8 +42,11 @@ if (!fs.existsSync(enIndexHtml)) errors.push('缺少英文首页 out/en/index.ht
 else {
   const html = fs.readFileSync(enIndexHtml, 'utf8');
   if (!/<html[^>]*lang="en"/.test(html)) errors.push('英文首页 html lang 不是 en');
-  if (!/hreflang="zh-CN"[^>]*href="https:\/\/xformula\.app\/"/i.test(html))
-    errors.push('英文首页缺少指向中文页的 hreflang');
+  // Same default as apps/web/lib/site.ts so custom domains stay in sync.
+  const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || 'https://xformula.whoitao.top').replace(/\/+$/, '');
+  const escapedSite = siteUrl.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const zhAlternate = new RegExp(`hreflang="zh-CN"[^>]*href="${escapedSite}/"`, 'i');
+  if (!zhAlternate.test(html)) errors.push('英文首页缺少指向中文页的 hreflang');
 }
 
 if (!fs.existsSync(path.join(outDir, 'download', 'index.html')))
