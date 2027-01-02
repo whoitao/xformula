@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
-  "pubDate": "2027-01-01T14:19:37.224Z",
-  "notes": "首个 Chrome / Edge 扩展版本，从 GitHub Release 下载 zip 后手动加载。\n\n变化\n\n- 工具栏 popup：搜索公式、按学科与学段筛选、一键复制 LaTeX。\n- 离线内置完整公式库，支持主题与语言切换。\n- 新增站点注入脚本：在 xformula.whoitao.top 的下载页显示「已安装 vX.Y.Z」。\n\n安装说明（未上架扩展商店）\n\n1. 下载并解压 `xformula-extension-0.1.0.zip`。\n2. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」。\n3. 点击「加载已解压的扩展程序」，选择解压后的目录。\n\n已知限制\n\n- 未上架商店：无法一键安装，也不会自动升级，需重新下载新版本替换目录。\n- 仅支持桌面版 Chrome / Edge 等 Chromium 内核浏览器（不含移动端）。\n- 「已安装」标记依赖扩展的站点注入脚本，刷新下载页后生效。",
-  "url": "https://github.com/whoitao/xformula/releases/download/extension-v0.1.0/xformula-extension-0.1.0.zip",
-  "size": 1650869,
-  "sha256": "05f28ade836a5d6ea62bb3376c784f2b6e9209fc66bf60efdee40fc819c41db9",
+  "version": "0.1.1",
+  "pubDate": "2027-01-02T00:23:41.410Z",
+  "notes": "修复 popup 的脚本被浏览器安全策略拦截的问题。\n\n变化\n\n- 把 popup 里的内联主题/语言初始化脚本拆到独立文件 `theme-init.js`。Manifest V3 的内容安全策略禁止扩展页面执行内联脚本，0.1.0 里这段脚本会被拦截并在扩展错误页报 `script-src 'self'`，导致深色主题与语言偏好在打开 popup 时闪一下默认样式。\n- 其余功能与 0.1.0 一致。\n\n安装说明（未上架扩展商店）\n\n1. 下载并解压 `xformula-extension-0.1.1.zip`。\n2. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」。\n3. 点击「加载已解压的扩展程序」，选择解压后的目录（已装 0.1.0 的话，删除旧条目后重新加载同一目录即可）。\n\n已知限制\n\n- 未上架商店：无法一键安装，也不会自动升级，需重新下载新版本替换目录。\n- 仅支持桌面版 Chrome / Edge 等 Chromium 内核浏览器（不含移动端）。\n- 「已安装」标记依赖扩展的站点注入脚本，刷新下载页后生效。",
+  "url": "https://github.com/whoitao/xformula/releases/download/extension-v0.1.1/xformula-extension-0.1.1.zip",
+  "size": 1651185,
+  "sha256": "6029764ffb38704b9b70af283941824ae5fa70df7a65a99d4164fb00b3cb6985",
   "releasesUrl": "https://github.com/whoitao/xformula/releases"
 }
