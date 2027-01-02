@@ -144,7 +144,6 @@ export function FavoritesClient() {
             <div className="page-head">
               <div>
                 <h1>{t('favorites.title')}</h1>
-                <p>{t('favorites.lead')}</p>
               </div>
               <FormatMenu
                 value={format}

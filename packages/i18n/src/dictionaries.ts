@@ -101,7 +101,6 @@ export const zhCN = {
   'about.feedbackAction': '发送纠错邮件',
   'about.feedbackEmailHint': '将打开邮件客户端，收件人为 whoitao@163.com。',
   'favorites.title': '我的公式',
-  'favorites.lead': '收藏与最近使用保存在当前设备，无需登录；清除浏览器数据后会丢失。',
   'favorites.favoritesTitle': '收藏',
   'favorites.recentTitle': '最近使用',
   'favorites.clearFavorites': '清空收藏',
@@ -267,8 +266,6 @@ export const enUS: Dictionary = {
   'about.feedbackAction': 'Send feedback email',
   'about.feedbackEmailHint': 'Opens your mail app addressed to whoitao@163.com.',
   'favorites.title': 'My formulas',
-  'favorites.lead':
-    'Favorites and recent history are stored on this device — no account needed. Clearing browser data removes them.',
   'favorites.favoritesTitle': 'Favorites',
   'favorites.recentTitle': 'Recently used',
   'favorites.clearFavorites': 'Clear favorites',
