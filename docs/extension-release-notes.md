@@ -1,18 +1,17 @@
-# XFormula Extension 0.1.0
+# XFormula Extension 0.1.1
 
-首个 Chrome / Edge 扩展版本，从 GitHub Release 下载 zip 后手动加载。
+修复 popup 的脚本被浏览器安全策略拦截的问题。
 
 ## 变化
 
-- 工具栏 popup：搜索公式、按学科与学段筛选、一键复制 LaTeX。
-- 离线内置完整公式库，支持主题与语言切换。
-- 新增站点注入脚本：在 xformula.whoitao.top 的下载页显示「已安装 vX.Y.Z」。
+- 把 popup 里的内联主题/语言初始化脚本拆到独立文件 `theme-init.js`。Manifest V3 的内容安全策略禁止扩展页面执行内联脚本，0.1.0 里这段脚本会被拦截并在扩展错误页报 `script-src 'self'`，导致深色主题与语言偏好在打开 popup 时闪一下默认样式。
+- 其余功能与 0.1.0 一致。
 
 ## 安装说明（未上架扩展商店）
 
-1. 下载并解压 `xformula-extension-0.1.0.zip`。
+1. 下载并解压 `xformula-extension-0.1.1.zip`。
 2. 在 Chrome 打开 `chrome://extensions`，开启「开发者模式」。
-3. 点击「加载已解压的扩展程序」，选择解压后的目录。
+3. 点击「加载已解压的扩展程序」，选择解压后的目录（已装 0.1.0 的话，删除旧条目后重新加载同一目录即可）。
 
 ## 已知限制
 

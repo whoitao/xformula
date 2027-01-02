@@ -29,5 +29,12 @@ export default tseslint.config(
       '@typescript-eslint/no-unused-vars': ['error', { argsIgnorePattern: '^_', varsIgnorePattern: '^_' }],
       '@typescript-eslint/no-explicit-any': 'off',
     },
+  },
+  {
+    // Plain browser scripts shipped as-is by the extension (MV3 forbids inline scripts).
+    files: ['apps/extension/public/**/*.js'],
+    languageOptions: {
+      globals: { ...globals.browser },
+    },
   }
 );
