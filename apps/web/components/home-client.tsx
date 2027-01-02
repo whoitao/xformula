@@ -191,8 +191,6 @@ export function HomeClient() {
     trackNoResultSearch(q, lang);
   }, [debouncedQuery, matched, lang]);
 
-  const hasFilter = Boolean(query.trim() || subject || stage);
-
   const clearFilters = useCallback(() => {
     setQuery('');
     setSubject('');
@@ -446,12 +444,6 @@ export function HomeClient() {
             </aside>
 
             <section className="results" aria-live="polite">
-              {hasFilter && (
-                <button type="button" className="link-btn results-clear" onClick={clearFilters}>
-                  {t('filter.clear')}
-                </button>
-              )}
-
               {results.length > 0 ? (
                 <div className="formula-grid">
                   {results.map((formula, index) => (
